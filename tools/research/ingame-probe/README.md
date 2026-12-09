@@ -215,3 +215,12 @@ Starts 1-1 at (0,0), replaces the key wrappers: hold Right (t=100-299), Right + 
 Mario is hurt now and then near this spawn point (an improvised one, not the course's start); it
 does not affect these readings.
 
+## goto-string (gotoAndStop with a numeric string)
+
+On Mario's `charClip` (94 frames, no label "1" or "3"), from frame 5. Ruffle 0.8.0 and the
+2023-07-16 nightly agree:
+
+```
+goto("1") -> 1   goto("3") -> 3   goto("nosuchlabel") -> 5 (no move)   goto(" 3") -> 5 (no move)
+```
+

@@ -760,7 +760,9 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
    `false == ""` and `true == ""` are both `false` (measured in Ruffle: `Number("") -> NaN`,
    `false=="" -> false`, `0=="" -> false`). The test is always false, so the triple jump is
    **never** cancelled by it. The line is dead code.
-4. **`charClip.gotoAndStop("1")`** with no label "1": assumed to go to frame 1 (§8).
+4. ~~**`charClip.gotoAndStop("1")`**~~ **Measured in Ruffle 0.8.0 and the 2023-07-16 nightly
+   (ingame-probe goto-string):** a numeric string with no matching label is a frame number
+   (`"1"` -> frame 1, `"3"` -> frame 3); an unknown label or `" 3"` leaves the clip where it is.
 5. Sprites 1144/1149 (swim) read `_parent.yspeed`, i.e. `charClip.yspeed`, which is never set; they
    probably always show their frame 2 (hypothesis).
 6. Sprite 1103 line 26 feeds degrees to `Math.sin` (`groundrot`) - intended radians?
