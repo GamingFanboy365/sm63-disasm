@@ -230,8 +230,13 @@ so the per-subsystem byte totals in the README overlap slightly.
 - Resolves the load-order question in level-objects, enemies-objects, instance-scripts and
   npc-dialogue. Consequences: instance parameters survive `== undefined` defaults; the Thwomp
   `riseaccel`/`risespeed` overrides are lost (frame 1 resets them unconditionally); the
-  9-03-2 and 8-2 cannons are predicted to stay shut once `load` sets `cannonsetup = false`
-  (CannonClip frame 2 has no way out). The cannon prediction has not been seen in play.
+  9-03-2 and 8-2 cannons wait on frame 2 (closed) until enabled.
+- **Correction, from an in-game probe** (`tools/research/ingame-probe`): I first predicted
+  those cannons stay shut, because frame 2 has no script. Wrong: frame 2 holds the lid child
+  #2273, which plays a 132-frame opening scene and calls `_parent.play()`. Ruffle run of the
+  real game, patched to start in 9-03-2 with hooks on the cannon: `load` runs first, the
+  cannon waits on frame 2, and after the switch it reaches frame 3 exactly 132 frames later.
+  Lesson: check child clips before calling a state a dead end.
 - Ruffle caveat: TASVideos notes the game cannot be completed in Ruffle (a True Bowser
   soft-lock), so Ruffle is not a perfect reference for this game
   (<https://tasvideos.org/GameResources/Flash/SuperMario63>).

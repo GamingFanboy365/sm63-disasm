@@ -967,10 +967,11 @@ coin→HP/lives). Fixed:
    parameters set in `load` are visible to frame 1 and survive `if (x == undefined)` defaults.
 
    Consequence: CannonClip instances whose `load` sets `cannonsetup = false` (9-03-2, and 8-2
-   before its keys are saved) go to frame 2 and stop there. Frame 2 has no script and no child
-   clip, and the instance `enterFrame` handlers only set `cannonsetup = true`, so nothing plays
-   the clip on to the active frame 3. Predicted original bug: those cannons stay shut until the
-   area is reloaded (8-2 then reads `coindata` and opens). Not yet seen in play.
+   before its keys are saved) go to frame 2 and wait there, closed. The lid child on frame 2
+   (#2273, [misc-a.md §3.5](misc-a.md)) watches `_parent.cannonsetup`; once an instance
+   `enterFrame` sets it, the lid plays its 132-frame opening scene and calls `_parent.play()`.
+   Watched in play in Ruffle (`tools/research/ingame-probe`, cannon-9-03-2): the cannon
+   reaches frame 3 132 frames after it is enabled. So the design works with load-first order.
 2. (Resolved: placed BlueCoins do write `coindata`, see Review corrections.)
 3. Why do 13 ShineSpriteClip level handlers write `coindata[coinnum]` when the shine never
    sets `coinnum`?

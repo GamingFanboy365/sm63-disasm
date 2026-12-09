@@ -1,0 +1,21 @@
+TEST cannon frame1 _level0.instance127.instance134.instance165 cannonsetup=false
+TEST: jumping to 9-03-2
+TEST 9-03-2 cannon load
+TEST cannon frame1 _level0.Course.BackGFX.cannon2 cannonsetup=false
+TEST change t=1 cannon2 frame=2 BackGFX frame=2 charX=0 charY=0.75
+TEST change t=2 cannon2 frame=2 BackGFX frame=3 charX=-11.15 charY=-49.3
+TEST change t=3 cannon2 frame=2 BackGFX frame=4 charX=-2.3 charY=-99.3
+TEST t=32 PauseGame=false cannon2 frame=2 cannonsetup=false Cannonvar=false attack=true
+TEST t=64 PauseGame=false cannon2 frame=2 cannonsetup=false Cannonvar=false attack=true
+TEST t=96 PauseGame=false cannon2 frame=2 cannonsetup=false Cannonvar=false attack=true
+TEST t=128 PauseGame=false cannon2 frame=2 cannonsetup=false Cannonvar=false attack=true
+TEST t=160 PauseGame=false cannon2 frame=2 cannonsetup=false Cannonvar=false attack=true
+TEST: simulating switch (Cannonvar = true)
+TEST t=192 PauseGame=false cannon2 frame=2 cannonsetup=true Cannonvar=true attack=false
+TEST t=224 PauseGame=false cannon2 frame=2 cannonsetup=true Cannonvar=true attack=false
+TEST t=256 PauseGame=false cannon2 frame=2 cannonsetup=true Cannonvar=true attack=false
+TEST t=288 PauseGame=false cannon2 frame=2 cannonsetup=true Cannonvar=true attack=false
+TEST HOOK play() on cannon2 t=292 PauseGame=false frame=2
+TEST cannon frame3 reached _level0.Course.BackGFX.cannon2
+TEST change t=294 cannon2 frame=3 BackGFX frame=4 charX=-228.8 charY=-76.5
+TEST t=320 PauseGame=false cannon2 frame=3 cannonsetup=true Cannonvar=true attack=false
