@@ -66,9 +66,44 @@ FFDec exports all 8,882 script blocks in about 10 s, with no decompilation error
   (collision) clips per area. That split is useful for a future port, because collision is
   already its own layer.
 
+### Session 1: first-pass subsystem notes
+
+Five first-pass write-ups were drafted in parallel and then reviewed. Each was spot-checked
+against `src/as` and, where it mattered, against the `src/pcode` twin.
+
+| Note | Headline findings |
+|---|---|
+| [boot-save-menus](engine/boot-save-menus.md) | Two SharedObjects: 4 game slots A–D with 40 keys, and 3 LD slots. Only `SaveFile`/`LoadFile` call `flush()`. The preloader requires 100% loaded **and** 100 coins collected. The Newgrounds API is referenced but its classes are missing (no `__Packages`). Root frames 16 (GameOver) and 17 look unreachable. |
+| [input-flow-audio](engine/input-flow-audio.md) | Keys are polled, never stored. There is no camera object: `MoveAllPlats` scrolls all 11 course layers, and the backgrounds scroll at 1/10, 1/5 and 1/2 (parallax). Courses are string ids (`1-1`, `C-10`, `8-E5-1`, …) built from `<id><Layer>` symbols. Per-course config is looked up as `_root[id+"Key"]`. The door table has 147 keys. |
+| [player](engine/player.md) | Constants are in `frame_3/DoAction_2.as:403-423` (gravity 1, jump 10/12.5/15, dive 35, turbo 75, rocket 25). Collision runs as up to 50 sub-steps of single-point `hitTest`. FLUDD: tank 10000, hover costs 7 per frame, rocket costs 500 per shot. Max HP 8. There is no wall jump. |
+| [level-designer](engine/level-designer.md) | Level code is `WxH~tiles~items~music~bg~name`. Tiles are base-75 character pairs starting at `'1'`, with `*N*` run-length encoding. The note has the full item and tile id tables. Levels are shared by clipboard only; the SWF has no upload call. |
+| [enemies-objects](engine/enemies-objects.md) | `*Code` sprites follow a 3-frame pattern. Stomp is a head-vs-feet `hitTest`. All damage goes through `MarioHit`. `EnemyHurtBox` clips carry damage from Mario's side. One shared coin-slot counter per course. |
+
+**Review corrections**
+
+- The input note first called Wii mode dead because "`WiiMode` is never set true". That is
+  wrong: button 9340 sets it. However, `frame_8/DoAction.as:13` calls `nextFrame()` straight
+  away, so the prompt is never shown. The final wording is "complete but unreachable", and
+  the two notes now agree.
+
+**Confirmed original bugs.** Each was checked in the P-code, so none is a decompiler
+artifact:
+- Shy Guy: `!frame == "Shell"` (`DefineSprite_3377_ShyGuyCode/frame_1/DoAction_2.pcode`:
+  `GetVariable frame; Not; Push "Shell"; Equals2`) is always false.
+- Swimming: `xpseed -= 2` (`frame_4/DoAction.as:732`), typo for `xspeed`.
+- Landing animations: `_root.KeyUp()` (wrong case, undefined function) in sprites 1466
+  and 1895.
+
+**Progress CSV overlap.** Shared root scripts (frames 2 and 3) are listed by more than one
+subsystem. `tools/progress.py` keeps the highest status and the first subsystem it finds,
+so the per-subsystem byte totals in the README overlap slightly.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
 - Byte-matching rebuild: can FFDec's P-code import reassemble every block to identical
   bytes? This is needed before the disassembly can be called "matching".
+- Player update order: do the child-sprite frame scripts inside `charClip` run before or
+  after `UnpausedCharEngine` within a frame? This affects every derived speed (see
+  player.md).
 - Map the 770 unnamed sprites that carry scripts (`src/as/DefineSprite_<id>/` with no linkage name) to the areas or objects they belong to.
