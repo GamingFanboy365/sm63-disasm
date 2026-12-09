@@ -1,0 +1,680 @@
+script,status,subsystem,doc
+DefineSprite_2222/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2223/frame_1/PlaceObject2_2201_49/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2223/frame_1/PlaceObject2_2201_51/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_10/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_8/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2426/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2427/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2430/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2431/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2431/frame_146/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2431/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2446/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2446/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2453/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2453/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2484/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2484/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2484/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2578/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2584/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2645/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2645/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2645/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2839/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2839/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2839/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2855/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2855/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2855/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2873/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2873/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2873/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2890/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2890/frame_1/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2890/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2898/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2929/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2929/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2929/frame_57/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2929/frame_59/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2936/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2938/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2938/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_2938/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_2938/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2950/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2950/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2950/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2950/frame_38/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_2971/frame_1/PlaceObject2_2201_12/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2971/frame_1/PlaceObject2_2201_14/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2973/frame_1/PlaceObject2_2201_12/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_2973/frame_1/PlaceObject2_2201_14/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3003/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3003/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3003/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3030/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3030/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3030/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3098/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3098/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3098/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3135/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3135/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3158/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3158/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3158/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3163/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3163/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3163/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3213/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3214/frame_1/PlaceObject2_864_10/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3214/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3214/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3218/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3218/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3218/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_107/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_31/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_35/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_60/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3251/frame_65/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3255/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3258/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3260/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3437/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3440/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3524/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3524/frame_92/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3629/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3723/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3742/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3767/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3767/frame_26/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3767/frame_45/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_13/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_63/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_85/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3811/frame_91/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3822/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3822/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_14/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_4/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_6/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3839/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_27/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_39/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_67/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3911/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3912/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_2/PlaceObject2_1018_KingBombombGround_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_4/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_3913/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4044/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4118/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4184/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4184/frame_271/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4208/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4250/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4290/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4290/frame_146/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4290/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_1/PlaceObject2_4315_1/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/PlaceObject2_4315_9/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/PlaceObject2_827_11/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/PlaceObject2_827_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/PlaceObject2_827_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4318/frame_2/PlaceObject2_827_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4426/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4426/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_4426/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_4426/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_21/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_22/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_48/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4518/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4528/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4528/frame_11/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4570/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4570/frame_167/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4590/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4622/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4622/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4664/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4664/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4664/frame_72/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4677/frame_145/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4677/frame_51/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4684/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4690/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4690/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4713/frame_1/PlaceObject2_4708_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_4713/frame_1/PlaceObject2_4710_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_4722/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4774/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4774/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4774/frame_32/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4786/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4786/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4786/frame_97/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4786/frame_98/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4837/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4837/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4842/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4859/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4862/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4867/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4871/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4941/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4941/frame_221/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4955/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_4962/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5040/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5083/frame_17/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5083/frame_66/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5106/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5106/frame_116/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5106/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5110/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5115/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5146/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5146/frame_1630/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5148/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5148/frame_889/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5182/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5183/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5183/frame_731/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5196/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5196/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5196/frame_11/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5196/frame_14/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5213/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5213/frame_1429/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5216/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5216/frame_130/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5226/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5226/frame_1284/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5359/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5377/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5377/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_5377/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_5377/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5405/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5525/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5525/frame_32/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5528/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5529/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5529/frame_418/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5542/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5542/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5608/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5616/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5616/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5616/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5631/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5631/frame_16/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5631/frame_23/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5631/frame_27/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5631/frame_34/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5634/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5634/frame_4/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_16/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_21/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_29/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_50/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_52/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5643/frame_56/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5644/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5644/frame_41/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5644/frame_45/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5644/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_14/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_22/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_47/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_48/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_50/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_57/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_62/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_73/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5647/frame_81/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5653/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5653/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5653/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5653/frame_20/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5653/frame_23/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_126/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_127/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_132/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_136/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_137/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_142/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_147/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_152/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_156/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_16/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_161/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5687/frame_73/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_4/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_6/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_8/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5688/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_3/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_3/PlaceObject2_864_5/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_3/PlaceObject2_864_7/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5689/frame_3/PlaceObject2_864_9/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5724/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5724/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5724/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5724/frame_38/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5792/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5798/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5798/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5798/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5805/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5805/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_103/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_26/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_30/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_31/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5827/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5839/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5839/frame_16/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5839/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5839/frame_44/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5843/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5843/frame_17/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5843/frame_21/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5843/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5861/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5861/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5861/frame_42/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5861/frame_47/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5861/frame_85/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5866/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5866/frame_24/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5866/frame_31/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5866/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5871/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5871/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5871/frame_22/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5871/frame_27/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5883/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5888/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5888/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5888/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5889/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5907/frame_10/PlaceObject2_275_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_5907/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5907/frame_23/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5908/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_10/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_12/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_14/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_16/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_18/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_5910/frame_4/PlaceObject2_921_8/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6277/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6277/frame_41/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6279/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6285/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6300/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6306/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6321/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6327/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6383/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_1/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_1106/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_12/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_13/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_583/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6384/frame_6/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6446/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6527/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6528/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6529/frame_1/PlaceObject2_827_1/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6540/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_1/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_101/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_103/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_105/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_107/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_109/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_11/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_13/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_15/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_17/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_19/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_21/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_23/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_25/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_27/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_29/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_43/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_45/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_47/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_49/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_5/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_51/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_53/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_55/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_57/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_59/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_61/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_63/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_65/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_7/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_9/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_91/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_93/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_95/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_97/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_5002_99/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_31/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_33/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_35/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_37/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_39/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_41/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_67/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_69/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_71/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_73/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_75/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_77/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_79/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_81/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_83/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_85/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_87/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_1/PlaceObject2_6604_89/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6605/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_104/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_118/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_122/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_136/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_14/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_140/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_161/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_165/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_18/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_199/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_237/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_238/PlaceObject2_864_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_238/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_241/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_245/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_31/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_57/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_62/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6677/frame_83/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_100/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_105/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_12/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_130/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_179/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_18/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_205/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_224/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_235/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_235/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_240/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_246/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_276/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_285/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_285/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_292/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_298/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_321/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_335/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_335/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_340/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_346/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_351/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_376/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_426/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_43/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_454/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_476/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_477/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_479/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_48/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_48/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_480/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_482/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_54/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_6/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_6/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_60/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_77/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_84/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_84/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6687/frame_92/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6691/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6691/frame_121/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6691/frame_55/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6691/frame_71/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6691/frame_96/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6698/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_235/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_311/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_39/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_44/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_65/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_70/PlaceObject2_2691_29/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6707/frame_70/PlaceObject2_2691_31/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_1/PlaceObject2_864_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_12/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_14/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_18/PlaceObject2_6691_1/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6708/frame_6/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6717/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6717/frame_13/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6722/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6722/frame_23/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6722/frame_24/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6722/frame_34/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6729/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6729/frame_17/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6729/frame_7/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_22/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_28/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_33/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_38/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6732/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_27/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_68/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6737/frame_9/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6738/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6741/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6741/frame_33/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6741/frame_37/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6741/frame_40/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6758/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6758/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6758/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6758/frame_67/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6758/frame_80/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6770/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_246/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_295/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_39/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_41/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_65/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_70/PlaceObject2_2691_37/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6775/frame_70/PlaceObject2_2691_39/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_113/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_117/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_134/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_143/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_144/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_16/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_25/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_28/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_29/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_30/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_31/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_33/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_34/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_40/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_42/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_48/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_80/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_84/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_85/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6776/frame_90/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6779/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_1/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_13/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_17/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_21/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_25/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_29/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_33/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_37/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_41/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_45/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_5/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6814/frame_1/PlaceObject2_6551_9/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6834/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6847/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6859/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6863/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6867/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6869/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6898/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6899/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6908/frame_1/PlaceObject2_275_10/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_6908/frame_1/PlaceObject2_275_12/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_6972/frame_185/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6972/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6993/frame_197/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6993/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6994/frame_1/PlaceObject2_6993_31/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
+DefineSprite_6994/frame_1/PlaceObject2_6993_31/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
+DefineSprite_6995/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6995/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_6995/frame_81/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7045/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7047/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7071/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7071/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7116/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7116/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7130/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7190/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7191/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7191/frame_450/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7279/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7279/frame_10/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_7279/frame_30/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_101/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_116/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_145/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_151/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_165/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_190/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_200/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_210/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_29/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_44/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_50/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_60/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_70/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_903/frame_96/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_12/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_21/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_38/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_45/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_55/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_60/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_77/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_908/frame_80/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_11/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_24/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_46/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_48/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_52/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_77/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_910/frame_80/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_915/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_915/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_9158/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_918/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_918/frame_5/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_919/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_919/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_920/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_931/frame_15/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_932/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_933/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
+DefineSprite_933/frame_3/DoAction.as,identified,course-props,docs/levels/props.md

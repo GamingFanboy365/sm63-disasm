@@ -5,7 +5,7 @@ Every ActionScript block exported to src/as/ is one "script". Each script has a
 status, taken from the highest status found for it in docs/progress/*.csv:
 
   exported    decompiled (src/as) and disassembled (src/pcode)   [default]
-  identified  purpose known and assigned to a subsystem
+  identified  owner (subsystem, course or object) known; purpose possibly only summarised
   documented  explained in a docs/ note (variables, constants, behaviour)
 
 Progress is reported both by script count and by decompiled-source bytes
@@ -87,7 +87,7 @@ def main():
     lines.append("| Stage | Scripts | % | Bytes | % | |")
     lines.append("|---|---:|---:|---:|---:|---|")
     for lvl, label in (("exported", "Exported (AS2 + P-code)"),
-                       ("identified", "Identified (purpose known)"),
+                       ("identified", "Identified (owner or purpose known)"),
                        ("documented", "Documented (notes written)")):
         n, b = at_least(lvl)
         if lvl == "exported":
