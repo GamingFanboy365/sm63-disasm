@@ -175,7 +175,7 @@ so the per-subsystem byte totals in the README overlap slightly.
     `StarCoin[50..58]` (`frame_12/DoAction.as:9`), so the course-select count is off by 7.
   - Placed BlueCoins do persist (`coindata`, BlueCoin frame 4).
 - Reported by the agents and recorded in the notes as found, not yet re-checked by me:
-  the 9-08 Goomba pipes never stop spawning; `_root.Stats.Pause` has no target, so two
+  `_root.Stats.Pause` has no target, so two
   save prompts' reset does nothing; the FLUDD tank bubbles read `WaterPercent` while the
   engine writes `Waterpercent` (SWF 7+ is case-sensitive, so they never move).
 - Worlds 1–7, castle and mini-course props are in `docs/levels/notes/worlds-1-7-castle-mini.md`.
@@ -266,6 +266,10 @@ so the per-subsystem byte totals in the README overlap slightly.
   owned by another clip (e.g. `_root`) keep running after a `removeMovieClip()`. Flash Player's
   rule is still unknown; the earlier "statements after removeMovieClip still run" note was only
   true for the second kind.
+- 9-08 Goomba pipes: the "never stop" report was wrong. Their own stop test never fires, but
+  the Shine clip sends FrontGFX to frame 1 when the Big Bully has been dead 33 frames, which
+  removes both pipes (Ruffle probe pipes-9-08). Lesson again: look for whoever else drives the
+  timeline before calling a loop endless.
 - Pitfall: `RemoveCourse()` sets `_root.onEnterFrame = null`. A probe that logs from the root
   handler goes silent when the game leaves a course; log from a separate clip.
 - `tools/research/avm1-order/run_ruffle.js` now takes `RUFFLE_ALL=1` to print Ruffle's own

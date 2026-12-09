@@ -186,3 +186,20 @@ builds. The difference is whose code it is: the Toad's handler is defined in the
 event. So the 8-6 soft-lock does not happen in Ruffle. Whether Adobe Flash Player stops the
 handler the same way is unknown; if it did not, Mario would stay frozen as the note predicted.
 
+## pipes-9-08 (Goomba pipes after the Big Bully)
+
+Starts 9-08, sends BackGFX and FrontGFX to frame 3 at t=100 (what cutscene #6775 f295 does),
+keeps `playpause` false (the jump skips the cutscene that normally ends the opening pause),
+kills the Big Bully at t=500 (`HP = 0`, `frame = "dead"`, as lava does) and counts pipes
+(#6741, 40 frames) and Goombas (`battleArena == true` children of BackGFX). Ruffle 0.8.0:
+
+```
+t=101  Front f3  pipes=2  goombas=0
+t=500  Front f3  pipes=2  goombas=7   Bully killed
+t=533  Front f1  pipes=0  goombas=7   deadcount=33: the Shine clip sends FrontGFX to frame 1
+t=1250 Front f1  pipes=0  goombas=7   no more spawns
+```
+
+So the pipes do stop: not by their own `BackGFX._currentframe >= 6` test, which 9-08 never
+meets, but because the Shine clip removes them.
+
