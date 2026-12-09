@@ -174,10 +174,15 @@ so the per-subsystem byte totals in the README overlap slightly.
   - Mini-course star coins are placed with numbers 43–51, but MiniCourseSelect counts
     `StarCoin[50..58]` (`frame_12/DoAction.as:9`), so the course-select count is off by 7.
   - Placed BlueCoins do persist (`coindata`, BlueCoin frame 4).
-- Reported by the agents and recorded in the notes as found, not yet re-checked by me:
-  `_root.Stats.Pause` has no target, so two
-  save prompts' reset does nothing; the FLUDD tank bubbles read `WaterPercent` while the
-  engine writes `Waterpercent` (SWF 7+ is case-sensitive, so they never move).
+- Checked by me (session 3, from the code):
+  - `_root.Stats.Pause` has no target, so the reset in the two save prompts
+    (`DefineSprite_7555_StarcoinMessage/frame_1/DoAction.as:129`,
+    `DefineSprite_7556_SaveMessage/frame_1/DoAction.as:62`) does nothing. The HUD clip
+    (`Stats Clip`, #825) has only `Message`, `Picture`, `screenfilter` and `tm` as named
+    children, and no script attaches or creates a `Pause` inside it.
+  - The FLUDD tank bubbles (#142, `frame_2/DoAction.as:5,16`) read `_root.WaterPercent`, which
+    nothing writes; the engine writes `_root.Waterpercent` (`frame_3/DoAction.as:234`). SWF 7+
+    is case-sensitive, so the bubble test `WaterPercent >= 10` is never true.
 - Worlds 1–7, castle and mini-course props are in `docs/levels/notes/worlds-1-7-castle-mini.md`.
   Checked by me: #4318 slows Mario through `_root.Coure.Char` (typo for `Course`), so the
   slowdown never happens.
