@@ -900,12 +900,16 @@ Sprite 864 has no scripts: a one-frame clip with one shape. It is used in two wa
 | 2 | low gravity | scale `_root.gravity` while inside, restore outside; also `Power +=` | `DefineSprite_5080_6-3BackGFX/frame_4/PlaceObject2_864_903/…` |
 | 13 | other | 2-5: one-shot area text, removes FLUDD (`Fluddpow`, `CanSwitchFludd = false`); 5-2: `AntiSquish`; 8-6: switch music to `HazyMazeCave-Haze`; 8-E3-1: `Char._y -= 400` + `MarioHit(0,…)`; K-1: cut the Invisible cap timer; 9-03: `Switched = "gone"`; M1-2, M2-3: level-specific counters | listed in `docs/levels/` |
 
+> **Correction (session 3, from `docs/levels/notes/triggers.md` §4):** the 35 TriggerBoxes with empty
+> handlers are the `restartN` checkpoint markers; `fallcount` resets only affect landing lag, not fall damage; and
+> the quality-gated zoom zones are 18 skipped at LOW and MEDIUM plus 12 skipped at LOW only (one of the 93 zooms in).
+
 ### 9.2 CameraOffsetTrigger (#2307)
 
 Script: `DefineSprite_2307/frame_1/DoAction.as`. 235 placements. Parameters: `t` (`"X"` or
 `"Y"`, default `"Y"`), `amount` (default 100, levels −125..130; for `"X"` the sign is flipped),
 `speed` (default 15, values < 1 also give 15; levels 5–35, 20 ×142). `FindTrigger` (default:
-`Trigger = hitTest(charClip.body)`) can be overridden (no level does).
+`Trigger = hitTest(charClip.body)`) can be overridden; 18 placements do (see `docs/levels/notes/triggers.md`).
 
 Each frame (not paused) `count` eases toward `|amount|` while Mario is inside (`count +=
 (|amount| - count)/speed`) and back to 0 outside; the change is added to (or, for negative

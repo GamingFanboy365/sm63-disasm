@@ -187,6 +187,13 @@ so the per-subsystem byte totals in the README overlap slightly.
   slide never runs; M1-1's Toad at depth 426 tests `random(false)`, always 0, so its 50 %
   hide never happens. The 8-6 captive-Toad soft-lock is still a hypothesis.
 
+- Trigger zones (318 scripts) are in `docs/levels/notes/triggers.md`. Many BackGFX timelines
+  play frames 1→3 before stopping; 21 trigger scripts exist only on frames 2–3, so they fire
+  just after a room loads (most are "pop out of the pipe" entry kicks).
+  Checked by me: the camera's vertical offset update in `frame_3/DoAction.as:320,324` is
+  `CamYchange = (80 - CamYchange)/10`, an assignment, so it settles near 7.3/4.5 px instead of
+  80/50 (`input-flow-audio.md` corrected).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.

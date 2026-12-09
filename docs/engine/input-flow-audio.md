@@ -107,7 +107,7 @@ All world layers share the same origin. Because of that, level coordinates are t
 ### 3.3 Camera (inside `CharCode`, `frame_3/DoAction.as:314-436`)
 
 - **Target.** The target is `_root.Camcenter`. It is reset to `_root.Course.Char` at the end of every frame (`:436`), so a script that wants another target must set it every frame, as `DefineSprite_2645/frame_2/DoAction.as:10-13` does for paintings.
-- **Following the player.** The camera speed is `-(Char pos + offset)/Camspeed`. The vertical offset `CamYchange` targets 80 in the air and 50 on the ground (`:316-326`). A velocity lead of `-speed/4` is added (`:327-328`).
+- **Following the player.** The camera speed is `-(Char pos + offset)/Camspeed`. The vertical offset `CamYchange` is meant to ease toward 80 in the air and 50 on the ground (`:316-326`), but the update is an assignment, `CamYchange = (80 - CamYchange)/10`, not `+=`. It therefore settles at the fixed point 80/11 ≈ 7.3 (air) or 50/11 ≈ 4.5 (ground) and alternates on the way there. This is an original bug; CameraOffsetTriggers and some course scripts set it directly (see `docs/levels/notes/triggers.md` §4). A velocity lead of `-speed/4` is added (`:327-328`).
 - **Following another target.** For a non-player target, the speed is `-(target + target._parent)/Camspeed` (`:334-337`).
 - **Special cases:**
   - Turbo-nozzle dash: an X lead of `-Char._x/5 - xspeed` (`:339-343`).
