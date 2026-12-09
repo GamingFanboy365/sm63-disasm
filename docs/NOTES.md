@@ -125,6 +125,16 @@ so the per-subsystem byte totals in the README overlap slightly.
 - **`"" → NaN`** in SWF 8 comparisons. `!_root.Fluddpow == ""` (player) and
   `!frame == "Shell"` (Shy Guy) are both always false.
 
+### Session 2: matching round trip
+
+- FFDec `-importScript` with `src/pcode` reassembles **8,417 of 8,430** action blocks byte for
+  byte. Details are in [matching.md](matching.md).
+- Two kinds of P-code text loss were found:
+  - `-0.0` is printed as `0.0`. Fixed by `tools/pcode_fixups.py`: 7 literals in 4 blocks.
+  - Unreachable compiler-emitted code is omitted. Still open in 13 blocks.
+- FFDec rewrites 183 `PlaceObject` tags with equal values but different bit-packing. A
+  byte-identical *file* needs an own action injector.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.

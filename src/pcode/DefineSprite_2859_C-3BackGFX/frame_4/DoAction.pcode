@@ -173,7 +173,7 @@ Push 2
 Equals2
 Not
 If loc0437
-Push -550, -37, 0.0, -37, "C-8", "downtransition2", 6, register2, "changecourse"
+Push -550, -37, -0.0, -37, "C-8", "downtransition2", 6, register2, "changecourse"
 CallMethod
 Pop
 }

@@ -2625,7 +2625,7 @@ Add2
 Greater
 Not
 If loc286c
-Push "none", 0.0, 1, 0.0, 0.0, 0.0, 6, register2, "MarioHit"
+Push "none", 0.0, 1, -0.0, 0.0, 0.0, 6, register2, "MarioHit"
 CallMethod
 Pop
 Push "xspeed", "xspeed"
@@ -2644,7 +2644,7 @@ Multiply
 Subtract
 SetVariable
 Jump loc28d7
-loc286c:Push "none", 0.0, -1, 0.0, 0.0, 0.0, 6, register2, "MarioHit"
+loc286c:Push "none", 0.0, -1, -0.0, 0.0, 0.0, 6, register2, "MarioHit"
 CallMethod
 Pop
 Push "xspeed", "xspeed"

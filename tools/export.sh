@@ -24,17 +24,21 @@ if [[ -n "$JAR" ]]; then ffdec() { java -Xmx4g -jar "$JAR" "$@"; }; fi
 tmp="$(mktemp -d)"
 trap 'rm -rf "$tmp"' EXIT
 
-echo "[1/3] Decompiling ActionScript 2 -> src/as"
+echo "[1/4] Decompiling ActionScript 2 -> src/as"
 ffdec -format script:as -export script "$tmp/as" "$SWF"
-echo "[2/3] Disassembling AVM1 P-code -> src/pcode"
+echo "[2/4] Disassembling AVM1 P-code -> src/pcode"
 ffdec -format script:pcode -export script "$tmp/pcode" "$SWF"
 rm -rf "$ROOT/src/as" "$ROOT/src/pcode"
 mkdir -p "$ROOT/src"
 mv "$tmp/as/scripts" "$ROOT/src/as"
 mv "$tmp/pcode/scripts" "$ROOT/src/pcode"
 
-echo "[3/3] Indexing SWF structure -> data/"
+echo "[3/4] Restoring -0.0 literals FFDec prints as 0.0 (needed for exact reassembly)"
+python3 -I "$ROOT/tools/pcode_fixups.py" "$SWF"
+
+echo "[4/4] Indexing SWF structure -> data/ and docs/levels/"
 python3 -I "$ROOT/tools/swfindex.py" "$SWF" "$ROOT/data"
+python3 -I "$ROOT/tools/levelobjects.py" "$SWF"
 
 echo "Done. Optional: extract assets locally (git-ignored) with"
 echo "  ffdec -export image,shape,sound,sprite,font,text \"$ROOT/assets\" \"$SWF\""
