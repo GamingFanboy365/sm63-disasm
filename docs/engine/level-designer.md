@@ -32,7 +32,7 @@ line citations point into `src/as/frame_5/DoAction.as` (written below as `f5:<li
   copies the editor arrays into `LevelTiles`/`LevelItems`, starts course `"LevelDesigner"` through
   `StartChar`, and builds the level with `LDAttachTile` (f5:2102-2410) and `LDAttachItems` (f5:1569-2101).
   * Backspace returns to the editor (f5:1517-1523).
-  * Death also returns to the editor (`frame_3/DoAction_3.as:1325-1336`), and so does any "return to
+  * Death also returns to the editor (`frame_3/DoAction_3.as:1298-1337`), and so does any "return to
     castle" (`frame_3/DoAction_3.as:443-491`).
 
 ## 2. Level code string (complete format)
@@ -600,7 +600,7 @@ not checked against the display list.
     others. Each frame sets the window size (`widt`, `heigh`).
   * Title-bar drag: 8523. Close button: 8525.
   * While the mouse is over the window, `_root.MenuAccess` is set, which suppresses painting.
-  * New levels open `Info`; the first-ever new level opens `Inst` (f5:32-37).
+  * New levels open `Info`; the first new level of a session opens `Inst` (the flag `LDRelayIntructions` is not saved) (f5:32-37).
 * **Side panel** (sprite 8518, labels PlaceTiles/PlaceItems). It slides in when `_root.sideframe` is set
   and holds the tile palette (7752) or the item palette (8429), with tabs (7795/7801, 8452) and a
   scrollbar with mouse-wheel support (7762).
@@ -634,6 +634,46 @@ not checked against the display list.
 * **Exit** (`W/frame_11`): Continue (8679) or Quit (8682). Quit goes to root `LDMenu`. The 8970 button
   does the same, and 8966 is a Test button.
 * **Help.** The Instructions pages use `helpfra` 1..6 (8946/8956/8958).
+
+### 8.1 Widget index
+
+These small sprites are mostly generic hover-scale buttons; each one calls a function on its parent
+window.
+
+| Sprite | Role |
+|---|---|
+| 7701 | Menu bar; sets `MenuAccess` while hovered |
+| 7751 | Closes the side panel (`sideframe = undefined`) |
+| 7758 | Scrollbar handle (`held`) |
+| 8527 | Window background sized to `widt`/`heigh` |
+| 8690 | Delete button: `DeleteF` |
+| 8727 | Apply button: `ApplyF` |
+| 8729 | Cancel button: `CancelF` |
+| 8829 | Preview button: `PlayF` |
+| 8786 | Toggles `xdirection` Right/Left (item 1 facing, `W/frame_24`) |
+| 8811 | Greys out and zeroes the X fields when `xdirection=="none"` |
+| 8804 | Greys out and zeroes the Y fields when `ydirection=="none"` |
+| 8816 | Touch-and-go toggle |
+| 8820 | Touch-and-go indicator |
+| 8849 | Block-type preview |
+| 8860 | `rotdirection` Left/Right toggle |
+| 8896 | Flame-tower `disabled` toggle |
+| 8905 | Flame-tower `startOff` toggle |
+| 9707 | LD menu: New level (`N("LD")`) |
+| 9711 | LD menu: Share (`N("Sha")`) |
+| 9719 | LD menu: Title (`N("TS")`) |
+| 9726 | Back to sprite 9749 frame 1 |
+
+**Editor previews.**
+
+| Sprite | Previews | Used by |
+|---|---|---|
+| 7703 | Moving platform (`Start2`) | `LDItem` frame 7 |
+| 7706 | Circle platform | `LDItem` frame 8 |
+| 7714 | Rotating block, 31 block types | `LDItem` frame 9 |
+| 7717 | Rotating triangle | `LDItem` frames 24–27 |
+
+(Hypothesis) The previews are the `clip` children of those `LDItem` frames.
 
 ## 9. Open questions
 

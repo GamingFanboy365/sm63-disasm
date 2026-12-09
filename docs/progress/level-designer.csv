@@ -1,0 +1,232 @@
+script,status,subsystem,doc
+frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+frame_15/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+frame_2/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+frame_3/DoAction_3.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7559_LevelDesignerCamEdge/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7561_LevelDesignerBackGFX/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7563_LevelDesignerFrontGFX/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7564_LevelDesignerPlatforms/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7565_LevelDesignerBPlatforms/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7566_LevelDesignerEdge/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7568_LevelDesignerWater/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7569_LevelDesignerIce/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7571_LevelDesignerLava/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_3125_LDWater/frame_1/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_3125_LDWater/frame_2/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7662_LDSBItem/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_18/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_19/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_20/PlaceObject2_3205_PendulumCode_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_21/PlaceObject2_3205_PendulumCode_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_22/PlaceObject2_7228_PendulumArrow_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_23/PlaceObject2_7228_PendulumArrow_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_25/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_26/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_27/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_37/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_38/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_38/PlaceObject2_3125_LDWater_1/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_39/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_40/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_43/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_5/PlaceObject3_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_6/PlaceObject2_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_6/PlaceObject2_275_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_7/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_71/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_8/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7748_LDItem/frame_9/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_1/DoAction_2.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_3/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_4/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7691/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7692/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7692/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7694/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7694/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7696/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7696/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7698/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7698/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7700/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7700/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7701/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7751/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7752/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7758/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7762/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7762/frame_1/PlaceObject2_7758_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7795/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7801/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7801/frame_15/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7801/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7801/frame_8/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8419/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8419/frame_62/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8419/frame_62/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8422/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8428/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8429/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8446/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8446/frame_76/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8446/frame_76/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8446/frame_76/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8446/frame_76/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8452/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8517_LDSBTile/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8517_LDSBTile/frame_61/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8517_LDSBTile/frame_61/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_8518/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8523/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8525/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8527/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8556/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8571/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8586/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8596/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8598_LDWResetScreenFilter/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8604/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8608/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8610/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8621/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8627/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8639/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8643/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8647/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8650/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8650/frame_1/PlaceObject2_8643_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8650/frame_1/PlaceObject2_8647_7/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8663/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8672/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8675/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8675/frame_1/PlaceObject2_8643_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8675/frame_1/PlaceObject2_8647_7/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8679/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8682/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8690/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8700/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8703/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8707/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8727/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8729/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8762/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8763/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8770/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8773/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8786/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8795/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8798/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8804/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8811/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8816/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8820/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8827/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8829/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8849/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8860/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8864/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8896/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8905/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8916/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8923/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8946/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8956/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8958/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8966/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8970/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8586_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8586_52/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8586_97/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8610_145/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8675_155/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8675_167/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_10/PlaceObject2_8675_179/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_11/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_12/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_13/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_14/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_14/PlaceObject2_7662_LDSBItem_16/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_15/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_16/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_17/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_18/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_19/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_20/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_21/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_22/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_23/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_24/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_25/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_26/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_27/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_28/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_29/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_3/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_31/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_32/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_33/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_34/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_35/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_4/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_5/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_5/PlaceObject3_8610_145/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_5/PlaceObject3_8610_147/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8586_100/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8586_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8586_55/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8610_145/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8650_155/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8650_167/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_7/PlaceObject2_8650_179/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_8/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_8/PlaceObject2_8610_145/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8971/frame_8/PlaceObject3_8610_147/CLIPACTIONRECORD onClipEvent(load).as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8972_LDMenu/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8996/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9479/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9670/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9673/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9676/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9679/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9687_LDPRow/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9691/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9694/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9699/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9702/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9703/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9703/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9707/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9711/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9715/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9719/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9726/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9735/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9739/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9745/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9745/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9749/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9749/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_9749/frame_3/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7703/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7706/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7706/frame_2/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7714/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_7717/frame_1/DoAction.as,documented,level-designer,docs/engine/level-designer.md
+DefineSprite_8589/frame_1/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_2890/frame_100/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_1002_ShineSpriteClip/frame_1/DoAction.as,identified,level-designer,docs/engine/level-designer.md
+DefineSprite_1002_ShineSpriteClip/frame_3/DoAction.as,identified,level-designer,docs/engine/level-designer.md
