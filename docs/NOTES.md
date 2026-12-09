@@ -219,6 +219,16 @@ so the per-subsystem byte totals in the README overlap slightly.
   named. Not every claim has been re-checked: bugs and statements marked "(hypothesis)" or
   reported by agents without a "checked by me" line here still need checking, ideally at runtime in Ruffle.
 
+### Session 3: code ↔ art manifest
+
+- Code is tied to sprites by construction: every script block lives inside a DefineSprite
+  (or a placement of one), which is what the `src/as/DefineSprite_<id>/` paths record.
+- `tools/spriteassets.py` adds the art side: for each of the 2,314 sprites, the child sprites,
+  shapes, morph shapes, text and buttons it places, the bitmaps its shapes fill with, and
+  the bitmaps reachable recursively (`data/sprite_assets.csv`), plus the reverse map
+  `data/bitmap_users.csv`. 1,126 of 1,236 bitmaps are drawn directly by some sprite; the
+  other 110 are used only on the root timeline or by buttons, or not at all. Ids and sizes only.
+
 ### Session 3: load-order measurement
 
 - `tools/research/avm1-order/mkloadorder.py` (actions built with `tools/avm1.py`, no FFDec).

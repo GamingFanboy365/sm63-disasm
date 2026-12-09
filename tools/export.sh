@@ -43,6 +43,7 @@ python3 -I "$ROOT/tools/avm1.py" export "$SWF"
 echo "[5/5] Indexing SWF structure -> data/ and docs/levels/"
 python3 -I "$ROOT/tools/swfindex.py" "$SWF" "$ROOT/data"
 python3 -I "$ROOT/tools/levelobjects.py" "$SWF"
+python3 -I "$ROOT/tools/spriteassets.py" "$SWF" "$ROOT/data"
 
 echo "Done. Optional: extract assets locally (git-ignored) with"
 echo "  ffdec -export image,shape,sound,sprite,font,text \"$ROOT/assets\" \"$SWF\""
