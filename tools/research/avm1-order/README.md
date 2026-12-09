@@ -1,0 +1,48 @@
+# AVM1 execution-order harness
+
+This harness answers questions the decompiled code cannot answer by itself:
+
+1. In what order do `onEnterFrame` handlers on different clips run within one frame?
+2. When does a frame script reached through `gotoAndStop` run?
+3. How does SWF 8 AVM1 compare booleans and numbers with `""`?
+
+The test mirrors SM63's player clip tree: `Course.Char.charClip.frame`, a later-created sibling
+layer, a timeline-placed sprite, and the engine on `_root.onEnterFrame`. Partway through, it
+recreates `charClip.frame`, the same thing `charClip.gotoAndStop(state)` does in the game.
+
+## Run
+
+```bash
+python3 -I mkshell.py /tmp/shell.swf
+```
+
+```bash
+ffdec -importScript /tmp/shell.swf /tmp/order.swf scripts
+```
+
+```bash
+NODE_PATH=$(npm root -g) node run_ruffle.js /path/to/ruffle-package /tmp/order.swf 5
+```
+
+- `mkshell.py` writes a minimal SWF 8 with empty script slots.
+- FFDec compiles `scripts/**/*.as` into those slots.
+- `run_ruffle.js` serves Ruffle's web build (`npm pack @ruffle-rs/ruffle`), runs it in headless
+  Chromium through Playwright, and prints the `trace()` output.
+
+## Results (Ruffle 0.8.0, see `results-ruffle-0.8.0.txt`)
+
+The timestamps (`@Nms`) show where each frame starts.
+
+| Question | Result |
+|---|---|
+| Handler order in one frame | Script-created clips first, **newest first** (a recreated child jumps to the front). Then timeline-placed clips. **`_root` last.** |
+| `gotoAndStop` from a handler | The target frame's script runs right after the calling handler returns, in the same frame. |
+| `false == ""`, `0 == ""` | `false`, `false` (`Number("")` is `NaN` in SWF 8) |
+| `!"Hover" == ""`, `!"" == ""` | `false`, `false` |
+
+What this means for SM63 is written up in
+[`docs/engine/player.md` §2.3](../../../docs/engine/player.md).
+
+Caveat: Ruffle is an emulator. Its AVM1 ordering follows Flash Player's documented-by-community
+"last created runs first" behaviour, but these results have not been checked in Adobe Flash
+Player itself.

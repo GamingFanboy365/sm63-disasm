@@ -70,7 +70,7 @@ which calls `_root.UnpausedCharEngine()` only when `_root.PauseGame == false`, a
 | B | 9-40 | Round/clamp `blink`, `StunTime`; stun countdown (-1/f, extra -3/f in water); stun on land sets `Controll=false`; blink alpha 20/70 (20 when `blink%3==0`), else 100 |
 | C | 41-48 | `lockon = (yspeed > -3)` (enables slope snapping later) |
 | D | 49-68 | FLUDD switch on SHIFT rising edge, only when `attack==false` (§7.1) |
-| E | 69-85 | `newstar` -> `ExitPainting`; `Star` state: `CameraZoom=100`, `yspeed*=0.95` if >7; frontflip cancel test (§10, Q3) |
+| E | 69-85 | `newstar` -> `ExitPainting`; `Star` state: `CameraZoom=100`, `yspeed*=0.95` if >7; frontflip cancel test (never fires; §10 Q3, resolved) |
 | F | 86-94 | Jump buffer: rising edge of Up sets `_root.JumpPress = 7`, else `JumpPress -= 1` |
 | G | 95-289 | **Air branch** (`air == true`): gravity, drag, fall counters, air control, dive/ground-pound starts, water-exit jump |
 | G' | 290-616 | **Ground branch**: surface type, ground friction, refills, run detection, walking, slide start, jumps |
@@ -93,10 +93,25 @@ which calls `_root.UnpausedCharEngine()` only when `_root.PauseGame == false`, a
 | X | 1316-1339 | Frozen states and **animation selection** (§8) |
 | Y | 1340 | `_root.CharXscale = Char._xscale` |
 
-After the engine, the `onEnterFrame` handlers of `charClip.frame` children and of `Char` itself
-(FLUDD sound loop) run. Their order relative to the root handler is decided by the Flash Player and is
-not visible in the code (open question Q1). Many states (spin, dive, run, ground pound, rocket) apply
-velocity changes from those handlers, so a re-implementation must pick an order.
+### 2.3 Handler order across clips (measured)
+
+The code does not show in which order the different clips' `onEnterFrame` handlers run. It was
+measured with the harness in [`tools/research/avm1-order/`](../../tools/research/avm1-order),
+which runs SM63's clip tree in Ruffle 0.8.0. In each frame:
+
+1. Handlers on **script-created clips run first, newest-created first.** Changing state with
+   `charClip.gotoAndStop(label)` creates a new `charClip.frame` child, so that child's handler
+   (spin, dive, run, ground pound, rocket …) runs first on the next frame.
+2. Then clips placed on a timeline (older).
+3. **`_root.onEnterFrame` runs last.** That is `CharCode()` → `UnpausedCharEngine()`.
+4. A frame script reached via `gotoAndStop` from inside a handler runs right after that handler
+   returns, in the same frame, before the next frame's handlers.
+
+So the effective per-frame order is: **state child handlers → `Char` handler (FLUDD sound loop) →
+engine (steps A–Y above)**. Velocity that a state handler adds is therefore affected by the
+engine's friction and gravity *in the same frame*, before the sub-step integration (step R).
+*Caveat: this is Ruffle's behaviour, which follows Flash Player's "last created runs first" rule
+as described in community sources. It has not been re-measured in Adobe Flash Player.*
 
 ## 3. State variables
 
@@ -210,7 +225,7 @@ Simulated with the exact air-frame order of §6.2 (ignoring collisions):
 |---|---|---|
 | Terminal fall speed | **15.67 px/f** | fixed point of `v = gf(gf(v+1, 0.2, 1.05), 0, 1.001)` = 0.8/0.05105 |
 | Walk top speed | 7.2 px/f after accel (6.0 after friction) | `v = (v-0.3)/1.15 + 1.2` |
-| Run top speed | 11.8 / 10.0 | same with 1.8 |
+| Run top speed | **10.0 px/f moved** (11.8 is the brief value right after the run handler's +1.8) | the Run handler runs before the engine (§2.3), then ground friction (G′), then integration (R): fixed point of `v = (v + 1.8 - 0.3)/1.15` |
 | Air-control speed | approaches 5 px/f at 15 % of the gap per frame; never brakes above 5 | `:236` |
 | Single jump apex (v0 = 10) | 60 px Up held (27 f to land), 55 px released | |
 | Double jump (12.5) | 92 / 84 px | |
@@ -362,7 +377,7 @@ Trigger (ground, `attack == false`, `Controll`, `spinattackcounter <= 1`): press
 on ground, holding the facing direction adds `walkspeed*1.5 = 1.8` /f (`/IceAccel`, `/PuddleAccel`);
 run ends (`attack = false`) on releasing the facing direction, pressing the opposite one, or Up / Down /
 Space (`:42-45`); in air it ends once `count` (+0.2/f from 1) exceeds 3, i.e. after about 10-11 air frames
-(`:49-57`). Top speed ~10-11.8 px/f. Run is in the "special" list, so its label has no nozzle prefix
+(`:49-57`). Top speed: 10.0 px/f moved (see §4.1 and §2.3). Run is in the "special" list, so its label has no nozzle prefix
 and the engine does not zero its velocity (§8).
 
 ### 6.6 Jumps (`:514-615`)
@@ -732,16 +747,16 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
 
 ## 10. Open questions
 
-1. **Handler order.** Does the root `onEnterFrame` (engine) run before or after the `charClip.frame`
-   child handlers (spin, dive, run, rocket, ground pound)? This changes top speeds (e.g. run 10 vs
-   11.8) and exact jump/spin arcs. Needs a runtime trace in Flash Player or Ruffle.
+1. ~~**Handler order.**~~ **Resolved (Ruffle measurement, §2.3):** child state handlers run before
+   the root engine handler. Run top speed is 10.0 px/f moved. Exact jump and spin arcs should be
+   re-derived with this order.
 2. **`"Land"` vs `"land"`** (`:510`): as written, landing lag resets `doublejump` to 0. Since holding
    Up at touchdown with `yspeed > 3` forces `land` (`:1055-1060`), double/triple jumps require
    re-pressing Up just after touching down. Confirm in-game whether combos break when Up is held.
-3. **`!_root.Fluddpow == ""`** (`:82`, P-code `Not; Push ""; Equals2`): `false == ""` is true if `""`
-   converts to 0 and false if it converts to NaN. If true, the triple-jump `frontflip` state is
-   cancelled on its first frame whenever a nozzle is equipped (making `Hfrontflip`/`Tfrontflip`/
-   `Rfrontflip` and their `DiveRot` aiming reachable only via the WingCap/flip paths). Needs testing.
+3. ~~**`!_root.Fluddpow == ""`**~~ **Resolved:** in SWF 8, `""` converts to `NaN`, so
+   `false == ""` and `true == ""` are both `false` (measured in Ruffle: `Number("") -> NaN`,
+   `false=="" -> false`, `0=="" -> false`). The test is always false, so the triple jump is
+   **never** cancelled by it. The line is dead code.
 4. **`charClip.gotoAndStop("1")`** with no label "1": assumed to go to frame 1 (§8).
 5. Sprites 1144/1149 (swim) read `_parent.yspeed`, i.e. `charClip.yspeed`, which is never set; they
    probably always show their frame 2 (hypothesis).
@@ -754,5 +769,6 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
    the level designer)?
 10. Luigi clip 2085 lacks the `S*` frames and has a different frame layout; its child sprites
     (1766-2084) were not compared with Mario's.
-11. Rocket timing assumes Flash runs a newly entered frame's script before the next `onEnterFrame`;
-    verify the 15-frame charge.
+11. ~~Rocket timing assumption~~ **Confirmed (§2.3, item 4):** a frame entered with `gotoAndStop`
+    runs its script in the same frame, after the current handler returns and before the next
+    frame's handlers. The 15-frame charge stands.

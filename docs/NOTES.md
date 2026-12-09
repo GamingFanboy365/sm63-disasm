@@ -113,12 +113,23 @@ so the per-subsystem byte totals in the README overlap slightly.
   `#2307` CameraOffsetTrigger, `#2543` ToadNPC (all Toad dialogue lives in its `M<n>Txt`
   params), `#2841` StarCoin (`StarCoinNum`), `#827` WaterSurface (spring-wave polygon).
 
+### Session 2: runtime measurements (AVM1 order harness)
+
+- Added `tools/research/avm1-order/`. It is a hand-built SWF 8 shell with FFDec-compiled
+  AS2 test scripts, run in Ruffle 0.8.0 under headless Chromium.
+- **Handler order:** in each frame, `onEnterFrame` fires newest-created clip first and
+  `_root` last. So SM63's state handlers (`charClip.frame` children) run *before* the
+  engine. Run top speed is therefore 10.0 px/f moved. No authoritative Adobe documentation
+  was found ([Kirupa](https://www.kirupa.com/developer/actionscript/depths2.htm) states
+  "last created runs first" informally).
+- **`"" → NaN`** in SWF 8 comparisons. `!_root.Fluddpow == ""` (player) and
+  `!frame == "Shell"` (Shy Guy) are both always false.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
 - Byte-matching rebuild: can FFDec's P-code import reassemble every block to identical
   bytes? This is needed before the disassembly can be called "matching".
-- Player update order: do the child-sprite frame scripts inside `charClip` run before or
-  after `UnpausedCharEngine` within a frame? This affects every derived speed (see
-  player.md).
+- Re-check the Ruffle-measured handler order in Adobe Flash Player, if one becomes
+  available (e.g. a Flash Player projector).
 - Map the 770 unnamed sprites that carry scripts (`src/as/DefineSprite_<id>/` with no linkage name) to the areas or objects they belong to.
