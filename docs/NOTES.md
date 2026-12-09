@@ -59,6 +59,9 @@ FFDec exports all 8,882 script blocks in about 10 s, with no decompilation error
   camera, frame 4 = Mario engine, frame 5 = Level Designer. Details in `docs/engine/*.md`.
 - 161 sounds are exported for `attachSound`. Music is split into "Intro" and "Repeat" pairs
   (e.g. `PrincessPeachesCastle-Intro`/`-Repeat`), so loops are seamless intro → loop.
+- Asset manifest: 182 `DefineSound` (178 MP3, 4 ADPCM, about 38 min in total; e.g.
+  `TitleScreenTheme` is 44.1 kHz stereo MP3) and 1,236 bitmaps. See `data/sounds.csv` and
+  `data/bitmaps.csv`.
 - Course art is split into `<area>BackGFX`, `<area>FrontGFX` and `<area>Platforms`
   (collision) clips per area. That split is useful for a future port, because collision is
   already its own layer.

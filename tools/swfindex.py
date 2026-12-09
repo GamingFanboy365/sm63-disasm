@@ -9,6 +9,8 @@ DefineSprite, and writes machine-readable indexes:
   data/sprites.csv        - every DefineSprite: frames, labels, script frames
   data/frame_labels.csv   - every FrameLabel (root and sprites)
   data/tag_stats.csv      - tag type histogram
+  data/sounds.csv         - DefineSound metadata (format, rate, samples, duration)
+  data/bitmaps.csv        - bitmap metadata (format, width, height)
 
 Usage: python3 -I tools/swfindex.py <game.swf> <outdir>
 
@@ -200,6 +202,11 @@ def main():
     sprites = {}  # cid -> (Timeline, nested tag count)
     exports = {}
     labels = []
+    sounds = []   # (cid, format, rate, bits, channels, samples, seconds, bytes)
+    bitmaps = []  # (cid, tag, width, height, bytes)
+    SND_FMT = {0: "PCM-native", 1: "ADPCM", 2: "MP3", 3: "PCM-LE", 4: "Nellymoser16k",
+               5: "Nellymoser8k", 6: "Nellymoser", 11: "Speex"}
+    SND_RATE = [5512, 11025, 22050, 44100]
 
     def walk(tags, owner):
         for t in tags:
@@ -207,6 +214,18 @@ def main():
             if t.code in DEFINES and len(t.body) >= 2:
                 cid = struct.unpack_from("<H", t.body, 0)[0]
                 symbols[cid] = [t.name, "", t.offset]
+                if t.code == 14:
+                    fl = t.body[2]
+                    rate = SND_RATE[(fl >> 2) & 3]
+                    (n,) = struct.unpack_from("<I", t.body, 3)
+                    sounds.append((cid, SND_FMT.get(fl >> 4, fl >> 4), rate,
+                                   16 if fl & 2 else 8, 2 if fl & 1 else 1, n,
+                                   f"{n / rate:.2f}", len(t.body)))
+                elif t.code in (20, 36):
+                    w_, h_ = struct.unpack_from("<HH", t.body, 3)
+                    bitmaps.append((cid, t.name, w_, h_, len(t.body)))
+                elif t.code in (6, 21, 35):
+                    bitmaps.append((cid, t.name, "", "", len(t.body)))
                 if t.code == 39:
                     sub = read_tags(t.body, 4, len(t.body))
                     walk(sub, cid)
@@ -262,6 +281,18 @@ def main():
         w = csv.writer(f)
         w.writerow(["owner", "frame", "label"])
         w.writerows(labels)
+
+    with open(os.path.join(out, "sounds.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["char_id", "export_name", "format", "rate_hz", "bits", "channels",
+                    "samples", "seconds", "tag_bytes"])
+        for s in sounds:
+            w.writerow([s[0], exports.get(s[0], ""), *s[1:]])
+
+    with open(os.path.join(out, "bitmaps.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["char_id", "tag", "width", "height", "tag_bytes"])
+        w.writerows(bitmaps)
 
     with open(os.path.join(out, "tag_stats.csv"), "w", newline="") as f:
         w = csv.writer(f)
