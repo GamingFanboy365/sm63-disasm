@@ -258,6 +258,14 @@ so the per-subsystem byte totals in the README overlap slightly.
   note); from HP 1 it reaches `Ending` in 0.8.0 and the 2023-07-16 and 2024-06-13 nightlies.
   So the soft-lock is not reproduced, but the bot cheats (no damage, no Bowser attacks, places
   Mario, replaces the key wrappers), which may hide it. Next: drive real key presses.
+- With real key presses (`RUFFLE_KEYS=1`) and no damage or attack cheats, the bot still beats
+  True Bowser in Ruffle 0.8.0 (run B in the probe README). The TASVideos soft-lock is not there
+  in current Ruffle; only Mario's placement is still assisted.
+- 8-6 captive Toad: checked in Ruffle, no soft-lock. Ruffle stops a handler once the clip that
+  owns its code is removed, so the engine's "freeze Mario" lines after `M9F` never run. Handlers
+  owned by another clip (e.g. `_root`) keep running after a `removeMovieClip()`. Flash Player's
+  rule is still unknown; the earlier "statements after removeMovieClip still run" note was only
+  true for the second kind.
 - Pitfall: `RemoveCourse()` sets `_root.onEnterFrame = null`. A probe that logs from the root
   handler goes silent when the game leaves a course; log from a separate clip.
 - `tools/research/avm1-order/run_ruffle.js` now takes `RUFFLE_ALL=1` to print Ruffle's own

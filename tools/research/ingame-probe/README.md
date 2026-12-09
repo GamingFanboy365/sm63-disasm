@@ -150,3 +150,39 @@ the three builds. What the cheats hide is where it can still be: real keyboard i
 Ruffle (the next probe should press keys with Playwright instead of replacing the wrappers),
 Mario being hit or knocked back during the fight, Bowser's fire/jump attacks, or the intro.
 
+## bowser-8-16-realkeys (real keyboard input)
+
+Same bot, but it no longer replaces the game's key wrappers. It traces `KEYS <letters>` and
+`run_ruffle.js` with `RUFFLE_KEYS=1` presses and releases those keys in Chromium (after a click
+inside the player for focus), so input goes through Ruffle's keyboard handling and the game's own
+`Key.isDown` wrappers. The game sees a key about 2 frames after the bot asks for it. The bot and
+all logging run from a watcher clip so they survive a lost life. `cheatHit` / `cheatIdle` at the
+top switch the damage and idle-attack cheats.
+
+| Ruffle 0.8.0 | cheats | result |
+|---|---|---|
+| run A | all on | 5 attempts, HP 3->2->1->0, `Ending`, Peach's line |
+| run B | `cheatHit` and `cheatIdle` off (Mario takes damage, Bowser attacks) | 7 attempts, Mario hit twice (HP 8->6), HP 3->2->1->0, `Ending`, Peach's line |
+
+Only Mario's placement behind Bowser is still a cheat in run B. True Bowser is beatable in Ruffle
+0.8.0 with real key presses.
+
+## toad-8-6 (captive Toad, suspected soft-lock)
+
+Starts 8-6, gives Mario the Vanish Cap (the cage is `Platforms.invisground`; the probe prints a
+collision map), places him in the cage, taps Z every 30 ticks and, once the Toad is gone, holds
+Right. `watch()` reports every write to `_root.playpause`, `Char.attack`, `Char.attackFrame` and
+the Toad's `action`.
+
+All nine lines play (t=151..601). When line 9 opens, `M9F` writes `playpause = false` and
+`Char.attack = false` and removes the Toad. The engine lines after the hook call (`action = true`,
+`Char.attack = true`, `attackFrame = "Talk"`, `playpause = true`) **never run**: no write is
+reported, and Mario walks off when Right is held. Same in Ruffle 0.8.0 and the 2023-07-16 nightly.
+
+Why: Ruffle stops running a handler once the clip it belongs to is removed. A control test
+(`removeMovieClip` inside handlers defined in `_root`'s code, directly and from a hook, with and
+without `swapDepths(0)` / `onEnterFrame = null`) shows code **does** keep running there, in both
+builds. The difference is whose code it is: the Toad's handler is defined in the Toad's own clip
+event. So the 8-6 soft-lock does not happen in Ruffle. Whether Adobe Flash Player stops the
+handler the same way is unknown; if it did not, Mario would stay frozen as the note predicted.
+
