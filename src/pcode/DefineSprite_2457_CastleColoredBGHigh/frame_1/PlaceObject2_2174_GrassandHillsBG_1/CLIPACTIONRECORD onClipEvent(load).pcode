@@ -1,0 +1,63 @@
+ConstantPool "color", "_root", "TotalStars", "Math", "round", "color2", "abs", "myColor", "this", "Color", "colorTrans", "Object", "ra", "max", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "setTransform"
+Push "color", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 1.5
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 25
+Add2
+SetVariable
+Push "color2", 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "myColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+SetVariable
+Push "colorTrans", 0.0, "Object"
+NewObject
+SetVariable
+Push "colorTrans", "ra", 100, "color2"
+GetVariable
+Push 2
+Divide
+Push 0.0, "color2"
+GetVariable
+Push 50
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Add2
+Subtract
+Push "color2"
+GetVariable
+Push 5
+Divide
+Subtract
+Push "rb", 0.0, "ga", "color"
+GetVariable
+Push "gb", 0.0, "ba", "color"
+GetVariable
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop

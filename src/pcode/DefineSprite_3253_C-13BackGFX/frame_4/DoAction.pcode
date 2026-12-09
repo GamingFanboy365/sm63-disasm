@@ -1,0 +1,121 @@
+ConstantPool "hit", "Top of the Castle:\r<i>The Staircase</i>", "_root", "AreaTextClipF", "Starnamenum", "onEnterFrame", "TotalStars", "CurrentPlayer", "Luigi", "CheatCastleUnlock", "Course", "Char", "_x", "BackGFX", "EndlessStairs-Repeat", "StartNewMusicAndIntroNoVar", "InsidetheCastleWalls", "charClip", "feet", "endlessbox", "hitTest", "_y", "MoveAllPlats"
+Push "hit", false
+SetVariable
+Push 1, "Top of the Castle:\r<i>The Staircase</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Starnamenum", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "TotalStars"
+GetMember
+Push 32
+Less2
+PushDuplicate
+If loc0188
+Pop
+Push register2, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+loc0188:PushDuplicate
+Not
+If loc019e
+Pop
+Push register2, "CheatCastleUnlock"
+GetMember
+Push false
+Equals2
+loc019e:Not
+If loc02dc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 120
+Greater
+Not
+If loc020b
+Push "hit"
+GetVariable
+Push false
+Equals2
+Not
+If loc01fe
+Push "EndlessStairs-Repeat", 1, register2, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc01fe:Push "hit", true
+SetVariable
+Jump loc0235
+loc020b:Push "hit"
+GetVariable
+Push true
+Equals2
+Not
+If loc022d
+Push "InsidetheCastleWalls", 1, register2, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc022d:Push "hit", false
+SetVariable
+loc0235:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "endlessbox"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc02dc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 240
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 240
+Add2
+SetMember
+Push 240, -240, 2, register2, "MoveAllPlats"
+CallMethod
+Pop
+}
+loc02dc:SetVariable
+Stop

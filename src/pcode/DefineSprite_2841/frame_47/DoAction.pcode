@@ -1,0 +1,3 @@
+GotoFrame 1
+Push "onEnterFrame", null
+SetVariable

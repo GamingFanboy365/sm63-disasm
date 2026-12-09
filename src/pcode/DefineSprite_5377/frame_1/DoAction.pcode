@@ -1,0 +1,191 @@
+ConstantPool "count", "onEnterFrame", "Course", "Char", "air", "charClip", "body", "box", "hitTest", "_y", "coursescale", "_x", "key", "attack", "attackFrame", "Item", "heldItemObtained", "keycount", "lvl8keyA", "lvl8keyB", "lvl8keyC", "lvl8keyD", "heldItemMessage", "You have 1 of Bowser\'s Keys!  There should be 3 more inside the Main Hall!", "You have 2 Bowser Keys!  The Cannon is now unlocked!  Use it to reach the upper story!", "You have 3 Bowser Keys!  One more!", "You have all 4 Bowser Keys!"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push 3
+Greater
+PushDuplicate
+Not
+If loc01f0
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01f0:Not
+If loc0424
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc02b2
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+loc02b2:Not
+If loc041f
+Push register2, "key"
+GetVariable
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc040c
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Item"
+SetMember
+Push register2, "heldItemObtained", "key"
+GetVariable
+SetMember
+Push "keycount", 0.0
+SetVariable
+Push register2, "lvl8keyA"
+GetMember
+Push true
+Equals2
+Not
+If loc0332
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc0332:Push register2, "lvl8keyB"
+GetMember
+Push true
+Equals2
+Not
+If loc0350
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc0350:Push register2, "lvl8keyC"
+GetMember
+Push true
+Equals2
+Not
+If loc036e
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc036e:Push register2, "lvl8keyD"
+GetMember
+Push true
+Equals2
+Not
+If loc038c
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc038c:Push "keycount"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc03af
+Push register2, "heldItemMessage", "You have 1 of Bowser\'s Keys!  There should be 3 more inside the Main Hall!"
+SetMember
+loc03af:Push "keycount"
+GetVariable
+Push 1
+Equals2
+Not
+If loc03ce
+Push register2, "heldItemMessage", "You have 2 Bowser Keys!  The Cannon is now unlocked!  Use it to reach the upper story!"
+SetMember
+loc03ce:Push "keycount"
+GetVariable
+Push 2
+Equals2
+Not
+If loc03ed
+Push register2, "heldItemMessage", "You have 3 Bowser Keys!  One more!"
+SetMember
+loc03ed:Push "keycount"
+GetVariable
+Push 3
+Equals2
+Not
+If loc040c
+Push register2, "heldItemMessage", "You have all 4 Bowser Keys!"
+SetMember
+loc040c:Push register2, "key"
+GetVariable
+Push true
+SetMember
+GotoFrame 5
+loc041f:Jump loc042e
+loc0424:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+loc042e:SetVariable
+Push "key"
+GetVariable
+GotoFrame2 false, false

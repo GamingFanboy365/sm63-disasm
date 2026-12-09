@@ -1,0 +1,164 @@
+ConstantPool "onEnterFrame", "PauseGame", "RF", "randomnum", "Math", "random", "_y", "box", "_x", "GoombaSummon", "BobombSummon", "BombSummon", "count", "waittime", "_parent", "onscreencount", "defeatedcount", "side", "R"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c8
+Play
+Jump loc00c9
+loc00c8:Stop
+}
+loc00c9:SetVariable
+Push "RF"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "randomnum", 5
+RandomNumber
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+PushDuplicate
+If loc010f
+Pop
+Push "randomnum"
+GetVariable
+Push 1
+Equals2
+loc010f:Not
+If loc019a
+Push 3, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 7
+Multiply
+Add2
+Push -2, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Subtract
+Push register1, "_y"
+GetMember
+Push "box"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Push register1, "_x"
+GetMember
+Push "box"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Push 4, register1, "GoombaSummon"
+CallMethod
+Pop
+Jump loc0294
+loc019a:Push "randomnum"
+GetVariable
+Push 2
+Equals2
+PushDuplicate
+If loc01bf
+Pop
+Push "randomnum"
+GetVariable
+Push 3
+Equals2
+loc01bf:Not
+If loc024a
+Push 3, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 7
+Multiply
+Add2
+Push -2, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Subtract
+Push register1, "_y"
+GetMember
+Push "box"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Push register1, "_x"
+GetMember
+Push "box"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Push 4, register1, "BobombSummon"
+CallMethod
+Pop
+Jump loc0294
+loc024a:Push 0.0, 0.0, register1, "_y"
+GetMember
+Push "box"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Push register1, "_x"
+GetMember
+Push "box"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Push 4, register1, "BombSummon"
+CallMethod
+Pop
+}
+loc0294:SetVariable
+Push "count", 0.0
+SetVariable
+Push "waittime", 15, 9
+RandomNumber
+Add2
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "onscreencount"
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "defeatedcount"
+GetMember
+Subtract
+Push 2
+Multiply
+Add2
+SetVariable
+Push "_parent"
+GetVariable
+Push "side"
+GetMember
+Push "R"
+Equals2
+Not
+If loc030c
+GoToLabel "Rwait"
+Play
+Jump loc0316
+loc030c:GoToLabel "Lwait"
+Play
+loc0316:

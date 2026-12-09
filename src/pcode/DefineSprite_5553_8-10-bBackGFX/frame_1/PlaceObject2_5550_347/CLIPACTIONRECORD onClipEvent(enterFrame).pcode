@@ -1,0 +1,29 @@
+ConstantPool "this", "_y", "_root", "Course", "BackGFX", "sink2", "sink3"
+Push "this"
+GetVariable
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sink2"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sink3"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push 2
+Divide
+Push 3
+Subtract
+SetMember

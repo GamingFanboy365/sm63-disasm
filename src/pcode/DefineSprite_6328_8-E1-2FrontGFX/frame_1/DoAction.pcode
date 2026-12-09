@@ -1,0 +1,111 @@
+ConstantPool "bnum", "bcount", "btype", "_root", "getNextHighestDepth", "birdsound", "this", "createEmptyMovieClip", "onEnterFrame", "birdvolume", "TotalStars", "CheatCastleRestore", "Math", "round", "Sound", "Birdy", "attachSound", "start", "MarioVolume", "setVolume"
+Push "bnum", 30
+RandomNumber
+Push 30
+Add2
+SetVariable
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "birdsound", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "birdvolume", register2, "TotalStars"
+GetMember
+Push 64
+Divide
+SetVariable
+Push register2, "CheatCastleRestore"
+GetMember
+Push true
+Equals2
+Not
+If loc016f
+Push "birdvolume", 100
+SetVariable
+loc016f:Push "birdvolume", register2, "TotalStars"
+GetMember
+Push 64
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push register2, "CheatCastleRestore"
+GetMember
+Push true
+Equals2
+Not
+If loc01b3
+Push "birdvolume", 1
+SetVariable
+loc01b3:Push "bcount", "bcount"
+GetVariable
+Increment
+SetVariable
+Push "bcount"
+GetVariable
+Push "bnum"
+GetVariable
+Greater
+Not
+If loc028f
+Push "birdsound", register1, 1, "Sound"
+NewObject
+SetVariable
+Push "Birdy", "btype"
+GetVariable
+Add2
+Push 1, "birdsound"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "birdsound"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 5
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "birdvolume"
+GetVariable
+Multiply
+Push 1, "birdsound"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "bnum", 50
+RandomNumber
+Push 15
+Add2
+SetVariable
+}
+loc028f:SetVariable

@@ -1,0 +1,40 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "body", "hitTest"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00d0
+Push "count"
+GetVariable
+Push 3
+Greater
+Not
+If loc00c6
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc00c1
+NextFrame
+loc00c1:Jump loc00d0
+loc00c6:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+loc00d0:SetVariable

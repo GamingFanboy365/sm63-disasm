@@ -1,0 +1,28 @@
+ConstantPool "T", "Mariosound", "Sound", "Tick", "attachSound", "start", "MarioVolume", "setVolume"
+Push "T"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Tick", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetVariable
+Push 0.0, "T"
+CallFunction
+Pop

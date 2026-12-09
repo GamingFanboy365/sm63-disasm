@@ -1,0 +1,4 @@
+Push "count", 0.0
+SetVariable
+Push "rotspeed", 0.1
+SetVariable

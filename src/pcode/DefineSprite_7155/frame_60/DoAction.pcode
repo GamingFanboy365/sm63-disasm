@@ -1,0 +1,5 @@
+Push "onEnterFrame"
+DefineFunction "", 0 {
+PrevFrame
+}
+SetVariable

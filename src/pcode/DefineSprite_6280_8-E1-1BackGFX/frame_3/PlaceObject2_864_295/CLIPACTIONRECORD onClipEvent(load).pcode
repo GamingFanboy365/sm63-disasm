@@ -1,0 +1,4 @@
+Push "", 7, false
+SetProperty
+Push "mess", "(Hint:  If you get hurt, collect 5 coins to heal 1 health)"
+SetVariable

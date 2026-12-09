@@ -1,0 +1,19 @@
+ConstantPool "Switchfunction", "SwitchPL", "onEnterFrame"
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "SwitchPL", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "SwitchPL"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc006a
+Play
+}
+loc006a:SetVariable
+}
+SetVariable

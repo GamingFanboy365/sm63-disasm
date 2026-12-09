@@ -1,0 +1,23 @@
+ConstantPool "scale", "DirectionX", "Right", "DirectionY", "Up", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "disapearcount"
+Push "scale", 3
+SetVariable
+Push "DirectionX", "Right"
+SetVariable
+Push "DirectionY", "Up"
+SetVariable
+Push "distanceX", 280
+SetVariable
+Push "distanceY", 0.0
+SetVariable
+Push "accelX", 0.25
+SetVariable
+Push "accelY", 0.0
+SetVariable
+Push "speedX", 3.125
+SetVariable
+Push "speedY", 0.0
+SetVariable
+Push "scale", 1
+SetVariable
+Push "disapearcount", 100
+SetVariable

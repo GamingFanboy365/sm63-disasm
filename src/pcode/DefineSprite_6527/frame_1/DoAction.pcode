@@ -1,0 +1,75 @@
+ConstantPool "onEnterFrame", "PauseGame", "playpause", "Course", "Char", "charClip", "body", "hitTest", "Invincible", "Invisible", "xspeed"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0098
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0098:Not
+If loc0159
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00dc
+Pop
+Push register2, "Invincible"
+GetMember
+Push true
+StrictEquals
+Not
+loc00dc:PushDuplicate
+Not
+If loc00f3
+Pop
+Push register2, "Invisible"
+GetMember
+Push true
+StrictEquals
+Not
+loc00f3:Not
+If loc0159
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.8
+Multiply
+SetMember
+}
+loc0159:SetVariable

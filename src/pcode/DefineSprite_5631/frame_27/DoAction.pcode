@@ -1,0 +1,9 @@
+Push "loops"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0027
+GoToLabel "loop"
+Play
+loc0027:

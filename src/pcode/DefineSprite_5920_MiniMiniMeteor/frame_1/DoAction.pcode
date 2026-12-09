@@ -1,0 +1,131 @@
+ConstantPool "Re", "", "rot", "rotspeed", "speed", "xspeed", "Math", "sin", "yspeed", "cos", "abs", "count", "i", "onEnterFrame", "removeMovieClip"
+Push "Re"
+DefineFunction "", 0 {
+Push "", 2, 40
+RandomNumber
+Push 80
+Add2
+SetProperty
+Push "", 3, 40
+RandomNumber
+Push 80
+Add2
+SetProperty
+Push "rot", 360
+RandomNumber
+SetVariable
+Push "rotspeed", 30
+RandomNumber
+Push 2
+Divide
+SetVariable
+Push "speed", 5
+RandomNumber
+Push 5
+Add2
+Push 4
+Divide
+SetVariable
+Push "xspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "yspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "count"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0153
+Push "count", 0.0
+SetVariable
+loc0153:Push "", 6, 100
+SetProperty
+}
+SetVariable
+Push 0.0, "Re"
+CallFunction
+Pop
+Push "count", 150
+RandomNumber
+SetVariable
+Push "i", 0.0
+SetVariable
+loc018f:Push "i"
+GetVariable
+Push "count"
+GetVariable
+Less2
+Not
+If loc01b1
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc018f
+loc01b1:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 150
+Greater
+Not
+If loc0252
+Push "", 6, "", 6
+GetProperty
+Push 5
+Subtract
+SetProperty
+loc0252:Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc0283
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0283:SetVariable

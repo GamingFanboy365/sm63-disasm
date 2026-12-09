@@ -1,0 +1,35 @@
+ConstantPool "_root", "Course", "Char", "_x", "BackGFX", "g"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push -1000
+Less2
+PushDuplicate
+Not
+If loc0073
+Pop
+Push "g"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0073:Not
+If loc0082
+Play
+Push "g", true
+SetVariable
+loc0082:

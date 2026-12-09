@@ -1,0 +1,254 @@
+ConstantPool "randomnum", "_parent", "_xscale", "_x", "_y", "bounce", "frame", "rotation", "_root", "Course", "BackGFX", "getNextHighestDepth", "BowserFire", "BowserFire1", "attachMovie", "HP"
+Push "randomnum", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "randomnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0277
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01a5
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Subtract
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "bounce", true, "frame", 2, "rotation", 10
+RandomNumber
+Push 5
+Subtract
+Push 5
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc0272
+loc01a5:Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Add2
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "bounce", true, "frame", 2, "rotation", 180, 10
+RandomNumber
+Add2
+Push 5
+Subtract
+Push 5
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc0272:Jump loc0427
+loc0277:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0361
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Subtract
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "bounce", false, "rotation", 20
+RandomNumber
+Push 15
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc0427
+loc0361:Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Add2
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "bounce", false, "rotation", 180, 20
+RandomNumber
+Add2
+Push 15
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc0427:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc0452
+GoToLabel "skip1"
+Play
+loc0452:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc047d
+GoToLabel "skip2"
+Play
+loc047d:

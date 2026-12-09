@@ -1,0 +1,20 @@
+ConstantPool "_root", "_ymouse", "_xmouse", "this", "hitTest", "Fluddpow", ""
+Push true, "_root"
+GetVariable
+Push "_ymouse"
+GetMember
+Push "_root"
+GetVariable
+Push "_xmouse"
+GetMember
+Push 3, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc0071
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+loc0071:

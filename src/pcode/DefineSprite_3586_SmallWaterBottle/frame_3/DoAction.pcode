@@ -1,0 +1,106 @@
+ConstantPool "", "onEnterFrame", "currentCamX", "_x", "Math", "abs", "currentCamY", "_y", "Course", "Char", "charClip", "body", "hitTest", "coursescale", "WaterAmount"
+Stop
+Push "", 7, true
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc010c
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc010c:Not
+If loc01f8
+Push "", 7, true
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+PushDuplicate
+If loc01cf
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "hitTest"
+CallMethod
+loc01cf:Not
+If loc01f3
+Play
+Push register2, "WaterAmount", register2, "WaterAmount"
+GetMember
+Push 1500
+Add2
+SetMember
+Push "onEnterFrame", null
+SetVariable
+loc01f3:Jump loc0205
+loc01f8:Push "", 7, false
+SetProperty
+}
+loc0205:SetVariable

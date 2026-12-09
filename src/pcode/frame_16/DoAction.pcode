@@ -1,0 +1,32 @@
+ConstantPool "_root", "CharHP", "WaterHP", "StarIn", "Fluddpow", "CurrentPlayer", "GameOver", "StartChar", "onEnterFrame", "nullCam", "CharCode"
+Stop
+Push "_root"
+GetVariable
+Push "CharHP", 8
+SetMember
+Push "_root"
+GetVariable
+Push "WaterHP", 8
+SetMember
+Push "StarIn", "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "GameOver", 9, "_root"
+GetVariable
+Push "StartChar"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "nullCam", true
+SetMember
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetVariable

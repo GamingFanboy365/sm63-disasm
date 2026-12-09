@@ -1,0 +1,9 @@
+ConstantPool "_parent", "play"
+Push 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "play"
+CallMethod
+Pop
+Stop

@@ -1,0 +1,47 @@
+ConstantPool "doortype", "doorsound", "DoorClose", "door-metal", "_root", "Mariosound", "this", "Sound", "attachSound", "start", "MarioVolume", "setVolume"
+Push "doortype"
+GetVariable
+Push 4
+StrictEquals
+Not
+Not
+If loc0094
+Push "doorsound", "DoorClose"
+SetVariable
+Jump loc009c
+loc0094:Push "doorsound", "door-metal"
+SetVariable
+loc009c:Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "doorsound"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

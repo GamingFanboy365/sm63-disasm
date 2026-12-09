@@ -1,0 +1,97 @@
+ConstantPool "color", "_root", "TotalStars", "Math", "round", "CheatCastleRestore", "max", "min", "color2", "abs", "colorTrans", "ra", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "myColor", "setTransform"
+Push "color", "color"
+GetVariable
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 1.5
+Multiply
+Push 25
+Add2
+Push "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 7
+Divide
+Add2
+SetVariable
+Push "_root"
+GetVariable
+Push "CheatCastleRestore"
+GetMember
+Push true
+Equals2
+Not
+If loc00f5
+Push "color", 100
+SetVariable
+loc00f5:Push "color", 0.0, "color"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "color", 100, "color"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "color2", 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "colorTrans", "ra", "color"
+GetVariable
+Push 0.75
+Multiply
+Push 25
+Add2
+Push "color2"
+GetVariable
+Push 5
+Divide
+Subtract
+Push "rb", 0.0, "ga", "color"
+GetVariable
+Push 0.9
+Multiply
+Push 10
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "gb", 0.0, "ba", "color"
+GetVariable
+Push 0.9
+Multiply
+Push 10
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop

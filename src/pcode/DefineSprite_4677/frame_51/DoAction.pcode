@@ -1,0 +1,84 @@
+ConstantPool "_root", "currentCamX", "", "_parent", "_x", "Math", "abs", "currentCamY", "_y", "xspeed", "yspeed", "Course", "BackGFX", "getNextHighestDepth", "ExplodeBomb-ombCode", "attachMovie"
+Push "_root"
+GetVariable
+Push "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1500
+Less2
+PushDuplicate
+Not
+If loc0116
+Pop
+Push "_root"
+GetVariable
+Push "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push "_parent"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1500
+Less2
+loc0116:Not
+If loc01d3
+Push "_x", "", 0.0
+GetProperty
+Push 50
+Add2
+Push "_y", "", 1
+GetProperty
+Push "xspeed", 10, 5
+RandomNumber
+Add2
+Push "yspeed", -2, 4
+RandomNumber
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "ExplodeBomb-ombCode", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "ExplodeBomb-ombCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc01d3:

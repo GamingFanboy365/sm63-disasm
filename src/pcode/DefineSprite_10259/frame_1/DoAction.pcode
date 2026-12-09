@@ -1,0 +1,12 @@
+Push "Skip"
+DefineFunction "", 0 {
+Push "Scene2", 1, "Course"
+GetVariable
+Push "Stuff"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+GotoFrame 22
+}
+SetVariable

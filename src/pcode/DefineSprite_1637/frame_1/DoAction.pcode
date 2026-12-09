@@ -1,0 +1,282 @@
+ConstantPool "frame", "throwcount", "rotspeed", "_root", "Course", "Char", "yspeed", "stayincentercount", "onEnterFrame", "PauseGame", "", "CameraZoom", "xspeed", "gravity", "_y", "BackGFX", "_x", "FrontGFX", "Bowser", "attack", "attackFrame", "spin", "KeySPACE"
+Push "frame", 1
+SetVariable
+Push "throwcount", 0.0
+SetVariable
+Push "rotspeed", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -17
+SetMember
+Push "stayincentercount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc04c3
+Push "throwcount", "throwcount"
+GetVariable
+Increment
+SetVariable
+Push "throwcount"
+GetVariable
+Push 20
+Greater
+Not
+If loc018c
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 11, "rotspeed"
+GetVariable
+Subtract
+Push 10
+Divide
+Add2
+SetVariable
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Subtract
+SetProperty
+loc018c:Push register1, "CameraZoom"
+GetMember
+Push 35
+Greater
+Not
+If loc01be
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 2
+Subtract
+SetMember
+Jump loc01eb
+loc01be:Push register1, "CameraZoom"
+GetMember
+Push 35
+Less2
+Not
+If loc01eb
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 1
+Add2
+SetMember
+loc01eb:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.95
+Multiply
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -1
+Greater
+Not
+If loc0294
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.9
+Multiply
+SetMember
+Jump loc02cf
+loc0294:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "gravity"
+GetMember
+Push 0.9
+Multiply
+Subtract
+SetMember
+loc02cf:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Trace
+Push "stayincentercount", "stayincentercount"
+GetVariable
+Increment
+SetVariable
+Push "stayincentercount"
+GetVariable
+Push 40
+Greater
+PushDuplicate
+Not
+If loc0329
+Pop
+Push "stayincentercount"
+GetVariable
+Push 190
+Less2
+loc0329:Not
+If loc038d
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push -275, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+loc038d:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Subtract
+Push 100
+Divide
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "attackFrame", "spin"
+SetMember
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+Not
+If loc044f
+Pop
+Push "throwcount"
+GetVariable
+Push 32
+Greater
+loc044f:PushDuplicate
+If loc04b5
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 0.0
+Greater
+PushDuplicate
+Not
+If loc04b5
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Greater
+loc04b5:Not
+If loc04c3
+GoToLabel "end"
+Play
+}
+loc04c3:SetVariable

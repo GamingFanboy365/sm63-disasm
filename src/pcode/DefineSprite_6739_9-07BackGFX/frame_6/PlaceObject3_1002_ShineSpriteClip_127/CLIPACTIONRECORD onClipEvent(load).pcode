@@ -1,0 +1,8 @@
+Push "invis", true
+SetVariable
+Push "starnum", 50
+SetVariable
+Push "alternateoldframe", true
+SetVariable
+Push "timecount", 0.0
+SetVariable

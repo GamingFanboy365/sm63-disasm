@@ -1,0 +1,187 @@
+ConstantPool "", "t", "Y", "amount", "X", "speed", "FindTrigger", "Trigger", "Course", "Char", "charClip", "body", "hitTest", "_root", "CamYchangeVar", "CamXchangeVar", "count", "onEnterFrame", "PauseGame", "playpause", "lastcount", "Math", "abs", "Cam", "changeVar", "CamYchange", "CamXchange"
+Push "", 7, false
+SetProperty
+Push "t"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00f5
+Push "t", "Y"
+SetVariable
+loc00f5:Push "amount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0111
+Push "amount", 100
+SetVariable
+loc0111:Push "t"
+GetVariable
+Push "X"
+Equals2
+Not
+If loc0135
+Push "amount", "amount"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc0135:Push "speed"
+GetVariable
+Push undefined
+Equals2
+PushDuplicate
+If loc0156
+Pop
+Push "speed"
+GetVariable
+Push 1
+Less2
+loc0156:Not
+If loc0167
+Push "speed", 15
+SetVariable
+loc0167:Push "FindTrigger"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01b3
+Push "FindTrigger"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "Trigger", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+SetVariable
+}
+SetVariable
+loc01b3:Push "_root"
+GetVariable
+Push "CamYchangeVar", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "CamXchangeVar", 0.0
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0220
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc0220:Not
+If loc0331
+Push 0.0, "FindTrigger"
+CallFunction
+Pop
+Push "lastcount", "count"
+GetVariable
+SetVariable
+Push "Trigger"
+GetVariable
+Not
+If loc027f
+Push "count", "count"
+GetVariable
+Push "amount"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push "count"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Add2
+SetVariable
+Jump loc0296
+loc027f:Push "count", "count"
+GetVariable
+Push "count"
+GetVariable
+Push "speed"
+GetVariable
+Divide
+Subtract
+SetVariable
+loc0296:Push "amount"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc02e6
+Push register1, "Cam", "t"
+GetVariable
+Add2
+Push "changeVar"
+Add2
+Push register1, "Cam", "t"
+GetVariable
+Add2
+Push "changeVar"
+Add2
+GetMember
+Push "count"
+GetVariable
+Push "lastcount"
+GetVariable
+Subtract
+Add2
+SetMember
+Jump loc0331
+loc02e6:Push "amount"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc0331
+Push register1, "Cam", "t"
+GetVariable
+Add2
+Push "changeVar"
+Add2
+Push register1, "Cam", "t"
+GetVariable
+Add2
+Push "changeVar"
+Add2
+GetMember
+Push "count"
+GetVariable
+Push "lastcount"
+GetVariable
+Subtract
+Subtract
+SetMember
+loc0331:Push register1, "CamYchange", register1, "CamYchangeVar"
+GetMember
+Push 50
+Add2
+SetMember
+Push register1, "CamXchange", register1, "CamXchangeVar"
+GetMember
+SetMember
+}
+SetVariable

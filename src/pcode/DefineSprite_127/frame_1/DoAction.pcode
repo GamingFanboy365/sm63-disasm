@@ -1,0 +1,48 @@
+ConstantPool "this", "_alpha", "wgy", "ty", "_y", "onEnterFrame", "yh", "Math", "cos", "Fluddpow", ""
+Push "this"
+GetVariable
+Push "_alpha", 50
+SetMember
+Push "wgy", 0.0
+SetVariable
+Push "ty", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "wgy", "wgy"
+GetVariable
+Push 0.05
+Add2
+SetVariable
+Push "yh", "wgy"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 5
+Multiply
+SetVariable
+Push register2, "Fluddpow"
+GetMember
+Push ""
+StrictEquals
+Not
+Not
+If loc00dc
+Push register2, "Fluddpow"
+GetMember
+GotoFrame2 false, false
+Jump loc00e1
+loc00dc:GotoFrame 0
+loc00e1:Push register1, "_y", "ty"
+GetVariable
+Push "yh"
+GetVariable
+Add2
+SetMember
+}
+SetVariable

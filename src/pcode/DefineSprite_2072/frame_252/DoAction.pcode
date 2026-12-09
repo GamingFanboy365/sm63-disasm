@@ -1,0 +1,10 @@
+ConstantPool "_root", "newstar", "8-E3-1", "StarIn", "changecourse"
+Push "_root"
+GetVariable
+Push "newstar", false
+SetMember
+Push true, 0.0, 0.0, 0.0, 0.0, "8-E3-1", "StarIn", 7, "_root"
+GetVariable
+Push "changecourse"
+CallMethod
+Pop

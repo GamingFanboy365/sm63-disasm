@@ -1,0 +1,112 @@
+ConstantPool "Castle Grounds\r<i>Peach\'s Garden</i>", "_root", "AreaTextClipF", "warpframe", "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "lefttransition", "attachMovie", "C-O", "lefttransition2", "changecourse"
+Stop
+Push 50, "Castle Grounds\r<i>Peach\'s Garden</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0202
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc0202:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0224
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0224:Not
+If loc02ab
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02a3
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc02a3:Push "warp", false
+SetVariable
+loc02ab:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc02fc
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02fc
+Push true, -30, 970, -30, 970, "C-O", "lefttransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+}
+loc02fc:SetVariable

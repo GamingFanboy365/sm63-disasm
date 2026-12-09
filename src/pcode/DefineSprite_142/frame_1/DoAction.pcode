@@ -1,0 +1,25 @@
+ConstantPool "count", "num", "onEnterFrame"
+Stop
+Push "count", 0.0
+SetVariable
+Push "num", 100
+RandomNumber
+Push 10
+Add2
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "num"
+GetVariable
+Greater
+Not
+If loc006c
+NextFrame
+}
+loc006c:SetVariable

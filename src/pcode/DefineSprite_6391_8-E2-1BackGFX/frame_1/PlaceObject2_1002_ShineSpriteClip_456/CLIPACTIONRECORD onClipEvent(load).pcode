@@ -1,0 +1,4 @@
+Push "invis", true
+SetVariable
+Push "starnum", 40
+SetVariable

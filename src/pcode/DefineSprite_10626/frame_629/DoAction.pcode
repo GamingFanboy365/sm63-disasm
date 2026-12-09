@@ -1,0 +1,12 @@
+ConstantPool "_parent", "nextFrame", "_root", "BGSpeed"
+Push 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BGSpeed", 0.1
+SetMember

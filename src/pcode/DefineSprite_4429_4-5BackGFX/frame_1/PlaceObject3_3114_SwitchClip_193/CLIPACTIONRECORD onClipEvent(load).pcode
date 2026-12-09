@@ -1,0 +1,132 @@
+ConstantPool "_root", "lvl4GreenSwitch", "activated", "Switchfunction", "Mariosound", "Sound", "Boo", "attachSound", "start", "MarioVolume", "setVolume", "count", "onEnterFrame", "Course", "Char", "air", "Ghost: GAAHH! You\'ve activated 1 of the 2 Ghostly Switches!  Now you might be able to steal our locked up Star!", "PlayMessage", "playpause", "KeySPACE", "KeyZ", "KeyX", "StopMessage", "attack"
+Push "_root"
+GetVariable
+Push "lvl4GreenSwitch"
+GetMember
+Push true
+Equals2
+Not
+If loc0160
+Push "activated", true
+SetVariable
+loc0160:Push "Switchfunction"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "lvl4GreenSwitch", true
+SetMember
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Boo", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+PushDuplicate
+Not
+If loc023a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc023a:Not
+If loc0361
+Push "count", 0.0
+SetVariable
+Push "Ghost: GAAHH! You\'ve activated 1 of the 2 Ghostly Switches!  Now you might be able to steal our locked up Star!", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc02ac
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+loc02ac:PushDuplicate
+If loc02c4
+Pop
+Push 0.0, register1, "KeyX"
+CallMethod
+loc02c4:PushDuplicate
+Not
+If loc02db
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc02db:Not
+If loc0360
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc035f
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GoToLabel "end"
+}
+loc035f:SetVariable
+}
+loc0360:SetVariable
+}
+loc0361:SetVariable
+}
+SetVariable

@@ -1,0 +1,25 @@
+ConstantPool "sin", "onEnterFrame", "", "Math"
+Push "sin", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "sin", "sin"
+GetVariable
+Push 0.02
+Add2
+SetVariable
+Push "", 2, 120, "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 10
+Multiply
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable

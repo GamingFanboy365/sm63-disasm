@@ -1,0 +1,162 @@
+ConstantPool "count", "onEnterFrame", "Course", "Char", "air", "charClip", "body", "box", "hitTest", "_y", "coursescale", "_x", "key", "attack", "attackFrame", "Key", "heldItemObtained", "lastPlayinglevel", "Playinglevel", "BowserKeyA", "LastItemGot", "BowserKey1", "BowserKeyB", "BowserKey2", "heldItemMessage", "CONGRATULATIONS!\rYou have obtained the 2nd Bowser Key.  Now the Upper Rooms of the Castle are unlocked!"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push 3
+Greater
+PushDuplicate
+Not
+If loc019f
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc019f:Not
+If loc0345
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc0261
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+loc0261:Not
+If loc0340
+Push register2, "key"
+GetVariable
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0303
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Key"
+SetMember
+Push register2, "heldItemObtained", "key"
+GetVariable
+SetMember
+Push register2, "lastPlayinglevel", register2, "Playinglevel"
+GetMember
+SetMember
+Push "key"
+GetVariable
+Push "BowserKeyA"
+Equals2
+Not
+If loc02dd
+Push register2, "LastItemGot", "BowserKey1"
+SetMember
+loc02dd:Push "key"
+GetVariable
+Push "BowserKeyB"
+Equals2
+Not
+If loc0303
+Push register2, "LastItemGot", "BowserKey2"
+SetMember
+Push register2, "heldItemMessage", "CONGRATULATIONS!\rYou have obtained the 2nd Bowser Key.  Now the Upper Rooms of the Castle are unlocked!"
+SetMember
+loc0303:Push "key"
+GetVariable
+Push "BowserKeyA"
+Equals2
+Not
+If loc031f
+Push register2, "BowserKey1", true
+SetMember
+loc031f:Push "key"
+GetVariable
+Push "BowserKeyB"
+Equals2
+Not
+If loc033b
+Push register2, "BowserKey2", true
+SetMember
+loc033b:GotoFrame 3
+loc0340:Jump loc034f
+loc0345:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+loc034f:SetVariable
+Push "key"
+GetVariable
+Push "BowserKeyA"
+Equals2
+Not
+If loc0367
+GotoFrame 1
+loc0367:Push "key"
+GetVariable
+Push "BowserKeyB"
+Equals2
+Not
+If loc037e
+GotoFrame 2
+loc037e:

@@ -1,0 +1,209 @@
+ConstantPool "Y", "", "ysin", "Math", "random", "R", "rsin", "al", "sin", "onEnterFrame", "sc", "_ymouse", "_xmouse", "hitTest", "BGquality", "2", "onMouseDown", "_root", "MEDIUM"
+Push "Y", "", 1
+GetProperty
+SetVariable
+Push "ysin", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 10
+Multiply
+SetVariable
+Push "R", "", 10
+GetProperty
+SetVariable
+Push "rsin", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 10
+Multiply
+SetVariable
+Push "al", 50
+SetVariable
+Push "", 6, 50
+SetProperty
+Push "", 1, "Y"
+GetVariable
+Push "ysin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetProperty
+Push "", 10, "R"
+GetVariable
+Push "rsin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "sc"
+GetMember
+Push 100
+Equals2
+Not
+If loc031c
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc01b2
+Push "sc", 120
+SetVariable
+Push "al", 100
+SetVariable
+Jump loc01c8
+loc01b2:Push "sc", 100
+SetVariable
+Push "al", 50
+SetVariable
+loc01c8:Push register2, "BGquality"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+Not
+If loc0212
+Push "", 13
+GetProperty
+Push "2"
+Add2
+GotoFrame2 false, false
+Push "sc", 125
+SetVariable
+Push "al", 100
+SetVariable
+Jump loc0221
+loc0212:Push "", 13
+GetProperty
+GotoFrame2 false, false
+loc0221:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "ysin", "ysin"
+GetVariable
+Push 0.03
+Add2
+SetVariable
+Push "", 1, "Y"
+GetVariable
+Push "ysin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetProperty
+Push "rsin", "rsin"
+GetVariable
+Push 0.05
+Add2
+SetVariable
+Push "", 10, "R"
+GetVariable
+Push "rsin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetProperty
+}
+loc031c:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0372
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register1, "BGquality", "", 13
+GetProperty
+SetMember
+}
+loc0372:SetVariable
+Push "_root"
+GetVariable
+Push "BGquality"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0398
+Push "_root"
+GetVariable
+Push "BGquality", "MEDIUM"
+SetMember
+loc0398:Push "_root"
+GetVariable
+Push "BGquality"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+Not
+If loc0400
+Push "", 13
+GetProperty
+Push "2"
+Add2
+GotoFrame2 false, false
+Push "", 6, 100
+SetProperty
+Push "", 2, 120
+SetProperty
+Push "", 3, 120
+SetProperty
+Jump loc040f
+loc0400:Push "", 13
+GetProperty
+GotoFrame2 false, false
+loc040f:

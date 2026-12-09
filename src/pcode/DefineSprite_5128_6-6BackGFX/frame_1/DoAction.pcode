@@ -1,0 +1,29 @@
+ConstantPool "_root", "Course", "Char", "_x", "attackFrame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 10
+Less2
+PushDuplicate
+Not
+If loc006d
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc006d:Not
+If loc0073
+loc0073:

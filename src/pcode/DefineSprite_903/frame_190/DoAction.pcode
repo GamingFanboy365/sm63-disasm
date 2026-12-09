@@ -1,0 +1,26 @@
+ConstantPool "onEnterFrame", "PauseGame", "Camcenter", "_parent", "_alpha"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc005f
+Stop
+Jump loc008f
+loc005f:Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Push register2, "_parent"
+GetMember
+Push "_alpha", register2, "_parent"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Play
+}
+loc008f:SetVariable

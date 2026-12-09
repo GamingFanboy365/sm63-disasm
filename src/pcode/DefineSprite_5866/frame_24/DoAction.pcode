@@ -1,0 +1,140 @@
+ConstantPool "bounce", "_parent", "_xscale", "_x", "_y", "rotation", "frame", "_root", "Course", "BackGFX", "getNextHighestDepth", "BowserFire1", "attachMovie", "HP"
+Push 2
+RandomNumber
+Push 1
+Equals2
+Not
+If loc009a
+Push "bounce", true
+SetVariable
+Jump loc00a2
+loc009a:Push "bounce", false
+SetVariable
+loc00a2:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc018a
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Subtract
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 40
+Subtract
+Push "rotation", -45, "bounce", "bounce"
+GetVariable
+Push "frame", 2, 5
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire1", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc0248
+loc018a:Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Add2
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 40
+Subtract
+Push "rotation", -135, "bounce", "bounce"
+GetVariable
+Push "frame", 2, 5
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire1", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc0248:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc0273
+GoToLabel "skip1"
+Play
+loc0273:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc029e
+GoToLabel "skip2"
+Play
+loc029e:

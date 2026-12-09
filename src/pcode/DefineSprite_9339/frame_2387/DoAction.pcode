@@ -1,0 +1,38 @@
+ConstantPool "_root", "bgsong", "stop", "Sound", "TitleScreenTheme", "attachSound", "start", "setVolume"
+GoToLabel "repeat"
+Play
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "_root"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "TitleScreenTheme", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 2.58, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

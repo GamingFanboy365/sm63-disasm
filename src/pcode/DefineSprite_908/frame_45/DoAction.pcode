@@ -1,0 +1,52 @@
+ConstantPool "_root", "Course", "BackGFX", "w1", "gotoAndPlay", "w2", "onEnterFrame", "PauseGame", "Stats", "screenfilter", "_alpha", "Camcenter", "_parent"
+Push 12, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w1"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push 12, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w2"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc00eb
+Stop
+Jump loc0127
+loc00eb:Push register1, "Stats"
+GetMember
+Push "screenfilter"
+GetMember
+Push "_alpha", register1, "Stats"
+GetMember
+Push "screenfilter"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Add2
+SetMember
+Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Play
+}
+loc0127:SetVariable

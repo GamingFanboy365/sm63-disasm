@@ -1,0 +1,6 @@
+Push "WaterLength", 120
+SetVariable
+Push "polygons", 14
+SetVariable
+Push "graphics", true
+SetVariable

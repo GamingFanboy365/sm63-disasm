@@ -1,0 +1,44 @@
+ConstantPool "staramount", "", "frame", "idle", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "Have you been to the <b>Tidal Isles</b> yet?", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "It\'s a lovely place, with beaches, waves, sunken treasure, and lots of tropical fish!!", "M2Sta", "M2End"
+Push "staramount", 3
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "Have you been to the <b>Tidal Isles</b> yet?"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "It\'s a lovely place, with beaches, waves, sunken treasure, and lots of tropical fish!!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

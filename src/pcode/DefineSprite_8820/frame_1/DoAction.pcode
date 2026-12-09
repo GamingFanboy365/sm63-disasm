@@ -1,0 +1,13 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "touchngo"
+GetMember
+Push false
+Equals2
+Not
+If loc0042
+GotoFrame 1
+Jump loc0047
+loc0042:GotoFrame 2
+}
+loc0047:SetVariable

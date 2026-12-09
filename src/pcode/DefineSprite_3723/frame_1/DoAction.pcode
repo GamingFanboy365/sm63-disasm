@@ -1,0 +1,11 @@
+ConstantPool "", "_parent", "_xscale"
+Push "", 2, 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+SetProperty

@@ -1,0 +1,37 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "head", "hitTest", "yspeed"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "head"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc009c
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+loc009c:Not
+If loc00bc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 3
+SetMember
+Play
+}
+loc00bc:SetVariable

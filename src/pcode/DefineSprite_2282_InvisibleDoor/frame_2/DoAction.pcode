@@ -1,0 +1,76 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "air", "KeyUP", "KeyTapUP", "KeyRIGHT", "KeyLEFT", "doorlockfunction"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc018e
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00f3
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc00f3:PushDuplicate
+Not
+If loc0115
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0115:Not
+If loc018e
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+If loc0144
+Pop
+Push 0.0, register2, "KeyTapUP"
+CallMethod
+loc0144:PushDuplicate
+Not
+If loc015e
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc015e:PushDuplicate
+Not
+If loc0178
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0178:Not
+If loc018e
+Push 0.0, "doorlockfunction"
+CallFunction
+Pop
+}
+loc018e:SetVariable

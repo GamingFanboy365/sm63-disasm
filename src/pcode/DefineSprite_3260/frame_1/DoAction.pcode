@@ -1,0 +1,126 @@
+ConstantPool "played", "onEnterFrame", "AL", "Course", "BackGFX", "inroom", "", "BowserPlan-Repeat", "BowserPlan-Intro", "StartNewMusicAndIntroNoVar", "Platforms", "gotoAndStop", "InsidetheCastleWalls"
+Push "played", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "AL"
+CallFunction
+Pop
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "inroom"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00fe
+Pop
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+loc00fe:Not
+If loc01bd
+Push "played"
+GetVariable
+Push false
+Equals2
+Not
+If loc0128
+Push "BowserPlan-Repeat", "BowserPlan-Intro", 2, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc0128:Push "played", true
+SetVariable
+Push 2, 1, register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "AL"
+DefineFunction "", 0 {
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc019b
+Push "", 6, 0.0
+SetProperty
+Push "AL", null
+SetVariable
+Jump loc01b7
+loc019b:Push "", 6, "", 6
+GetProperty
+Push 2
+Subtract
+SetProperty
+}
+loc01b7:SetVariable
+Jump loc02a4
+loc01bd:Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "inroom"
+GetMember
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc01f4
+Pop
+Push "", 6
+GetProperty
+Push 100
+Less2
+loc01f4:Not
+If loc02a4
+Push "played"
+GetVariable
+Push true
+Equals2
+Not
+If loc021c
+Push "InsidetheCastleWalls", 1, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc021c:Push "played", false
+SetVariable
+Push 1, 1, register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "AL"
+DefineFunction "", 0 {
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+Not
+If loc0287
+Push "", 6, 100
+SetProperty
+Push "AL", null
+SetVariable
+Jump loc02a3
+loc0287:Push "", 6, "", 6
+GetProperty
+Push 2
+Add2
+SetProperty
+}
+loc02a3:SetVariable
+}
+loc02a4:SetVariable

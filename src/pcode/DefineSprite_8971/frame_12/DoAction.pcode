@@ -1,0 +1,4 @@
+Push "widt", 100
+SetVariable
+Push "heigh", 120
+SetVariable

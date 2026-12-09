@@ -1,0 +1,15 @@
+Push "go", true
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0049
+Play
+Jump loc004a
+loc0049:Stop
+}
+loc004a:SetVariable

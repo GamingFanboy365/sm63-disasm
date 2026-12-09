@@ -1,0 +1,424 @@
+ConstantPool "mess", "You have collected ", "_root", "TotalStarCoins", " Star Coins.", "You have collected your First Star Coin!!", "With 5 Star Coins, you have just unlocked the <b>LEVEL DESIGNER!!</b>  Go check it out any time soon.  It\'s on the Right Wing of the Castle.", "Yay! Double Digits! You\'ve just unlocked the <b>Grass Tileset</b> for the Level Designer!", "By collecting 13 Star Coins,  a Time Paradox appeared;  you now have -3 Shine Sprites...  Just kidding... Instead, you\'ve unlocked the <b>Cave Tileset</b>!!", "You\'ve collected 16 Star Coins.  You win a <b>special prize</b>... come over to the hallway right of the Level Designer to pick it up! ", "The 21st Star Coin comes with a bonus!  You have unlocked the <b>Snow Tilesets</b> for the Level Designer!!", "Merry Christmas!!!  You have 25 Star Coins now, and with it, comes laughter, joy, and contentment.  But most importantly, the <b>Volcano Tileset!!</b>...", "With 28 Star Coins, you have unlocked the Tileset titled <b>Desert</b> for the Level Designer!!", "You now have collected half the Star Coins in the game!  For it, you receive a <b><FONT COLOR=\"#00FF00\">Special Prize!!</FONT></b>  Check out the hallway to the right of the Level Designer to see what <i>it</i> is.", "With 38 Star Coins, you have unlocked the <b>Castle Tileset</b> for the Level Designer!!", "43 Star Coins lets you use the <b>Other Tileset</b> in the Level Designer!", "With 48 Star Coins, you receive a <b>third prize!!!</b>  ", "You have collected 55 Star Coins!!  Less than 10 left until you have every single one!!", "You have collected 63 Star Coins!!  <b>One More!!</b>", "Oh Dear!! It appears as if you have <b>all 64 Star Coins!!! </b>  Every single one!!!  For this, you have unlocked your <b>final special prize!!</b>  You can collect it in the hallway to the right of the Level Designer!!", "SAVE", "SaveFile", "count", "onEnterFrame", "", "Mariosound", "Sound", "ItemAppears", "attachSound", "start", "MarioVolume", "setVolume", "PauseGame", "removeMovieClip", "NOSAVE", "ChangeHL", "1", "2", "CheckChange", "lastkey", "hl", "Stats", "Pause", "gotoAndStop", "clicked", "key", "KeyRIGHT", "KeyDOWN", "KeyLEFT", "KeyUP", "lastxmouse", "lastymouse", "mousemove"
+Push "mess", "You have collected ", "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Add2
+Push " Star Coins."
+Add2
+SetVariable
+Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 1
+Equals2
+Not
+If loc084b
+Push "mess", "You have collected your First Star Coin!!"
+SetVariable
+Jump loc0a76
+loc084b:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 5
+Equals2
+Not
+If loc0873
+Push "mess", "With 5 Star Coins, you have just unlocked the <b>LEVEL DESIGNER!!</b>  Go check it out any time soon.  It\'s on the Right Wing of the Castle."
+SetVariable
+Jump loc0a76
+loc0873:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 10
+Equals2
+Not
+If loc089b
+Push "mess", "Yay! Double Digits! You\'ve just unlocked the <b>Grass Tileset</b> for the Level Designer!"
+SetVariable
+Jump loc0a76
+loc089b:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 13
+Equals2
+Not
+If loc08c3
+Push "mess", "By collecting 13 Star Coins,  a Time Paradox appeared;  you now have -3 Shine Sprites...  Just kidding... Instead, you\'ve unlocked the <b>Cave Tileset</b>!!"
+SetVariable
+Jump loc0a76
+loc08c3:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 16
+Equals2
+Not
+If loc08eb
+Push "mess", "You\'ve collected 16 Star Coins.  You win a <b>special prize</b>... come over to the hallway right of the Level Designer to pick it up! "
+SetVariable
+Jump loc0a76
+loc08eb:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 21
+Equals2
+Not
+If loc0913
+Push "mess", "The 21st Star Coin comes with a bonus!  You have unlocked the <b>Snow Tilesets</b> for the Level Designer!!"
+SetVariable
+Jump loc0a76
+loc0913:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 25
+Equals2
+Not
+If loc093b
+Push "mess", "Merry Christmas!!!  You have 25 Star Coins now, and with it, comes laughter, joy, and contentment.  But most importantly, the <b>Volcano Tileset!!</b>..."
+SetVariable
+Jump loc0a76
+loc093b:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 28
+Equals2
+Not
+If loc0963
+Push "mess", "With 28 Star Coins, you have unlocked the Tileset titled <b>Desert</b> for the Level Designer!!"
+SetVariable
+Jump loc0a76
+loc0963:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 32
+Equals2
+Not
+If loc098b
+Push "mess", "You now have collected half the Star Coins in the game!  For it, you receive a <b><FONT COLOR=\"#00FF00\">Special Prize!!</FONT></b>  Check out the hallway to the right of the Level Designer to see what <i>it</i> is."
+SetVariable
+Jump loc0a76
+loc098b:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 38
+Equals2
+Not
+If loc09b3
+Push "mess", "With 38 Star Coins, you have unlocked the <b>Castle Tileset</b> for the Level Designer!!"
+SetVariable
+Jump loc0a76
+loc09b3:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 43
+Equals2
+Not
+If loc09db
+Push "mess", "43 Star Coins lets you use the <b>Other Tileset</b> in the Level Designer!"
+SetVariable
+Jump loc0a76
+loc09db:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 48
+Equals2
+Not
+If loc0a03
+Push "mess", "With 48 Star Coins, you receive a <b>third prize!!!</b>  "
+SetVariable
+Jump loc0a76
+loc0a03:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 55
+Equals2
+Not
+If loc0a2b
+Push "mess", "You have collected 55 Star Coins!!  Less than 10 left until you have every single one!!"
+SetVariable
+Jump loc0a76
+loc0a2b:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 63
+Equals2
+Not
+If loc0a53
+Push "mess", "You have collected 63 Star Coins!!  <b>One More!!</b>"
+SetVariable
+Jump loc0a76
+loc0a53:Push "_root"
+GetVariable
+Push "TotalStarCoins"
+GetMember
+Push 64
+Equals2
+Not
+If loc0a76
+Push "mess", "Oh Dear!! It appears as if you have <b>all 64 Star Coins!!! </b>  Every single one!!!  For this, you have unlocked your <b>final special prize!!</b>  You can collect it in the hallway to the right of the Level Designer!!"
+SetVariable
+loc0a76:Push "SAVE"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "SaveFile"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "count"
+GetVariable
+Push 10
+Less2
+Not
+Not
+If loc0b75
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "ItemAppears", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "PauseGame", false
+SetMember
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0b75:SetVariable
+}
+SetVariable
+Push "NOSAVE"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "count"
+GetVariable
+Push 10
+Less2
+Not
+Not
+If loc0c64
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "ItemAppears", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "PauseGame", false
+SetMember
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0c64:SetVariable
+}
+SetVariable
+Push "ChangeHL"
+DefineFunction2 "", 2, 3, false, false, true, false, true, false, true, false, false, 2, "a", 1, "hl" {
+Push register1
+ToNumber
+Push register2
+Add2
+ToString
+StoreRegister 1
+Pop
+Push register1
+ToNumber
+Push 2
+Greater
+Not
+If loc0cb3
+Push "1"
+StoreRegister 1
+Pop
+Jump loc0cd2
+loc0cb3:Push register1
+ToNumber
+Push 1
+Less2
+Not
+If loc0cd2
+Push "2"
+StoreRegister 1
+Pop
+loc0cd2:Push register1
+Return
+}
+SetVariable
+Push "CheckChange"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push "lastkey"
+GetVariable
+Push false
+Equals2
+Not
+If loc0d32
+Push "hl"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0d1c
+Push "hl", "1"
+SetVariable
+Jump loc0d32
+loc0d1c:Push "hl", "hl"
+GetVariable
+Push register1, 2, "ChangeHL"
+CallFunction
+SetVariable
+}
+loc0d32:SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", true
+SetMember
+Push 1, 1, register1, "Stats"
+GetMember
+Push "Pause"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "clicked"
+GetVariable
+Push false
+Equals2
+Not
+If loc0ea5
+Push "lastkey", "key"
+GetVariable
+SetVariable
+Push 0.0, register1, "KeyRIGHT"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+If loc0dbc
+Pop
+Push 0.0, register1, "KeyDOWN"
+CallMethod
+Push true
+Equals2
+loc0dbc:Not
+If loc0de0
+Push "key", true
+SetVariable
+Push 1, 1, "CheckChange"
+CallFunction
+Pop
+Jump loc0e41
+loc0de0:Push 0.0, register1, "KeyLEFT"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+If loc0e15
+Pop
+Push 0.0, register1, "KeyUP"
+CallMethod
+Push true
+Equals2
+loc0e15:Not
+If loc0e39
+Push "key", true
+SetVariable
+Push -1, 1, "CheckChange"
+CallFunction
+Pop
+Jump loc0e41
+loc0e39:Push "key", false
+SetVariable
+loc0e41:Push "", 20
+GetProperty
+Push "lastxmouse"
+GetVariable
+StrictEquals
+Not
+PushDuplicate
+If loc0e6e
+Pop
+Push "", 21
+GetProperty
+Push "lastymouse"
+GetVariable
+StrictEquals
+Not
+loc0e6e:Not
+If loc0e81
+Push "mousemove", true
+SetVariable
+Jump loc0e89
+loc0e81:Push "mousemove", false
+SetVariable
+loc0e89:Push "lastxmouse", "", 20
+GetProperty
+SetVariable
+Push "lastymouse", "", 21
+GetProperty
+SetVariable
+}
+loc0ea5:SetVariable

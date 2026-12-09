@@ -1,0 +1,45 @@
+ConstantPool "_root", "BossCheckpoint", "distance", "onEnterFrame", "PauseGame", ""
+Push "_root"
+GetVariable
+Push "BossCheckpoint"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc00e0
+Push "distance", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00da
+Push "distance", "distance"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+Push "distance"
+GetVariable
+Push 1400
+Less2
+Not
+If loc00da
+Push "", 0.0, "", 0.0
+GetProperty
+Push 0.5
+Add2
+SetProperty
+}
+loc00da:SetVariable
+Jump loc0104
+loc00e0:Push "", 0.0, "", 0.0
+GetProperty
+Push 1400
+Add2
+SetProperty
+loc0104:

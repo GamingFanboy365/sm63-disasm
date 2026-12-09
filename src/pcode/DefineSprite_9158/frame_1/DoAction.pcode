@@ -1,0 +1,15 @@
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "OrangeBlockPLCount"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc0055
+GotoFrame 1
+Jump loc005a
+loc0055:GotoFrame 0
+}
+loc005a:SetVariable

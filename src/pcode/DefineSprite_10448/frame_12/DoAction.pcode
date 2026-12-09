@@ -1,0 +1,40 @@
+ConstantPool "_root", "Fluddpow", "", "CharHP", "Fromwhite", "CurrentPlayer", "BC-1", "StartChar", "onEnterFrame", "CharCode", "Courseframe", "gotoAndStop"
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "CharHP", 8
+SetMember
+Push "Fromwhite", "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "BC-1", 9, "_root"
+GetVariable
+Push "StartChar"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "CharCode"
+CallFunction
+Pop
+}
+SetMember
+Push "Courseframe", 1, "_root"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

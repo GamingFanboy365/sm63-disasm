@@ -1,0 +1,37 @@
+ConstantPool "locked", "removelock", "onEnterFrame"
+Push "locked"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc003d
+Push "locked", false
+SetVariable
+loc003d:Push "removelock"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0056
+Push "removelock", false
+SetVariable
+loc0056:Push "locked"
+GetVariable
+Push true
+Equals2
+Not
+If loc008e
+Push "removelock"
+GetVariable
+Push true
+Equals2
+Not
+If loc0084
+GotoFrame 2
+Jump loc0089
+loc0084:GotoFrame 1
+loc0089:Jump loc009a
+loc008e:GotoFrame 3
+Push "onEnterFrame", null
+SetVariable
+loc009a:

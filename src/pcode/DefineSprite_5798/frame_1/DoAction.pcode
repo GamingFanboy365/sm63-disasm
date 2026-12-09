@@ -1,0 +1,30 @@
+ConstantPool "onEnterFrame", "PauseGame", "_parent", "_x", "_xscale"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0093
+Push register2, "_parent"
+GetMember
+Push "_x", register2, "_parent"
+GetMember
+Push "_x"
+GetMember
+Push register2, "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 100
+Divide
+Push 2
+Multiply
+Subtract
+SetMember
+Play
+Jump loc0094
+loc0093:Stop
+}
+loc0094:SetVariable

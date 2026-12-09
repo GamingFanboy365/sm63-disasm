@@ -1,0 +1,32 @@
+ConstantPool "mo", "_parent", "Mood", "onEnterFrame", "ChangeFrame"
+Push "mo", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "Mood"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "mo"
+GetVariable
+Push register1, "_parent"
+GetMember
+Push "Mood"
+GetMember
+StrictEquals
+Not
+Not
+If loc0086
+Push 0.0, "ChangeFrame"
+CallFunction
+Pop
+Push "onEnterFrame", null
+SetVariable
+loc0086:Push "mo", register1, "_parent"
+GetMember
+Push "Mood"
+GetMember
+SetVariable
+}
+SetVariable

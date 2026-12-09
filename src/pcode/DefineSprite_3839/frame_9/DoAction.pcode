@@ -1,0 +1,197 @@
+ConstantPool "_x", "_parent", "_y", "_xscale", "_root", "Course", "FrontGFX", "getNextHighestDepth", "Shockwave", "GroundShockwave", "attachMovie", "GroundShockwaveFGFX", "BackGFX", "GroundShockwaveBGFX", "bgsoundFX", "this", "Sound", "BowserStep", "attachSound", "start", "BgVolume", "setVolume"
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 10
+Add2
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push "_xscale", 100, 3
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Shockwave", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GroundShockwave", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 10
+Subtract
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push "_xscale", -100, 3
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Shockwave", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GroundShockwave", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GroundShockwaveFGFX", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GroundShockwaveFGFX", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GroundShockwaveBGFX", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GroundShockwaveBGFX", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "BowserStep", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

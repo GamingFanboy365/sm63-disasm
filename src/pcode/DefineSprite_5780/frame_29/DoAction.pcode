@@ -1,0 +1,56 @@
+ConstantPool "b", "_alpha", "onEnterFrame", "PauseGame", "s", "_rotation", "_xscale", "_yscale"
+Stop
+Push "b"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00fa
+Push "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation", "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation"
+GetMember
+Push 3
+Add2
+SetMember
+Push "b"
+GetVariable
+Push "_xscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+Push 1.05
+Multiply
+SetMember
+Push "b"
+GetVariable
+Push "_yscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "b"
+GetVariable
+Push "_xscale"
+GetMember
+Push 80
+Less2
+Not
+Not
+If loc00fa
+GotoFrame 0
+Play
+}
+loc00fa:SetVariable

@@ -1,0 +1,291 @@
+ConstantPool "", "currenttab", "charAt", "array", "num", "this", "_currentframe", "_root", "MaxStarCoins", "greuy", "_visible", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "_parent", "tabchange", "onMouseDown", "selecting", "Tab", "bar", "drag", "_y", "Y"
+Stop
+Push "", 13
+GetProperty
+Push "currenttab"
+StrictEquals
+Not
+Not
+If loc02d8
+Push 2, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+Push undefined
+StrictEquals
+Not
+Not
+If loc0149
+Push 1, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+Push 2, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+Add2
+ToNumber
+Push 1
+Add2
+GotoFrame2 false, false
+Jump loc0172
+loc0149:Push 1, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+ToNumber
+Push 1
+Add2
+GotoFrame2 false, false
+loc0172:Push "array", 43, 38, 28, 25, 21, 13, 10, 0.0, 8
+InitArray
+SetVariable
+Push "num", "this"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 1
+Subtract
+SetVariable
+Push "num"
+GetVariable
+Push 4
+Less2
+Not
+PushDuplicate
+Not
+If loc01e9
+Pop
+Push "num"
+GetVariable
+Push 7
+Less2
+loc01e9:Not
+If loc024f
+Push "_root"
+GetVariable
+Push "MaxStarCoins"
+GetMember
+Push "array"
+GetVariable
+Push "num"
+GetVariable
+Push 3
+Subtract
+GetMember
+Less2
+Not
+Not
+If loc022c
+Push "greuy"
+GetVariable
+Push "_visible", false
+SetMember
+Jump loc024a
+loc022c:Push "", 6, 75
+SetProperty
+Push "greuy"
+GetVariable
+Push "_visible", true
+SetMember
+loc024a:Jump loc02d3
+loc024f:Push "num"
+GetVariable
+Push 7
+Less2
+Not
+Not
+If loc02c5
+Push "_root"
+GetVariable
+Push "MaxStarCoins"
+GetMember
+Push "array"
+GetVariable
+Push "num"
+GetVariable
+Push 4
+Subtract
+GetMember
+Less2
+Not
+Not
+If loc02a2
+Push "greuy"
+GetVariable
+Push "_visible", false
+SetMember
+Jump loc02c0
+loc02a2:Push "", 6, 75
+SetProperty
+Push "greuy"
+GetVariable
+Push "_visible", true
+SetMember
+loc02c0:Jump loc02d3
+loc02c5:Push "greuy"
+GetVariable
+Push "_visible", false
+SetMember
+loc02d3:Jump loc02e6
+loc02d8:Push "greuy"
+GetVariable
+Push "_visible", false
+SetMember
+loc02e6:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc032f
+Pop
+Push "greuy"
+GetVariable
+Push "_visible"
+GetMember
+Push false
+Equals2
+loc032f:PushDuplicate
+Not
+If loc0345
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc0345:PushDuplicate
+Not
+If loc0377
+Pop
+Push "", 13
+GetProperty
+Push "currenttab"
+StrictEquals
+Not
+PushDuplicate
+If loc0377
+Pop
+Push register3, "_currentframe"
+GetMember
+Push 3
+Less2
+loc0377:Not
+If loc03d7
+Push "", 2, "", 2
+GetProperty
+Push 115, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 13
+GetProperty
+Push "currenttab"
+Equals2
+Not
+If loc03d2
+Push register3, "_parent"
+GetMember
+Push "tabchange", true
+SetMember
+loc03d2:Jump loc042c
+loc03d7:Push "", 13
+GetProperty
+Push "currenttab"
+Equals2
+Not
+If loc03fe
+Push register3, "_parent"
+GetMember
+Push "tabchange", false
+SetMember
+loc03fe:Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+loc042c:Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0489
+Pop
+Push "greuy"
+GetVariable
+Push "_visible"
+GetMember
+Push false
+Equals2
+loc0489:PushDuplicate
+Not
+If loc049f
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc049f:PushDuplicate
+Not
+If loc04b5
+Pop
+Push register3, "selecting"
+GetMember
+Push true
+Equals2
+loc04b5:PushDuplicate
+Not
+If loc04cf
+Pop
+Push "", 13
+GetProperty
+Push "currenttab"
+StrictEquals
+Not
+loc04cf:Not
+If loc0529
+Push register3, "Tab", register1, "_currentframe"
+GetMember
+Push 1
+Subtract
+SetMember
+Push register3, "_parent"
+GetMember
+Push "bar"
+GetMember
+Push "drag"
+GetMember
+Push "_y", -40
+SetMember
+Push register3, "_parent"
+GetMember
+Push "bar"
+GetMember
+Push "drag"
+GetMember
+Push "Y", -80
+SetMember
+}
+loc0529:SetVariable

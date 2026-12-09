@@ -1,0 +1,33 @@
+ConstantPool "_root", "Mariosound", "this", "Sound", "Mario-Faint", "attachSound", "start", "MarioVolume", "setVolume"
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Mario-Faint", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

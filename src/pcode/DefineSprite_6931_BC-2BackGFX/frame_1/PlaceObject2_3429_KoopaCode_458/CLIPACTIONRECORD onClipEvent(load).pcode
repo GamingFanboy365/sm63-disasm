@@ -1,0 +1,7 @@
+ConstantPool "State", "Flying", ""
+Push "State", "Flying"
+SetVariable
+Push "", 2, 0.0, "", 2
+GetProperty
+Subtract
+SetProperty

@@ -1,0 +1,164 @@
+ConstantPool "vcount", "_root", "Course", "FrontGFX", "nextFrame", "Volcano", "ty", "_x", "_y", "getNextHighestDepth", "5-4VolFire", "attachMovie", "_quality", "HIGH", "BEST", "MEDIUM", "Char", "yspeed", "onEnterFrame", "PauseGame", "Controll"
+Push "vcount", 0.0
+SetVariable
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push "Volcano"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push "vcount"
+GetVariable
+Push 5
+Greater
+Not
+If loc01bf
+Push "vcount", 0.0
+SetVariable
+Push "ty", 4
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "_x", -100, 250
+RandomNumber
+Add2
+Push "_y", -730, 25
+RandomNumber
+Subtract
+Push 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "5-4VolFire", "ty"
+GetVariable
+Add2
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "5-4VolFire", "ty"
+GetVariable
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc027f
+loc01bf:Push "vcount"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc027f
+Push "ty", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "_x", -100, 250
+RandomNumber
+Add2
+Push "_y", -730, 25
+RandomNumber
+Subtract
+Push 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "5-4VolFire", "ty"
+GetVariable
+Add2
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "5-4VolFire", "ty"
+GetVariable
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc027f:Push register1, "_quality"
+GetMember
+Push "HIGH"
+Equals2
+PushDuplicate
+If loc02a2
+Pop
+Push register1, "_quality"
+GetMember
+Push "BEST"
+Equals2
+loc02a2:Not
+If loc02bf
+Push "vcount", "vcount"
+GetVariable
+Push 3
+Add2
+SetVariable
+Jump loc02fc
+loc02bf:Push register1, "_quality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc02ea
+Push "vcount", "vcount"
+GetVariable
+Push 2
+Add2
+SetVariable
+Jump loc02fc
+loc02ea:Push "vcount", "vcount"
+GetVariable
+Push 1
+Add2
+SetVariable
+}
+loc02fc:SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -17
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "Volcano"
+CallFunction
+Pop
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Controll", false
+SetMember
+}
+SetVariable

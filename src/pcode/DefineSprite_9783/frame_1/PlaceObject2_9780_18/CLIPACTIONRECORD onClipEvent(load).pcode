@@ -1,0 +1,3 @@
+Push "speed", 6
+SetVariable
+GotoFrame 1

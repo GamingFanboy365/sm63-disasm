@@ -1,0 +1,111 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "held", "tabbing", "sc", "arr", "_alpha", "drag", "_y", "_yscale", "onMouseDown", "onMouseUp"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 2, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00b7
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc00b7:PushDuplicate
+Not
+If loc00ce
+Pop
+Push register3, "held"
+GetMember
+Push true
+StrictEquals
+Not
+loc00ce:PushDuplicate
+Not
+If loc00e5
+Pop
+Push register3, "tabbing"
+GetMember
+Push true
+StrictEquals
+Not
+loc00e5:Not
+If loc012c
+Push "sc", 110
+SetVariable
+Push "arr"
+GetVariable
+Push "_alpha", "arr"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "arr"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+Jump loc0168
+loc012c:Push "sc", 100
+SetVariable
+Push "arr"
+GetVariable
+Push "_alpha", "arr"
+GetVariable
+Push "_alpha"
+GetMember
+Push 50, "arr"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+loc0168:Push "held"
+GetVariable
+Push true
+Equals2
+Not
+If loc01ab
+Push register3, "drag"
+GetMember
+Push "_y", register3, "drag"
+GetMember
+Push "_y"
+GetMember
+Push -2, register1, "_yscale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+SetMember
+}
+loc01ab:SetVariable
+Push "onMouseDown"
+DefineFunction "", 0 {
+Push "sc"
+GetVariable
+Push 110
+Equals2
+Not
+If loc01d6
+Push "held", true
+SetVariable
+}
+loc01d6:SetVariable
+Push "onMouseUp"
+DefineFunction "", 0 {
+Push "held", false
+SetVariable
+}
+SetVariable

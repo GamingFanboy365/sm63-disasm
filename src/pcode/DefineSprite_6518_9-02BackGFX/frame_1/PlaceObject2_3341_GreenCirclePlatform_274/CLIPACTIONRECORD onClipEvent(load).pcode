@@ -1,0 +1,6 @@
+Push "angle", 180
+SetVariable
+Push "speed", 3
+SetVariable
+Push "dotsistance", 370
+SetVariable

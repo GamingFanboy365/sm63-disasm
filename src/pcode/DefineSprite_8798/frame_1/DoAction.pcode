@@ -1,0 +1,82 @@
+ConstantPool "_parent", "ydirection", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "hl", "sc", "", "onMouseDown", "Up", "Down", "none", "yspeednum", "ylengthnum", "yoffsetnum", "yaccel"
+Push "_parent"
+GetVariable
+Push "ydirection"
+GetMember
+GotoFrame2 false, false
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00e1
+Push "hl", true
+SetVariable
+Push "sc", 120
+SetVariable
+Jump loc00f4
+loc00e1:Push "hl", false
+SetVariable
+Push "sc", 100
+SetVariable
+loc00f4:Push register3, "ydirection"
+GetMember
+GotoFrame2 false, false
+Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc01f1
+Push register1, "ydirection"
+GetMember
+Push "Up"
+Equals2
+Not
+If loc0188
+Push register1, "ydirection", "Down"
+SetMember
+Jump loc01f1
+loc0188:Push register1, "ydirection"
+GetMember
+Push "Down"
+Equals2
+Not
+If loc01ab
+Push register1, "ydirection", "none"
+SetMember
+Jump loc01f1
+loc01ab:Push register1, "yspeednum", 2
+SetMember
+Push register1, "ylengthnum", 40
+SetMember
+Push register1, "yoffsetnum", 0.0
+SetMember
+Push register1, "yaccel", 0.0
+SetMember
+Push register1, "ydirection", "Up"
+SetMember
+}
+loc01f1:SetVariable

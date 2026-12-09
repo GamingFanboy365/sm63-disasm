@@ -1,0 +1,58 @@
+ConstantPool "onEnterFrame", "i", "_x", "_parent", "_y", "_root", "Course", "BackGFX", "getNextHighestDepth", "SkeletonGoonieBone", "attachMovie"
+Push "onEnterFrame", null
+SetVariable
+Stop
+Push "i", 0.0
+SetVariable
+loc0081:Push "i"
+GetVariable
+Push 5
+Less2
+Not
+If loc013b
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "SkeletonGoonieBone", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "SkeletonGoonieBone", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0081
+loc013b:

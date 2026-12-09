@@ -1,0 +1,4 @@
+Push "defeatedcount", 0.0
+SetVariable
+Push "onscreencount", 0.0
+SetVariable

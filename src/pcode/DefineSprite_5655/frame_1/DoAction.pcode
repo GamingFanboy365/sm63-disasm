@@ -1,0 +1,82 @@
+ConstantPool "alf", "", "this", "_alpha", "_xscale", "_yscale", "rspeed", "Math", "random", "onEnterFrame", "PauseGame", "_rotation"
+Push "alf", "", 6
+GetProperty
+SetVariable
+Push "this"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "this"
+GetVariable
+Push "_xscale", "this"
+GetVariable
+Push "_xscale"
+GetMember
+Push 0.5
+Multiply
+SetMember
+Push "this"
+GetVariable
+Push "_yscale", "this"
+GetVariable
+Push "_yscale"
+GetMember
+Push 0.5
+Multiply
+SetMember
+Push "rspeed", 2
+RandomNumber
+Push 0.5
+Subtract
+Push 2
+Multiply
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 3
+Multiply
+Push 1
+Add2
+Multiply
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc01a8
+Push register1, "_rotation", register1, "_rotation"
+GetMember
+Push "rspeed"
+GetVariable
+Push 1.25
+Multiply
+Add2
+SetMember
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 1.2
+Multiply
+SetMember
+Push register1, "_yscale", register1, "_yscale"
+GetMember
+Push 1.2
+Multiply
+SetMember
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push "alf"
+GetVariable
+Push 5
+Divide
+Add2
+SetMember
+Play
+Jump loc01a9
+loc01a8:Stop
+}
+loc01a9:SetVariable

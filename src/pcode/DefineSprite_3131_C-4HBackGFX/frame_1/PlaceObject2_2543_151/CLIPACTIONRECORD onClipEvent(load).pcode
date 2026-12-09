@@ -1,0 +1,169 @@
+ConstantPool "this", "_y", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "This game, even though it doesn\'t seem like it, uses a lot of textures ripped from Nintendo\'s Super Mario 64.", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "The ground I\'m standing on is the tiles used for the bottom floor of the Castle,", "M2Sta", "M2End", "M3Moo", "M3Txt", "This wall tile existed all over the place in the Castle from Super Mario 64", "M3Sta", "M3End", "M4Moo", "M4Txt", "However, all the rooms and places are wildly different;  this room doesn\'t even exist in Super Mario 64!", "M4Sta", "M4End", "M6Moo", "Happy", "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy.", "M6Sta", "M6End", "M7Moo", "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,", "M7Sta", "M7End", "M8Moo", "Mad", "M8Txt", "And My B-neutral would be \"Princess Peach\" where I pull out Princess Peach and uses her as a Shield to oncoming attacks!", "M8Sta", "M8End", "M9Moo", "Crazy", "M9Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\"", "M9Sta", "M9End", "M10Moo", "M10Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!oneoneone!\"", "M10Sta", "M10End"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0462
+Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc0462:Push "staramount", 20
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "This game, even though it doesn\'t seem like it, uses a lot of textures ripped from Nintendo\'s Super Mario 64."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "The ground I\'m standing on is the tiles used for the bottom floor of the Castle,"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "This wall tile existed all over the place in the Castle from Super Mario 64"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "However, all the rooms and places are wildly different;  this room doesn\'t even exist in Super Mario 64!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8Moo", "Mad"
+SetVariable
+Push "M8Txt", "And My B-neutral would be \"Princess Peach\" where I pull out Princess Peach and uses her as a Shield to oncoming attacks!"
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Moo", "Crazy"
+SetVariable
+Push "M9Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\""
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M10Moo", "Crazy"
+SetVariable
+Push "M10Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!oneoneone!\""
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

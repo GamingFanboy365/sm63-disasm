@@ -1,0 +1,6 @@
+Push "Skip"
+DefineFunction "", 0 {
+GoToLabel "scene2"
+Play
+}
+SetVariable

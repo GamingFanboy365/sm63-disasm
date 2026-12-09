@@ -1,0 +1,50 @@
+ConstantPool "cl", "", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MenuAccess", "ma"
+Push "cl", ""
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc008a
+Pop
+Push register2, "MenuAccess"
+GetMember
+Push true
+StrictEquals
+Not
+loc008a:Not
+If loc00a7
+Push register2, "MenuAccess", true
+SetMember
+Push "ma", true
+SetVariable
+Jump loc00f3
+loc00a7:Push "ma"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00db
+Pop
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+loc00db:Not
+If loc00f3
+Push "ma", false
+SetVariable
+Push register2, "MenuAccess", false
+SetMember
+}
+loc00f3:SetVariable

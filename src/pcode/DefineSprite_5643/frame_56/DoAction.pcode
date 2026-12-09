@@ -1,0 +1,31 @@
+ConstantPool "_parent", "frame", "move", "_xscale", "targetx"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "frame", "move"
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc007d
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "targetx", -200
+SetMember
+Jump loc0094
+loc007d:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "targetx", 200
+SetMember
+loc0094:

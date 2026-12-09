@@ -1,0 +1,17 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "none"
+Equals2
+Not
+If loc005f
+GotoFrame 1
+Jump loc0064
+loc005f:GotoFrame 0
+}
+loc0064:SetVariable

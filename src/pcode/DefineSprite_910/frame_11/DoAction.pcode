@@ -1,0 +1,35 @@
+ConstantPool "_root", "Course", "FrontGFX", "gotoAndStop", "playpause", "StopBGsong", "onEnterFrame", "PauseGame", "Camcenter", "_parent"
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "playpause", true
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc00d6
+Stop
+Jump loc00e4
+loc00d6:Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Play
+}
+loc00e4:SetVariable

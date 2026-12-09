@@ -1,0 +1,8 @@
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember

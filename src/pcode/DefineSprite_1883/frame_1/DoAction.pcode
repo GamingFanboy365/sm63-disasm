@@ -1,0 +1,29 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00a7
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hitwall"
+GetMember
+Push true
+Equals2
+Not
+If loc00a1
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0, register1, "gravity"
+GetMember
+Subtract
+SetVariable
+loc00a1:Play
+Jump loc00a8
+loc00a7:Stop
+}
+loc00a8:SetVariable

@@ -1,0 +1,19 @@
+ConstantPool "onEnterFrame", "Course", "Char", "air"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc005f
+GotoFrame 1
+Push "onEnterFrame", null
+SetVariable
+}
+loc005f:SetVariable

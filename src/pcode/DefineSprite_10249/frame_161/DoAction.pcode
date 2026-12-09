@@ -1,0 +1,50 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i> ....every pitiful rock and tree shall burn and disintegrate in scorching heat....", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 3
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Bowser:</i> ....every pitiful rock and tree shall burn and disintegrate in scorching heat...."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0138
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0138:PushDuplicate
+Not
+If loc014e
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc014e:Not
+If loc0166
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc0166:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

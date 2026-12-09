@@ -1,0 +1,8 @@
+Push "scale", 2
+SetVariable
+Push "turncount", 80
+SetVariable
+Push "chasespeed", 0.8
+SetVariable
+Push "idlespeed", 4
+SetVariable

@@ -1,0 +1,164 @@
+ConstantPool "speed", "_parent", "HP", "_xscale", "_x", "_y", "rotation", "_root", "Course", "BackGFX", "getNextHighestDepth", "BowserFire1", "attachMovie"
+Push "speed", 6
+SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc00a5
+Push "speed", 7
+SetVariable
+loc00a5:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc00d1
+Push "speed", 8
+SetVariable
+loc00d1:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01bf
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Subtract
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "speed", "speed"
+GetVariable
+Push "rotation", 10
+RandomNumber
+Push 5
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire1", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc0289
+loc01bf:Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 25
+Add2
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 30
+Subtract
+Push "speed", "speed"
+GetVariable
+Push "rotation", 180, 10
+RandomNumber
+Add2
+Push 5
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BowserFire1", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BowserFire1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc0289:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc02b4
+GoToLabel "skip1"
+Play
+loc02b4:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc02df
+GoToLabel "skip2"
+Play
+loc02df:

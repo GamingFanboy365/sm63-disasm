@@ -1,0 +1,5 @@
+Push "SuperMarioGalaxyPurpleCoin-Repeat", "SuperMarioGalaxyPurpleCoin-Intro", 2, "_root"
+GetVariable
+Push "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop

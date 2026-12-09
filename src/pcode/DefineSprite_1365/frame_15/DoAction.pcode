@@ -1,0 +1,4 @@
+Push "_root"
+GetVariable
+Push "Power", 1
+SetMember

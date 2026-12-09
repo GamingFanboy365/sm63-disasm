@@ -1,0 +1,109 @@
+ConstantPool "count", "starcount", "onEnterFrame", "_x", "_y", "getNextHighestDepth", "star", "Cinema2Scene3StarClip", "attachMovie"
+Push "count", 0.0
+SetVariable
+Push "starcount", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, false, false, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 4
+Modulo
+Not
+If loc0120
+Push "starcount", "starcount"
+GetVariable
+Increment
+SetVariable
+Push "starcount"
+GetVariable
+Push 50
+Greater
+Not
+Not
+If loc0120
+Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "star", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "Cinema2Scene3StarClip", 4, register1, "attachMovie"
+CallMethod
+Pop
+loc0120:Push "count"
+GetVariable
+Push 2
+Less2
+Not
+If loc0291
+Push "starcount", "starcount"
+GetVariable
+Increment
+SetVariable
+Push "starcount"
+GetVariable
+Push 50
+Greater
+Not
+Not
+If loc01a9
+Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "star", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "Cinema2Scene3StarClip", 4, register1, "attachMovie"
+CallMethod
+Pop
+loc01a9:Push "starcount", "starcount"
+GetVariable
+Increment
+SetVariable
+Push "starcount"
+GetVariable
+Push 50
+Greater
+Not
+Not
+If loc021d
+Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "star", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "Cinema2Scene3StarClip", 4, register1, "attachMovie"
+CallMethod
+Pop
+loc021d:Push "starcount", "starcount"
+GetVariable
+Increment
+SetVariable
+Push "starcount"
+GetVariable
+Push 50
+Greater
+Not
+Not
+If loc0291
+Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "star", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "Cinema2Scene3StarClip", 4, register1, "attachMovie"
+CallMethod
+Pop
+}
+loc0291:SetVariable

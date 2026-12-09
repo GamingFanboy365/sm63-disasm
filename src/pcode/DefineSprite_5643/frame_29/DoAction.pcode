@@ -1,0 +1,57 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "Math", "random", "GoombaSummon", "BobombSummon"
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0081
+Play
+Jump loc0082
+loc0081:Stop
+loc0082:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Modulo
+Push 0.0
+Equals2
+Not
+If loc015b
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0115
+Push 7, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "GoombaSummon"
+CallFunction
+Pop
+Jump loc015b
+loc0115:Push 7, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "BobombSummon"
+CallFunction
+Pop
+}
+loc015b:SetVariable

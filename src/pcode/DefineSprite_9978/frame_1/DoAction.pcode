@@ -1,0 +1,17 @@
+ConstantPool "", "_parent", "I", "onEnterFrame", "OEF"
+Push "", 13
+GetProperty
+Push 1, "_parent"
+GetVariable
+Push "I"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "", 13
+GetProperty
+Push 1, register1, "OEF"
+CallMethod
+Pop
+}
+SetVariable

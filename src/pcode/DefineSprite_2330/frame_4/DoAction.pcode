@@ -1,0 +1,4 @@
+Push "_parent"
+GetVariable
+Push "frame", "fly"
+SetMember

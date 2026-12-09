@@ -1,0 +1,49 @@
+ConstantPool "_parent", "chargeframe", "onEnterFrame", "PauseGame", "playpause", "waterblast", "_x", "_y", "getNextHighestDepth", "ChargeLine", "attachMovie", ""
+Stop
+Push "_parent"
+GetVariable
+Push "chargeframe"
+GetMember
+GotoFrame2 false, false
+Push "onEnterFrame"
+DefineFunction2 "", 0, 6, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00bc
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc00bc:Not
+If loc0146
+Push register2, "waterblast"
+GetMember
+Push true
+Equals2
+Not
+If loc0130
+NextFrame
+Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "ChargeLine", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "ChargeLine", 4, register1, "attachMovie"
+CallMethod
+Pop
+Jump loc0131
+loc0130:PrevFrame
+loc0131:Push register3, "chargeframe", "", 4
+GetProperty
+SetMember
+Jump loc0147
+loc0146:Stop
+}
+loc0147:SetVariable

@@ -1,0 +1,18 @@
+ConstantPool "sind", "", "Math", "sin", "abs"
+Push "sind", "sind"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "sind"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 50
+Multiply
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetProperty

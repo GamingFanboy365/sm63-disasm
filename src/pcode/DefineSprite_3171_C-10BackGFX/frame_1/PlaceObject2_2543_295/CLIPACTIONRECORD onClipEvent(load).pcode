@@ -1,0 +1,105 @@
+ConstantPool "staramount", "_parent", "toaddisp10", "count2", "speed", "OEF2", "", "frame", "walk", "Mood", "Crazy", "M1Moo", "M1Txt", "<b>....Ahhh!!!</b>", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "<b>.......I touched a flame, and so I\'m uncontrollably hopping and running around!!</b>", "M2Sta", "M2End", "this", "_y"
+Push "staramount", 15
+SetVariable
+Push "_parent"
+GetVariable
+Push "toaddisp10"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0126
+Push "_parent"
+GetVariable
+Push "toaddisp10", 2
+RandomNumber
+SetMember
+loc0126:Push "_parent"
+GetVariable
+Push "toaddisp10"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc0289
+Push "count2", 0.0
+SetVariable
+Push "speed", 2
+SetVariable
+Push "OEF2"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 60
+Greater
+Not
+If loc01ce
+Push "count2", 0.0
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc01ce:Push "", 2, "speed"
+GetVariable
+Push 50
+Multiply
+SetProperty
+}
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Mood", "Crazy"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "<b>....Ahhh!!!</b>"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Crazy"
+SetVariable
+Push "M2Txt", "<b>.......I touched a flame, and so I\'m uncontrollably hopping and running around!!</b>"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc029a
+loc0289:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc029a:

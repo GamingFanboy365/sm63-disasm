@@ -1,0 +1,65 @@
+ConstantPool "_parent", "xdirection", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "hl", "sc", "", "onMouseDown", "Right", "Left"
+Push "_parent"
+GetVariable
+Push "xdirection"
+GetMember
+GotoFrame2 false, false
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00b8
+Push "hl", true
+SetVariable
+Push "sc", 120
+SetVariable
+Jump loc00cb
+loc00b8:Push "hl", false
+SetVariable
+Push "sc", 100
+SetVariable
+loc00cb:Push register3, "xdirection"
+GetMember
+GotoFrame2 false, false
+Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0169
+Push register1, "xdirection"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc015f
+Push register1, "xdirection", "Left"
+SetMember
+Jump loc0169
+loc015f:Push register1, "xdirection", "Right"
+SetMember
+}
+loc0169:SetVariable

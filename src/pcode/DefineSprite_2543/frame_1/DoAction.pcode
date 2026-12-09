@@ -1,0 +1,813 @@
+ConstantPool "staramount", "frame", "idle", "Mood", "Smile", "M1Moo", "Talk", "M1Fra", "M1Txt", "Hello, I am a Toad.", "M1Sta", "BP", "M1End", "M1F", "count2", "", "OEF", "HitTestF", "count", "Course", "Char", "charClip", "body", "box", "hitTest", "_y", "coursescale", "_x", "z", "StartMood", "Startframe", "Moo", "Phase", "action", "standnext", "talking", "camerazoom", "onEnterFrame", "M", "Txt", "playpause", "attack", "air", "Water", "bz", "aa", "KeyZ", "Sta", "ToadMessage", "_alpha", "Fra", "F", "attackFrame", "yspeed", "xspeed", "BackGFX", "_xscale", "End", "Stats", "tm", "txt", "Camcenter", "CameraZoom", "Math", "min", "head", "ChangeFrame", "OEF2", "_root", "TotalStars", "CheatCastleUnlock", "this", "swapDepths", "removeMovieClip"
+Push "staramount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0224
+Push "staramount", 0.0
+SetVariable
+loc0224:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc023d
+Push "frame", "idle"
+SetVariable
+loc023d:Push "Mood"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0256
+Push "Mood", "Smile"
+SetVariable
+loc0256:Push "M1Moo"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc03e9
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Fra", "idle"
+SetVariable
+Push "M1Txt", "Hello, I am a Toad."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push "BP"
+GetVariable
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push "BP"
+GetVariable
+Return
+}
+SetVariable
+Push "M1F"
+DefineFunction "", 0 {
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc03e7
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc03e6
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc03e5
+Push "count2", undefined
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF", null
+SetVariable
+}
+loc03e5:SetVariable
+}
+loc03e6:SetVariable
+}
+loc03e7:SetVariable
+}
+SetVariable
+loc03e9:Push "HitTestF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push 4
+Greater
+Not
+If loc04cb
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc04ca
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+loc04ca:Return
+}
+loc04cb:SetVariable
+Push "BP"
+DefineFunction "", 0 {
+Push "z"
+GetVariable
+Push 2
+Equals2
+Not
+If loc04f4
+Push true
+Return
+loc04f4:Push false
+Return
+}
+SetVariable
+Push "StartMood", "Mood"
+GetVariable
+SetVariable
+Push "Startframe", "frame"
+GetVariable
+SetVariable
+Push "Moo", "Mood"
+GetVariable
+SetVariable
+Push "Phase", 1
+SetVariable
+Push "action", false
+SetVariable
+Push "z", 0.0
+SetVariable
+Push "OEF"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0550
+Push "OEF", null
+SetVariable
+loc0550:Push "standnext"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0569
+Push "standnext", true
+SetVariable
+loc0569:Push "talking", false
+SetVariable
+Push "camerazoom", false
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0cf8
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push 32
+Less2
+Not
+If loc05c8
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc05c8:Push 0.0, "OEF"
+CallFunction
+Pop
+Push register1, "M", "Phase"
+GetVariable
+Add2
+Push "Txt"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc063a
+Push "Phase", 1
+SetVariable
+Push register2, "playpause", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "Mood", "StartMood"
+GetVariable
+SetVariable
+Push "frame", "Startframe"
+GetVariable
+SetVariable
+Push "talking", false
+SetVariable
+loc063a:Push 0.0, "HitTestF"
+CallFunction
+PushDuplicate
+Not
+If loc065f
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc065f:PushDuplicate
+Not
+If loc06a2
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc06a2
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Water"
+GetMember
+Push true
+Equals2
+loc06a2:PushDuplicate
+Not
+If loc06c4
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc06c4:Not
+If loc06e0
+Push "bz"
+GetVariable
+Push "aa", 100
+SetMember
+Jump loc06f5
+loc06e0:Push "bz"
+GetVariable
+Push "aa", 0.0
+SetMember
+loc06f5:Push 0.0, register2, "KeyZ"
+CallMethod
+Not
+If loc0745
+Push "z"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc0735
+Push "z", 2
+SetVariable
+Jump loc0740
+loc0735:Push "z", 1
+SetVariable
+loc0740:Jump loc0754
+loc0745:Push "z", 0.0
+SetVariable
+loc0754:Push 0.0, register1, "M", "Phase"
+GetVariable
+Add2
+Push "Sta"
+Add2
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0789
+Pop
+Push "action"
+GetVariable
+Push false
+Equals2
+loc0789:PushDuplicate
+Not
+If loc079f
+Pop
+Push register2, "ToadMessage"
+GetMember
+Push ""
+Equals2
+loc079f:PushDuplicate
+Not
+If loc07fd
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc07e6
+Pop
+Push "bz"
+GetVariable
+Push "_alpha"
+GetMember
+Push 98
+Less2
+Not
+PushDuplicate
+If loc07e6
+Pop
+Push "standnext"
+GetVariable
+Push false
+Equals2
+loc07e6:PushDuplicate
+If loc07fd
+Pop
+Push "Phase"
+GetVariable
+Push 1
+StrictEquals
+Not
+loc07fd:Not
+If loc09bf
+Push register2, "ToadMessage", register1, "M", "Phase"
+GetVariable
+Add2
+Push "Txt"
+Add2
+GetMember
+SetMember
+Push "talking", true
+SetVariable
+Push "Mood", register1, "M", "Phase"
+GetVariable
+Add2
+Push "Moo"
+Add2
+GetMember
+SetVariable
+Push register1, "M", "Phase"
+GetVariable
+Add2
+Push "Fra"
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc086a
+Push "frame", register1, "M", "Phase"
+GetVariable
+Add2
+Push "Fra"
+Add2
+GetMember
+SetVariable
+loc086a:Push register1, "M", "Phase"
+GetVariable
+Add2
+Push "F"
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc08a4
+Push 0.0, register1, "M", "Phase"
+GetVariable
+Add2
+Push "F"
+Add2
+CallMethod
+Pop
+loc08a4:Push "action", true
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Talk"
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "playpause", true
+SetMember
+Push "Phase"
+GetVariable
+Push 1
+Equals2
+Not
+If loc09ba
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+Greater
+Not
+If loc0994
+Push register1, "_xscale", 100
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+Jump loc09ba
+loc0994:Push register1, "_xscale", -100
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+loc09ba:Jump loc0a69
+loc09bf:Push 0.0, register1, "M", "Phase"
+GetVariable
+Add2
+Push "End"
+Add2
+CallMethod
+PushDuplicate
+Not
+If loc0a2b
+Pop
+Push register2, "Stats"
+GetMember
+Push "tm"
+GetMember
+Push "txt"
+GetMember
+Push register2, "ToadMessage"
+GetMember
+Equals2
+PushDuplicate
+Not
+If loc0a2b
+Pop
+Push register2, "Stats"
+GetMember
+Push "tm"
+GetMember
+Push "bz"
+GetMember
+Push "_alpha"
+GetMember
+Push 98
+Less2
+Not
+loc0a2b:PushDuplicate
+Not
+If loc0a3f
+Pop
+Push "action"
+GetVariable
+Push true
+Equals2
+loc0a3f:Not
+If loc0a69
+Push "action", false
+SetVariable
+Push register2, "ToadMessage", ""
+SetMember
+Push "Phase", "Phase"
+GetVariable
+Push 1
+Add2
+SetVariable
+loc0a69:Push "talking"
+GetVariable
+Push true
+Equals2
+Not
+If loc0c4b
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc0b41
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+loc0b41:Not
+If loc0be0
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+Greater
+Not
+If loc0bb2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 2
+Add2
+SetMember
+Jump loc0be0
+loc0bb2:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 2
+Subtract
+SetMember
+loc0be0:Push register2, "CameraZoom"
+GetMember
+Push 150
+Less2
+Not
+If loc0c1a
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Push 3
+Add2
+SetMember
+Push "camerazoom", true
+SetVariable
+Jump loc0c46
+loc0c1a:Push register2, "CameraZoom", 150, register2, "CameraZoom"
+GetMember
+Push 3
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+loc0c46:Jump loc0ca4
+loc0c4b:Push "camerazoom"
+GetVariable
+Push true
+Equals2
+Not
+If loc0ca4
+Push register2, "CameraZoom"
+GetMember
+Push 100
+Greater
+Not
+If loc0c8f
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Push 3
+Subtract
+SetMember
+Jump loc0ca4
+loc0c8f:Push register2, "CameraZoom", 100
+SetMember
+Push "camerazoom", false
+SetVariable
+loc0ca4:Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push "Moo"
+GetVariable
+Push "Mood"
+GetVariable
+StrictEquals
+Not
+Not
+If loc0cde
+Push 0.0, "body"
+GetVariable
+Push "head"
+GetMember
+Push "ChangeFrame"
+CallMethod
+Pop
+loc0cde:Push "Moo", "Mood"
+GetVariable
+SetVariable
+Push 0.0, "OEF2"
+CallFunction
+Pop
+}
+SetVariable
+loc0cf8:Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push "staramount"
+GetVariable
+Less2
+PushDuplicate
+Not
+If loc0d26
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+StrictEquals
+Not
+loc0d26:Not
+If loc0d64
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0d64:

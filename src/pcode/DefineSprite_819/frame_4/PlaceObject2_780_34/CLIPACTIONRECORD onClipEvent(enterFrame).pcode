@@ -1,0 +1,41 @@
+ConstantPool "_root", "Fluddpow", "", "T", "R", "H"
+Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc003d
+GotoFrame 3
+Jump loc009e
+loc003d:Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "T"
+Equals2
+Not
+If loc005f
+GotoFrame 2
+Jump loc009e
+loc005f:Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "R"
+Equals2
+Not
+If loc0081
+GotoFrame 1
+Jump loc009e
+loc0081:Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "H"
+Equals2
+Not
+If loc009e
+GotoFrame 0
+loc009e:

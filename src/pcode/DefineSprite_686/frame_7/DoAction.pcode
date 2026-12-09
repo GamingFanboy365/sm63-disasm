@@ -1,0 +1,5 @@
+Push "refresh", 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

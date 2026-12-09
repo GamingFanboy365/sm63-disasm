@@ -1,0 +1,105 @@
+ConstantPool "onEnterFrame", "_root", "bgsong", "stop", "Mariosound", "this", "Sound", "Mario-Fall", "attachSound", "start", "MarioVolume", "setVolume", "_x", "Course", "Char", "FrontGFX", "_y", "getNextHighestDepth", "MarioDeathGFX", "attachMovie"
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Mario-Fall", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "MarioDeathGFX", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "MarioDeathGFX", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

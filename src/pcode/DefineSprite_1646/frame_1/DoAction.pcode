@@ -1,0 +1,5 @@
+Push "_root"
+GetVariable
+Push "heldItemObtained"
+GetMember
+GotoFrame2 false, false

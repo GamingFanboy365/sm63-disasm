@@ -1,0 +1,8 @@
+ConstantPool "_parent", "movedir"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "movedir"
+GetMember
+GotoFrame2 false, false

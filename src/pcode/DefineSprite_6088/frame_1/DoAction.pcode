@@ -1,0 +1,40 @@
+ConstantPool "count", "", "onEnterFrame", "num", "PauseGame"
+Push "count", 0.0
+SetVariable
+Push "", 2, 2
+RandomNumber
+Push 0.5
+Subtract
+Push 200
+Multiply
+SetProperty
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "num"
+GetVariable
+Greater
+Not
+If loc00b8
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00b6
+Play
+Jump loc00b7
+loc00b6:Stop
+}
+loc00b7:SetVariable
+}
+loc00b8:SetVariable

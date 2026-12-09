@@ -1,0 +1,84 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "air", "KeyUP", "KeyRIGHT", "KeyLEFT", "xspeed", "attackFrame", "BigDoor", "door", "doorplace"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00e5
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc00e5:PushDuplicate
+Not
+If loc0107
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0107:Not
+If loc01ad
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+Not
+If loc0138
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc0138:PushDuplicate
+Not
+If loc0152
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0152:Not
+If loc01ad
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "BigDoor"
+SetMember
+Push register2, "door", "doorplace"
+GetVariable
+SetMember
+Play
+}
+loc01ad:SetVariable

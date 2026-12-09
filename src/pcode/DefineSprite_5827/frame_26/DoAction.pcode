@@ -1,0 +1,13 @@
+ConstantPool "_parent", "attack", "blink"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "attack", false
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "blink", -96
+SetMember

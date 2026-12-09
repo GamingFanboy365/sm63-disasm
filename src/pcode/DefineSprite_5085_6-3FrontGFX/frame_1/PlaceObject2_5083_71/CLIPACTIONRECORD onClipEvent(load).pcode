@@ -1,0 +1,14 @@
+ConstantPool ""
+Push 50
+RandomNumber
+Push 1
+Add2
+GotoFrame2 false, true
+Push "", 2, 20
+RandomNumber
+Push 90
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty

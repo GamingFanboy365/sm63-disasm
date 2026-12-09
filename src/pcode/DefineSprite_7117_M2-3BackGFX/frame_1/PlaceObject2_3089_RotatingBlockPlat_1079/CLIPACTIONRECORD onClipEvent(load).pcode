@@ -1,0 +1,9 @@
+Push "rotwait", 32
+SetVariable
+Push "rotdirection", "Right"
+SetVariable
+Push "blocktype", 11
+SetVariable
+Push "scale", "", 2
+GetProperty
+SetVariable

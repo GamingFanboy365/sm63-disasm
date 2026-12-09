@@ -1,0 +1,62 @@
+ConstantPool "onEnterFrame", "Course", "FrontGFX", "st", "_alpha", "BackGFX", "s", "_root", "Star"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "st"
+GetMember
+Push "_alpha", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "st"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha"
+GetMember
+Push 1.25
+Add2
+SetMember
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39, true
+SetMember

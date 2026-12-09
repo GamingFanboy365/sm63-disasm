@@ -1,0 +1,41 @@
+ConstantPool "played", "landedon", "onEnterFrame", "PauseGame", "playpause"
+Stop
+Push "played", false
+SetVariable
+Push "landedon", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc007b
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc007b:Not
+If loc00b3
+Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc009b
+Push "played", true
+SetVariable
+loc009b:Push "played"
+GetVariable
+Push true
+Equals2
+Not
+If loc00ae
+Play
+loc00ae:Jump loc00b4
+loc00b3:Stop
+}
+loc00b4:SetVariable

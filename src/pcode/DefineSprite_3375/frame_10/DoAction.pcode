@@ -1,0 +1,162 @@
+ConstantPool "_parent", "bounce", "onEnterFrame", "PauseGame", "playpause", "_root", "Course", "Char", "attackFrame", "EJump", "attack", "landtime", "yspeed"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+Not
+If loc0269
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00c2
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc00c2:Not
+If loc00ce
+Play
+Jump loc00cf
+loc00ce:Stop
+}
+loc00cf:SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "EJump"
+Equals2
+PushDuplicate
+Not
+If loc0114
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc0114:Not
+If loc0233
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 1
+Equals2
+Not
+If loc0196
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 10
+Subtract
+SetMember
+Jump loc022e
+loc0196:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 2
+Equals2
+Not
+If loc01f8
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 12
+Subtract
+SetMember
+Jump loc022e
+loc01f8:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 7
+Subtract
+SetMember
+loc022e:Jump loc0269
+loc0233:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 9
+Subtract
+SetMember
+loc0269:

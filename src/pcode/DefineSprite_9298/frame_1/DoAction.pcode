@@ -1,0 +1,180 @@
+ConstantPool "awave", "a2", "", "anum", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "hl", "cl", "Math", "min", "max", "sin", "onMouseDown", "_x", "_y", "trans", "getNextHighestDepth", "Transition", "TitleScreenTransition", "attachMovie"
+Push "awave", 90
+SetVariable
+Push "a2", 0.0
+SetVariable
+Push "", 6, 0.0
+SetProperty
+Push "anum", 1
+SetVariable
+Push "", 2, 25
+SetProperty
+Push "", 3, 25
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc0144
+Push "hl", true
+SetVariable
+Jump loc014c
+loc0144:Push "hl", false
+SetVariable
+loc014c:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc016d
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc016d:Not
+If loc01e1
+Push "a2", 50, "a2"
+GetVariable
+Push 3
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push 130, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Jump loc0295
+loc01e1:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0266
+Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "a2", 0.0, "a2"
+GetVariable
+Push 3
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Jump loc0295
+loc0266:Push "", 2, "", 2
+GetProperty
+Push 5
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+loc0295:Push "anum"
+GetVariable
+Push 20
+Greater
+Not
+If loc0310
+Push "awave", "awave"
+GetVariable
+Push 0.03
+Add2
+SetVariable
+Push "", 6, 100, 75, "awave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 30
+Multiply
+Add2
+Push "a2"
+GetVariable
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+Jump loc0389
+loc0310:Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "anum", "anum"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 100, "", 6
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+}
+loc0389:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0404
+Push "cl", true
+SetVariable
+Push "_x", 225, "_y", 150, "trans", true, 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Transition", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "TitleScreenTransition", 4, register1, "attachMovie"
+CallMethod
+Pop
+}
+loc0404:SetVariable

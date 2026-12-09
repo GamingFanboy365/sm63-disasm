@@ -1,0 +1,5 @@
+Push 8160, 1, "NewgroundsAPI"
+GetVariable
+Push "connectMovie"
+CallMethod
+Pop

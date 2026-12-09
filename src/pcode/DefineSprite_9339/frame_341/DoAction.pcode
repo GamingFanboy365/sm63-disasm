@@ -1,0 +1,15 @@
+ConstantPool "1-1", "_root", "StartCreditsCourse", "getNextHighestDepth", "this", "swapDepths"
+Push 100, 0.0, 0.0, 0.0, 0.0, "1-1", 6, "_root"
+GetVariable
+Push "StartCreditsCourse"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop

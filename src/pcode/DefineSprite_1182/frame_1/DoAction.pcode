@@ -1,0 +1,76 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "playpause", "", "KeySPACE", "Power", "WaterAmount", "Fluddaniout", "_root"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc009e
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc009e:Not
+If loc0128
+Push "", 3, "", 3
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+Not
+If loc00ee
+Pop
+Push register1, "Power"
+GetMember
+Push 0.0
+Greater
+loc00ee:PushDuplicate
+Not
+If loc010b
+Pop
+Push register1, "WaterAmount"
+GetMember
+Push 0.0
+Greater
+loc010b:Not
+If loc0117
+NextFrame
+Jump loc0118
+loc0117:PrevFrame
+loc0118:Push register1, "Fluddaniout", "", 4
+GetProperty
+SetMember
+}
+loc0128:SetVariable
+Push "_root"
+GetVariable
+Push "Fluddaniout"
+GetMember
+Push undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0158
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "KeySPACE"
+CallMethod
+loc0158:Not
+If loc016e
+Push "_root"
+GetVariable
+Push "Fluddaniout"
+GetMember
+GotoFrame2 false, false
+loc016e:

@@ -1,0 +1,8 @@
+# Bring-your-own-SWF: never commit the game binary or extracted assets.
+*.swf
+*.fla
+*.xfl
+assets/
+build/
+__pycache__/
+*.pyc

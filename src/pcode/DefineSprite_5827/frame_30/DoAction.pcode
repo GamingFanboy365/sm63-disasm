@@ -1,0 +1,113 @@
+ConstantPool "onEnterFrame", "Course", "Char", "air", "playpause", "attack", "attackFrame", "bosscinema", "Camcenter", "FrontGFX", "Bowser", "PauseGame", "count", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i></b> Gwaahhhhh......", "KeyZ", "lastframeZ", "CinemaMessageFinished", "", "StopBGsong"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc02a1
+Push register1, "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push "count", 0.0
+SetVariable
+Push register1, "CinemaMessageFrame", 3
+SetMember
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> Gwaahhhhh......"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01f3
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc01f3:PushDuplicate
+Not
+If loc0209
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0209:Not
+If loc029f
+Push register1, "CinemaMessage", ""
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 10
+Greater
+Not
+If loc029e
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+}
+loc029e:SetVariable
+}
+loc029f:SetVariable
+}
+SetVariable
+}
+loc02a1:SetVariable

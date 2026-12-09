@@ -1,0 +1,95 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "body", "clip", "hitTest", "_x", "", "MarioHit", "removeMovieClip", "_root", "bgsoundFX", "this", "Sound", "Explosion", "attachSound", "start", "BgVolume", "setVolume"
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01d5
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "clip"
+GetMember
+Push "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc01a6
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc017d
+Push "", 7, 5, -3, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc01a6
+loc017d:Push "", 7, -5, -3, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc01a6:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 20
+Greater
+Not
+If loc01d5
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc01d5:SetVariable
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Explosion", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

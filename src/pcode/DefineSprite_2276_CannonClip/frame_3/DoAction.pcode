@@ -1,0 +1,69 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "feet", "box", "hitTest", "xspeed", "Math", "abs", "cannonsetup", "attack", "yspeed", "attackFrame", "none"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00e7
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 7
+Less2
+loc00e7:PushDuplicate
+Not
+If loc00fb
+Pop
+Push "cannonsetup"
+GetVariable
+Push true
+Equals2
+loc00fb:Not
+If loc0168
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Play
+}
+loc0168:SetVariable

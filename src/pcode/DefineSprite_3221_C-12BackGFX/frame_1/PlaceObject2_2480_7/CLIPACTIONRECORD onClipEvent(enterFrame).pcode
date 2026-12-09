@@ -1,0 +1,32 @@
+ConstantPool "_root", "TotalStars", "CurrentPlayer", "Mario", "CheatCastleUnlock", "removelock"
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 32
+Less2
+Not
+PushDuplicate
+Not
+If loc0077
+Pop
+Push "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+loc0077:PushDuplicate
+If loc0090
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc0090:Not
+If loc009e
+Push "removelock", true
+SetVariable
+loc009e:

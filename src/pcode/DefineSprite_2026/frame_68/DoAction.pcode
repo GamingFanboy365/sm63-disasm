@@ -1,0 +1,6 @@
+Push 0.0, "_root"
+GetVariable
+Push "Whiteout"
+CallMethod
+Pop
+Stop

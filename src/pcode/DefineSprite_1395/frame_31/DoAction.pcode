@@ -1,0 +1,222 @@
+ConstantPool "_root", "WaterAmount", "Power", "Course", "Char", "yspeed", "DiveRot", "angleToRadians", "Math", "sin", "RocketBlast", "_xscale", "xspeed", "cos", "onEnterFrame", "PauseGame", "_parent", "chargeframe"
+Play
+Push "_root"
+GetVariable
+Push "WaterAmount", "_root"
+GetVariable
+Push "WaterAmount"
+GetMember
+Push 500
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "Power", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push "_root"
+GetVariable
+Push "DiveRot"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "_root"
+GetVariable
+Push "RocketBlast"
+GetMember
+Multiply
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01d0
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "_root"
+GetVariable
+Push "DiveRot"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "_root"
+GetVariable
+Push "RocketBlast"
+GetMember
+Multiply
+Subtract
+SetMember
+Jump loc0239
+loc01d0:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "_root"
+GetVariable
+Push "DiveRot"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "_root"
+GetVariable
+Push "RocketBlast"
+GetMember
+Multiply
+Add2
+SetMember
+loc0239:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc03b6
+Push register1, "Power", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "DiveRot"
+GetMember
+Push 1, register1, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 3
+Divide
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0344
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "DiveRot"
+GetMember
+Push 1, register1, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 3
+Divide
+Subtract
+SetMember
+Jump loc0399
+loc0344:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "DiveRot"
+GetMember
+Push 1, register1, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 3
+Divide
+Add2
+SetMember
+loc0399:Push register2, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "chargeframe", 0.0
+SetMember
+}
+loc03b6:SetVariable

@@ -1,0 +1,176 @@
+ConstantPool "count", "_root", "CharHP", "Course", "Char", "attack", "onEnterFrame", "BackGFX", "StartClip", "_y", "PauseGame", "StartBossMusic", "diff", "currentCamY", "", "Math", "min", "max", "MoveAllPlats", "Controll", "Camspeed", "MaxCamspeed", "Camcenter", "Target1", "StopBGsong", "none"
+Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc012c
+Push "_root"
+GetVariable
+Push "CharHP", 8
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+loc012c:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y", -50
+SetMember
+Push "count"
+GetVariable
+Push 128
+Less2
+PushDuplicate
+If loc017f
+Pop
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+loc017f:Not
+If loc018f
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc018f:Push "count"
+GetVariable
+Push 96
+Greater
+Not
+If loc0315
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0310
+Push "count"
+GetVariable
+Push 128
+Equals2
+Not
+If loc01df
+Push 0.0, register1, "StartBossMusic"
+CallMethod
+Pop
+loc01df:Push "count"
+GetVariable
+Push 128
+Greater
+Not
+If loc02b1
+Push "diff", register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "diff", "diff"
+GetVariable
+Push 0.0, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "diff", "diff"
+GetVariable
+Push -1000, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push 0.3, "diff"
+GetVariable
+Push 100
+Divide
+Subtract
+Subtract
+SetProperty
+Push "", 1, -1100, "", 1
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Jump loc0310
+loc02b1:Push "count"
+GetVariable
+Push 2
+Modulo
+Push 0.0
+Equals2
+Not
+If loc02f4
+Push 0.0, 3, 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+Jump loc0310
+loc02f4:Push 0.0, -3, 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+loc0310:Jump loc0371
+loc0315:Push register1, "Controll", false
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc0371
+Push register1, "Camspeed", 15
+SetMember
+Push register1, "MaxCamspeed", 25
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Target1"
+GetMember
+SetMember
+loc0371:Push "count"
+GetVariable
+Push 32
+Equals2
+Not
+If loc0398
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+loc0398:Push "count"
+GetVariable
+Push 128
+Equals2
+Not
+If loc03c1
+Push register1, "Controll", true
+SetMember
+Push register1, "Camcenter", "none"
+SetMember
+}
+loc03c1:SetVariable

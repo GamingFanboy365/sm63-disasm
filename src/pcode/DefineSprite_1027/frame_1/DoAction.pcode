@@ -1,0 +1,174 @@
+ConstantPool "_root", "Course", "Char", "attackFrame", "Flying", "attack", "yspeed", "KeyUP", "onEnterFrame", "PauseGame", "PowerTimer", "Math", "round", ""
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Flying"
+Equals2
+PushDuplicate
+Not
+If loc00b0
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc00b0:PushDuplicate
+If loc00f5
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Greater
+PushDuplicate
+Not
+If loc00f5
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "KeyUP"
+CallMethod
+loc00f5:Not
+If loc01bb
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0125
+Play
+Jump loc0126
+loc0125:Stop
+loc0126:Push register1, "PowerTimer"
+GetMember
+Push 160
+Greater
+PushDuplicate
+If loc0190
+Pop
+Push register1, "PowerTimer"
+GetMember
+Push register1, "PowerTimer"
+GetMember
+Push 32
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 2
+Modulo
+Push 0.0
+Equals2
+loc0190:Not
+If loc01a8
+Push "", 7, true
+SetProperty
+Jump loc01b5
+loc01a8:Push "", 7, false
+SetProperty
+}
+loc01b5:SetVariable
+Jump loc02dc
+loc01bb:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Flying"
+Equals2
+PushDuplicate
+Not
+If loc0207
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc0207:PushDuplicate
+If loc0244
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Greater
+PushDuplicate
+Not
+If loc0244
+Pop
+Push 0.0, register1, "KeyUP"
+CallMethod
+loc0244:Not
+If loc024b
+Play
+loc024b:Push register1, "PowerTimer"
+GetMember
+Push 160
+Greater
+PushDuplicate
+If loc02b5
+Pop
+Push register1, "PowerTimer"
+GetMember
+Push register1, "PowerTimer"
+GetMember
+Push 32
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 2
+Modulo
+Push 0.0
+Equals2
+loc02b5:Not
+If loc02cd
+Push "", 7, true
+SetProperty
+Jump loc02da
+loc02cd:Push "", 7, false
+SetProperty
+}
+loc02da:SetVariable
+Stop
+loc02dc:

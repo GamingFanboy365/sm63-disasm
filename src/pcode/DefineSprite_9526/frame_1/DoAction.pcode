@@ -1,0 +1,24 @@
+ConstantPool "num", "onEnterFrame", "txt", "_y"
+Push "num", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "txt"
+GetVariable
+Push "_y", "txt"
+GetVariable
+Push "_y"
+GetMember
+Push "num"
+GetVariable
+Push "txt"
+GetVariable
+Push "_y"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+}
+SetVariable

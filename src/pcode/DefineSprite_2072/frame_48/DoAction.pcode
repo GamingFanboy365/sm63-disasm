@@ -1,0 +1,53 @@
+ConstantPool "_root", "DoneWithHighScores", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "HighscoresScreen", "attachMovie", "onEnterFrame", "PauseGame"
+Stop
+Push "_root"
+GetVariable
+Push "DoneWithHighScores", false
+SetMember
+Push "_x", "_root"
+GetVariable
+Push "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", "_root"
+GetVariable
+Push "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "HighscoresScreen", 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "HighscoresScreen", 4, "_root"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "DoneWithHighScores"
+GetMember
+Push true
+Equals2
+Not
+If loc0155
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+}
+loc0155:SetVariable

@@ -1,0 +1,25 @@
+ConstantPool "onEnterFrame", "fra", "chase", "clip", "play", "gotoAndStop"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "fra"
+GetMember
+GotoFrame2 false, false
+Push register1, "chase"
+GetMember
+Push true
+Equals2
+Not
+If loc007d
+Push 0.0, "clip"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Jump loc0094
+loc007d:Push 1, 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc0094:SetVariable

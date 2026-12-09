@@ -1,0 +1,228 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "feet", "box", "hitTest", "air", "Platforms", "trapdoor", "play", "BackGFX", "trapdoorgfx", "warp1", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "warp2", "warpframe", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "downtransition", "attachMovie", "lefttransition", "Fluddpow", "", "StopBGsong", "Restartcoins", "8-E2-1", "downtransition2", "changecourse", "C-4-SC1", "lefttransition2"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01cb
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01cb:Not
+If loc0219
+Push 0.0, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "trapdoor"
+GetMember
+Push "play"
+CallMethod
+Pop
+Push 0.0, register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "trapdoorgfx"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc0219:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc02c5
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc02c5:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp2"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0371
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 2
+SetVariable
+loc0371:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0393
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0393:Not
+If loc048b
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0412
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0412:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc048b
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc048b:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc0555
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc051a
+Push register2, "Fluddpow", ""
+SetMember
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push true, 0.0, 0.0, 0.0, 0.0, "8-E2-1", "downtransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+loc051a:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0555
+Push -170, 350, -170, 350, "C-4-SC1", "lefttransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+}
+loc0555:SetVariable

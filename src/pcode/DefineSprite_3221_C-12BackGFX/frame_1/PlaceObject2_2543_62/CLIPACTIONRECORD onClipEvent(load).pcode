@@ -1,0 +1,325 @@
+ConstantPool "staramount", "", "_parent", "toaddisp10", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "That clock over there is unsually large....", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "I heard the Princess got it imported over from some strange magical place.", "M2Sta", "M2End", "M3Moo", "M3Txt", "And so the clock has lots of weird, strange properties to it, almost as if there is an entire world inside it!", "M3Sta", "M3End", "M5Moo", "Mad", "M5Txt", "....Mine didn\'t get first, in fact, no <b>Pun in Ten did</b>....", "M5Sta", "M5End", "M6Moo", "Happy", "M6Txt", ".........................", "M6Sta", "M6End", "M6F", "no", "Course", "Char", "charClip", "frame", "gotoAndPlay", "M7Moo", "Crazy", "M7Txt", "<b>.....................Why Aren\'t you Laughing?!?!?</b>", "M7Sta", "M7End", "M9Moo", "M9Txt", "I thought you were a nice person!!", "M9Sta", "M9End", "M9F", "M10Moo", "Sad", "M10Txt", "And then you come here and Destroyed all my Dreams!", "M10Sta", "M10End", "M11Moo", "M11Txt", "DESTROYED IT!!!!", "M11Sta", "M11End", "M11F", "noo", "M12Moo", "M12Txt", "......", "M12Sta", "M12End", "M12F", "talk", "M13Moo", "M13Txt", "...Gee, Thanks for ruining my life...", "M13Sta", "M13End", "M13F", "_xscale", "StartMood", "......Go Away!!", "this", "_y"
+Push "staramount", 21
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 30
+RandomNumber
+Add2
+SetProperty
+Push "_parent"
+GetVariable
+Push "toaddisp10"
+GetMember
+Push undefined
+Equals2
+Not
+If loc043f
+Push "_parent"
+GetVariable
+Push "toaddisp10", 2
+RandomNumber
+SetMember
+loc043f:Push "_parent"
+GetVariable
+Push "toaddisp10"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc08ce
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "That clock over there is unsually large...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "I heard the Princess got it imported over from some strange magical place."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "And so the clock has lots of weird, strange properties to it, almost as if there is an entire world inside it!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Mad"
+SetVariable
+Push "M5Txt", "....Mine didn\'t get first, in fact, no <b>Pun in Ten did</b>...."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "........................."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "no", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M7Moo", "Crazy"
+SetVariable
+Push "M7Txt", "<b>.....................Why Aren\'t you Laughing?!?!?</b>"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Moo", "Mad"
+SetVariable
+Push "M9Txt", "I thought you were a nice person!!"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9F"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "M10Moo", "Sad"
+SetVariable
+Push "M10Txt", "And then you come here and Destroyed all my Dreams!"
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11Moo", "Crazy"
+SetVariable
+Push "M11Txt", "DESTROYED IT!!!!"
+SetVariable
+Push "M11Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M11End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "noo", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M12Moo", "Mad"
+SetVariable
+Push "M12Txt", "......"
+SetVariable
+Push "M12Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M12End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M12F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "talk", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M13Moo", "Mad"
+SetVariable
+Push "M13Txt", "...Gee, Thanks for ruining my life..."
+SetVariable
+Push "M13Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M13End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M13F"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 1, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+Push "Mood", "Mad"
+SetVariable
+Push "StartMood", "Mad"
+SetVariable
+Push "M1Moo", "Mad"
+SetVariable
+Push "M1Txt", "......Go Away!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta", null
+SetVariable
+Push "M2End", null
+SetVariable
+}
+SetVariable
+Jump loc08df
+loc08ce:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc08df:

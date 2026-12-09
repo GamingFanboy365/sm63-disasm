@@ -1,0 +1,15 @@
+ConstantPool "_root", "CanSwitchFludd", "Fluddpow", "", "Rainbow Ride:\r<i>Secret of the Triangle Tower</i>", "AreaTextClipF"
+Stop
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", false
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push 30, "Rainbow Ride:\r<i>Secret of the Triangle Tower</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

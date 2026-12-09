@@ -1,0 +1,40 @@
+ConstantPool "onEnterFrame", "BGquality", "HIGH", "light", "_rotation", "MEDIUM"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+Not
+If loc0084
+Push "light"
+GetVariable
+Push "_rotation", "light"
+GetVariable
+Push "_rotation"
+GetMember
+Push 3
+Add2
+SetMember
+GotoFrame 0
+Jump loc00c5
+loc0084:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc00c0
+Push "light"
+GetVariable
+Push "_rotation", "light"
+GetVariable
+Push "_rotation"
+GetMember
+Push 3
+Add2
+SetMember
+GotoFrame 1
+Jump loc00c5
+loc00c0:GotoFrame 2
+}
+loc00c5:SetVariable

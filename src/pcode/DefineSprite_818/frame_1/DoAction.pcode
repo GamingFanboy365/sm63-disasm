@@ -1,0 +1,133 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "clicked", "sc", "", "onMouseDown", "starwarpframe", "Blackout", "newstar", "LastItemGot", "Exit", "ReturnToCastle", "_root", "TotalStars", "Star", "BowserKey1"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00e8
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc00e8:Not
+If loc00fe
+Push "sc", 120
+SetVariable
+Jump loc0109
+loc00fe:Push "sc", 100
+SetVariable
+loc0109:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+PushDuplicate
+Not
+If loc0182
+Pop
+Push register2, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0182:Not
+If loc021b
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register2, "clicked", true
+SetMember
+Push register1, "starwarpframe", false
+SetMember
+Push 0.0, register1, "Blackout"
+CallMethod
+Pop
+Push register2, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "starwarpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc021a
+Push register1, "newstar", true
+SetMember
+Push register1, "LastItemGot", "Exit"
+SetMember
+Push 0.0, register1, "ReturnToCastle"
+CallMethod
+Pop
+}
+loc021a:SetMember
+}
+loc021b:SetVariable
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+Equals2
+PushDuplicate
+If loc0271
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 41
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0271
+Pop
+Push "_root"
+GetVariable
+Push "BowserKey1"
+GetMember
+Push true
+Equals2
+loc0271:Not
+If loc02ca
+Push "onEnterFrame", null
+SetVariable
+Push "onMouseDown", null
+SetVariable
+Push "sc", 90
+SetVariable
+Push "", 2, 90
+SetProperty
+Push "", 3, 90
+SetProperty
+Push "", 6, 75
+SetProperty
+GotoFrame 2
+Jump loc02cf
+loc02ca:GotoFrame 1
+loc02cf:

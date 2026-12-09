@@ -1,0 +1,65 @@
+ConstantPool "loady", "Re", "", "speed", "onEnterFrame"
+Push "loady"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0152
+Push 100
+RandomNumber
+Push 1
+Add2
+GotoFrame2 false, true
+Push "Re"
+DefineFunction "", 0 {
+Push "loady", 4
+SetVariable
+Push "", 2, 50
+RandomNumber
+Push 30
+Add2
+SetProperty
+Push "", 3, 25
+RandomNumber
+Push 15
+Add2
+SetProperty
+Push "speed", 5
+RandomNumber
+Push 5
+Add2
+Push 2
+Divide
+SetVariable
+}
+SetVariable
+Push "", 0.0, 800
+RandomNumber
+SetProperty
+Push 0.0, "Re"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Subtract
+SetProperty
+Push "", 0.0
+GetProperty
+Push -100
+Less2
+Not
+If loc0151
+Push "", 0.0, 500, 400
+RandomNumber
+Add2
+SetProperty
+Push 0.0, "Re"
+CallFunction
+Pop
+}
+loc0151:SetVariable
+loc0152:

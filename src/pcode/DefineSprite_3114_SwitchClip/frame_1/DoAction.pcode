@@ -1,0 +1,8 @@
+Push "activated"
+GetVariable
+Push true
+Equals2
+Not
+If loc0022
+GoToLabel "end"
+loc0022:

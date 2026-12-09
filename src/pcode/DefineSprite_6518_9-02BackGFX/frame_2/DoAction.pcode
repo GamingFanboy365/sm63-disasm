@@ -1,0 +1,11 @@
+ConstantPool "Castle Secret Star:\r<i>Tropical Island</i>", "_root", "AreaTextClipF", "Starnamenum"
+Stop
+Push 30, "Castle Secret Star:\r<i>Tropical Island</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Starnamenum", 45
+SetMember

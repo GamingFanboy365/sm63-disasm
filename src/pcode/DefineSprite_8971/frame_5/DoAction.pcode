@@ -1,0 +1,163 @@
+ConstantPool "widt", "heigh", "coursetext", "_root", "GetCode", "LoadLDCourse", "file1", "level1Name", "\n", "x:", "level1GridX", "  y:", "level1GridY", "file1BG", "level1BG", "file2", "level2Name", "level2GridX", "level2GridY", "file2BG", "level2BG", "file3", "level3Name", "level3GridX", "level3GridY", "file3BG", "level3BG", "FSave", "should save to file ", "SaveLDCourse", "LoadCourseFromSave"
+Push "widt", 270
+SetVariable
+Push "heigh", 220
+SetVariable
+Push "coursetext", 0.0, "_root"
+GetVariable
+Push "GetCode"
+CallMethod
+SetVariable
+Push 0.0, 1, "_root"
+GetVariable
+Push "LoadLDCourse"
+CallMethod
+Pop
+Push "file1", "_root"
+GetVariable
+Push "level1Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level1GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level1GridY"
+GetMember
+Add2
+SetVariable
+Push "file1BG", "_root"
+GetVariable
+Push "level1BG"
+GetMember
+SetVariable
+Push "file2", "_root"
+GetVariable
+Push "level2Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level2GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level2GridY"
+GetMember
+Add2
+SetVariable
+Push "file2BG", "_root"
+GetVariable
+Push "level2BG"
+GetMember
+SetVariable
+Push "file3", "_root"
+GetVariable
+Push "level3Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level3GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level3GridY"
+GetMember
+Add2
+SetVariable
+Push "file3BG", "_root"
+GetVariable
+Push "level3BG"
+GetMember
+SetVariable
+Push "FSave"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "filenum" {
+Push "should save to file ", register2
+Add2
+Trace
+Push register2, 1, register1, "SaveLDCourse"
+CallMethod
+Pop
+Push 0.0, 1, register1, "LoadLDCourse"
+CallMethod
+Pop
+Push "file1", register1, "level1Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push register1, "level1GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push register1, "level1GridY"
+GetMember
+Add2
+SetVariable
+Push "file1BG", register1, "level1BG"
+GetMember
+SetVariable
+Push "file2", register1, "level2Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push register1, "level2GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push register1, "level2GridY"
+GetMember
+Add2
+SetVariable
+Push "file2BG", register1, "level2BG"
+GetMember
+SetVariable
+Push "file3", register1, "level3Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push register1, "level3GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push register1, "level3GridY"
+GetMember
+Add2
+SetVariable
+Push "file3BG", register1, "level3BG"
+GetMember
+SetVariable
+Push register2, 1, register1, "LoadCourseFromSave"
+CallMethod
+Pop
+}
+SetVariable

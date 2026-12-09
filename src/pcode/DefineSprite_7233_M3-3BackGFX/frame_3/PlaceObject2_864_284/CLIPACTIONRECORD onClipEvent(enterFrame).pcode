@@ -1,0 +1,95 @@
+ConstantPool "_root", "PauseGame", "playpause", "Course", "Char", "charClip", "feet", "this", "hitTest", "air", "landon", "_x", "xspeed"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0087
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0087:Not
+If loc017b
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00e2
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc00e2:Not
+If loc012b
+Push "landon", true
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 2
+Add2
+SetMember
+Jump loc017b
+loc012b:Push "landon"
+GetVariable
+Push true
+Equals2
+Not
+If loc0173
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Add2
+SetMember
+loc0173:Push "landon", false
+SetVariable
+loc017b:

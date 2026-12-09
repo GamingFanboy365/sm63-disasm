@@ -1,0 +1,10 @@
+ConstantPool "Scale"
+Push "Scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0027
+Push "Scale", 1
+SetVariable
+loc0027:

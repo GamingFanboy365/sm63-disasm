@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "RedCoins"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc0036
+Push "invis", false
+SetVariable
+loc0036:

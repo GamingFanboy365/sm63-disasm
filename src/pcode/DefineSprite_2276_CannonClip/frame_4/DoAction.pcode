@@ -1,0 +1,83 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "_x", "", "_y", "attack", "xspeed", "yspeed", "attackFrame", "none", "_root", "Mariosound", "this", "Sound", "cannon1", "attachSound", "start", "MarioVolume", "setVolume"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "cannon1", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

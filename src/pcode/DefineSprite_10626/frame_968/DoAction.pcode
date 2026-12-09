@@ -1,0 +1,63 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Peach:</i></b> I have the cake already made, let\'s go inside and enjoy...", "lastframeZ", "KeyZ", "count", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 4
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Peach:</i></b> I have the cake already made, let\'s go inside and enjoy..."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 96
+Greater
+PushDuplicate
+If loc016f
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0159
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0159:PushDuplicate
+Not
+If loc016f
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc016f:Not
+If loc0187
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc0187:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

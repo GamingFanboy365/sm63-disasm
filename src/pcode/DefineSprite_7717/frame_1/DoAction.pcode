@@ -1,0 +1,344 @@
+ConstantPool "DirectionX", "Right", "DirectionY", "Up", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "", "scale", "blocktype", "angleoffset", "rotamount", "rotdirection", "Left", "rotspeed", "rotwait", "quake", "count", "spincount", "onEnterFrame", "Math", "round", "random"
+Stop
+Push "DirectionX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0101
+Push "DirectionX", "Right"
+SetVariable
+loc0101:Push "DirectionY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc011a
+Push "DirectionY", "Up"
+SetVariable
+loc011a:Push "distanceX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc013a
+Push "distanceX", 0.0
+SetVariable
+loc013a:Push "distanceY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc015a
+Push "distanceY", 0.0
+SetVariable
+loc015a:Push "accelX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc017a
+Push "accelX", 0.0
+SetVariable
+loc017a:Push "accelY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc019a
+Push "accelY", 0.0
+SetVariable
+loc019a:Push "speedX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01ba
+Push "speedX", 0.0
+SetVariable
+loc01ba:Push "speedY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01da
+Push "speedY", 0.0
+SetVariable
+loc01da:Push "Xoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01fa
+Push "Xoffstart", 0.0
+SetVariable
+loc01fa:Push "Yoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc021a
+Push "Yoffstart", 0.0
+SetVariable
+loc021a:Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc024b
+Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Subtract
+SetProperty
+Jump loc0265
+loc024b:Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Add2
+SetProperty
+loc0265:Push "DirectionY"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc029e
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Subtract
+SetProperty
+Jump loc02c0
+loc029e:Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Add2
+SetProperty
+loc02c0:Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02dc
+Push "scale", 100
+SetVariable
+loc02dc:Push "blocktype"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02f8
+Push "blocktype", 1
+SetVariable
+loc02f8:Push "angleoffset"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0318
+Push "angleoffset", 0.0
+SetVariable
+loc0318:Push "rotamount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0334
+Push "rotamount", 120
+SetVariable
+loc0334:Push "rotdirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc034d
+Push "rotdirection", "Left"
+SetVariable
+loc034d:Push "rotspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0369
+Push "rotspeed", 3
+SetVariable
+loc0369:Push "rotwait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0385
+Push "rotwait", 92
+SetVariable
+loc0385:Push "quake"
+GetVariable
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc03a7
+Pop
+Push "rotwait"
+GetVariable
+Push 20
+Greater
+loc03a7:Not
+If loc03ba
+Push "quake", true
+SetVariable
+Jump loc03c2
+loc03ba:Push "quake", true
+SetVariable
+loc03c2:Push "", 3, "scale"
+GetVariable
+SetProperty
+Push "", 2, "scale"
+GetVariable
+SetProperty
+Push "blocktype"
+GetVariable
+GotoFrame2 false, false
+Push "", 10, "angleoffset"
+GetVariable
+SetProperty
+Push "count", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "rotwait"
+GetVariable
+Greater
+Not
+If loc053e
+Push "spincount", "spincount"
+GetVariable
+Increment
+SetVariable
+Push "spincount"
+GetVariable
+Push "rotspeed"
+GetVariable
+Multiply
+Push "rotamount"
+GetVariable
+Greater
+Not
+Not
+If loc04cb
+Push register1, "rotdirection"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc0496
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotspeed"
+GetMember
+Add2
+SetProperty
+loc0496:Push register1, "rotdirection"
+GetMember
+Push "Left"
+Equals2
+Not
+If loc04c6
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotspeed"
+GetMember
+Subtract
+SetProperty
+loc04c6:Jump loc053e
+loc04cb:Push "count", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "", 10, "", 10
+GetProperty
+Push register1, "angleoffset"
+GetMember
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotamount"
+GetVariable
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "rotamount"
+GetVariable
+Multiply
+Push "angleoffset"
+GetVariable
+Add2
+SetProperty
+loc053e:Push "count"
+GetVariable
+Push 20
+Add2
+Push register1, "rotwait"
+GetMember
+Greater
+PushDuplicate
+Not
+If loc056d
+Pop
+Push "count"
+GetVariable
+Push register1, "rotwait"
+GetMember
+Less2
+loc056d:Not
+If loc060d
+Push "", 10, "", 10
+GetProperty
+Push register1, "angleoffset"
+GetMember
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotamount"
+GetMember
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push register1, "rotamount"
+GetMember
+Multiply
+Push register1, "angleoffset"
+GetMember
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Push 2.5
+Subtract
+Add2
+SetProperty
+}
+loc060d:SetVariable

@@ -1,0 +1,22 @@
+ConstantPool "onEnterFrame", "BGquality", "HIGH", "MEDIUM"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+Not
+If loc0056
+GotoFrame 1
+Jump loc0079
+loc0056:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc0074
+GotoFrame 2
+Jump loc0079
+loc0074:GotoFrame 3
+}
+loc0079:SetVariable

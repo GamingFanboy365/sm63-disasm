@@ -1,0 +1,31 @@
+ConstantPool "filenum", "onEnterFrame", "LDCourseBG", "file", "BG"
+Push "filenum"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0069
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDCourseBG"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+}
+SetVariable
+Jump loc0099
+loc0069:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "file", "filenum"
+GetVariable
+Add2
+Push "BG"
+Add2
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+}
+SetVariable
+loc0099:

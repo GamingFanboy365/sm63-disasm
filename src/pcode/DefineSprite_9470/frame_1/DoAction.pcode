@@ -1,0 +1,287 @@
+ConstantPool "Song1Intro", "FileSelectSong-Intro", "Song1Repeat", "FileSelectSong-Repeat", "Song1Name", "File Select", "Song1Info", "Remixed by HouseMasta (see credits)", "Song2Intro", "PrincessPeachesCastle-Intro", "Song2Repeat", "PrincessPeachesCastle-Repeat", "Song2Name", "Castle Grounds", "Song2Info", "Ripped from Super Smash Bros. Melee", "Song3Repeat", "InsidetheCastleWalls", "Song3Name", "Inside the Castle Walls", "Song3Info", "Ripped from Super Mario 64", "Song4Intro", "Bombomb Battlefield Intro", "Song4Repeat", "Bombomb Battlefield Repeat", "Song4Name", "Bobomb Battlefield", "Song4Info", "Song5Intro", "Gritzy Desert (SSBB) Intro", "Song5Repeat", "Gritzy Desert (SSBB) Repeat", "Song5Name", "Sinking Sand Land", "Song5Info", "Ripped from Super Smash Bros. Brawl", "Song6Intro", "Snowmans Land - Intro", "Song6Repeat", "Snowmans Land - Repeat", "Song6Name", "Snowmans Land", "Song6Info", "Song7Intro", "HazyMazeCave-Intro", "Song7Repeat", "HazyMazeCave-Rock", "Song7Name", "Hazy Maze Cave", "Song7Info", "Song8Repeat", "HazyMazeCave-Haze", "Song8Name", "Hazy Maze Cave - Haze", "Song8Info", "Song9Intro", "Boos Mansion - Intro", "Song9Repeat", "Boos Mansion - Repeat", "Song9Name", "Boos Mansion", "Song9Info", "Ripped from Super Mario Galaxy", "Song10Intro", "Melty Molten Galaxy - Intro", "Song10Repeat", "Melty Molten Galaxy - Repeat", "Song10Name", "Lethal Lava Land", "Song10Info", "Song11Intro", "Rainbow Ride - Intro", "Song11Repeat", "Rainbow Ride - Repeat", "Song11Name", "Rainbow Ride", "Song11Info", "Ripped from Super Smash Bros Melee", "Song12Intro", "Secret Course - Intro", "Song12Repeat", "Secret Course - Repeat", "Song12Name", "Secret Course", "Song12Info", "Remixed by m477zorz (see Credits)", "Song13Intro", "SuperMarioGalaxyPurpleCoin-Intro", "Song13Repeat", "SuperMarioGalaxyPurpleCoin-Repeat", "Song13Name", "Purple Coin Theme", "Song13Info", "Song14Intro", "Boss Music 64 - Intro", "Song14Repeat", "Boss Music 64 - Repeat", "Song14Name", "Boss Theme", "Song14Info", "Song15Repeat", "Boss Music", "Song15Name", "Run! Run... Run!!!!", "Song15Info", "Song16Intro", "WingCap - Intro", "Song16Repeat", "WingCap - Repeat", "Song16Name", "Invisiblility", "Song16Info", "Song17Intro", "MetalCap - Intro", "Song17Repeat", "MetalCap - Repeat", "Song17Name", "Metal Cap Theme", "Song17Info", "Song18Intro", "Song18Repeat", "Song18Name", "Invincibility", "Song18Info", "Song19Repeat", "EndlessStairs-Repeat", "Song19Name", "Endless Stairs", "Song19Info", "Song20Intro", "BowserPlan-Intro", "Song20Repeat", "BowserPlan-Repeat", "Song20Name", "Bowsers Plan", "Song20Info", "Song21Intro", "BowserTrapIntro", "Song21Repeat", "BowserTrapRepeat", "Song21Name", "Bowsers Trap", "Song21Info", "Remixed by ParagonX9  (see Credits)", "Song22Intro", "Bowsers Theme - Intro", "Song22Repeat", "Bowsers Theme - Repeat", "Song22Name", "Bowsers Theme", "Song22Info", "Song23Intro", "BuoyBaseGalaxy(Dry)-Intro", "Song23Repeat", "BuoyBaseGalaxy(Dry)-Repeat", "Song23Name", "Floater Land", "Song23Info", "Song24Intro", "Airship Theme Intro", "Song24Repeat", "Airship Theme Repeat", "Song24Name", "Terror Theme", "Song24Info", "Ripped from Super Smash Bros Brawl", "Song25Intro", "Super Mario Galaxy Bowser Battle 2 - Intro", "Song25Repeat", "Super Mario Galaxy Bowser Battle 2 - Repeat", "Song25Name", "The Final Battle", "Song25Info", "Song26Intro", "Super Mario Galaxy Bowser Battle - Intro", "Song26Repeat", "Super Mario Galaxy Bowser Battle - Repeat", "Song26Name", "The Meteor", "Song26Info", "Song27Intro", "Super Mario 64 Ending Theme", "Song27Repeat", "", "Song27Name", "Credits", "Song27Info", "_parent", "Songnum", "Mode", "none", "PlaySong", "a", "Song", "Intro", "b", "Repeat", "StartNewMusicAndIntroNoVar", "StopSong", "StopBGsong", "onEnterFrame", "Songname", ": ", "Name", "Songinfo", "Info"
+Push "Song1Intro", "FileSelectSong-Intro"
+SetVariable
+Push "Song1Repeat", "FileSelectSong-Repeat"
+SetVariable
+Push "Song1Name", "File Select"
+SetVariable
+Push "Song1Info", "Remixed by HouseMasta (see credits)"
+SetVariable
+Push "Song2Intro", "PrincessPeachesCastle-Intro"
+SetVariable
+Push "Song2Repeat", "PrincessPeachesCastle-Repeat"
+SetVariable
+Push "Song2Name", "Castle Grounds"
+SetVariable
+Push "Song2Info", "Ripped from Super Smash Bros. Melee"
+SetVariable
+Push "Song3Repeat", "InsidetheCastleWalls"
+SetVariable
+Push "Song3Name", "Inside the Castle Walls"
+SetVariable
+Push "Song3Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song4Intro", "Bombomb Battlefield Intro"
+SetVariable
+Push "Song4Repeat", "Bombomb Battlefield Repeat"
+SetVariable
+Push "Song4Name", "Bobomb Battlefield"
+SetVariable
+Push "Song4Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song5Intro", "Gritzy Desert (SSBB) Intro"
+SetVariable
+Push "Song5Repeat", "Gritzy Desert (SSBB) Repeat"
+SetVariable
+Push "Song5Name", "Sinking Sand Land"
+SetVariable
+Push "Song5Info", "Ripped from Super Smash Bros. Brawl"
+SetVariable
+Push "Song6Intro", "Snowmans Land - Intro"
+SetVariable
+Push "Song6Repeat", "Snowmans Land - Repeat"
+SetVariable
+Push "Song6Name", "Snowmans Land"
+SetVariable
+Push "Song6Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song7Intro", "HazyMazeCave-Intro"
+SetVariable
+Push "Song7Repeat", "HazyMazeCave-Rock"
+SetVariable
+Push "Song7Name", "Hazy Maze Cave"
+SetVariable
+Push "Song7Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song8Repeat", "HazyMazeCave-Haze"
+SetVariable
+Push "Song8Name", "Hazy Maze Cave - Haze"
+SetVariable
+Push "Song8Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song9Intro", "Boos Mansion - Intro"
+SetVariable
+Push "Song9Repeat", "Boos Mansion - Repeat"
+SetVariable
+Push "Song9Name", "Boos Mansion"
+SetVariable
+Push "Song9Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song10Intro", "Melty Molten Galaxy - Intro"
+SetVariable
+Push "Song10Repeat", "Melty Molten Galaxy - Repeat"
+SetVariable
+Push "Song10Name", "Lethal Lava Land"
+SetVariable
+Push "Song10Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song11Intro", "Rainbow Ride - Intro"
+SetVariable
+Push "Song11Repeat", "Rainbow Ride - Repeat"
+SetVariable
+Push "Song11Name", "Rainbow Ride"
+SetVariable
+Push "Song11Info", "Ripped from Super Smash Bros Melee"
+SetVariable
+Push "Song12Intro", "Secret Course - Intro"
+SetVariable
+Push "Song12Repeat", "Secret Course - Repeat"
+SetVariable
+Push "Song12Name", "Secret Course"
+SetVariable
+Push "Song12Info", "Remixed by m477zorz (see Credits)"
+SetVariable
+Push "Song13Intro", "SuperMarioGalaxyPurpleCoin-Intro"
+SetVariable
+Push "Song13Repeat", "SuperMarioGalaxyPurpleCoin-Repeat"
+SetVariable
+Push "Song13Name", "Purple Coin Theme"
+SetVariable
+Push "Song13Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song14Intro", "Boss Music 64 - Intro"
+SetVariable
+Push "Song14Repeat", "Boss Music 64 - Repeat"
+SetVariable
+Push "Song14Name", "Boss Theme"
+SetVariable
+Push "Song14Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song15Repeat", "Boss Music"
+SetVariable
+Push "Song15Name", "Run! Run... Run!!!!"
+SetVariable
+Push "Song15Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song16Intro", "WingCap - Intro"
+SetVariable
+Push "Song16Repeat", "WingCap - Repeat"
+SetVariable
+Push "Song16Name", "Invisiblility"
+SetVariable
+Push "Song16Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song17Intro", "MetalCap - Intro"
+SetVariable
+Push "Song17Repeat", "MetalCap - Repeat"
+SetVariable
+Push "Song17Name", "Metal Cap Theme"
+SetVariable
+Push "Song17Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song18Intro", "WingCap - Intro"
+SetVariable
+Push "Song18Repeat", "WingCap - Repeat"
+SetVariable
+Push "Song18Name", "Invincibility"
+SetVariable
+Push "Song18Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song19Repeat", "EndlessStairs-Repeat"
+SetVariable
+Push "Song19Name", "Endless Stairs"
+SetVariable
+Push "Song19Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song20Intro", "BowserPlan-Intro"
+SetVariable
+Push "Song20Repeat", "BowserPlan-Repeat"
+SetVariable
+Push "Song20Name", "Bowsers Plan"
+SetVariable
+Push "Song20Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song21Intro", "BowserTrapIntro"
+SetVariable
+Push "Song21Repeat", "BowserTrapRepeat"
+SetVariable
+Push "Song21Name", "Bowsers Trap"
+SetVariable
+Push "Song21Info", "Remixed by ParagonX9  (see Credits)"
+SetVariable
+Push "Song22Intro", "Bowsers Theme - Intro"
+SetVariable
+Push "Song22Repeat", "Bowsers Theme - Repeat"
+SetVariable
+Push "Song22Name", "Bowsers Theme"
+SetVariable
+Push "Song22Info", "Ripped from Super Mario 64"
+SetVariable
+Push "Song23Intro", "BuoyBaseGalaxy(Dry)-Intro"
+SetVariable
+Push "Song23Repeat", "BuoyBaseGalaxy(Dry)-Repeat"
+SetVariable
+Push "Song23Name", "Floater Land"
+SetVariable
+Push "Song23Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song24Intro", "Airship Theme Intro"
+SetVariable
+Push "Song24Repeat", "Airship Theme Repeat"
+SetVariable
+Push "Song24Name", "Terror Theme"
+SetVariable
+Push "Song24Info", "Ripped from Super Smash Bros Brawl"
+SetVariable
+Push "Song25Intro", "Super Mario Galaxy Bowser Battle 2 - Intro"
+SetVariable
+Push "Song25Repeat", "Super Mario Galaxy Bowser Battle 2 - Repeat"
+SetVariable
+Push "Song25Name", "The Final Battle"
+SetVariable
+Push "Song25Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song26Intro", "Super Mario Galaxy Bowser Battle - Intro"
+SetVariable
+Push "Song26Repeat", "Super Mario Galaxy Bowser Battle - Repeat"
+SetVariable
+Push "Song26Name", "The Meteor"
+SetVariable
+Push "Song26Info", "Ripped from Super Mario Galaxy"
+SetVariable
+Push "Song27Intro", "Super Mario 64 Ending Theme"
+SetVariable
+Push "Song27Repeat", ""
+SetVariable
+Push "Song27Name", "Credits"
+SetVariable
+Push "Song27Info", "Ripped from Super Mario 64"
+SetVariable
+Push "_parent"
+GetVariable
+Push "Songnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0fdb
+Push "_parent"
+GetVariable
+Push "Songnum", 1
+SetMember
+loc0fdb:Push "Mode", "none"
+SetVariable
+Push "PlaySong"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "a", register1, "Song", register3, "Songnum"
+GetMember
+Add2
+Push "Intro"
+Add2
+GetMember
+SetVariable
+Push "b", register1, "Song", register3, "Songnum"
+GetMember
+Add2
+Push "Repeat"
+Add2
+GetMember
+SetVariable
+Push "a"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc103b
+Push "a", "b"
+GetVariable
+SetVariable
+loc103b:Push "b"
+GetVariable
+Push "a"
+GetVariable
+Push 2, register2, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+}
+SetVariable
+Push "StopSong"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+}
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push "Songname", register2, "Songnum"
+GetMember
+Push ": "
+Add2
+Push register1, "Song", register2, "Songnum"
+GetMember
+Add2
+Push "Name"
+Add2
+GetMember
+Add2
+SetVariable
+Push "Songinfo", register1, "Song", register2, "Songnum"
+GetMember
+Add2
+Push "Info"
+Add2
+GetMember
+SetVariable
+}
+SetVariable

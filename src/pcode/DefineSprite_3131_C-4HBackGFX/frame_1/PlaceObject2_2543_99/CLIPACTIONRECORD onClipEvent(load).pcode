@@ -1,0 +1,65 @@
+ConstantPool "this", "_xscale", "staramount", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "....WEEEEEEEEEE!!!!!", "M1Sta", "BP", "M1End", "OEF", "M2Moo", "Talk", "M2Txt", "....er... I mean.......", "M2Sta", "M2End", "M3Moo", "M3Txt", ".........Wii!!!!!!", "M3Sta", "M3End"
+Push "this"
+GetVariable
+Push "_xscale", -100
+SetMember
+Push "staramount", 12
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "....WEEEEEEEEEE!!!!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "OEF"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "....er... I mean......."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Happy"
+SetVariable
+Push "M3Txt", ".........Wii!!!!!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

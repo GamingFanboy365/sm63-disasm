@@ -1,0 +1,96 @@
+ConstantPool "GoombaSummon", "_x", "_y", "yspeed", "xspeed", "explodetype", "Goomba", "Course", "FrontGFX", "getNextHighestDepth", "Triangle", "KamekTriangleAttack", "attachMovie", "BobombSummon", "Bobomb", "i", "Math", "random"
+Push "GoombaSummon"
+DefineFunction2 "", 4, 11, false, true, true, false, true, false, true, false, false, 9, "X", 8, "Y", 7, "Xvel", 10, "Yvel" {
+Push "_x", register9, "_y", register8, "yspeed", register10, "xspeed", register7, "explodetype", "Goomba", 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Triangle", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "KamekTriangleAttack", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push "BobombSummon"
+DefineFunction2 "", 4, 11, false, true, true, false, true, false, true, false, false, 9, "X", 8, "Y", 7, "Xvel", 10, "Yvel" {
+Push "_x", register9, "_y", register8, "yspeed", register10, "xspeed", register7, "explodetype", "Bobomb", 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Triangle", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "KamekTriangleAttack", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push "i", 0.0
+SetVariable
+loc01e9:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc02ba
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0265
+Push 11, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "GoombaSummon"
+CallFunction
+Pop
+Jump loc02ab
+loc0265:Push 11, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "BobombSummon"
+CallFunction
+Pop
+loc02ab:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01e9
+loc02ba:

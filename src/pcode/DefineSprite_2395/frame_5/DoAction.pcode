@@ -1,0 +1,183 @@
+ConstantPool "number", "_root", "CreditsQuiet", "_parent", "distancevolume", "this", "walksound", "Sound", "Goomba-Walk", "attachSound", "start", "MarioVolume", "setVolume", "panX", "setPan", "Goomba-Walk2"
+Push "number"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00b9
+Push "number", 1
+SetVariable
+Jump loc00e7
+loc00b9:Push "number", "number"
+GetVariable
+Increment
+SetVariable
+Push "number"
+GetVariable
+Push 3
+Greater
+Not
+If loc00e7
+Push "number", 0.0
+SetVariable
+loc00e7:Push "_root"
+GetVariable
+Push "CreditsQuiet"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc02fd
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "distancevolume"
+GetMember
+Push 60
+Greater
+Not
+If loc0201
+Push "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+Push "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Goomba-Walk", 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "distancevolume"
+GetMember
+Multiply
+Push 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "panX"
+GetMember
+Push 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "setPan"
+CallMethod
+Pop
+Jump loc02fd
+loc0201:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "distancevolume"
+GetMember
+Push 30
+Greater
+Not
+If loc02fd
+Push "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+Push "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Goomba-Walk2", 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "distancevolume"
+GetMember
+Multiply
+Push 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "panX"
+GetMember
+Push 1, "this"
+GetVariable
+Push "walksound", "number"
+GetVariable
+Add2
+GetMember
+Push "setPan"
+CallMethod
+Pop
+loc02fd:

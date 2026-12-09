@@ -1,0 +1,186 @@
+ConstantPool "yspeed", "startY", "", "frame", "idle", "mariowait", "startcounting", "waittime", "_root", "framerate", "count", "groundwaittime", "fallspeed", "fallaccel", "riseaccel", "risespeed", "Xrange", "ycutoff", "depth", "Course", "Platforms", "getNextHighestDepth", "_x", "_y", "scale", "ThwompGround", "attachMovie", "depth2", "BPlatforms", "ThwompPlatform"
+Push "yspeed", 0.0
+SetVariable
+Push "startY", "", 1
+GetProperty
+SetVariable
+Push "frame", "idle"
+SetVariable
+Push "mariowait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc014b
+Push "mariowait", false
+SetVariable
+loc014b:Push "startcounting", false
+SetVariable
+Push "waittime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc017c
+Push "waittime", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 3
+Multiply
+SetVariable
+loc017c:Push "count"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc019c
+Push "count", 0.0
+SetVariable
+loc019c:Push "groundwaittime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01c9
+Push "groundwaittime", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 0.5
+Multiply
+SetVariable
+loc01c9:Push "fallspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01e5
+Push "fallspeed", 7
+SetVariable
+loc01e5:Push "fallaccel"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0201
+Push "fallaccel", 1
+SetVariable
+loc0201:Push "riseaccel"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0221
+Push "riseaccel", 0.1
+SetVariable
+loc0221:Push "risespeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc023d
+Push "risespeed", 3
+SetVariable
+loc023d:Push "Xrange"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0259
+Push "Xrange", 30
+SetVariable
+loc0259:Push "riseaccel", 0.1
+SetVariable
+Push "risespeed", 3
+SetVariable
+Push "ycutoff", 0.0
+SetVariable
+Push "yspeed", "risespeed"
+GetVariable
+SetVariable
+loc028b:Push "yspeed"
+GetVariable
+Push "riseaccel"
+GetVariable
+Less2
+Not
+Not
+If loc02c4
+Push "yspeed", "yspeed"
+GetVariable
+Push "riseaccel"
+GetVariable
+Subtract
+SetVariable
+Push "ycutoff", "ycutoff"
+GetVariable
+Push "yspeed"
+GetVariable
+Add2
+SetVariable
+Jump loc028b
+loc02c4:Push "yspeed", 0.0
+SetVariable
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "scale", "scale"
+GetVariable
+Push 3
+InitObject
+Push "depth"
+GetVariable
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+Push "ThwompGround", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "depth2", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "scale", "scale"
+GetVariable
+Push 3
+InitObject
+Push "depth2"
+GetVariable
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+Push "ThwompPlatform", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

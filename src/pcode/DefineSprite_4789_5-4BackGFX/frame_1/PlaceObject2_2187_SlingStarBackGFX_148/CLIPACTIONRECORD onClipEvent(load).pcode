@@ -1,0 +1,14 @@
+ConstantPool "yblast", "xblast", "this", "_y"
+Push "yblast", -24
+SetVariable
+Push "xblast", 4.5
+SetVariable
+Push "this"
+GetVariable
+Push "_y", "this"
+GetVariable
+Push "_y"
+GetMember
+Push 500
+Add2
+SetMember

@@ -1,0 +1,48 @@
+ConstantPool "_root", "Course", "BackGFX", "nextFrame", "FrontGFX", "Platforms", "onEnterFrame", "OEF", "PauseGame", "Camcenter", "box2"
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+}
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "box2"
+GetMember
+SetMember
+}
+SetVariable

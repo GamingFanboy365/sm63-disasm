@@ -1,0 +1,30 @@
+ConstantPool "_root", "Maxzoomin", "onEnterFrame", "CameraZoom", "Math", "min", "Camcenter", "Course", "BackGFX", "target1", "PauseGame"
+Push "_root"
+GetVariable
+Push "Maxzoomin", 250
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 3
+Add2
+SetMember
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 250, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

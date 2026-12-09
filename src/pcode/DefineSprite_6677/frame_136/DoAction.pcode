@@ -1,0 +1,32 @@
+ConstantPool "Math", "random", "_parent", "_y", "_x", "BobombSummon"
+Push 3, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 7
+Multiply
+Add2
+Push 2, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Add2
+Push "_parent"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Push 395
+Subtract
+Push 4, "_parent"
+GetVariable
+Push "BobombSummon"
+CallMethod
+Pop

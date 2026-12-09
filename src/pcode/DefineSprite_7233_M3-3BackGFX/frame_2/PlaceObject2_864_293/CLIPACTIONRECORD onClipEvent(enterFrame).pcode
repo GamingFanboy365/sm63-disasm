@@ -1,0 +1,33 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "xspeed", "Math", "random"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc00b6
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 1
+Multiply
+Push 3
+Add2
+SetMember
+loc00b6:

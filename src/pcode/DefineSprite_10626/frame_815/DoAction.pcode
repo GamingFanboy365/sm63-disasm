@@ -1,0 +1,9 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i></b> Bowser\'s Castle has been obliterated, yet nothing else is scathed."
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 2
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Kamek:</i></b> Bowser\'s Castle has been obliterated, yet nothing else is scathed."
+SetMember

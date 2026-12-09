@@ -1,0 +1,39 @@
+ConstantPool "onEnterFrame", "PauseGame", "_root", "Mariosound", "this", "Sound", "mario-drown", "attachSound", "start", "MarioVolume", "setVolume"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "mario-drown", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

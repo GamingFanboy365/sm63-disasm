@@ -1,0 +1,9 @@
+Push "fail"
+GetVariable
+Push true
+Equals2
+Not
+If loc001e
+GoToLabel "end"
+Play
+loc001e:

@@ -1,0 +1,4 @@
+Push "scale", 2
+SetVariable
+Push "speed", 2
+SetVariable

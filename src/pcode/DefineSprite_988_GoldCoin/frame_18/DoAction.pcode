@@ -1,0 +1,16 @@
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push "bounce"
+GetVariable
+Push false
+StrictEquals
+Not
+Not
+If loc0056
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0056:

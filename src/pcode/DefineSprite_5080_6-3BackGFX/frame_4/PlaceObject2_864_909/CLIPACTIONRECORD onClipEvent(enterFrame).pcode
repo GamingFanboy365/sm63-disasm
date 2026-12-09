@@ -1,0 +1,75 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "yspeed", "PauseGame", "playpause", "fallcount"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00b3
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+loc00b3:Not
+If loc0146
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00e5
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc00e5:Not
+If loc0146
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.3
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "fallcount", 0.0
+SetMember
+loc0146:

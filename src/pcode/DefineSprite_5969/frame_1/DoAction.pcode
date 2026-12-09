@@ -1,0 +1,23 @@
+ConstantPool "onEnterFrame", "nospin", "", "rex", "rey"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "nospin"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0067
+Push "", 10, "", 10
+GetProperty
+Push 0.3
+Add2
+SetProperty
+loc0067:Push register1, "rex", "", 0.0
+GetProperty
+SetMember
+Push register1, "rey", "", 1
+GetProperty
+SetMember
+}
+SetVariable

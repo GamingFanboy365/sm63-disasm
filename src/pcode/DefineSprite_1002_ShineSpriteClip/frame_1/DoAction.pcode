@@ -1,0 +1,266 @@
+ConstantPool "invis", "LevelDesigner", "firstrun", "_root", "LDRedCoin", "LDSilverStar", "onEnterFrame", "Star", "starnum", "alternateoldframe", "", "Course", "Char", "_y", "coursescale", "_x", "box", "hitTest", "LastItemGot", "gotStar", "oldStar", "newstar", "lastPlayinglevel", "Playinglevel", "lastStarnamenum", "Invincible", "Metal", "Invisible", "PowerTimer", "attack", "attackFrame", "xspeed", "yspeed"
+Stop
+Push "invis"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0149
+Push "invis", false
+SetVariable
+loc0149:Push "LevelDesigner"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0162
+Push "LevelDesigner", false
+SetVariable
+loc0162:Push "firstrun"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01e1
+Push "LevelDesigner"
+GetVariable
+Push true
+Equals2
+Not
+If loc01d9
+Push "_root"
+GetVariable
+Push "LDRedCoin"
+GetMember
+Trace
+Push "_root"
+GetVariable
+Push "LDRedCoin"
+GetMember
+Push 0.0
+Greater
+PushDuplicate
+If loc01cb
+Pop
+Push "_root"
+GetVariable
+Push "LDSilverStar"
+GetMember
+Push 0.0
+Greater
+loc01cb:Not
+If loc01d9
+Push "invis", true
+SetVariable
+loc01d9:Push "firstrun", true
+SetVariable
+loc01e1:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "invis"
+GetVariable
+Push false
+Equals2
+Not
+If loc047e
+Push register2, "Star"
+GetMember
+Push "starnum"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc0255
+Push "alternateoldframe"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc023b
+GotoFrame 1
+Jump loc0250
+loc023b:Push "", 6, 50
+SetProperty
+GotoFrame 0
+loc0250:Jump loc025a
+loc0255:GotoFrame 0
+loc025a:Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 20
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0479
+Push "LevelDesigner"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0365
+Push register2, "Star"
+GetMember
+Push "starnum"
+GetVariable
+GetMember
+Push false
+Equals2
+Not
+If loc0339
+Push register2, "Star"
+GetMember
+Push "starnum"
+GetVariable
+Push true
+SetMember
+Push register2, "LastItemGot", "gotStar"
+SetMember
+Jump loc0343
+loc0339:Push register2, "LastItemGot", "oldStar"
+SetMember
+loc0343:Push register2, "newstar", true
+SetMember
+Push register2, "lastPlayinglevel", register2, "Playinglevel"
+GetMember
+SetMember
+Push register2, "lastStarnamenum", "starnum"
+GetVariable
+SetMember
+loc0365:Push register2, "Invincible", false
+SetMember
+Push register2, "Metal", false
+SetMember
+Push register2, "Invisible", false
+SetMember
+Push register2, "PowerTimer", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Star"
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 20, register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+SetMember
+GoToLabel "Gone"
+loc0479:Jump loc0487
+loc047e:GoToLabel "Invis"
+}
+loc0487:SetVariable
+Push "invis"
+GetVariable
+Push false
+Equals2
+Not
+If loc04fa
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "starnum"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc04f0
+Push "alternateoldframe"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc04d6
+GotoFrame 1
+Jump loc04eb
+loc04d6:Push "", 6, 50
+SetProperty
+GotoFrame 0
+loc04eb:Jump loc04f5
+loc04f0:GotoFrame 0
+loc04f5:Jump loc04ff
+loc04fa:GotoFrame 2
+loc04ff:

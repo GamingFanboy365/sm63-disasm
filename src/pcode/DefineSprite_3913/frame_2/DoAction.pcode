@@ -1,0 +1,30 @@
+ConstantPool "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "", "_y", "KingBombombGround", "attachMovie"
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push 2
+InitObject
+Push "depth"
+GetVariable
+Push "KingBombombGround", "depth"
+GetVariable
+Add2
+Push "KingBombombGround", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

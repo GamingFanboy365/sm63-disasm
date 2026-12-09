@@ -1,0 +1,63 @@
+ConstantPool "realqual", "_root", "_quality", "onEnterFrame", "qual", "tempqual", "onMouseDown"
+Push "realqual", "_root"
+GetVariable
+Push "_quality"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "qual"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc00a1
+Push "tempqual"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0091
+Push "tempqual", register1, "_quality"
+GetMember
+SetVariable
+loc0091:Push register1, "_quality", "qual"
+GetVariable
+SetMember
+Jump loc00c5
+loc00a1:Push "tempqual"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc00c5
+Push register1, "_quality", "tempqual"
+GetVariable
+SetMember
+Push "tempqual", undefined
+SetVariable
+}
+loc00c5:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "qual"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0103
+Push register1, "_quality", "qual"
+GetVariable
+SetMember
+Push "realqual", "qual"
+GetVariable
+SetVariable
+Push "qual", undefined
+SetVariable
+loc0103:Push "tempqual", undefined
+SetVariable
+}
+SetVariable

@@ -1,0 +1,31 @@
+ConstantPool "graphics", "WaterLength", "_root", "LDItemArray", "_parent", "num", "WaterDeepness", "alpha"
+Push "graphics", true
+SetVariable
+Push "WaterLength", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "_parent"
+GetVariable
+Push "num"
+GetMember
+GetMember
+Push 4
+GetMember
+ToNumber
+SetVariable
+Push "WaterDeepness", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "_parent"
+GetVariable
+Push "num"
+GetMember
+GetMember
+Push 5
+GetMember
+ToNumber
+SetVariable
+Push "alpha", 75
+SetVariable

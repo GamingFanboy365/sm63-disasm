@@ -1,0 +1,229 @@
+ConstantPool "Mousedown", "onEnterFrame", "Star", "Playinglevel", "starnum", "gotstar", "_ymouse", "_xmouse", "hitTest", "Selected", "starname", "StarNameArray", "stardescription", "StarDescArray", "Key", "isDown", "KeyZ", "KeyX", "StartCourse", "Starnum", "onMouseDown"
+Push "Mousedown", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc0124
+Push "gotstar", true
+SetVariable
+Jump loc012c
+loc0124:Push "gotstar", false
+SetVariable
+loc012c:Push "starnum"
+GetVariable
+Push 1
+Equals2
+PushDuplicate
+If loc0172
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+loc0172:PushDuplicate
+If loc01b2
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Push 1
+Subtract
+Add2
+GetMember
+Push true
+Equals2
+loc01b2:Not
+If loc0267
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc01e8
+Push register2, "Selected", "starnum"
+GetVariable
+SetMember
+loc01e8:Push register2, "Selected"
+GetMember
+Push "starnum"
+GetVariable
+Equals2
+Not
+If loc0261
+Push register2, "starname", register2, "StarNameArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Add2
+GetMember
+SetMember
+Push register2, "stardescription", register2, "StarDescArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Add2
+GetMember
+SetMember
+NextFrame
+Jump loc0262
+loc0261:PrevFrame
+loc0262:Jump loc026c
+loc0267:GotoFrame 0
+loc026c:Push "Mousedown"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+If loc0295
+Pop
+Push 32, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc0295:PushDuplicate
+If loc02ad
+Pop
+Push 0.0, register2, "KeyZ"
+CallMethod
+loc02ad:PushDuplicate
+If loc02c5
+Pop
+Push 0.0, register2, "KeyX"
+CallMethod
+loc02c5:Not
+If loc0397
+Push "starnum"
+GetVariable
+Push 1
+Equals2
+PushDuplicate
+If loc0311
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+loc0311:PushDuplicate
+If loc0351
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "starnum"
+GetVariable
+Push 1
+Subtract
+Add2
+GetMember
+Push true
+Equals2
+loc0351:Not
+If loc0397
+Push register2, "Selected"
+GetMember
+Push "starnum"
+GetVariable
+Equals2
+PushDuplicate
+Not
+If loc037c
+Pop
+Push register2, "StartCourse"
+GetMember
+Push false
+Equals2
+loc037c:Not
+If loc0397
+Push register2, "Starnum", "starnum"
+GetVariable
+SetMember
+Push register2, "StartCourse", true
+SetMember
+loc0397:Push "Mousedown", false
+SetVariable
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "StartCourse"
+GetMember
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc03e6
+Pop
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+loc03e6:Not
+If loc03f4
+Push "Mousedown", true
+SetVariable
+}
+loc03f4:SetVariable

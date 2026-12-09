@@ -1,0 +1,111 @@
+ConstantPool "onEnterFrame", "C8Switch", "Switchfunction", "count", "Oh No! The Castle\'s Basement Drain has been opened! All the water will now be drained out!", "PlayMessage", "playpause", "KeySPACE", "KeyZ", "KeyX", "StopMessage", "Course", "Char", "attack"
+GoToLabel "end"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "C8Switch"
+GetMember
+Push true
+Equals2
+Not
+If loc00ff
+Play
+}
+loc00ff:SetVariable
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0298
+Push "count", 0.0
+SetVariable
+Push "Oh No! The Castle\'s Basement Drain has been opened! All the water will now be drained out!", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc01ba
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+loc01ba:PushDuplicate
+If loc01d2
+Pop
+Push 0.0, register1, "KeyX"
+CallMethod
+loc01d2:PushDuplicate
+Not
+If loc01e9
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc01e9:Not
+If loc0297
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0296
+Push register1, "C8Switch", false
+SetMember
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "C8Switch"
+GetMember
+Push true
+Equals2
+Not
+If loc028e
+Play
+}
+loc028e:SetVariable
+GoToLabel "end"
+}
+loc0296:SetVariable
+}
+loc0297:SetVariable
+}
+loc0298:SetVariable
+}
+SetVariable

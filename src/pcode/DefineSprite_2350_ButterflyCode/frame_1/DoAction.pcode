@@ -1,0 +1,184 @@
+ConstantPool "frame", "diff", "count", "count2", "scale", "maxxspeed", "xspeed", "waittime", "num", "movedir", "right", "left", "", "wave", "onEnterFrame", "PauseGame", "BGquality", "LOW", "Detailquality", "clip", "_y", "Math", "sin", "max", "min"
+Push "frame", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "diff", 5
+RandomNumber
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "scale", 40
+RandomNumber
+Push 80
+Add2
+SetVariable
+Push "maxxspeed", "diff"
+GetVariable
+Push 5
+Divide
+Push 0.4
+Add2
+SetVariable
+Push "xspeed", "maxxspeed"
+GetVariable
+SetVariable
+Push "waittime", 25
+RandomNumber
+Push 50
+Add2
+SetVariable
+Push "num", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "num"
+GetVariable
+Push 1
+Equals2
+Not
+If loc016e
+Push "movedir", "right"
+SetVariable
+Jump loc0176
+loc016e:Push "movedir", "left"
+SetVariable
+loc0176:Push "", 3, "scale"
+GetVariable
+SetProperty
+Push "", 2, "scale"
+GetVariable
+SetProperty
+Push "wave", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc038a
+Push register1, "BGquality"
+GetMember
+Push "LOW"
+Equals2
+PushDuplicate
+If loc01e8
+Pop
+Push register1, "Detailquality"
+GetMember
+Push "LOW"
+Equals2
+loc01e8:Not
+If loc01f8
+GotoFrame 6
+Jump loc038a
+loc01f8:Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push "wave", "wave"
+GetVariable
+Push "maxxspeed"
+GetVariable
+Push 5
+Divide
+Add2
+SetVariable
+Push "clip"
+GetVariable
+Push "_y", "wave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+SetMember
+Push "xspeed"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0270
+Push "", 2, "scale"
+GetVariable
+SetProperty
+Jump loc0288
+loc0270:Push "", 2, 0.0, "scale"
+GetVariable
+Subtract
+SetProperty
+loc0288:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "waittime"
+GetVariable
+Greater
+Not
+If loc02db
+Push "movedir"
+GetVariable
+Push "right"
+Equals2
+Not
+If loc02c4
+Push "movedir", "left"
+SetVariable
+Jump loc02cc
+loc02c4:Push "movedir", "right"
+SetVariable
+loc02cc:Push "count", 0.0
+SetVariable
+loc02db:Push "movedir"
+GetVariable
+Push "right"
+Equals2
+Not
+If loc0308
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.1
+Add2
+SetVariable
+Jump loc031e
+loc0308:Push "xspeed", "xspeed"
+GetVariable
+Push 0.1
+Subtract
+SetVariable
+loc031e:Push "xspeed", "xspeed"
+GetVariable
+Push 0.0, "maxxspeed"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push "maxxspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+}
+loc038a:SetVariable

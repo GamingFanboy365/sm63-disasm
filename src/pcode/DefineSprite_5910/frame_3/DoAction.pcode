@@ -1,0 +1,11 @@
+Stop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y", -100
+SetMember

@@ -1,0 +1,57 @@
+ConstantPool "_parent", "idlecount", "idlecounts", "shockwave", "yspeed", "X", "", "_root", "Course", "FrontGFX", "_x", "Char", "Math", "min", "max", "attack"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+SetTarget2
+Push "idlecount", 0.0
+SetVariable
+Push "idlecounts", 0.0
+SetVariable
+Push "shockwave", true
+SetVariable
+Push "yspeed", -12
+SetVariable
+Push "X", "", 0.0
+GetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetVariable
+Push "X", "X"
+GetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 40
+Divide
+SetVariable
+Push "X", 1, "X"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "X", -1, "X"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "attack", false
+SetVariable
+SetTarget ""

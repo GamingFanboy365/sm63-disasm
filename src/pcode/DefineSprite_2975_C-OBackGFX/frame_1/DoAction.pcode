@@ -1,0 +1,5 @@
+Push 55, "Castle Grounds:\r<i>Backyard</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

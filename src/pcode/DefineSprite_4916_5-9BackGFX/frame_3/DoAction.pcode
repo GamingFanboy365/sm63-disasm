@@ -1,0 +1,11 @@
+ConstantPool "Lethal Lava Land:\r<i>Secret of the Fortress</i>", "_root", "AreaTextClipF", "CanSwitchFludd"
+Stop
+Push 30, "Lethal Lava Land:\r<i>Secret of the Fortress</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", false
+SetMember

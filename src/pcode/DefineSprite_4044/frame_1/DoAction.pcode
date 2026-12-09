@@ -1,0 +1,110 @@
+ConstantPool "onEnterFrame", "PauseGame", "ground", "Course", "Char", "charClip", "feet", "box", "hitTest", "attack", "attackFrame", "Dive", "air", "_x", "xspeed"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01d7
+Play
+Push "ground"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc01d2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00f6
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc00f6:PushDuplicate
+Not
+If loc0118
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Dive"
+Equals2
+loc0118:PushDuplicate
+Not
+If loc013a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc013a:Not
+If loc01d2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push 3
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.6
+Multiply
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.8
+Subtract
+SetMember
+loc01d2:Jump loc01d8
+loc01d7:Stop
+}
+loc01d8:SetVariable

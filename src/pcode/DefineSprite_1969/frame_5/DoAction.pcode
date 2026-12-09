@@ -1,0 +1,69 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "KeySPACE", "KeySPIN", "speed", "Course", "Char", "yspeed", "gravity", "xspeed", "KeyDOWN", "go"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc018a
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc00c3
+Pop
+Push 0.0, register1, "KeySPIN"
+CallMethod
+loc00c3:Not
+If loc00f9
+Push register2, "speed", register2, "speed"
+GetMember
+Push 15
+Add2
+SetMember
+Push register2, "speed", register2, "speed"
+GetMember
+Push 0.8
+Multiply
+SetMember
+loc00f9:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0, register1, "gravity"
+GetMember
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push 0.0, register1, "KeyDOWN"
+CallMethod
+Not
+If loc0162
+Push "count", "count"
+GetVariable
+Push 2
+Add2
+SetVariable
+loc0162:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc018a
+Push "go", false
+SetVariable
+Play
+}
+loc018a:SetVariable

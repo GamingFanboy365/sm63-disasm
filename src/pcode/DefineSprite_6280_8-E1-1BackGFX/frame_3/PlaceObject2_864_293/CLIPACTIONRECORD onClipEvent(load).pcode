@@ -1,0 +1,4 @@
+Push "", 7, false
+SetProperty
+Push "mess", "(Hint:  Jumping twice in a row makes you jump higher)"
+SetVariable

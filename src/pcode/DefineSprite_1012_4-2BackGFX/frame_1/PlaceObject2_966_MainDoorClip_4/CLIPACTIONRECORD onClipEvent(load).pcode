@@ -1,0 +1,160 @@
+ConstantPool "doorplace", "4-6-1", "doortype", "_root", "Starnum", "locked", "keytype", "lvl4keyA", "removelock", "openwithkey", "unlockitem", "doorlockfunction", "Course", "Char", "attack", "attackFrame", "Sign", "xspeed", "This Door is Locked! Maybe there\'s a key somewhere nearby", "PlayMessage", "Mariosound", "Sound", "Boo", "attachSound", "start", "MarioVolume", "setVolume", "count", "onEnterFrame", "X", "", "_x", "playpause", "KeyZ", "StopMessage"
+Push "doorplace", "4-6-1"
+SetVariable
+Push "doortype", 5
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 1
+Equals2
+Not
+If loc03de
+Push "locked", true
+SetVariable
+Push "keytype", 1
+SetVariable
+Push "_root"
+GetVariable
+Push "lvl4keyA"
+GetMember
+Push true
+Equals2
+Not
+If loc01ba
+Push "removelock", true
+SetVariable
+loc01ba:Push "openwithkey", true
+SetVariable
+Push "unlockitem", "lvl4keyA"
+SetVariable
+Push "doorlockfunction"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Sign"
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push "This Door is Locked! Maybe there\'s a key somewhere nearby", 1, register2, "PlayMessage"
+CallMethod
+Pop
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Boo", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc0359
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc0359:Not
+If loc03dc
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc03db
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GotoFrame 0
+}
+loc03db:SetVariable
+}
+loc03dc:SetVariable
+}
+SetVariable
+loc03de:

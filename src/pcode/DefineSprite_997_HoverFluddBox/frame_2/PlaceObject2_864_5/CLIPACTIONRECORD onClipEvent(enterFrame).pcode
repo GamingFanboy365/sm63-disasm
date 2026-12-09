@@ -1,0 +1,79 @@
+ConstantPool "_root", "Course", "Mario", "_y", "coursescale", "_x", "this", "hitTest", "yspeed", "_parent", "play"
+Push true, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Mario"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Mario"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc010d
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Mario"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Greater
+loc010d:Not
+If loc0146
+Push 0.0, "_parent"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Mario"
+GetMember
+Push "yspeed", -6
+SetMember
+loc0146:

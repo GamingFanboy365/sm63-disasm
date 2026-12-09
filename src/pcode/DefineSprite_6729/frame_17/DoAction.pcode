@@ -1,0 +1,13 @@
+ConstantPool "onEnterFrame", "_parent", "_xscale"
+Push "onEnterFrame", null
+SetVariable
+Stop
+Push "_parent"
+GetVariable
+Push "_xscale", "_parent"
+GetVariable
+Push "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember

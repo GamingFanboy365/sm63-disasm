@@ -1,0 +1,90 @@
+ConstantPool "st", "unknown", "num", "i", "_root", "Star", "_parent", "shine", "gotoAndStop"
+Push "st", 58
+SetVariable
+Push "unknown", true
+SetVariable
+Push "num", 0.0
+SetVariable
+Push "i", 0.0
+SetVariable
+loc006c:Push "i"
+GetVariable
+Push 3
+Less2
+Not
+If loc00c8
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "st"
+GetVariable
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc00b9
+Push "unknown", false
+SetVariable
+Push "num", "num"
+GetVariable
+Increment
+SetVariable
+loc00b9:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc006c
+loc00c8:Push "unknown"
+GetVariable
+Push true
+Equals2
+Not
+If loc00e0
+Stop
+Jump loc00e5
+loc00e0:GotoFrame 1
+loc00e5:Push "num"
+GetVariable
+Push 3
+Equals2
+Not
+If loc016e
+Push "i", 0.0
+SetVariable
+loc0109:Push "i"
+GetVariable
+Push 3
+Less2
+Not
+If loc016e
+Push "_parent"
+GetVariable
+Push "st"
+GetVariable
+Push "i"
+GetVariable
+Add2
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "_parent"
+GetVariable
+Push "st"
+GetVariable
+Push "i"
+GetVariable
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0109
+loc016e:

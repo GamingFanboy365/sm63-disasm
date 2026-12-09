@@ -1,0 +1,11 @@
+ConstantPool "onEnterFrame", "", "speed"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "", 10, "", 10
+GetProperty
+Push register1, "speed"
+GetMember
+Add2
+SetProperty
+}
+SetVariable

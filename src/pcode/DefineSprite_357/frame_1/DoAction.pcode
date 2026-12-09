@@ -1,0 +1,5 @@
+Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+GotoFrame2 false, false

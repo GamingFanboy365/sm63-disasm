@@ -1,0 +1,284 @@
+ConstantPool "_root", "Starnum", "staramount", "", "frame", "idle", "Mood", "Sad", "M1Moo", "Talk", "M1Txt", "....For the past several years, the Bullies and Toads have lived peacefully among each other.", "M1Sta", "BP", "M1End", "M2Moo", "Mad", "M2Txt", "........But with the arrival of these 5 Shine Sprites, somehow the Bullies have turned evil.", "M2Sta", "M2End", "M3Moo", "M3Txt", "............The Bully-Toad War (initials are B.T.W.) started and has been raging on for sometime now....", "M3Sta", "M3End", "M4Moo", "Happy", "M4Txt", "...But I think an end is in sight!!!! You see......", "M4Sta", "M4End", "M5Moo", "M5Txt", "......One of our Toad sqaudrons managed to inflitrate the Bully Tower;  he found this <b>Key</b>, it in doing so, got himself badly injured.", "M5Sta", "M5End", "M6Moo", "M6Txt", "The Bully\'s Door is unlocked!  But we don\'t have anybody else to infiltrate", "M6Sta", "M6End", "M7Moo", "M7Txt", "<b>We need you to finally end this War.</b>\r<i>(Plus, you get to keep the Shine Sprite)</i>", "M7Sta", "M7End", ".......Something\'s been going on with the Volcano recently....", "........Could you go over there and check out what\'s going on?", ".......There is a Secret Passage way in this fortress......", "........It\'s location was passed down through generations, but eventually it got lost.", ".....I have no idea where the Secret of the Fortress is...", ".......I\'m sorry, but there\'s nothing I can help you with........."
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 1
+Equals2
+Not
+If loc0730
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "....For the past several years, the Bullies and Toads have lived peacefully among each other."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "........But with the arrival of these 5 Shine Sprites, somehow the Bullies have turned evil."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "............The Bully-Toad War (initials are B.T.W.) started and has been raging on for sometime now...."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "...But I think an end is in sight!!!! You see......"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "......One of our Toad sqaudrons managed to inflitrate the Bully Tower;  he found this <b>Key</b>, it in doing so, got himself badly injured."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "The Bully\'s Door is unlocked!  But we don\'t have anybody else to infiltrate"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "<b>We need you to finally end this War.</b>\r<i>(Plus, you get to keep the Shine Sprite)</i>"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0998
+loc0730:Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 2
+Equals2
+Not
+If loc080d
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......Something\'s been going on with the Volcano recently...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "........Could you go over there and check out what\'s going on?"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0998
+loc080d:Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 5
+Equals2
+Not
+If loc092c
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......There is a Secret Passage way in this fortress......"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "........It\'s location was passed down through generations, but eventually it got lost."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", ".....I have no idea where the Secret of the Fortress is..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0998
+loc092c:Push "", 2, -100
+SetProperty
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......I\'m sorry, but there\'s nothing I can help you with........."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+loc0998:

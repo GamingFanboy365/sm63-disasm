@@ -1,0 +1,196 @@
+ConstantPool "restartvar", "onEnterFrame", "restart", "num", "Green PL Animate", "clip", "DirectionX", "LDItemArray", "DirectionY", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "scale", "touchngo", "Boolean", "disapearcount", "Start2", "clip2", "gotoAndStop"
+Push "restartvar", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "restartvar"
+GetVariable
+Push true
+Equals2
+Not
+If loc0121
+Push 0.0, "restart"
+CallFunction
+Pop
+Push "onEnterFrame", null
+SetVariable
+loc0121:Push "restartvar", true
+SetVariable
+}
+SetVariable
+Push "restart"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "num"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0358
+Push "Green PL Animate"
+Trace
+Push "clip"
+GetVariable
+Push "DirectionX", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 9
+GetMember
+ToString
+SetMember
+Push "clip"
+GetVariable
+Push "DirectionY", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 10
+GetMember
+ToString
+SetMember
+Push "clip"
+GetVariable
+Push "distanceX", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 5
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "distanceY", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 6
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "accelX", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 11
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "accelY", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 11
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "speedX", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "speedY", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "Xoffstart", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 7
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "Yoffstart", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 8
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "scale", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 12
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "touchngo", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 13
+GetMember
+ToNumber
+Push 1, "Boolean"
+CallFunction
+SetMember
+Push "clip"
+GetVariable
+Push "disapearcount", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 14
+GetMember
+ToNumber
+SetMember
+Push 0.0, "clip"
+GetVariable
+Push "Start2"
+CallMethod
+Pop
+Push register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 12
+GetMember
+ToNumber
+Push 1, "clip2"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc0358:SetVariable

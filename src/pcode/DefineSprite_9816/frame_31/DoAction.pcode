@@ -1,0 +1,5 @@
+Push 15
+RandomNumber
+Push 30
+Add2
+GotoFrame2 false, true

@@ -1,0 +1,11 @@
+Push "starnum", 15
+SetVariable
+Push "_parent"
+GetVariable
+Push "star", "this"
+GetVariable
+SetMember
+Push "invis", true
+SetVariable
+Push "timecount", 0.0
+SetVariable

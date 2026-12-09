@@ -1,0 +1,10 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "m"
+GetMember
+Push "filem"
+GetMember
+Push "Mode", "deleting"
+SetMember
+}
+SetVariable

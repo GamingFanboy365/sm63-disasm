@@ -1,0 +1,38 @@
+ConstantPool "onEnterFrame", "PauseGame", "playpause", "Course", "Char", "yspeed", "chargeframe", ""
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc007a
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc007a:Not
+If loc00c8
+NextFrame
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.97
+Multiply
+SetMember
+Push register2, "chargeframe", "", 4
+GetProperty
+SetMember
+Jump loc00c9
+loc00c8:Stop
+}
+loc00c9:SetVariable

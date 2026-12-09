@@ -1,0 +1,136 @@
+ConstantPool "_parent", "toadmove4", "this", "_y", "staramount", "count2", "speed", "OEF2", "", "frame", "walk", "Mood", "Mad", "M1Moo", "Crazy", "M1Txt", "....Oh No!!!!....", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", ".......I was told to deliver this letter to General Pepper, Commander-in-Cheif of the Cornerian Defense Forces.....", "M2Sta", "M2End", "M3Moo", "M3Txt", "......But I have no idea what a Corneria is!!", "M3Sta", "M3End", "M4Moo", "M4Txt", "......................My only hint was to \"Do a Barrel Roll!\" .................... What does that Mean!?!?!", "M4Sta", "M4End"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0209
+Pop
+Push "_parent"
+GetVariable
+Push "toadmove4"
+GetMember
+Push undefined
+Equals2
+loc0209:Not
+If loc022e
+Push "this"
+GetVariable
+Push "_y", -172
+SetMember
+Push "_parent"
+GetVariable
+Push "toadmove4", true
+SetMember
+loc022e:Push "staramount", 15
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "speed", 2
+SetVariable
+Push "OEF2"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 60
+Greater
+Not
+If loc02c2
+Push "count2", 0.0
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc02c2:Push "", 2, "speed"
+GetVariable
+Push 50
+Multiply
+SetProperty
+}
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "....Oh No!!!!...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", ".......I was told to deliver this letter to General Pepper, Commander-in-Cheif of the Cornerian Defense Forces....."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Crazy"
+SetVariable
+Push "M3Txt", "......But I have no idea what a Corneria is!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "......................My only hint was to \"Do a Barrel Roll!\" .................... What does that Mean!?!?!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

@@ -1,0 +1,243 @@
+ConstantPool "count", "CheckNextMode", "defeatedcount", "NextMode", "BlueCoinSummon", "GoombaSummon", "_x", "_y", "yspeed", "xspeed", "explodetype", "Goomba", "Course", "FrontGFX", "getNextHighestDepth", "Triangle", "KamekTriangleAttack", "attachMovie", "onscreencount", "BobombSummon", "Bobomb", "BombSummon", "small", "bounce", "BackGFX", "BlueCoin"
+Stop
+Push "count", 0.0
+SetVariable
+Push "CheckNextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc0149
+Push true
+Return
+loc0149:Push false
+Return
+}
+SetVariable
+Push "NextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc02f5
+GoToLabel "m2"
+Push 0.0, "BlueCoinSummon"
+CallFunction
+Pop
+Push "CheckNextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 20
+Less2
+Not
+Not
+If loc01bc
+Push true
+Return
+loc01bc:Push false
+Return
+}
+SetVariable
+Push "NextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 20
+Greater
+Not
+If loc02f4
+GoToLabel "m3"
+Push 0.0, "BlueCoinSummon"
+CallFunction
+Pop
+Push "CheckNextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 30
+Less2
+Not
+Not
+If loc022e
+Push true
+Return
+loc022e:Push false
+Return
+}
+SetVariable
+Push "NextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 30
+Greater
+Not
+If loc02f3
+GoToLabel "m5"
+Push 0.0, "BlueCoinSummon"
+CallFunction
+Pop
+Push "CheckNextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 45
+Less2
+Not
+Not
+If loc02a0
+Push true
+Return
+loc02a0:Push false
+Return
+}
+SetVariable
+Push "NextMode"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "defeatedcount"
+GetMember
+Push 45
+Greater
+Not
+If loc02f2
+GoToLabel "m7"
+Push 0.0, "BlueCoinSummon"
+CallFunction
+Pop
+Push "NextMode", null
+SetVariable
+Push "CheckNextMode", null
+SetVariable
+}
+loc02f2:SetVariable
+}
+loc02f3:SetVariable
+}
+loc02f4:SetVariable
+}
+loc02f5:SetVariable
+Push "GoombaSummon"
+DefineFunction2 "", 4, 12, true, true, true, false, true, false, true, false, false, 10, "X", 9, "Y", 8, "Xvel", 11, "Yvel" {
+Push "_x", register10, "_y", register9, "yspeed", register11, "xspeed", register8, "explodetype", "Goomba", 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Triangle", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "KamekTriangleAttack", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register2, "onscreencount", register2, "onscreencount"
+GetMember
+Increment
+SetMember
+}
+SetVariable
+Push "BobombSummon"
+DefineFunction2 "", 4, 12, true, true, true, false, true, false, true, false, false, 10, "X", 9, "Y", 8, "Xvel", 11, "Yvel" {
+Push "_x", register10, "_y", register9, "yspeed", register11, "xspeed", register8, "explodetype", "Bobomb", 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Triangle", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "KamekTriangleAttack", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register2, "onscreencount", register2, "onscreencount"
+GetMember
+Increment
+SetMember
+}
+SetVariable
+Push "BombSummon"
+DefineFunction2 "", 4, 11, false, true, true, false, true, false, true, false, false, 9, "X", 8, "Y", 7, "Xvel", 10, "Yvel" {
+Push "_x", register9, "_y", register8, "yspeed", register10, "xspeed", register7, "explodetype", "small", 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Triangle", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "KamekTriangleAttack", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push "BlueCoinSummon"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "_x", 425, 500
+RandomNumber
+Add2
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BlueCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BlueCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable

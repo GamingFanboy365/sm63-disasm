@@ -1,0 +1,31 @@
+ConstantPool "Switchfunction", "Course", "BackGFX", "M2-1-SPL1I", "nextFrame", "onEnterFrame", "_currentframe"
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "M2-1-SPL1I"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "M2-1-SPL1I"
+GetMember
+Push "_currentframe"
+GetMember
+Push 1
+Equals2
+Not
+If loc00c1
+Play
+}
+loc00c1:SetVariable
+}
+SetVariable

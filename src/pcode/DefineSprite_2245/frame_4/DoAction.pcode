@@ -1,0 +1,7 @@
+ConstantPool "_parent", "frame", "swim"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "frame", "swim"
+SetMember

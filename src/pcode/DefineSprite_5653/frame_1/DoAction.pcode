@@ -1,0 +1,67 @@
+ConstantPool "onEnterFrame", "PauseGame", "_parent", "yspeed", "xspeed", "_root", "bgsoundFX", "this", "Sound", "flippers", "attachSound", "start", "BgVolume", "setVolume"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00cb
+Push register2, "_parent"
+GetMember
+Push "yspeed", register2, "_parent"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.8
+Multiply
+SetMember
+Play
+Jump loc00cc
+loc00cb:Stop
+}
+loc00cc:SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "yspeed", 5
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "flippers", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

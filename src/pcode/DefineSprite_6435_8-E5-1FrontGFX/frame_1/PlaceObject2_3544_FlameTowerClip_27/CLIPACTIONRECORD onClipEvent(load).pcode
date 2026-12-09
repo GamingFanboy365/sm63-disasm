@@ -1,0 +1,4 @@
+Push "OffWait", 92
+SetVariable
+Push "OnWait", "endless"
+SetVariable

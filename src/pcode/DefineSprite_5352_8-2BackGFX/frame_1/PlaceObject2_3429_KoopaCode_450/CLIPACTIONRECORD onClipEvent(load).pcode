@@ -1,0 +1,4 @@
+Push "State", "Flying"
+SetVariable
+Push "", 2, -100
+SetProperty

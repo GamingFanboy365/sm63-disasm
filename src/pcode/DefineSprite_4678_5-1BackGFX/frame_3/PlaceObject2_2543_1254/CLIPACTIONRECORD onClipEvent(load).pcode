@@ -1,0 +1,40 @@
+ConstantPool "frame", "idle", "Mood", "Mad", "M1Moo", "Talk", "M1Txt", ".......Right now, we\'re in the middle of a War;  can\'t you see?", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", ".......If you need something, please talk to our General inside this Fortress.", "M2Sta", "M2End"
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......Right now, we\'re in the middle of a War;  can\'t you see?"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", ".......If you need something, please talk to our General inside this Fortress."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

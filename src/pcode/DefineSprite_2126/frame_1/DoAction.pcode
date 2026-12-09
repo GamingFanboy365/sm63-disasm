@@ -1,0 +1,65 @@
+ConstantPool "url2", "_root", "_url", "url", ".", "split", "passed", "Originally obtained from Newgrounds.com", "i", "length", "toLowerCase", "ungrounded", "Newgrounds.com Version.", "charAt", "c", "Running off of computer. Originally obtained from Newgrounds.com"
+Push "url2", "_root"
+GetVariable
+Push "_url"
+GetMember
+SetVariable
+Push "url", ".", 1, "url2"
+GetVariable
+Push "split"
+CallMethod
+SetVariable
+Push "passed", "Originally obtained from Newgrounds.com"
+SetVariable
+Push "i", 0.0
+SetVariable
+loc010e:Push "i"
+GetVariable
+Push "url"
+GetVariable
+Push "length"
+GetMember
+Less2
+Not
+If loc0183
+Push 0.0, "url"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+Push "toLowerCase"
+CallMethod
+Trace
+Push 0.0, "url"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+Push "toLowerCase"
+CallMethod
+Push "ungrounded"
+Equals2
+Not
+If loc0174
+Push "passed", "Newgrounds.com Version."
+SetVariable
+loc0174:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc010e
+loc0183:Push 0.0, 8, 1, "url2"
+GetVariable
+Push "charAt"
+CallMethod
+Push "toLowerCase"
+CallMethod
+Push "c"
+Equals2
+Not
+If loc01bc
+Push "passed", "Running off of computer. Originally obtained from Newgrounds.com"
+SetVariable
+loc01bc:Push "passed"
+GetVariable
+Trace

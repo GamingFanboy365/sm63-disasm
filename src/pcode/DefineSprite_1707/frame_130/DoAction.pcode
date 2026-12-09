@@ -1,0 +1,13 @@
+ConstantPool "_root", "newstar", "Course", "Char", "attack"
+Push "_root"
+GetVariable
+Push "newstar", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember

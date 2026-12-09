@@ -1,0 +1,18 @@
+ConstantPool "_parent", "_y", "_x", "BombSummon"
+Push 0.0, 0.0, "_parent"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Push 395
+Subtract
+Push 4, "_parent"
+GetVariable
+Push "BombSummon"
+CallMethod
+Pop

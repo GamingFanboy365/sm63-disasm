@@ -1,0 +1,243 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "air", "KeyUP", "KeyTapUP", "KeyRIGHT", "KeyLEFT", "walk", "front", "warppipe", "xspeed", "far", "attackFrame", "FarDoor", "Door", "door", "doorplace", "KeyDOWN", "KeyTapDOWN", "FrontDoor", "WarpPipe"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc043d
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc014f
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc014f:PushDuplicate
+Not
+If loc0171
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0171:Not
+If loc043d
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+If loc01a0
+Pop
+Push 0.0, register2, "KeyTapUP"
+CallMethod
+loc01a0:PushDuplicate
+Not
+If loc01ba
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc01ba:PushDuplicate
+Not
+If loc01d4
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc01d4:PushDuplicate
+Not
+If loc01e9
+Pop
+Push "walk"
+GetVariable
+Push "front"
+StrictEquals
+Not
+loc01e9:PushDuplicate
+Not
+If loc01fe
+Pop
+Push "walk"
+GetVariable
+Push "warppipe"
+StrictEquals
+Not
+loc01fe:Not
+If loc028b
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push "walk"
+GetVariable
+Push "far"
+Equals2
+Not
+If loc0264
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FarDoor"
+SetMember
+Jump loc027a
+loc0264:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Door"
+SetMember
+loc027a:Push register2, "door", "doorplace"
+GetVariable
+SetMember
+Play
+Jump loc043d
+loc028b:Push "walk"
+GetVariable
+Push "front"
+Equals2
+PushDuplicate
+Not
+If loc02c8
+Pop
+Push 0.0, register2, "KeyDOWN"
+CallMethod
+PushDuplicate
+If loc02c8
+Pop
+Push 0.0, register2, "KeyTapDOWN"
+CallMethod
+loc02c8:PushDuplicate
+Not
+If loc02e2
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc02e2:PushDuplicate
+Not
+If loc02fc
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc02fc:PushDuplicate
+Not
+If loc0311
+Pop
+Push "walk"
+GetVariable
+Push "warppipe"
+StrictEquals
+Not
+loc0311:Not
+If loc0371
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FrontDoor"
+SetMember
+Push register2, "door", "doorplace"
+GetVariable
+SetMember
+Play
+Jump loc043d
+loc0371:Push "walk"
+GetVariable
+Push "warppipe"
+Equals2
+PushDuplicate
+Not
+If loc03ae
+Pop
+Push 0.0, register2, "KeyDOWN"
+CallMethod
+PushDuplicate
+If loc03ae
+Pop
+Push 0.0, register2, "KeyTapDOWN"
+CallMethod
+loc03ae:PushDuplicate
+Not
+If loc03c8
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc03c8:PushDuplicate
+Not
+If loc03e2
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc03e2:Not
+If loc043d
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "WarpPipe"
+SetMember
+Push register2, "door", "doorplace"
+GetVariable
+SetMember
+Play
+}
+loc043d:SetVariable

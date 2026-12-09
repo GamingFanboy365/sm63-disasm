@@ -1,0 +1,36 @@
+ConstantPool "_root", "playpause", "Camcenter", "none", "StartBossMusic", "onEnterFrame", "PauseGame", "_parent", "_alpha"
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "_root"
+GetVariable
+Push "Camcenter", "none"
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StartBossMusic"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc00b5
+Stop
+Jump loc00d8
+loc00b5:Push register2, "_parent"
+GetMember
+Push "_alpha", register2, "_parent"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Play
+}
+loc00d8:SetVariable

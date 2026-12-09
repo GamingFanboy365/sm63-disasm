@@ -1,0 +1,190 @@
+ConstantPool "this", "_xscale", "_y", "staramount", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "I just got a copy of Super Smash Bros. Brawl yesterday!", "M1Sta", "BP", "M1End", "M2Moo", "Mad", "M2Txt", "....Why am I not a playable character!?!?!", "M2Sta", "M2End", "M3Moo", "Talk", "M3Txt", "I mean, well.......", "M3Sta", "M3End", "M4Moo", "Crazy", "M4Txt", " It\'s just a perfect idea!!!!", "M4Sta", "M4End", "M5Moo", "M5Txt", "My B-down would be \"Mushroom\" where I grow large and strong for a few seconds", "M5Sta", "M5End", "M6Moo", "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy.", "M6Sta", "M6End", "M7Moo", "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,", "M7Sta", "M7End", "M8Moo", "M8Txt", "And My B-neutral would be \"Princess Peach\" where I pull out Princess Peach and uses her as a Shield to oncoming attacks!", "M8Sta", "M8End", "M9Moo", "M9Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\"", "M9Sta", "M9End", "M10Moo", "M10Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!oneoneone!\"", "M10Sta", "M10End"
+Push "this"
+GetVariable
+Push "_xscale", -100
+SetMember
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0402
+Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc0402:Push "staramount", 13
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "I just got a copy of Super Smash Bros. Brawl yesterday!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "....Why am I not a playable character!?!?!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "I mean, well......."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Crazy"
+SetVariable
+Push "M4Txt", " It\'s just a perfect idea!!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "My B-down would be \"Mushroom\" where I grow large and strong for a few seconds"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8Moo", "Mad"
+SetVariable
+Push "M8Txt", "And My B-neutral would be \"Princess Peach\" where I pull out Princess Peach and uses her as a Shield to oncoming attacks!"
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Moo", "Crazy"
+SetVariable
+Push "M9Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\""
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M10Moo", "Crazy"
+SetVariable
+Push "M10Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!oneoneone!\""
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

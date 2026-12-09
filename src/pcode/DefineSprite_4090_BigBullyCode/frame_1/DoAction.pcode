@@ -1,0 +1,79 @@
+ConstantPool "scale", "Direction", "", "restartvars", "deadcount", "xspeed", "yspeed", "hurt", "frame", "idle", "tall", "wide", "stun", "HP", "jumpy", "udefined", "saveY", "saveX"
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0093
+Push "scale", 2
+SetVariable
+loc0093:Push "Direction"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00af
+Push "Direction", 1
+SetVariable
+loc00af:Push "", 3, "scale"
+GetVariable
+Push 50
+Multiply
+SetProperty
+Push "", 2, "scale"
+GetVariable
+Push 50
+Multiply
+Push "Direction"
+GetVariable
+Multiply
+SetProperty
+Push "restartvars"
+DefineFunction "", 0 {
+Push "deadcount", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "hurt", false
+SetVariable
+Push "frame", "idle"
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 50
+Multiply
+SetProperty
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "wide", 15, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "stun", 0.0
+SetVariable
+Push "HP", 3
+SetVariable
+Push "jumpy"
+GetVariable
+Push "udefined"
+GetVariable
+Equals2
+Not
+If loc019b
+Push "jumpy", -19
+SetVariable
+loc019b:Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable
+}
+SetVariable
+Push 0.0, "restartvars"
+CallFunction
+Pop

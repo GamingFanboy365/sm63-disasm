@@ -1,0 +1,110 @@
+ConstantPool "count", "waitcount", "_root", "Course", "Char", "charClip", "body", "this", "Rbox", "hitTest", "_parent", "CheckNextMode", "num"
+PrevFrame
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "waitcount"
+GetVariable
+Greater
+PushDuplicate
+If loc00b5
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "Rbox"
+GetMember
+Push "hitTest"
+CallMethod
+loc00b5:Not
+If loc01e6
+Push 0.0, "_parent"
+GetVariable
+Push "CheckNextMode"
+CallMethod
+Push false
+Equals2
+Not
+If loc01dd
+Push "num", 6
+RandomNumber
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "Rbox"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc012e
+Push "num", 5
+SetVariable
+loc012e:Push "num"
+GetVariable
+Push 0.0
+Equals2
+PushDuplicate
+If loc0157
+Pop
+Push "num"
+GetVariable
+Push 1
+Equals2
+loc0157:Not
+If loc016e
+GoToLabel "Rgoomba"
+Play
+Jump loc01d8
+loc016e:Push "num"
+GetVariable
+Push 2
+Equals2
+PushDuplicate
+If loc0193
+Pop
+Push "num"
+GetVariable
+Push 3
+Equals2
+loc0193:Not
+If loc01aa
+GoToLabel "Rbobomb"
+Play
+Jump loc01d8
+loc01aa:Push "num"
+GetVariable
+Push 4
+Equals2
+Not
+If loc01ce
+GoToLabel "Rbomb"
+Play
+Jump loc01d8
+loc01ce:GoToLabel "Rwarp"
+Play
+loc01d8:Jump loc01e6
+loc01dd:GoToLabel "Rend"
+Play
+loc01e6:

@@ -1,0 +1,271 @@
+ConstantPool "AutoQuality", "customItems", "caption", "Turn Auto Quality Off", "Turn Auto Quality On", "MuteBGMusic", "Unmute Background Music", "Mute Background Music", "separatorBefore", "enabled", "StopBGsong", "PlayMusicAndIntro", "_quality", "LOW", "BGquality", "MEDIUM", "HIGH", "BEST", "*", "System", "security", "allowDomain", "http://runouw.com/crossdomain.xml", "loadPolicyFile", "newMenu", "menuHandler", "ContextMenu", "hideBuiltInItems", "showItem", "ContextHomepage", "Runouw\'s Website", "ContextMenuItem", "push", "ContextAutoQuality", "ContextMuteBGMusic", "ContextQualityLow", "Low Quality", "ContextQualityMedium", "Medium Quality", "ContextQualityHigh", "High Quality", "ContextQualityBest", "Best Quality", "this", "menu", "block1", "block2", "block3", "block3count", "_root", "TotalCoins", "onEnterFrame", "percentloaded", "getBytesLoaded", "getBytesTotal", "Math", "round", "percenttext"
+DefineFunction2 "menuHandler", 2, 3, false, true, true, false, true, false, true, false, false, 0, "obj", 2, "menuObj" {
+Push register1, "AutoQuality"
+GetMember
+Push true
+Equals2
+Not
+If loc032f
+Push register2, "customItems"
+GetMember
+Push 1
+GetMember
+Push "caption", "Turn Auto Quality Off"
+SetMember
+Jump loc0348
+loc032f:Push register2, "customItems"
+GetMember
+Push 1
+GetMember
+Push "caption", "Turn Auto Quality On"
+SetMember
+loc0348:Push register1, "MuteBGMusic"
+GetMember
+Push true
+Equals2
+Not
+If loc037a
+Push register2, "customItems"
+GetMember
+Push 2
+GetMember
+Push "caption", "Unmute Background Music"
+SetMember
+Jump loc0393
+loc037a:Push register2, "customItems"
+GetMember
+Push 2
+GetMember
+Push "caption", "Mute Background Music"
+SetMember
+loc0393:Push register2, "customItems"
+GetMember
+Push 1
+GetMember
+Push "separatorBefore", true
+SetMember
+Push register2, "customItems"
+GetMember
+Push 3
+GetMember
+Push "separatorBefore", true
+SetMember
+Push register2, "customItems"
+GetMember
+Push 4
+GetMember
+Push "enabled", true
+SetMember
+Push register2, "customItems"
+GetMember
+Push 5
+GetMember
+Push "enabled", true
+SetMember
+Push register2, "customItems"
+GetMember
+Push 6
+GetMember
+Push "enabled", true
+SetMember
+Push register2, "customItems"
+GetMember
+Push 7
+GetMember
+Push "enabled", true
+SetMember
+}
+DefineFunction "ContextHomepage", 2, "obj" , "item"  {
+GetURL "http://www.runouw.com", "_blank"
+}
+DefineFunction "ContextEmail", 2, "obj" , "item"  {
+}
+DefineFunction2 "ContextAutoQuality", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "AutoQuality", register1, "AutoQuality"
+GetMember
+Not
+SetMember
+}
+DefineFunction2 "ContextMuteBGMusic", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "MuteBGMusic", register1, "MuteBGMusic"
+GetMember
+Not
+SetMember
+Push register1, "MuteBGMusic"
+GetMember
+Push true
+Equals2
+Not
+If loc051d
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Jump loc052f
+loc051d:Push 0.0, register1, "PlayMusicAndIntro"
+CallMethod
+Pop
+}
+loc052f:DefineFunction2 "ContextQualityLow", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "_quality", "LOW"
+SetMember
+Push register1, "BGquality", "LOW"
+SetMember
+}
+DefineFunction2 "ContextQualityMedium", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "_quality", "MEDIUM"
+SetMember
+Push register1, "BGquality", "MEDIUM"
+SetMember
+}
+DefineFunction2 "ContextQualityHigh", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "_quality", "HIGH"
+SetMember
+Push register1, "BGquality", "HIGH"
+SetMember
+}
+DefineFunction2 "ContextQualityBest", 2, 2, false, true, true, false, true, false, true, false, false, 0, "obj", 0, "item" {
+Push register1, "_quality", "BEST"
+SetMember
+Push register1, "BGquality", "HIGH"
+SetMember
+}
+Stop
+Push "*", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowDomain"
+CallMethod
+Pop
+Push "http://runouw.com/crossdomain.xml", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "loadPolicyFile"
+CallMethod
+Pop
+Push "newMenu", "menuHandler"
+GetVariable
+Push 1, "ContextMenu"
+NewObject
+DefineLocal
+Push 0.0, "newMenu"
+GetVariable
+Push "hideBuiltInItems"
+CallMethod
+Pop
+Push "showItem", true
+DefineLocal
+Push "ContextHomepage"
+GetVariable
+Push "Runouw\'s Website", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextAutoQuality"
+GetVariable
+Push "Turn Auto Quality On", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextMuteBGMusic"
+GetVariable
+Push "Mute Background Music", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextQualityLow"
+GetVariable
+Push "Low Quality", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextQualityMedium"
+GetVariable
+Push "Medium Quality", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextQualityHigh"
+GetVariable
+Push "High Quality", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "ContextQualityBest"
+GetVariable
+Push "Best Quality", 2, "ContextMenuItem"
+NewObject
+Push 1, "newMenu"
+GetVariable
+Push "customItems"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "menu", "newMenu"
+GetVariable
+SetMember
+Push "block1", false
+SetVariable
+Push "block2", false
+SetVariable
+Push "block3", false
+SetVariable
+Push "block3count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "TotalCoins", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "percentloaded", 0.0, register1, "getBytesLoaded"
+CallMethod
+Push 0.0, register1, "getBytesTotal"
+CallMethod
+Divide
+Push 100
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "percenttext", "percentloaded"
+GetVariable
+SetVariable
+}
+SetVariable

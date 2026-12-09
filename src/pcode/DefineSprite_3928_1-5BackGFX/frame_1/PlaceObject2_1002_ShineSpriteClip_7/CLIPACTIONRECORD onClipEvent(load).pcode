@@ -1,0 +1,7 @@
+Push "starnum", 5
+SetVariable
+Push "_parent"
+GetVariable
+Push "star", "this"
+GetVariable
+SetMember

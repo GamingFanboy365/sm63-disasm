@@ -1,0 +1,41 @@
+ConstantPool "_root", "Course", "Platforms", "_currentframe", "", "this", "_y", "swapDepths", "removeMovieClip"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_currentframe"
+GetMember
+Push 1
+StrictEquals
+Not
+Not
+If loc00f3
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc00f3
+Push "this"
+GetVariable
+Push "_y", 2000
+SetMember
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc00f3:

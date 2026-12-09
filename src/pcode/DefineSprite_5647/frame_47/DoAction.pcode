@@ -1,0 +1,24 @@
+ConstantPool "onEnterFrame", "PauseGame", "", "rotto", "speed"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc007b
+Push "", 10, "", 10
+GetProperty
+Push "", 10
+GetProperty
+Push "rotto"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Subtract
+SetProperty
+}
+loc007b:SetVariable

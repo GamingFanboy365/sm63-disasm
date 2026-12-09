@@ -1,0 +1,35 @@
+ConstantPool "_x", "_y", "bounce", "_root", "Course", "BackGFX", "getNextHighestDepth", "BlueCoin", "attachMovie"
+Push "_x", 425, 500
+RandomNumber
+Add2
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BlueCoin", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BlueCoin", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

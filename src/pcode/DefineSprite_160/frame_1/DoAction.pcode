@@ -1,0 +1,76 @@
+ConstantPool "onEnterFrame", "frame", "Waterpercent", "Math", "round", "max", "min", "cl", "gotoAndStop", "percentnum", "powernum", "Power", "TotalPower", "Fluddpow", ""
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frame", register1, "Waterpercent"
+GetMember
+Push 5
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "frame", 2, "frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "frame", 500, "frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "cl"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "percentnum", register1, "Waterpercent"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "powernum", register1, "Power"
+GetMember
+Push register1, "TotalPower"
+GetMember
+Divide
+Push 100
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Add2
+SetVariable
+Push register1, "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc0199
+GotoFrame 1
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Fluddpow"
+GetMember
+Push ""
+StrictEquals
+Not
+Not
+If loc0198
+GotoFrame 0
+}
+loc0198:SetVariable
+}
+loc0199:SetVariable

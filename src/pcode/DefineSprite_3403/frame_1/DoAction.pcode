@@ -1,0 +1,21 @@
+ConstantPool "", "onEnterFrame", "PauseGame"
+Push "", 0.0, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0087
+Push "", 0.0, "", 0.0
+GetProperty
+Push 0.8571428571428571
+Subtract
+SetProperty
+Play
+Jump loc0088
+loc0087:Stop
+}
+loc0088:SetVariable

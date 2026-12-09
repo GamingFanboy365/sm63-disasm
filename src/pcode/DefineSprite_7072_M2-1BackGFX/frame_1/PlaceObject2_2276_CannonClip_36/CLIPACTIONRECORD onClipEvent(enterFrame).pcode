@@ -1,0 +1,28 @@
+ConstantPool "firstrun", "", "_root", "M2-1WaterLevel", "Course", "Platforms", "cannon", "gotoAndStop"
+Push "firstrun"
+GetVariable
+Push false
+Equals2
+Not
+If loc00a8
+Push "", 1, "_root"
+GetVariable
+Push "M2-1WaterLevel"
+GetMember
+Push 420
+Add2
+SetProperty
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "cannon"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "firstrun", true
+SetVariable
+loc00a8:

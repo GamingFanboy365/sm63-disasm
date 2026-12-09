@@ -1,0 +1,4 @@
+Push "walkspeed", 0.0
+SetVariable
+Push "WalkDistance", 0.0
+SetVariable

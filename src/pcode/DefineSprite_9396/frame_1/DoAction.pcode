@@ -1,0 +1,68 @@
+ConstantPool "tens", "_root", "File", "_parent", "file", "TotalStars", "Math", "floor", "ones", "t", "gotoAndStop", "o"
+Push "tens", "_root"
+GetVariable
+Push "File", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "file"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push 10
+Divide
+Push 1, "Math"
+GetVariable
+Push "floor"
+CallMethod
+SetVariable
+Push "ones", "_root"
+GetVariable
+Push "File", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "file"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push "tens"
+GetVariable
+Push 10
+Multiply
+Subtract
+SetVariable
+Push "tens"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc00f6
+Push 11, 1, "t"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Jump loc0117
+loc00f6:Push "tens"
+GetVariable
+Push 1
+Add2
+Push 1, "t"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0117:Push "ones"
+GetVariable
+Push 1
+Add2
+Push 1, "o"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

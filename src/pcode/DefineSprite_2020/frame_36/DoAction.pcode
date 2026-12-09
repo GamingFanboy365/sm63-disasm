@@ -1,0 +1,11 @@
+ConstantPool "_root", "door", "DoorTrasition"
+Push "_root"
+GetVariable
+Push "door"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "DoorTrasition"
+CallMethod
+Pop
+Stop

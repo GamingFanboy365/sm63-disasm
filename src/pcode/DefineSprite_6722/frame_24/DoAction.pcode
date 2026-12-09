@@ -1,0 +1,53 @@
+ConstantPool "soundeth", "onEnterFrame", "air", "PauseGame", "bgsoundFX", "Sound", "BowserStep", "attachSound", "start", "BgVolume", "setVolume"
+Stop
+Push "soundeth", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "air"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00a6
+Pop
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+loc00a6:Not
+If loc0132
+Play
+Push "soundeth"
+GetVariable
+Push false
+Equals2
+Not
+If loc012d
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "BowserStep", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "soundeth", true
+SetVariable
+loc012d:Jump loc0133
+loc0132:Stop
+}
+loc0133:SetVariable

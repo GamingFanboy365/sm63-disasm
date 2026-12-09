@@ -1,0 +1,21 @@
+ConstantPool "soundclip", "this", "Sound", "Explosion", "attachSound", "start", "setVolume"
+Push "soundclip", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetVariable
+Push "Explosion", 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop

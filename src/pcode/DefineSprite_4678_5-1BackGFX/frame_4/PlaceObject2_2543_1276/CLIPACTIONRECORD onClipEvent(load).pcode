@@ -1,0 +1,23 @@
+ConstantPool "frame", "idle", "Mood", "Happy", "M1Moo", "Smile", "M1Txt", "......Yay!  The war is over!", "M1Sta", "BP", "M1End"
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Happy"
+SetVariable
+Push "M1Moo", "Smile"
+SetVariable
+Push "M1Txt", "......Yay!  The war is over!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

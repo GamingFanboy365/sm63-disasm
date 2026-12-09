@@ -1,0 +1,276 @@
+ConstantPool "", "this", "_xscale", "staramount", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "I just got a copy of Super Smash Bros. Brawl yesterday!", "M1Sta", "BP", "M1End", "M2Moo", "Mad", "M2Txt", "....I\'m mad that I\'m not a playable character...", "M2Sta", "M2End", "M3Moo", "Talk", "M3Txt", "I mean, Come On! .......", "M3Sta", "M3End", "M4Moo", "Crazy", "M4Txt", "......It\'s a perfect idea!!!!", "M4Sta", "M4End", "M5Moo", "M5Txt", "My B-down would be \"Mushroom\" where I grow large and strong for a few seconds", "M5Sta", "M5End", "M6Moo", "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy.", "M6Sta", "M6End", "M7Moo", "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,", "M7Sta", "M7End", "M8Moo", "M8Txt", "And My B-neutral would be.....dot dot dot....", "M8Sta", "M8End", "M9Moo", "M9Txt", ".....\"Princess Peach!\"  I pull out Princess Peach and uses her as a Shield to oncoming attacks!", "M9Sta", "M9End", "M10Moo", "M10Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\"", "M10Sta", "M10End", "M11Moo", "M11Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!\"", "M11Sta", "M11End", "_x", "...I heard the Castle is <b>full</b> of Secrets...", "....I think there is a secret passageway right above the Hazy Maze Cave painting...", "......But I haven\'t yet confirmed that..."
+Push "", 0.0, "", 0.0
+GetProperty
+Push 50
+RandomNumber
+Subtract
+SetProperty
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc07f2
+Push "this"
+GetVariable
+Push "_xscale", -100
+SetMember
+Push "staramount", 30
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "I just got a copy of Super Smash Bros. Brawl yesterday!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "....I\'m mad that I\'m not a playable character..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "I mean, Come On! ......."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Crazy"
+SetVariable
+Push "M4Txt", "......It\'s a perfect idea!!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "My B-down would be \"Mushroom\" where I grow large and strong for a few seconds"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "My B-Side would be.... um..... \"Kart!\"  Similar to that fat Wario guy\'s bike move thingy."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "My B-Up would be........ Hmmmmm...... I don\'t know.... well,"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8Moo", "Happy"
+SetVariable
+Push "M8Txt", "And My B-neutral would be.....dot dot dot...."
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Moo", "Crazy"
+SetVariable
+Push "M9Txt", ".....\"Princess Peach!\"  I pull out Princess Peach and uses her as a Shield to oncoming attacks!"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M10Moo", "Happy"
+SetVariable
+Push "M10Txt", "Captain Falcon: \"FALCON PAAAUUUWWNCH!!!!\"\rMe: \"Go! Princess Peach Shield!!\""
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11Moo", "Happy"
+SetVariable
+Push "M11Txt", "Peach: \"NO!! NOT A FALCON PUNCH!!!   AAAAAAAAAHHHHH!!!!!11!!!!111!\""
+SetVariable
+Push "M11Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M11End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc08f7
+loc07f2:Push "this"
+GetVariable
+Push "_x", "this"
+GetVariable
+Push "_x"
+GetMember
+Push 90
+Subtract
+SetMember
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "...I heard the Castle is <b>full</b> of Secrets..."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "....I think there is a secret passageway right above the Hazy Maze Cave painting..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "......But I haven\'t yet confirmed that..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+loc08f7:

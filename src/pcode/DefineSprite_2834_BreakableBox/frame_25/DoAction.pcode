@@ -1,0 +1,89 @@
+ConstantPool "onEnterFrame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "Course", "Char", "reappear"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+PushDuplicate
+If loc00d9
+Pop
+Push register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+loc00d9:PushDuplicate
+Not
+If loc0172
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+PushDuplicate
+If loc0172
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+loc0172:Not
+If loc018f
+Push "reappear"
+GetVariable
+Push true
+Equals2
+Not
+If loc018f
+GotoFrame 2
+}
+loc018f:SetVariable

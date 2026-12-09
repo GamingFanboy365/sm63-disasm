@@ -1,0 +1,47 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "xs", "", "onMouseDown", "http://runouw.com/levels/leveldesigner/openlevelinbrowser.php?id=", "LDSelectedLevel", "_blank"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00d8
+Push "xs", 120
+SetVariable
+Jump loc00e3
+loc00d8:Push "xs", 100
+SetVariable
+loc00e3:Push "", 2, "", 2
+GetProperty
+Push "xs"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xs"
+GetVariable
+Push 120
+Equals2
+Not
+If loc015f
+Push "http://runouw.com/levels/leveldesigner/openlevelinbrowser.php?id=", register1, "LDSelectedLevel"
+GetMember
+Add2
+Push "_blank"
+GetURL2 false, false, 0
+}
+loc015f:SetVariable

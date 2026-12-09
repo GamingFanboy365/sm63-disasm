@@ -1,0 +1,50 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i></b> Oh, dear...\nWhat to do...\nYoung Master Bowser awakes...", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 2
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Kamek:</i></b> Oh, dear...\nWhat to do...\nYoung Master Bowser awakes..."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0121
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0121:PushDuplicate
+Not
+If loc0137
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0137:Not
+If loc014f
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc014f:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

@@ -1,0 +1,120 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "sc", "count", "xs", "Boolean", "fr", "", "onMouseDown", "_parent"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc009b
+Push "sc", 120
+SetVariable
+Jump loc00a6
+loc009b:Push "sc", 100
+SetVariable
+loc00a6:Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 5
+Less2
+Not
+If loc010a
+Push register3, "xs"
+GetMember
+ToNumber
+Push 1, "Boolean"
+CallFunction
+Push true
+Equals2
+Not
+If loc00fa
+Push "fr", 2
+SetVariable
+GotoFrame 1
+Jump loc010a
+loc00fa:Push "fr", 11
+SetVariable
+GotoFrame 10
+loc010a:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 4
+GetProperty
+Push "fr"
+GetVariable
+Less2
+Not
+If loc0165
+NextFrame
+loc0165:Push "", 4
+GetProperty
+Push "fr"
+GetVariable
+Greater
+Not
+If loc017e
+PrevFrame
+}
+loc017e:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc01f2
+Push "fr"
+GetVariable
+Push 2
+Equals2
+Not
+If loc01da
+Push "fr", 11
+SetVariable
+Push register1, "xs", 0.0
+SetMember
+Jump loc01f2
+loc01da:Push "fr", 2
+SetVariable
+Push register1, "xs", 1
+SetMember
+}
+loc01f2:SetVariable
+Push "count", 0.0
+SetVariable
+Push "_parent"
+GetVariable
+Push "xs"
+GetMember
+ToNumber
+Push 1, "Boolean"
+CallFunction
+Push true
+Equals2
+Not
+If loc023b
+Push "fr", 2
+SetVariable
+GotoFrame 1
+Jump loc024b
+loc023b:Push "fr", 11
+SetVariable
+GotoFrame 10
+loc024b:

@@ -1,0 +1,115 @@
+ConstantPool "count", "_root", "PauseGame", "playpause", "Math", "max", "onEnterFrame", "Course", "Char", "yspeed", "Y", "_y", "_parent", "X", "_x"
+Push "count", 50
+SetVariable
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0097
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0097:Not
+If loc01de
+Play
+Push "count", "count"
+GetVariable
+Push 1.5
+Subtract
+SetVariable
+Push "count", 2, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push "Y", register2, "_y"
+GetMember
+Push register2, "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetVariable
+Push "Y", "Y"
+GetVariable
+Push "count"
+GetVariable
+Subtract
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "Y"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "X", register2, "_x"
+GetMember
+Push register2, "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+}
+SetVariable
+Jump loc01df
+loc01de:Stop
+loc01df:

@@ -1,0 +1,258 @@
+ConstantPool "widt", "heigh", "rot", "xs", "count", "_root", "LDItemArray", "itemnum", "waittime", "groundwaittime", "fallspeed", "fallaccel", "riseaccel", "risespeed", "Xrange", "chase", "count is ", "waittime is ", "groundwaittime is ", "OEF", "xnum", "Math", "round", "ynum", "ApplyF", "frame", "", "Applied", "CancelF", "Canceled", "DeleteF", "DeleteItem", "Deleted"
+Push "widt", 230
+SetVariable
+Push "heigh", 220
+SetVariable
+Push "rot", 0.0
+SetVariable
+Push "xs", 100
+SetVariable
+Push "count", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+SetVariable
+Push "waittime", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetVariable
+Push "groundwaittime", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5
+GetMember
+SetVariable
+Push "fallspeed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6
+GetMember
+SetVariable
+Push "fallaccel", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7
+GetMember
+SetVariable
+Push "riseaccel", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 8
+GetMember
+SetVariable
+Push "risespeed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 9
+GetMember
+SetVariable
+Push "Xrange", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 10
+GetMember
+SetVariable
+Push "chase", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 11
+GetMember
+SetVariable
+Push "count is ", "count"
+GetVariable
+Add2
+Trace
+Push "waittime is ", "waittime"
+GetVariable
+Add2
+Trace
+Push "groundwaittime is ", "groundwaittime"
+GetVariable
+Add2
+Trace
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+}
+SetVariable
+Push "ApplyF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "count"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "waittime"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5, "groundwaittime"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6, "fallspeed"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7, "fallaccel"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 8, "riseaccel"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 9, "risespeed"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 10, "Xrange"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 11, "chase"
+GetVariable
+ToNumber
+SetMember
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Applied"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "CancelF"
+DefineFunction "", 0 {
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Canceled"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "DeleteF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "itemnum"
+GetVariable
+Push 1, register1, "DeleteItem"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable

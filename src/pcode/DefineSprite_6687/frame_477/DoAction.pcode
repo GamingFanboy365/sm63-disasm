@@ -1,0 +1,23 @@
+ConstantPool "count", "waittime", "_parent", "onscreencount", "defeatedcount"
+Push "count", 0.0
+SetVariable
+Push "waittime", 15, 9
+RandomNumber
+Add2
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "onscreencount"
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "defeatedcount"
+GetMember
+Subtract
+Push 2
+Multiply
+Add2
+SetVariable

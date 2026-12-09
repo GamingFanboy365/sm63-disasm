@@ -1,0 +1,21 @@
+ConstantPool "onEnterFrame", "mini", "SilverStars"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register2, "mini"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc005f
+Push 6, register1, "SilverStars"
+GetMember
+Subtract
+GotoFrame2 false, false
+Jump loc0071
+loc005f:Push 12, register1, "SilverStars"
+GetMember
+Subtract
+GotoFrame2 false, false
+}
+loc0071:SetVariable

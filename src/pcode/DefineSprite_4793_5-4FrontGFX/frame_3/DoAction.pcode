@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "L5VolErupt"
+GetMember
+Push true
+Equals2
+Not
+If loc002d
+NextFrame
+Jump loc002e
+loc002d:Stop
+loc002e:

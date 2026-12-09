@@ -1,0 +1,69 @@
+ConstantPool "staramount", "Mood", "Sad", "M1Moo", "Talk", "M1Txt", "....I\'ve been waiting here for about 12 hours...", "M1Sta", "BP", "M1End", "M2Moo", "Mad", "M2Txt", "... But this room apparently only is Night-time....", "M2Sta", "M2End", "M4Moo", "M4Txt", "Hungry Hungry Hungry Hungry", "M4Sta", "M4End", "this", "_y"
+Push "staramount", 1
+SetVariable
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc01fa
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "....I\'ve been waiting here for about 12 hours..."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "... But this room apparently only is Night-time...."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "Hungry Hungry Hungry Hungry"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc020b
+loc01fa:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc020b:

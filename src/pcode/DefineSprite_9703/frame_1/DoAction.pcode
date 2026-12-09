@@ -1,0 +1,325 @@
+ConstantPool "antispam", "onEnterFrame", "goload", "result_lv", "LoadVars", "onLoad", "Total", " ", "total", "split", "TotalPages", "Math", "ceil", "code", "CreateList", "result_ta", "text", "Error connecting to server.", "start", "Page", "length", "order", "Order", "POST", "http://runouw.com/levels/leveldesigner/listlevels.php", "sendAndLoad", "Results", "|", "LDResults", "i", "RowStats", ",", "getNextHighestDepth", "Row", "LDPRow", "attachMovie", "_x", "_y", "iD", "num", "Name", "Author", "_score", "round", ".0", "0", "Score", "/5", "---", "_frame", "floor", "max", "min"
+Stop
+Push "antispam", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "antispam", "antispam"
+GetVariable
+Increment
+SetVariable
+Push "antispam"
+GetVariable
+Push 16
+Equals2
+Not
+If loc01ea
+Push 0.0, "goload"
+CallFunction
+Pop
+}
+loc01ea:SetVariable
+Push "goload"
+DefineFunction2 "", 0, 5, true, true, true, false, true, false, false, true, false {
+Push "result_lv", 0.0, "LoadVars"
+NewObject
+DefineLocal
+Push "result_lv"
+GetVariable
+Push "onLoad"
+DefineFunction2 "", 1, 3, true, false, true, false, true, false, true, false, false, 2, "success" {
+Push register2
+Not
+If loc02bf
+Push register1, "Total", " ", 1, "result_lv"
+GetVariable
+Push "total"
+GetMember
+Push "split"
+CallMethod
+Push 0.0
+GetMember
+ToNumber
+SetMember
+Push register1, "TotalPages", register1, "Total"
+GetMember
+Push 8
+Divide
+Push 1, "Math"
+GetVariable
+Push "ceil"
+CallMethod
+SetMember
+Push "result_lv"
+GetVariable
+Push "code"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc02ba
+Push "result_lv"
+GetVariable
+Push "code"
+GetMember
+Push 1, "CreateList"
+CallFunction
+Pop
+loc02ba:Jump loc02cd
+loc02bf:Push "result_ta"
+GetVariable
+Push "text", "Error connecting to server."
+SetMember
+}
+loc02cd:SetMember
+Push 0.0, "LoadVars"
+NewObject
+StoreRegister 4
+Pop
+Push register4, "start", register2, "Page"
+GetMember
+Push 8
+Multiply
+SetMember
+Push register4, "length", 8
+SetMember
+Push register4, "order", register2, "Order"
+GetMember
+SetMember
+Push "POST", "result_lv"
+GetVariable
+Push "http://runouw.com/levels/leveldesigner/listlevels.php", 3, register4, "sendAndLoad"
+CallMethod
+Pop
+Push "CreateList"
+DefineFunction2 "", 1, 4, true, false, true, false, true, false, false, true, false, 3, "code" {
+Push "Results", "|", 1, register3, "split"
+CallMethod
+SetVariable
+Push register2, "LDResults", "Results"
+GetVariable
+SetMember
+Push "i", 0.0
+SetVariable
+loc036c:Push "i"
+GetVariable
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Less2
+Not
+If loc0682
+Push "RowStats", ",", 1, "Results"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+Push "split"
+CallMethod
+SetVariable
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Row", "i"
+GetVariable
+Add2
+Push "LDPRow", 3, register1, "attachMovie"
+CallMethod
+Pop
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", 0.0
+SetMember
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", "i"
+GetVariable
+Push 20
+Multiply
+SetMember
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "iD"
+GetMember
+Push "text", "RowStats"
+GetVariable
+Push 0.0
+GetMember
+SetMember
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "num", "RowStats"
+GetVariable
+Push 0.0
+GetMember
+SetMember
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "Name"
+GetMember
+Push "text", "RowStats"
+GetVariable
+Push 1
+GetMember
+SetMember
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "Author"
+GetMember
+Push "text", "RowStats"
+GetVariable
+Push 2
+GetMember
+SetMember
+Push "_score", "RowStats"
+GetVariable
+Push 3
+GetMember
+ToNumber
+Push 100
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 100
+Divide
+SetVariable
+Push "_score"
+GetVariable
+Push "_score"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Equals2
+Not
+If loc0509
+Push "_score", "_score"
+GetVariable
+Push ".0"
+Add2
+SetVariable
+loc0509:Push "RowStats"
+GetVariable
+Push 3
+GetMember
+ToNumber
+Push 10
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 10
+Divide
+Push "RowStats"
+GetVariable
+Push 3
+GetMember
+ToNumber
+Push 100
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 100
+Divide
+Equals2
+Not
+If loc0585
+Push "_score", "_score"
+GetVariable
+Push "0"
+Add2
+SetVariable
+loc0585:Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "Score"
+GetMember
+Push "text", "_score"
+GetVariable
+Push "/5"
+Add2
+SetMember
+Push "RowStats"
+GetVariable
+Push 6
+GetMember
+ToNumber
+Push 3
+Less2
+Not
+If loc05df
+Push register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "Score"
+GetMember
+Push "text", "---"
+SetMember
+loc05df:Push "_frame", "RowStats"
+GetVariable
+Push 4
+GetMember
+ToNumber
+Push 1, "Math"
+GetVariable
+Push "floor"
+CallMethod
+SetVariable
+Push "_frame", 0.0, "_frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "_frame", 5, "_frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "RowStats"
+GetVariable
+Push 4
+GetMember
+ToNumber
+Push 4.5
+Greater
+Not
+If loc0673
+Push "_frame", 5
+SetVariable
+loc0673:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc036c
+loc0682:NextFrame
+}
+SetVariable
+}
+SetVariable

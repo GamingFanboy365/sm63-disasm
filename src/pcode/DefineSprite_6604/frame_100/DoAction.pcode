@@ -1,0 +1,25 @@
+ConstantPool "", "_root", "Course", "Char", "attackFrame", "Star", "onEnterFrame"
+Push "", 2, 60
+RandomNumber
+Push 70
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Star"
+Equals2
+Not
+If loc008f
+Stop
+Push "onEnterFrame", null
+SetVariable
+loc008f:

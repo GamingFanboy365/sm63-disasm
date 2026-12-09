@@ -1,0 +1,12 @@
+ConstantPool "this", "swapDepths", "removeMovieClip"
+Stop
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop

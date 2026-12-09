@@ -1,0 +1,16 @@
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 50
+Less2
+Not
+If loc003d
+Push "cannonsetup", false
+SetVariable
+loc003d:Push "side", "Left"
+SetVariable
+Push "Xpower", 30
+SetVariable
+Push "Ypower", 40
+SetVariable

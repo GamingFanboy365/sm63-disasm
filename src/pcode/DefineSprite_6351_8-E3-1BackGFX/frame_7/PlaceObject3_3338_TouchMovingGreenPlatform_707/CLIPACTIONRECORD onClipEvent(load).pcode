@@ -1,0 +1,105 @@
+ConstantPool "", "DirectionX", "Left", "DirectionY", "Up", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "scale", "disapearcount", "count", "OEF", "Camcenter", "A platform has appeareed.", "PlayMessage", "playpause", "KeySPACE", "KeyZ", "KeyX", "StopMessage", "None"
+Push "", 6, 0.0
+SetProperty
+Push "DirectionX", "Left"
+SetVariable
+Push "DirectionY", "Up"
+SetVariable
+Push "distanceX", 0.0
+SetVariable
+Push "distanceY", 300
+SetVariable
+Push "accelX", 0.0
+SetVariable
+Push "accelY", 0.2
+SetVariable
+Push "speedX", 0.0
+SetVariable
+Push "speedY", 3
+SetVariable
+Push "scale", 3
+SetVariable
+Push "disapearcount", 110
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push register2, "Camcenter", register1
+SetMember
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc02bc
+Push "count", 0.0
+SetVariable
+Push "A platform has appeareed.", 1, register2, "PlayMessage"
+CallMethod
+Pop
+Push "OEF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "playpause", true
+SetMember
+Push register2, "Camcenter", register1
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register2, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc021a
+Pop
+Push 0.0, register2, "KeyZ"
+CallMethod
+loc021a:PushDuplicate
+If loc0232
+Pop
+Push 0.0, register2, "KeyX"
+CallMethod
+loc0232:PushDuplicate
+Not
+If loc0249
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc0249:Not
+If loc02bb
+Push 0.0, register2, "StopMessage"
+CallMethod
+Pop
+Push register2, "Camcenter", "None"
+SetMember
+Push "count", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc02ba
+Push register1, "playpause", false
+SetMember
+Push "OEF", null
+SetVariable
+}
+loc02ba:SetVariable
+}
+loc02bb:SetVariable
+}
+loc02bc:SetVariable

@@ -1,0 +1,19 @@
+ConstantPool "speed", "onEnterFrame", "_rotation"
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc003e
+Push "speed", -3
+SetVariable
+loc003e:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_rotation", register1, "_rotation"
+GetMember
+Push "speed"
+GetVariable
+Add2
+SetMember
+}
+SetVariable

@@ -1,0 +1,4 @@
+Push "doorplace", "C-10-3"
+SetVariable
+Push "walk", "front"
+SetVariable

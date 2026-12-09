@@ -1,0 +1,71 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "Dive", "xspeed", "_parent", "_xscale", "yspeed", "_y"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Dive"
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -5
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 25
+Subtract
+SetMember

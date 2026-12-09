@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "lvl4GreenSwitch"
+GetMember
+Push true
+Equals2
+Not
+If loc0036
+GotoFrame 1
+Jump loc0037
+loc0036:Stop
+loc0037:

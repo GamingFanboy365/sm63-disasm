@@ -1,0 +1,41 @@
+ConstantPool "_root", "Course", "Char", "landtime", "_parent", "bounce", "KeyUP"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc0076
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+loc0076:Not
+If loc0081
+Jump loc00b9
+loc0081:Push 0.0, "_root"
+GetVariable
+Push "KeyUP"
+CallMethod
+Not
+If loc00b9
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime", 2
+SetMember
+loc00b9:

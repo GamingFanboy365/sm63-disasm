@@ -1,0 +1,27 @@
+ConstantPool "onEnterFrame", "Course", "Char", "_y", "", "CamYchange"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -250
+Greater
+Not
+If loc0094
+GotoFrame 1
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CamYchange", 20
+SetMember
+}
+SetVariable
+Jump loc0099
+loc0094:GotoFrame 0
+}
+loc0099:SetVariable

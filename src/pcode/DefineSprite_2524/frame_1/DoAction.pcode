@@ -1,0 +1,35 @@
+ConstantPool "ChangeFrame", "_parent", "Mood", "Skip", ""
+Push "ChangeFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "_parent"
+GetMember
+Push "Mood"
+GetMember
+GotoFrame2 false, true
+}
+SetVariable
+Push "Skip"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push register1
+RandomNumber
+Push "", 4
+GetProperty
+Add2
+GotoFrame2 false, true
+}
+SetVariable
+Push 0.0, "ChangeFrame"
+CallFunction
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "Mood"
+GetMember
+Push undefined
+Equals2
+Not
+If loc00a3
+GotoFrame 1
+loc00a3:

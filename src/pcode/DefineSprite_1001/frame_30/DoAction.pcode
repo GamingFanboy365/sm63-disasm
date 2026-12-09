@@ -1,0 +1,72 @@
+ConstantPool "_root", "bgSoundFX", "stop", "Sound", "StarAppear", "attachSound", "start", "setVolume", "alphacount", "onEnterFrame", "playpause", "Camcenter", "Math", "min", "_x", "_y", "_rotation", "_alpha", "getNextHighestDepth", "ChargeLight", "attachMovie", "PauseGame"
+Push 0.0, "_root"
+GetVariable
+Push "bgSoundFX"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgSoundFX", 0.0, "Sound"
+NewObject
+SetMember
+Push "StarAppear", 1, "_root"
+GetVariable
+Push "bgSoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgSoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgSoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "alphacount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 8, true, true, true, false, true, false, false, true, false {
+Push register2, "playpause", true
+SetMember
+Push register2, "Camcenter", register3
+SetMember
+Push "alphacount", "alphacount"
+GetVariable
+Push 3
+Add2
+SetVariable
+Push "alphacount", 100, "alphacount"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "_x", 0.0, "_y", 0.0, "_rotation", 360
+RandomNumber
+Push "_alpha", "alphacount"
+GetVariable
+Push 4
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "ChargeLight", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "ChargeLight", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable

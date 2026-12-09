@@ -1,0 +1,71 @@
+ConstantPool "count", "count2", "_root", "Course", "Char", "landtime", "onEnterFrame", "PauseGame", "air", "attack", "KeyUp", "animation", "_currentframe", "land", "gotoAndPlay"
+Stop
+Push "count", -1
+SetVariable
+Push "count2", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc016a
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Greater
+PushDuplicate
+If loc0101
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc0101:Not
+If loc011d
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+loc011d:Push 0.0, register1, "KeyUp"
+CallMethod
+PushDuplicate
+Not
+If loc014b
+Pop
+Push "animation"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+loc014b:Not
+If loc0165
+Push "land", 1, "animation"
+GetVariable
+Push "gotoAndPlay"
+CallMethod
+Pop
+loc0165:Jump loc016a
+}
+loc016a:SetVariable

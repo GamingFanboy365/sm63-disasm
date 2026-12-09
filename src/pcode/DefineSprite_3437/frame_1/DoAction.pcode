@@ -1,0 +1,55 @@
+ConstantPool "a", "", "onEnterFrame", "Invisible"
+Push "a"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00f9
+Push "", 6, 0.0
+SetProperty
+Push "a", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Invisible"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0089
+Pop
+Push "a"
+GetVariable
+Push 100
+StrictEquals
+Not
+loc0089:Not
+If loc00a0
+Push "a", 100
+SetVariable
+Play
+Jump loc00c9
+loc00a0:Push "a"
+GetVariable
+Push 0.0
+StrictEquals
+Not
+Not
+If loc00c9
+Push "a", 0.0
+SetVariable
+loc00c9:Push "", 6, "", 6
+GetProperty
+Push "a"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+}
+SetVariable
+loc00f9:

@@ -1,0 +1,59 @@
+ConstantPool "mid", "", "onEnterFrame", "_x"
+Push "mid"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00b7
+Push "", 2, 75
+SetProperty
+Push "", 3, 75
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_x", register1, "_x"
+GetMember
+Push 0.375
+Subtract
+SetMember
+Push register1, "_x"
+GetMember
+Push -225
+Greater
+Not
+Not
+If loc00b1
+Push "", 0.0, "", 0.0
+GetProperty
+Push 225
+Add2
+SetProperty
+}
+loc00b1:SetVariable
+Jump loc013e
+loc00b7:Push "", 2, 100
+SetProperty
+Push "", 3, 100
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_x", register1, "_x"
+GetMember
+Push 0.75
+Subtract
+SetMember
+Push register1, "_x"
+GetMember
+Push -300
+Greater
+Not
+Not
+If loc013d
+Push "", 0.0, "", 0.0
+GetProperty
+Push 300
+Add2
+SetProperty
+}
+loc013d:SetVariable
+loc013e:

@@ -1,0 +1,181 @@
+ConstantPool "count", "_root", "BossCheckpoint", "onEnterFrame", "PauseGame", "playpause", "Course", "Char", "charClip", "feet2", "box", "hitTest", "air", "yspeed", "attack", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i></b> Gah! ", "CurrentPlayer", " What are you doing here?!? You might mess up my Master\'s plans, so I\'ll have to kill you now!", "xspeed", "attackFrame", "bosscinema", "Camcenter", "Math", "min", "CamEdge", "gotoAndStop", "Platforms", "BackGFX", "FrontGFX"
+Stop
+Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "BossCheckpoint"
+GetMember
+Push false
+Equals2
+Not
+If loc0380
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc01df
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc01df:PushDuplicate
+Not
+If loc0200
+Pop
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 3
+Greater
+loc0200:Not
+If loc035b
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0255
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0255:PushDuplicate
+Not
+If loc027a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc027a:PushDuplicate
+Not
+If loc029c
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc029c:Not
+If loc035b
+Push register2, "CinemaMessageFrame", 2
+SetMember
+Push register2, "CinemaMessage", "<b><i>Kamek:</i></b> Gah! ", register2, "CurrentPlayer"
+GetMember
+Add2
+Push " What are you doing here?!? You might mess up my Master\'s plans, so I\'ll have to kill you now!"
+Add2
+SetMember
+Play
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register2, "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable
+loc035b:Push "count", 5, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+}
+SetVariable
+Jump loc0412
+loc0380:GoToLabel "m7"
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 4, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 3, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0412:

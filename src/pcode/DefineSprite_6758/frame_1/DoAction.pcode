@@ -1,0 +1,59 @@
+ConstantPool "_root", "BossCheckpoint", "", "Course", "Char", "_x", "_y", "_xscale", "CharHP", "attack", "attackFrame", "SlingStar"
+Push "_root"
+GetVariable
+Push "BossCheckpoint"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0120
+Push "", 7, false
+SetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", -400
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", -500
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push "_root"
+GetVariable
+Push "CharHP", 8
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "SlingStar"
+SetMember
+Jump loc0127
+loc0120:GoToLabel "end"
+loc0127:

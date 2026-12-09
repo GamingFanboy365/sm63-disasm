@@ -1,0 +1,14 @@
+ConstantPool "randomnum"
+Push "randomnum", "randomnum"
+GetVariable
+Decrement
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc003d
+GoToLabel "repeat"
+Play
+loc003d:

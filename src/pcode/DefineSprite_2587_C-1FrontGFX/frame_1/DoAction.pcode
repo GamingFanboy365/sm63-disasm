@@ -1,0 +1,148 @@
+ConstantPool "heightlevel", "onEnterFrame", "Course", "Char", "_y", "", "air"
+Push "heightlevel", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -34
+Greater
+Not
+If loc008f
+Push "heightlevel", 0.0
+SetVariable
+loc008f:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -57
+Less2
+PushDuplicate
+If loc010a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -30
+Less2
+PushDuplicate
+Not
+If loc010a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc010a:PushDuplicate
+Not
+If loc0121
+Pop
+Push "heightlevel"
+GetVariable
+Push 1
+Less2
+loc0121:Not
+If loc0132
+Push "heightlevel", 1
+SetVariable
+loc0132:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -82
+Less2
+PushDuplicate
+If loc01ad
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -55
+Less2
+PushDuplicate
+Not
+If loc01ad
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01ad:PushDuplicate
+Not
+If loc01c4
+Pop
+Push "heightlevel"
+GetVariable
+Push 2
+Less2
+loc01c4:Not
+If loc01d5
+Push "heightlevel", 2
+SetVariable
+loc01d5:Push "heightlevel"
+GetVariable
+Push 2
+Equals2
+PushDuplicate
+Not
+If loc0215
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -50
+Greater
+loc0215:Not
+If loc0226
+Push "heightlevel", 1
+SetVariable
+loc0226:Push "heightlevel"
+GetVariable
+Push 1
+Add2
+GotoFrame2 false, false
+}
+SetVariable

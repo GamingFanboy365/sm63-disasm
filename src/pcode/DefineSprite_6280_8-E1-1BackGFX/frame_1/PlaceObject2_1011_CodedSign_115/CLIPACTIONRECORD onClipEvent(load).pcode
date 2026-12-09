@@ -1,0 +1,15 @@
+Push "picture", true
+SetVariable
+Push "signmessage", "controls"
+SetVariable
+Push "completefunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 2, 1, register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable

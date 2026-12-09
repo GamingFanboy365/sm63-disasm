@@ -1,0 +1,53 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "SlingStar", "fling", "charClip", "frame", "gotoAndPlay", "_xscale", "onEnterFrame", "Controll", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "SlingStar"
+SetMember
+Push "fling", 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Controll", false
+SetMember
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc012e
+Play
+Jump loc012f
+loc012e:Stop
+}
+loc012f:SetVariable

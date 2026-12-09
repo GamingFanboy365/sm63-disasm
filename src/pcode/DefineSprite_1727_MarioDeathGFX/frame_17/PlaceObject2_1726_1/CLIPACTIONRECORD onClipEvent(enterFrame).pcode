@@ -1,0 +1,23 @@
+ConstantPool "yspeed", ""
+Push "yspeed"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0042
+Push "", 10, "", 10
+GetProperty
+Push 15
+Add2
+SetProperty
+loc0042:Push "", 1, "", 1
+GetProperty
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.7
+Add2
+StoreRegister 0
+SetVariable
+Push register0
+Add2
+SetProperty

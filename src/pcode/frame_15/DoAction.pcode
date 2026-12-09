@@ -1,0 +1,97 @@
+ConstantPool "_root", "LDMenuFrame", "nosong", "SongIntro", "FileSelectSong-Intro", "SongRepeat", "FileSelectSong-Repeat", "MuteBGMusic", "bgsong", "stop", "this", "Sound", "attachSound", "start", "BgVolume", "setVolume", "onSoundComplete"
+Stop
+Push "_root"
+GetVariable
+Push "LDMenuFrame"
+GetMember
+Push "nosong"
+Equals2
+Not
+If loc00e5
+Push "_root"
+GetVariable
+Push "LDMenuFrame", 1
+SetMember
+Jump loc0225
+loc00e5:Push "_root"
+GetVariable
+Push "SongIntro", "FileSelectSong-Intro"
+SetMember
+Push "_root"
+GetVariable
+Push "SongRepeat", "FileSelectSong-Repeat"
+SetMember
+Push "_root"
+GetVariable
+Push "MuteBGMusic"
+GetMember
+Push true
+Equals2
+Not
+Not
+If loc0225
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "FileSelectSong-Intro", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "FileSelectSong-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+loc0225:

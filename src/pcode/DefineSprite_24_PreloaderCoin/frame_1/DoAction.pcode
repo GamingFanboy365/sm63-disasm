@@ -1,0 +1,70 @@
+ConstantPool "onEnterFrame", "", "mario", "_x", "preloader", "_currentframe", "TotalCoins"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "", 0.0, "", 0.0
+GetProperty
+Push 3
+Subtract
+SetProperty
+Push "", 0.0
+GetProperty
+Push -20
+Less2
+Not
+If loc00a6
+Push "", 0.0, 500
+SetProperty
+loc00a6:Push "", 0.0
+GetProperty
+Push register2, "mario"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Less2
+PushDuplicate
+Not
+If loc00ed
+Pop
+Push "", 0.0
+GetProperty
+Push 450
+Less2
+loc00ed:PushDuplicate
+Not
+If loc0138
+Pop
+Push register1, "preloader"
+GetMember
+Push "mario"
+GetMember
+Push "_currentframe"
+GetMember
+Push 22
+Greater
+Not
+PushDuplicate
+If loc0138
+Pop
+Push register1, "preloader"
+GetMember
+Push "mario"
+GetMember
+Push "_currentframe"
+GetMember
+Push 26
+Less2
+Not
+loc0138:Not
+If loc0154
+Push register1, "TotalCoins", register1, "TotalCoins"
+GetMember
+Increment
+SetMember
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc0154:SetVariable

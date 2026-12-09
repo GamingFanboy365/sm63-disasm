@@ -1,0 +1,68 @@
+ConstantPool "_root", "Course", "Char", "landtime", "onEnterFrame", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 1
+Equals2
+Not
+If loc0098
+GoToLabel "jump"
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0091
+Play
+Jump loc0092
+loc0091:Stop
+}
+loc0092:SetVariable
+Jump loc011f
+loc0098:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c2
+Play
+Jump loc00c3
+loc00c2:Stop
+loc00c3:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 2
+Equals2
+Not
+If loc011e
+GoToLabel "midjump"
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc011c
+Play
+Jump loc011d
+loc011c:Stop
+}
+loc011d:SetVariable
+}
+loc011e:SetVariable
+loc011f:

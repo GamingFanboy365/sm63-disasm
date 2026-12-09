@@ -1,0 +1,222 @@
+ConstantPool "Y", "drag", "_y", "onEnterFrame", "tabbing", "held", "", "Math", "min", "max", "moved", "_height", "movedoffset", "onMouseDown", "_ymouse", "_xmouse", "bar", "hitTest", "MWindow1", "onMouseUp", "_parent", "MouseWheel", "Object", "onMouseWheel", "delta2", "abs", "Mouse", "addListener"
+Push "Y", -110
+SetVariable
+Push "drag"
+GetVariable
+Push "_y", -40
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "tabbing"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc025c
+Push "held"
+GetVariable
+Push true
+Equals2
+Not
+If loc01b8
+Push "drag"
+GetVariable
+Push "_y", 40, "", 21
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push -40, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push "Y", "drag"
+GetVariable
+Push "_y"
+GetMember
+Push 40
+Add2
+Push 80
+Divide
+Push 0.0, register1, "moved"
+GetMember
+Push "_height"
+GetMember
+Subtract
+Push 120
+Add2
+Multiply
+Push 80, register1, "movedoffset"
+GetMember
+Add2
+Subtract
+SetVariable
+Jump loc024b
+loc01b8:Push "drag"
+GetVariable
+Push "_y", 40, "drag"
+GetVariable
+Push "_y"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push -40, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push "Y", "drag"
+GetVariable
+Push "_y"
+GetMember
+Push 40
+Add2
+Push 80
+Divide
+Push 0.0, register1, "moved"
+GetMember
+Push "_height"
+GetMember
+Subtract
+Push 120
+Add2
+Multiply
+Push 80, register1, "movedoffset"
+GetMember
+Add2
+Subtract
+SetVariable
+loc024b:Push register1, "moved"
+GetMember
+Push "_y", "Y"
+GetVariable
+SetMember
+}
+loc025c:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push false, register1, "_ymouse"
+GetMember
+Push register1, "_xmouse"
+GetMember
+Push 3, "bar"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc02a6
+Pop
+Push register1, "MWindow1"
+GetMember
+Push true
+Equals2
+loc02a6:PushDuplicate
+Not
+If loc02bb
+Pop
+Push "tabbing"
+GetVariable
+Push true
+StrictEquals
+Not
+loc02bb:Not
+If loc02c9
+Push "held", true
+SetVariable
+}
+loc02c9:SetVariable
+Push "onMouseUp"
+DefineFunction "", 0 {
+Push "held", false
+SetVariable
+}
+SetVariable
+Push "_parent"
+GetVariable
+Push "MouseWheel"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0422
+Push "MouseWheel", 0.0, "Object"
+NewObject
+SetVariable
+Push "MouseWheel"
+GetVariable
+Push "onMouseWheel"
+DefineFunction2 "", 1, 4, true, true, true, false, true, false, true, false, false, 3, "delta" {
+Push "delta2", register3, 0.0
+Greater
+If loc034b
+Push -1
+Jump loc0353
+loc034b:Push 1
+loc0353:SetVariable
+Push "", 20
+GetProperty
+Push -10
+Greater
+PushDuplicate
+Not
+If loc0395
+Pop
+Push "", 21
+GetProperty
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 60
+Less2
+loc0395:PushDuplicate
+Not
+If loc03ab
+Pop
+Push register1, "MWindow1"
+GetMember
+Push true
+Equals2
+loc03ab:Not
+If loc03fb
+Push "drag"
+GetVariable
+Push "_y", "drag"
+GetVariable
+Push "_y"
+GetMember
+Push 16, "delta2"
+GetVariable
+Multiply
+Push 200, 0.0, register2, "moved"
+GetMember
+Push "_height"
+GetMember
+Subtract
+Push 120
+Add2
+Divide
+Multiply
+Add2
+SetMember
+}
+loc03fb:SetMember
+Push "MouseWheel"
+GetVariable
+Push 1, "Mouse"
+GetVariable
+Push "addListener"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "MouseWheel", true
+SetMember
+loc0422:

@@ -1,0 +1,10 @@
+ConstantPool "_parent", "fr", "gotoAndStop"
+Push "_parent"
+GetVariable
+Push "fr"
+GetMember
+Push 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

@@ -1,0 +1,33 @@
+ConstantPool "_root", "bgsoundFX", "this", "Sound", "TimerEnd", "attachSound", "start", "BgVolume", "setVolume"
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "TimerEnd", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

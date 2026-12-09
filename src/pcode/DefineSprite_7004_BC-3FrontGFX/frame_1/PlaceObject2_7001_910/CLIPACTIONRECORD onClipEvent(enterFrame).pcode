@@ -1,0 +1,38 @@
+ConstantPool "_root", "PauseGame", "playpause", "started", "", "speed", "fallspeed"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0064
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0064:Not
+If loc00b0
+Push "started"
+GetVariable
+Push true
+Equals2
+Not
+If loc00b0
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "fallspeed"
+GetVariable
+Add2
+SetProperty
+loc00b0:

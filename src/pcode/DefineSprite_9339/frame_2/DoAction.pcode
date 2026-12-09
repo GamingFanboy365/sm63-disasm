@@ -1,0 +1,145 @@
+ConstantPool "_root", "bgsong", "onSoundComplete", "stop", "Sound", "TitleScreenTheme", "attachSound", "start", "setVolume", "starttime", "endtime", "duration", "frame", "count", "onEnterFrame", "position", "lastframe", "Position ", "Frame ", "", "isNaN"
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "_root"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "TitleScreenTheme", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "starttime", 0.0
+SetVariable
+Push "endtime", "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "duration"
+GetMember
+SetVariable
+Push "frame", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "position", register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push "starttime"
+GetVariable
+Subtract
+SetVariable
+Push "lastframe", "frame"
+GetVariable
+SetVariable
+Push "frame", 1, "endtime"
+GetVariable
+Push "starttime"
+GetVariable
+Push "position"
+GetVariable
+Add2
+Subtract
+Push "endtime"
+GetVariable
+Push "starttime"
+GetVariable
+Subtract
+Divide
+Subtract
+Push 1106
+Multiply
+SetVariable
+Push "Position ", "position"
+GetVariable
+Add2
+Trace
+Push "Frame ", "frame"
+GetVariable
+Add2
+Trace
+loc021b:Push "", 4
+GetProperty
+Push "frame"
+GetVariable
+Less2
+Not
+If loc0239
+NextFrame
+Jump loc021b
+loc0239:Push "lastframe"
+GetVariable
+Push "frame"
+GetVariable
+Less2
+Not
+PushDuplicate
+If loc025f
+Pop
+Push "frame"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+loc025f:Not
+If loc0285
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc0285
+NextFrame
+loc0285:Push register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push "endtime"
+GetVariable
+Less2
+Not
+Not
+If loc02a9
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc02a9:SetVariable

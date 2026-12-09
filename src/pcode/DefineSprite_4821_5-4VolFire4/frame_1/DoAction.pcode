@@ -1,0 +1,72 @@
+ConstantPool "yspeed", "xspeed", "rotspeed", "onEnterFrame", "", "end", "removeMovieClip"
+Push "yspeed", 0.0, 13
+RandomNumber
+Push 9
+Add2
+Subtract
+SetVariable
+Push "xspeed", 6
+RandomNumber
+Push 2.5
+Subtract
+Push 3
+Multiply
+SetVariable
+Push "rotspeed", 6
+RandomNumber
+Push 2.5
+Subtract
+Push 3
+Multiply
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.98
+Multiply
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.99
+Multiply
+SetVariable
+Push "end"
+GetVariable
+Push true
+Equals2
+Not
+If loc018c
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+Stop
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+}
+loc018c:SetVariable

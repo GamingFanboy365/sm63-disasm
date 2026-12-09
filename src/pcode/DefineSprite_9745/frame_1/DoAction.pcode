@@ -1,0 +1,120 @@
+ConstantPool "antispam", "onEnterFrame", "goload", "result_lv", "LoadVars", "onLoad", "=", "VotedScore", "votedscore", "VotedDiff", "voteddiff", "Name", "name", "Author", "author", "Score", "score", "Difficulty", "difficulty", "Votes1", "votes1", "Votes2", "votes2", "Code", "code", "LoadedCode", "Comment", "comment", "result_ta", "text", "Error connecting to server.", "id", "LDSelectedLevel", "POST", "http://runouw.com/levels/leveldesigner/getstats.php", "sendAndLoad"
+Stop
+Push "antispam", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "antispam", "antispam"
+GetVariable
+Increment
+SetVariable
+Push "antispam"
+GetVariable
+Push 16
+Equals2
+Not
+If loc01b2
+Push 0.0, "goload"
+CallFunction
+Pop
+}
+loc01b2:SetVariable
+Push "goload"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, true, false, false {
+Push "result_lv", 0.0, "LoadVars"
+NewObject
+DefineLocal
+Push "result_lv"
+GetVariable
+Push "onLoad"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "success" {
+Push register2
+Not
+If loc02bd
+Push "=", "result_lv"
+GetVariable
+Add2
+Trace
+Push "VotedScore", "result_lv"
+GetVariable
+Push "votedscore"
+GetMember
+SetVariable
+Push "VotedDiff", "result_lv"
+GetVariable
+Push "voteddiff"
+GetMember
+SetVariable
+Push "Name", "result_lv"
+GetVariable
+Push "name"
+GetMember
+SetVariable
+Push "Author", "result_lv"
+GetVariable
+Push "author"
+GetMember
+SetVariable
+Push "Score", "result_lv"
+GetVariable
+Push "score"
+GetMember
+SetVariable
+Push "Difficulty", "result_lv"
+GetVariable
+Push "difficulty"
+GetMember
+SetVariable
+Push "Votes1", "result_lv"
+GetVariable
+Push "votes1"
+GetMember
+SetVariable
+Push "Votes2", "result_lv"
+GetVariable
+Push "votes2"
+GetMember
+SetVariable
+Push "result_lv"
+GetVariable
+Push "votedscore"
+GetMember
+Trace
+Push "Code", "result_lv"
+GetVariable
+Push "code"
+GetMember
+SetVariable
+Push register1, "LoadedCode", "Code"
+GetVariable
+SetMember
+Push "Comment", "result_lv"
+GetVariable
+Push "comment"
+GetMember
+SetVariable
+NextFrame
+Jump loc02cb
+loc02bd:Push "result_ta"
+GetVariable
+Push "text", "Error connecting to server."
+SetMember
+}
+loc02cb:SetMember
+Push 0.0, "LoadVars"
+NewObject
+StoreRegister 2
+Pop
+Push register2, "id", register1, "LDSelectedLevel"
+GetMember
+SetMember
+Push register1, "LDSelectedLevel", register1, "LDSelectedLevel"
+GetMember
+SetMember
+Push "POST", "result_lv"
+GetVariable
+Push "http://runouw.com/levels/leveldesigner/getstats.php", 3, register2, "sendAndLoad"
+CallMethod
+Pop
+}
+SetVariable

@@ -1,0 +1,53 @@
+ConstantPool "doortype", "locked", "keytype", "none", "removelock", "onEnterFrame"
+Push "doortype"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0056
+Push "doortype", 1
+SetVariable
+loc0056:Push "locked"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc006f
+Push "locked", false
+SetVariable
+loc006f:Push "keytype"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0088
+Push "keytype", "none"
+SetVariable
+loc0088:Push "removelock"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00a1
+Push "removelock", false
+SetVariable
+loc00a1:Push "locked"
+GetVariable
+Push true
+Equals2
+Not
+If loc00d9
+Push "removelock"
+GetVariable
+Push true
+Equals2
+Not
+If loc00cf
+GotoFrame 2
+Jump loc00d4
+loc00cf:GotoFrame 1
+loc00d4:Jump loc00e5
+loc00d9:GotoFrame 3
+Push "onEnterFrame", null
+SetVariable
+loc00e5:

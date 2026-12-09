@@ -1,0 +1,4 @@
+Push "State", "Flying"
+SetVariable
+Push "airsped", 1.5
+SetVariable

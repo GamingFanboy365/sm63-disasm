@@ -1,0 +1,38 @@
+ConstantPool "onEnterFrame", "Camcenter", "_parent", "PauseGame", "yspeed", "targety"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c7
+Push register2, "_parent"
+GetMember
+Push "yspeed", register2, "_parent"
+GetMember
+Push "yspeed"
+GetMember
+Decrement
+SetMember
+Push register2, "_parent"
+GetMember
+Push "yspeed", register2, "_parent"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.8
+Multiply
+SetMember
+Push register2, "_parent"
+GetMember
+Push "targety", -200
+SetMember
+Play
+Jump loc00c8
+loc00c7:Stop
+}
+loc00c8:SetVariable

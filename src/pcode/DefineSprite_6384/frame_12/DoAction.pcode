@@ -1,0 +1,32 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "", "playpause", "onEnterFrame", "FrontGFX", "gotoAndStop"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", ""
+SetMember
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop

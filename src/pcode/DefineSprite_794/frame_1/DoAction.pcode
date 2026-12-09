@@ -1,0 +1,118 @@
+ConstantPool "_root", "AutoQuality", "Mode", "On", "Off", "al", "sc", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "", "onMouseDown", "ON", "OFF"
+Push "_root"
+GetVariable
+Push "AutoQuality"
+GetMember
+Push true
+Equals2
+Not
+If loc0087
+Push "Mode", "On"
+SetVariable
+Jump loc008f
+loc0087:Push "Mode", "Off"
+SetVariable
+loc008f:Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00f5
+Push "al", 100
+SetVariable
+Push "sc", 100
+SetVariable
+Jump loc010b
+loc00f5:Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+loc010b:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "Mode"
+GetVariable
+Push "On"
+Equals2
+Not
+If loc019d
+Push register2, "AutoQuality", true
+SetMember
+Jump loc01a7
+loc019d:Push register2, "AutoQuality", false
+SetMember
+}
+loc01a7:SetVariable
+Push "onMouseDown"
+DefineFunction "", 0 {
+Push "sc"
+GetVariable
+Push 100
+Equals2
+Not
+If loc0249
+Push "ON"
+GetVariable
+Push "sc"
+GetMember
+Push 100
+Equals2
+PushDuplicate
+Not
+If loc01fc
+Pop
+Push "OFF"
+GetVariable
+Push "sc"
+GetMember
+Push 100
+Equals2
+loc01fc:Not
+If loc0249
+Push "", 2, 110
+SetProperty
+Push "", 3, 110
+SetProperty
+Push "Mode"
+GetVariable
+Push "On"
+Equals2
+Not
+If loc0241
+Push "Mode", "Off"
+SetVariable
+Jump loc0249
+loc0241:Push "Mode", "On"
+SetVariable
+}
+loc0249:SetVariable

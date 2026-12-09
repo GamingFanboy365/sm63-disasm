@@ -1,0 +1,48 @@
+ConstantPool "onEnterFrame", "File", "_parent", "HL", "TotalStars"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "File", register2, "_parent"
+GetMember
+Push "HL"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc008c
+Pop
+Push register1, "File", register2, "_parent"
+GetMember
+Push "HL"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+loc008c:Not
+If loc009c
+GotoFrame 0
+Jump loc00c7
+loc009c:Push register1, "File", register2, "_parent"
+GetMember
+Push "HL"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc00c7
+GotoFrame 1
+}
+loc00c7:SetVariable

@@ -1,0 +1,213 @@
+ConstantPool "i", "_x", "_y", "xspeed", "Math", "random", "yspeed", "_root", "Course", "BackGFX", "getNextHighestDepth", "ExplodeBomb-ombCode", "attachMovie", "Char"
+Push "i", 0.0
+SetVariable
+loc0084:Push "i"
+GetVariable
+Push 2
+RandomNumber
+Push 2
+Add2
+Less2
+Not
+If loc0194
+Push "_x", 425, 500
+RandomNumber
+Add2
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 3
+Subtract
+Push "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 2
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "ExplodeBomb-ombCode", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "ExplodeBomb-ombCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0084
+loc0194:Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 3
+Subtract
+Add2
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 3
+Subtract
+Push "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 2
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "ExplodeBomb-ombCode", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "ExplodeBomb-ombCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 3
+Subtract
+Add2
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 3
+Subtract
+Push "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 2
+Subtract
+Push 4
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "ExplodeBomb-ombCode", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "ExplodeBomb-ombCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

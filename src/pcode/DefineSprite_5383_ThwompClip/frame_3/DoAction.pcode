@@ -1,0 +1,1096 @@
+ConstantPool "onEnterFrame", "PauseGame", "playpause", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "mariowait", "Xdiff", "Course", "Char", "Ydiff", "Xrange", "startcounting", "frame", "idle", "ground", "count", "waittime", "yspeed", "fallaccel", "fallspeed", "min", "coursescale", "Platforms", "hitTest", "BPlatforms", "distancevolume", "pow", "sqrt", "max", "randomnum", "soundclip", "Sound", "thwomp-", "attachSound", "start", "MarioVolume", "setVolume", "panX", "setPan", "groundwaittime", "ycutoff", "startY", "riseaccel", "risespeed", "ThwompGround", "depth", "ThwompPlatform", "depth2", "whilecount", "repeats", "round", "i", "landedon"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0214
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0214:PushDuplicate
+Not
+If loc0257
+Pop
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc0257:PushDuplicate
+Not
+If loc0296
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc0296:Not
+If loc1144
+Push "mariowait"
+GetVariable
+Push true
+Equals2
+Not
+If loc0399
+Push "Xdiff", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "Ydiff", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "Xdiff"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push "Xrange"
+GetVariable
+Less2
+PushDuplicate
+Not
+If loc0343
+Pop
+Push "Ydiff"
+GetVariable
+Push 0.0
+Greater
+loc0343:Not
+If loc0351
+Push "startcounting", true
+SetVariable
+loc0351:Push "startcounting"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0371
+Pop
+Push "frame"
+GetVariable
+Push "idle"
+Equals2
+loc0371:PushDuplicate
+If loc0384
+Pop
+Push "frame"
+GetVariable
+Push "ground"
+Equals2
+loc0384:Not
+If loc0394
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc0394:Jump loc03c8
+loc0399:Push "frame"
+GetVariable
+Push "idle"
+Equals2
+PushDuplicate
+If loc03b8
+Pop
+Push "frame"
+GetVariable
+Push "ground"
+Equals2
+loc03b8:Not
+If loc03c8
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc03c8:Push "frame"
+GetVariable
+Push "idle"
+Equals2
+PushDuplicate
+Not
+If loc03e9
+Pop
+Push "count"
+GetVariable
+Push "waittime"
+GetVariable
+Greater
+loc03e9:Not
+If loc07e9
+Push "startcounting", false
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push "fallaccel"
+GetVariable
+Add2
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push "fallspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push true, "", 1
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc0588
+Pop
+Push true, "", 1
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+loc0588:Not
+If loc07e9
+Push "count", 0.0
+SetVariable
+Push "frame", "ground"
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "distancevolume", 2, register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100
+Divide
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 15
+Multiply
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 0.0, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100
+Subtract
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push -1
+Multiply
+SetVariable
+Push "distancevolume"
+GetVariable
+Push 1
+Less2
+Not
+Not
+If loc07e9
+Push "randomnum", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "soundclip", register1, 1, "Sound"
+NewObject
+SetVariable
+Push "thwomp-", "randomnum"
+GetVariable
+Add2
+Push 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX", register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -2
+Divide
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -100, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "panX"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+loc07e9:Push "frame"
+GetVariable
+Push "ground"
+Equals2
+PushDuplicate
+Not
+If loc080a
+Pop
+Push "count"
+GetVariable
+Push "groundwaittime"
+GetVariable
+Greater
+loc080a:Not
+If loc08bf
+Push "", 1
+GetProperty
+Push "ycutoff"
+GetVariable
+Subtract
+Push "startY"
+GetVariable
+Less2
+Not
+Not
+If loc086f
+Push "yspeed", "yspeed"
+GetVariable
+Push "riseaccel"
+GetVariable
+Subtract
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.0, "risespeed"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Jump loc08bf
+loc086f:Push "yspeed", "yspeed"
+GetVariable
+Push "riseaccel"
+GetVariable
+Add2
+SetVariable
+Push "yspeed"
+GetVariable
+Push 0.0
+Less2
+Not
+Not
+If loc08bf
+Push "count", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "frame", "idle"
+SetVariable
+loc08bf:Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc0939
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc0939:Not
+If loc0c34
+loc093f:Push true, "", 1
+GetProperty
+Push 1
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0aa0
+Push "", 1, "", 1
+GetProperty
+Decrement
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Jump loc093f
+loc0aa0:Push "whilecount", 0.0
+SetVariable
+loc0aaf:Push true, "", 1
+GetProperty
+Push 1
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0c34
+Push "whilecount"
+GetVariable
+Push "whilecount", "whilecount"
+GetVariable
+Increment
+SetVariable
+Push 5
+Greater
+Not
+If loc0b8f
+Jump loc0c34
+loc0b8f:Push "", 1, "", 1
+GetProperty
+Decrement
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Jump loc0aaf
+loc0c34:Push "repeats", "yspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 5
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Add2
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0c80:Push "i"
+GetVariable
+Push "repeats"
+GetVariable
+Less2
+Not
+If loc0ee8
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Push "repeats"
+GetVariable
+Divide
+Add2
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push "yspeed"
+GetVariable
+Push 0.0
+Greater
+PushDuplicate
+Not
+If loc0ece
+Pop
+Push true, "", 1
+GetProperty
+Push 1
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc0ece
+Pop
+Push true, "", 1
+GetProperty
+Push 1
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+loc0ece:Not
+If loc0ed9
+Jump loc0ee8
+loc0ed9:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0c80
+loc0ee8:Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompGround", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "_x"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "ThwompPlatform", "depth2"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "yspeed"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc0fc2
+Push "", 1, "", 1
+GetProperty
+Push register1, "yspeed"
+GetMember
+Subtract
+SetProperty
+loc0fc2:Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc10a7
+Push register1, "yspeed"
+GetMember
+Push 0.0
+Less2
+Not
+If loc1088
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "yspeed"
+GetMember
+Add2
+SetMember
+loc1088:Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc109a
+loc109a:Push "landedon", true
+SetVariable
+Jump loc10ef
+loc10a7:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc10e7
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "yspeed"
+GetMember
+Add2
+SetMember
+loc10e7:Push "landedon", false
+SetVariable
+loc10ef:Push "yspeed"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc1124
+Push "", 1, "", 1
+GetProperty
+Push register1, "yspeed"
+GetMember
+Add2
+SetProperty
+loc1124:Push "", 1, "", 1
+GetProperty
+Push register1, "yspeed"
+GetMember
+Add2
+SetProperty
+SetTarget ""
+}
+loc1144:SetVariable

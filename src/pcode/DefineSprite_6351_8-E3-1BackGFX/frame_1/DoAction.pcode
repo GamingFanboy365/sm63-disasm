@@ -1,0 +1,18 @@
+ConstantPool "_root", "Playinglevel", "Fluddpow", "", "Restartcoins", "Starnamenum"
+Push "_root"
+GetVariable
+Push "Playinglevel", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Starnamenum", 41
+SetMember

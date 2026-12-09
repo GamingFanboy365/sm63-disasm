@@ -1,0 +1,1448 @@
+ConstantPool "attack", "frame", "atk1", "clip", "gotoAndStop", "fireball", "onEnterFrame", "PauseGame", "hp", "Course", "BackGFX", "camCenter", "_x", "", "Char", "_y", "distance", "Math", "pow", "sqrt", "CameraZoom", "max", "Camcenter", "Idle", "move", "summon", "sinwave", "sin", "targety", "targetx", "aiwait", "diffcounter", "aicount", "abs", "yspeed", "stomp", "randomnum", "min", "diffcounter2", "atk2pre", "xspeed", "play", "atk2", "charClip", "body", "blade", "hitTest", "MarioHit", "shell", "feet", "head", "air", "hurt", "hurt2", "attackFrame", "Ground"
+Stop
+Push "attack", true
+SetVariable
+Push "frame", "atk1"
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 3, 3, 3
+InitArray
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc197e
+Push "hp"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0448
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "camCenter"
+GetMember
+Push "_x", "", 0.0
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 2
+Multiply
+Add2
+Push 3
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "camCenter"
+GetMember
+Push "_y", "", 1
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 1
+Multiply
+Add2
+Push 2
+Divide
+SetMember
+Push "distance", 2, "", 0.0
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, "", 1
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push register2, "CameraZoom"
+GetMember
+Push 100, 0.0, "distance"
+GetVariable
+Push 4
+Divide
+Push 100
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Subtract
+Less2
+Not
+If loc03d5
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Increment
+SetMember
+loc03d5:Push register2, "CameraZoom"
+GetMember
+Push 95, 0.0, "distance"
+GetVariable
+Push 4
+Divide
+Push 100
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Subtract
+Greater
+Not
+If loc042a
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Decrement
+SetMember
+loc042a:Push register2, "Camcenter", register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "camCenter"
+GetMember
+SetMember
+Jump loc0448
+loc0448:Push "frame"
+GetVariable
+Push "Idle"
+Equals2
+PushDuplicate
+If loc0467
+Pop
+Push "attack"
+GetVariable
+Push false
+Equals2
+loc0467:PushDuplicate
+If loc04a1
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc04a1
+Pop
+Push "frame"
+GetVariable
+Push "move"
+Equals2
+PushDuplicate
+If loc04a1
+Pop
+Push "frame"
+GetVariable
+Push "summon"
+Equals2
+loc04a1:Not
+If loc057e
+Push "", 1, "", 1
+GetProperty
+Push "sinwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Add2
+SetProperty
+Push "sinwave", "sinwave"
+GetVariable
+Push 0.1
+Add2
+SetVariable
+Push "attack"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0509
+Pop
+Push "frame"
+GetVariable
+Push "move"
+StrictEquals
+Not
+loc0509:Not
+If loc0579
+Push "", 1, "", 1
+GetProperty
+Push "", 1
+GetProperty
+Push "targety"
+GetVariable
+Subtract
+Push 30
+Divide
+Subtract
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "", 0.0
+GetProperty
+Push "targetx"
+GetVariable
+Subtract
+Push 30
+Divide
+Subtract
+SetProperty
+loc0579:Jump loc058d
+loc057e:Push "sinwave", 0.0
+SetVariable
+loc058d:Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc0dbb
+Push "aiwait", "aiwait"
+GetVariable
+Increment
+SetVariable
+Push "aiwait"
+GetVariable
+Push 64, "diffcounter"
+GetVariable
+Push 2
+Multiply
+Subtract
+Less2
+Not
+Not
+If loc0dbb
+Push "aicount", "aicount"
+GetVariable
+Increment
+SetVariable
+Push "aicount"
+GetVariable
+Push 6
+Greater
+Not
+If loc05fa
+Push "aicount", 0.0
+SetVariable
+loc05fa:Push "aiwait", 0.0
+SetVariable
+Push "attack", true
+SetVariable
+Push "", 0.0
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register3, "_x"
+GetMember
+Subtract
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 80
+Less2
+PushDuplicate
+Not
+If loc0670
+Pop
+Push "aicount"
+GetVariable
+Push 2
+StrictEquals
+Not
+loc0670:PushDuplicate
+Not
+If loc0688
+Pop
+Push "aicount"
+GetVariable
+Push 4
+StrictEquals
+Not
+loc0688:PushDuplicate
+Not
+If loc06a0
+Pop
+Push "aicount"
+GetVariable
+Push 5
+StrictEquals
+Not
+loc06a0:Not
+If loc06c2
+Push "yspeed", 0.0
+SetVariable
+Push "frame", "stomp"
+SetVariable
+Jump loc0dbb
+loc06c2:Push "aicount"
+GetVariable
+Push 2
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc06ea
+Pop
+Push "aicount"
+GetVariable
+Push 4
+StrictEquals
+Not
+loc06ea:PushDuplicate
+Not
+If loc0702
+Pop
+Push "aicount"
+GetVariable
+Push 5
+StrictEquals
+Not
+loc0702:Not
+If loc0cb9
+Push "diffcounter", 3, "hp"
+GetVariable
+Subtract
+Push 3
+Multiply
+SetVariable
+Push "frame", "atk1"
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "randomnum", 7, "diffcounter"
+GetVariable
+Add2
+RandomNumber
+Push "diffcounter"
+GetVariable
+Add2
+SetVariable
+Push "randomnum", 18, "randomnum"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "randomnum"
+GetVariable
+StoreRegister 0
+Push 0.0
+StrictEquals
+If loc08b7
+Push register0, 1
+StrictEquals
+If loc08ef
+Push register0, 2
+StrictEquals
+If loc0916
+Push register0, 3
+StrictEquals
+If loc0941
+Push register0, 4
+StrictEquals
+If loc0968
+Push register0, 5
+StrictEquals
+If loc098f
+Push register0, 6
+StrictEquals
+If loc09bb
+Push register0, 7
+StrictEquals
+If loc09eb
+Push register0, 8
+StrictEquals
+If loc0a17
+Push register0, 9
+StrictEquals
+If loc0a8a
+Push register0, 10
+StrictEquals
+If loc0ab6
+Push register0, 11
+StrictEquals
+If loc0ae7
+Push register0, 12
+StrictEquals
+If loc0b18
+Push register0, 13
+StrictEquals
+If loc0b52
+Push register0, 14
+StrictEquals
+If loc0b83
+Push register0, 15
+StrictEquals
+If loc0bb4
+Push register0, 16
+StrictEquals
+If loc0bea
+Push register0, 17
+StrictEquals
+If loc0c2a
+Push register0, 18
+StrictEquals
+If loc0c79
+Jump loc0cb4
+loc08b7:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 0.0, 0.0, 0.0, 3
+InitArray
+SetMember
+Jump loc0cb4
+loc08ef:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 1, 1, 2
+InitArray
+SetMember
+Jump loc0cb4
+loc0916:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 0.0, 2, 2
+InitArray
+SetMember
+Jump loc0cb4
+loc0941:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 2, 2, 2
+InitArray
+SetMember
+Jump loc0cb4
+loc0968:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 4, 1, 2
+InitArray
+SetMember
+Jump loc0cb4
+loc098f:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 3, 3, 3
+InitArray
+SetMember
+Jump loc0cb4
+loc09bb:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 0.0, 2, 3, 3
+InitArray
+SetMember
+Jump loc0cb4
+loc09eb:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 2, 2, 2, 3
+InitArray
+SetMember
+Jump loc0cb4
+loc0a17:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 4, 10
+InitArray
+SetMember
+Jump loc0cb4
+loc0a8a:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 4, 4, 4, 3
+InitArray
+SetMember
+Jump loc0cb4
+loc0ab6:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 2, 2, 3, 4
+InitArray
+SetMember
+Jump loc0cb4
+loc0ae7:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 1, 1, 3, 4
+InitArray
+SetMember
+Jump loc0cb4
+loc0b18:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 3, 2, 1, 0.0, 5
+InitArray
+SetMember
+Jump loc0cb4
+loc0b52:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 1, 1, 1, 1, 4
+InitArray
+SetMember
+Jump loc0cb4
+loc0b83:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 4, 4, 3, 4
+InitArray
+SetMember
+Jump loc0cb4
+loc0bb4:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 4, 4, 4, 4, 4, 5
+InitArray
+SetMember
+Jump loc0cb4
+loc0bea:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 3, 3, 3, 3, 3, 3, 3, 7
+InitArray
+SetMember
+Jump loc0cb4
+loc0c2a:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 2, 2, 2, 2, 2, 2, 2, 2, 2, 2, 10
+InitArray
+SetMember
+Jump loc0cb4
+loc0c79:Push "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "fireball", 1, 1, 1, 1, 1, 1, 6
+InitArray
+SetMember
+Jump loc0cb4
+loc0cb4:Jump loc0dbb
+loc0cb9:Push "aicount"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0d3f
+Push "diffcounter2"
+GetVariable
+Push true
+Equals2
+Not
+If loc0ced
+Push "frame", "atk2pre"
+SetVariable
+Jump loc0d3a
+loc0ced:Push "diffcounter2", true
+SetVariable
+Push "frame", "move"
+SetVariable
+Push "", 0.0
+GetProperty
+Push 0.0
+Greater
+Not
+If loc0d2f
+Push "targetx", -200
+SetVariable
+Jump loc0d3a
+loc0d2f:Push "targetx", 200
+SetVariable
+loc0d3a:Jump loc0dbb
+loc0d3f:Push "aicount"
+GetVariable
+Push 4
+Equals2
+Not
+If loc0d9e
+Push "frame", "summon"
+SetVariable
+Push "", 0.0
+GetProperty
+Push 0.0
+Greater
+Not
+If loc0d8e
+Push "targetx", -60
+SetVariable
+Jump loc0d99
+loc0d8e:Push "targetx", 60
+SetVariable
+loc0d99:Jump loc0dbb
+loc0d9e:Push "aicount"
+GetVariable
+Push 5
+Equals2
+Not
+If loc0dbb
+Push "frame", "atk2pre"
+SetVariable
+loc0dbb:Push "frame"
+GetVariable
+Push "move"
+Equals2
+PushDuplicate
+If loc0dda
+Pop
+Push "frame"
+GetVariable
+Push "summon"
+Equals2
+loc0dda:PushDuplicate
+Not
+If loc0dee
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+loc0dee:Not
+If loc1001
+Push "", 1, "", 1
+GetProperty
+Push "", 1
+GetProperty
+Push "targety"
+GetVariable
+Subtract
+Push 15
+Divide
+Subtract
+SetProperty
+Push "targetx"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc0f21
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+Not
+If loc0eea
+Push "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Push 10
+Multiply
+Add2
+Push "targetx"
+GetVariable
+Greater
+Not
+If loc0eb3
+Push "xspeed", "xspeed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Jump loc0ee5
+loc0eb3:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc0ee5:Jump loc0f1c
+loc0eea:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc0f1c:Jump loc1001
+loc0f21:Push "", 2
+GetProperty
+Push 0.0
+Less2
+Not
+If loc0fcf
+Push "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Push 10
+Multiply
+Add2
+Push "targetx"
+GetVariable
+Less2
+Not
+If loc0f98
+Push "xspeed", "xspeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Jump loc0fca
+loc0f98:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc0fca:Jump loc1001
+loc0fcf:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc1001:Push "frame"
+GetVariable
+Push "atk2"
+Equals2
+PushDuplicate
+Not
+If loc1021
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+loc1021:Not
+If loc122e
+Push "", 1, "", 1
+GetProperty
+Push "", 1
+GetProperty
+Push "targety"
+GetVariable
+Subtract
+Push 20
+Divide
+Subtract
+SetProperty
+Push "targetx"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc1151
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+Not
+If loc111a
+Push "", 0.0
+GetProperty
+Push 120
+Subtract
+Push "targetx"
+GetVariable
+Greater
+Not
+If loc10e3
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.25
+Subtract
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.94
+Multiply
+SetVariable
+Jump loc1115
+loc10e3:Push "xspeed", "xspeed"
+GetVariable
+Push 0.98
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc1115:Jump loc114c
+loc111a:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc114c:Jump loc122e
+loc1151:Push "", 2
+GetProperty
+Push 0.0
+Less2
+Not
+If loc11fc
+Push "", 0.0
+GetProperty
+Push 120
+Add2
+Push "targetx"
+GetVariable
+Less2
+Not
+If loc11c5
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.25
+Add2
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.94
+Multiply
+SetVariable
+Jump loc11f7
+loc11c5:Push "xspeed", "xspeed"
+GetVariable
+Push 0.98
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc11f7:Jump loc122e
+loc11fc:Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Push 0.0, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "play"
+CallMethod
+Pop
+loc122e:Push "frame"
+GetVariable
+Push "stomp"
+Equals2
+PushDuplicate
+Not
+If loc124e
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+loc124e:Not
+If loc13d8
+Push "aiwait", "aiwait"
+GetVariable
+Increment
+SetVariable
+Push "aiwait"
+GetVariable
+Push 4
+Greater
+Not
+If loc12b1
+Push "yspeed", "yspeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "", 1
+GetProperty
+Push -40
+Greater
+Not
+If loc12b1
+Push "yspeed", "yspeed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc12b1:Push "yspeed"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc131e
+Push "xspeed", 0.0, "", 0.0
+GetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Subtract
+Subtract
+Push 15
+Divide
+SetVariable
+Jump loc1368
+loc131e:Push "", 0.0, "", 0.0
+GetProperty
+Push "", 0.0
+GetProperty
+Push "targetx"
+GetVariable
+Subtract
+Push 20
+Divide
+Subtract
+SetProperty
+Push "xspeed", 0.0
+SetVariable
+loc1368:Push "aiwait"
+GetVariable
+Push 24
+Greater
+PushDuplicate
+Not
+If loc1392
+Pop
+Push "yspeed"
+GetVariable
+Push 0.0
+Greater
+loc1392:Not
+If loc13d8
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "targety", -200
+SetVariable
+Push "aiwait", 0.0
+SetVariable
+Push "attack", false
+SetVariable
+loc13d8:Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc1400
+Push "xspeed", "xspeed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+loc1400:Push "hp"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc1910
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "blade"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc14d6
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc14ad
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc14d6
+loc14ad:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc14d6:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "shell"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc1593
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc156a
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc1593
+loc156a:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc1593:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "head"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc15e9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Greater
+loc15e9:PushDuplicate
+Not
+If loc160b
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc160b:PushDuplicate
+Not
+If loc161f
+Pop
+Push "frame"
+GetVariable
+Push "atk2"
+Equals2
+loc161f:PushDuplicate
+Not
+If loc1633
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+loc1633:Not
+If loc1910
+Push "hp", "hp"
+GetVariable
+Decrement
+SetVariable
+Push "hp"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc1671
+Push "attack", true
+SetVariable
+Push "frame", "hurt"
+SetVariable
+Jump loc1681
+loc1671:Push "attack", true
+SetVariable
+Push "frame", "hurt2"
+SetVariable
+loc1681:Push "diffcounter2", false
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Ground"
+Equals2
+PushDuplicate
+Not
+If loc16c5
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc16c5:Not
+If loc17ee
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 12
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc17bb
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 7
+Add2
+SetMember
+Jump loc17e9
+loc17bb:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 7
+Subtract
+SetMember
+loc17e9:Jump loc1910
+loc17ee:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 9
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1.5
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc18e2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 8
+Add2
+SetMember
+Jump loc1910
+loc18e2:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 8
+Subtract
+SetMember
+loc1910:Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc1966
+Push "frame", "Idle"
+SetVariable
+loc1966:Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc197e:SetVariable

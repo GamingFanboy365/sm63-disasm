@@ -1,0 +1,16 @@
+ConstantPool "_root", "kingBoodefeated", "Course", "Char", "attack", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "kingBoodefeated", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Stop

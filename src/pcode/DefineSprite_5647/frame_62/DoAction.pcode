@@ -1,0 +1,39 @@
+ConstantPool "onEnterFrame", "PauseGame", "_parent", "targety", "Math", "max", "", "rotto", "speed"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00d1
+Push register2, "_parent"
+GetMember
+Push "targety", -200, register2, "_parent"
+GetMember
+Push "targety"
+GetMember
+Push 25
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push "", 10, "", 10
+GetProperty
+Push "", 10
+GetProperty
+Push "rotto"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Subtract
+SetProperty
+Play
+Jump loc00d2
+loc00d1:Stop
+}
+loc00d2:SetVariable

@@ -1,0 +1,80 @@
+ConstantPool "Re", "", "rotspeed", "xspeed", "yspeed", "onEnterFrame"
+Push "Re"
+DefineFunction "", 0 {
+Push 9
+RandomNumber
+Push 2
+Add2
+GotoFrame2 false, false
+Push "", 10, 360
+RandomNumber
+SetProperty
+Push "rotspeed", 10
+RandomNumber
+Push 5
+Subtract
+SetVariable
+Push "", 0.0, 500
+RandomNumber
+Push 250
+Subtract
+SetProperty
+Push "", 1, -250, 100
+RandomNumber
+Subtract
+SetProperty
+Push "xspeed", 10
+RandomNumber
+Push 5
+Divide
+Push 1
+Subtract
+SetVariable
+Push "yspeed", 6, 10
+RandomNumber
+Push 5
+Divide
+Add2
+SetVariable
+}
+SetVariable
+Push 0.0, "Re"
+CallFunction
+Pop
+Push "", 1, "", 1
+GetProperty
+Push 500
+RandomNumber
+Subtract
+SetProperty
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1
+GetProperty
+Push 300
+Greater
+Not
+If loc019f
+Push 0.0, "Re"
+CallFunction
+Pop
+}
+loc019f:SetVariable

@@ -1,0 +1,74 @@
+ConstantPool "speed", "_root", "Course", "Char", "air", "yspeed", "Metal"
+Push "speed", 15
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0080
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc0080:PushDuplicate
+Not
+If loc009a
+Pop
+Push "_root"
+GetVariable
+Push "Metal"
+GetMember
+Push false
+Equals2
+loc009a:Not
+If loc0110
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.5
+Multiply
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 5
+Subtract
+SetMember
+loc0110:

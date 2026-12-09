@@ -1,0 +1,15 @@
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "_parent"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc0047
+GotoFrame 2
+Play
+}
+loc0047:SetVariable

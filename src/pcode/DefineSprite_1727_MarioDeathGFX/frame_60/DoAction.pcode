@@ -1,0 +1,16 @@
+ConstantPool "_root", "LifeLost", "onEnterFrame", "this", "removeMovieClip"
+Push 0.0, "_root"
+GetVariable
+Push "LifeLost"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable
+Push "this"
+GetVariable
+Push 1, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Stop

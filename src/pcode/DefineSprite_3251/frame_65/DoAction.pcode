@@ -1,0 +1,9 @@
+Push 0.0, "_root"
+GetVariable
+Push "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "play"
+CallMethod
+Pop

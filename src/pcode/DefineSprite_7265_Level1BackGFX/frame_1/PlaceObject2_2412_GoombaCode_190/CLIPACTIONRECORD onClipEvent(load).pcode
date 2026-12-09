@@ -1,0 +1,4 @@
+Push "walkspeed", 0.7
+SetVariable
+Push "scale", 2
+SetVariable

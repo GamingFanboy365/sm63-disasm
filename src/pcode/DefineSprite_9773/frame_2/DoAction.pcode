@@ -1,0 +1,9 @@
+ConstantPool "_root", "TotalStars", "Cinema"
+Push "_root"
+GetVariable
+Push "TotalStars", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Cinema", true
+SetMember

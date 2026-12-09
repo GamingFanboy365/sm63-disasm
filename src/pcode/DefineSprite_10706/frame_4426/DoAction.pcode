@@ -1,0 +1,10 @@
+Push -314, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "Title", 1, "_root"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

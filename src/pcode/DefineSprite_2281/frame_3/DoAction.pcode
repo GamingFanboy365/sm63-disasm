@@ -1,0 +1,234 @@
+ConstantPool "_root", "CreditsQuiet", "started", "onEnterFrame", "distancevolume", "currentCamX", "", "_x", "Math", "pow", "currentCamY", "_y", "sqrt", "range", "min", "maxvolume", "max", "soundclip", "Sound", "sound", "attachSound", "start", "MarioVolume", "setVolume", "panX", "setPan", "onSoundComplete", "stop"
+Stop
+Push "_root"
+GetVariable
+Push "CreditsQuiet"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc045d
+Push "started", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "distancevolume", 2, register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push "range"
+GetVariable
+Multiply
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100, "maxvolume"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 100
+Subtract
+SetVariable
+Push "distancevolume", "distancevolume"
+GetVariable
+Push -1
+Multiply
+SetVariable
+Push "distancevolume"
+GetVariable
+Push 1
+Less2
+Not
+Not
+If loc0410
+Push "started"
+GetVariable
+Push false
+Equals2
+Not
+If loc034d
+Push "soundclip", register1, 1, "Sound"
+NewObject
+SetVariable
+Push "sound"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+Push "soundclip"
+GetVariable
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "sound"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register1, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+}
+SetMember
+loc034d:Push "started", true
+SetVariable
+Push register2, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX", register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -2
+Divide
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -100, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "panX"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+Jump loc045c
+loc0410:Push "panX", 0.0
+SetVariable
+Push "started"
+GetVariable
+Push true
+Equals2
+Not
+If loc0454
+Push 0.0, "soundclip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+Push "soundclip"
+GetVariable
+Push "onSoundComplete", null
+SetMember
+loc0454:Push "started", false
+SetVariable
+}
+loc045c:SetVariable
+loc045d:

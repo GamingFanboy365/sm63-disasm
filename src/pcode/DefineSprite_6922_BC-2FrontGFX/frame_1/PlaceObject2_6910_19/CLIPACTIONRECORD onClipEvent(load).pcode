@@ -1,0 +1,12 @@
+Push "count", 0.0
+SetVariable
+Push "landedon", false
+SetVariable
+Push "speed", 0.3
+SetVariable
+Push "fallspeed", 1
+SetVariable
+Push "started", false
+SetVariable
+Push "xspeed", 1.2
+SetVariable

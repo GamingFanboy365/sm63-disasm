@@ -1,0 +1,25 @@
+ConstantPool "staramount", "", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "If you collect Star Coins, you can unlock new things for the Level Designer or open these insidious doors here!", "M1Sta", "BP", "M1End"
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "If you collect Star Coins, you can unlock new things for the Level Designer or open these insidious doors here!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

@@ -1,0 +1,56 @@
+ConstantPool "rotation", "", "otherstar", "depth", "_root", "Course", "FrontGFX", "getNextHighestDepth", "Slingstar", "_x", "_y", "_rotation", "_xscale", "_yscale", "SlingStarFrontGFX", "attachMovie"
+Push "rotation"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00b0
+Push "rotation", "", 10
+GetProperty
+SetVariable
+loc00b0:Push "otherstar"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc016e
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "otherstar", "Slingstar", "depth"
+GetVariable
+Add2
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_rotation", "", 10
+GetProperty
+Push "_xscale", "", 2
+GetProperty
+Push "_yscale", "", 3
+GetProperty
+Push 5
+InitObject
+Push "depth"
+GetVariable
+Push "Slingstar", "depth"
+GetVariable
+Add2
+Push "SlingStarFrontGFX", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc016e:

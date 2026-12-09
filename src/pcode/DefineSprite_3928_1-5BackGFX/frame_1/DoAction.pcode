@@ -1,0 +1,160 @@
+ConstantPool "count", "Bob-Omb Battlefield:\r<i>Secret of the Mountain</i>", "_root", "AreaTextClipF", "onEnterFrame", "PauseGame", "Camspeed", "Camcenter", "star", "playpause", "MaxCamspeed", "warpframe", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "lefttransition", "attachMovie", "1-4", "lefttransition2", "changecourse"
+Push "count", 0.0
+SetVariable
+Stop
+Push 60, "Bob-Omb Battlefield:\r<i>Secret of the Mountain</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame", false
+SetMember
+Push "count"
+GetVariable
+Push 48
+Less2
+Not
+If loc01fd
+Push register2, "PauseGame", false
+SetMember
+Push register2, "Camspeed", 2
+SetMember
+Push register2, "Camcenter", "star"
+GetVariable
+SetMember
+Push register2, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc041b
+loc01fd:Push "count"
+GetVariable
+Push 150
+Less2
+Not
+If loc024f
+Push register2, "PauseGame", false
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push register2, "playpause", true
+SetMember
+Push register2, "MaxCamspeed", 35
+SetMember
+Push register2, "Camspeed", 30
+SetMember
+Jump loc041b
+loc024f:Push register2, "playpause", false
+SetMember
+NextFrame
+Push register2, "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0320
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc0320:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0342
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0342:Not
+If loc03c9
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc03c1
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc03c1:Push "warp", false
+SetVariable
+loc03c9:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc041a
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc041a
+Push true, -650, 1950, -650, 1950, "1-4", "lefttransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+}
+loc041a:SetVariable
+}
+loc041b:SetVariable

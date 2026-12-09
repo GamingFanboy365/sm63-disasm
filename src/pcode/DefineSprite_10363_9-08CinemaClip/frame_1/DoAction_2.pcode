@@ -1,0 +1,9 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", ""
+SetMember

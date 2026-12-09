@@ -1,0 +1,9 @@
+ConstantPool "_root", "C8Switch", "Starnamenum"
+Push "_root"
+GetVariable
+Push "C8Switch", false
+SetMember
+Push "_root"
+GetVariable
+Push "Starnamenum", 0.0
+SetMember

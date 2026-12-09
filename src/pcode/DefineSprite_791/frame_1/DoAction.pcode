@@ -1,0 +1,61 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "sc", "Mode", "On", "", "onMouseDown", "MuteBGMusic", "StopBGsong"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00a3
+Push "sc", 120
+SetVariable
+GotoFrame 2
+Jump loc00b3
+loc00a3:Push "sc", 100
+SetVariable
+GotoFrame 1
+loc00b3:Push register3, "Mode"
+GetMember
+Push "On"
+Equals2
+Not
+If loc00d7
+GotoFrame 3
+Push "sc", 100
+SetVariable
+loc00d7:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0165
+Push register1, "MuteBGMusic", true
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push register2, "Mode", "On"
+SetMember
+}
+loc0165:SetVariable
+Stop

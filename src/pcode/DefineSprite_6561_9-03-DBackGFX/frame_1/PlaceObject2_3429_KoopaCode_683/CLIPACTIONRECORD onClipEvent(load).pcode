@@ -1,0 +1,4 @@
+Push "underwater", true
+SetVariable
+Push "State", "Flying"
+SetVariable

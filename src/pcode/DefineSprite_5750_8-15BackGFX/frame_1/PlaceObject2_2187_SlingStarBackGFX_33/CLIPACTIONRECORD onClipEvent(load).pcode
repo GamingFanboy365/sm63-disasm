@@ -1,0 +1,4 @@
+Push "yblast", -30
+SetVariable
+Push "xblast", 0.0
+SetVariable

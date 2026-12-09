@@ -1,0 +1,146 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "sc", "PlaceMode", "TileSelect", "sideframe", "PlaceTiles", "ItemSelect", "PlaceItems", "Math", "max", "", "txt", "_xscale", "_yscale", "onMouseDown", "moved", "Selected", "PlacingTile", "M", "Window1frame", "Window1", "_y", "blank", "gotoAndStop"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+GotoFrame 1
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0131
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc0131:Not
+If loc0147
+Push "sc", 120
+SetVariable
+Jump loc0152
+loc0147:Push "sc", 100
+SetVariable
+loc0152:Push register2, "PlaceMode"
+GetMember
+Push "TileSelect"
+Equals2
+PushDuplicate
+Not
+If loc0176
+Pop
+Push register2, "sideframe"
+GetMember
+Push "PlaceTiles"
+Equals2
+loc0176:PushDuplicate
+If loc01a1
+Pop
+Push register2, "PlaceMode"
+GetMember
+Push "ItemSelect"
+Equals2
+PushDuplicate
+Not
+If loc01a1
+Pop
+Push register2, "sideframe"
+GetMember
+Push "PlaceItems"
+Equals2
+loc01a1:Not
+If loc01cb
+Push "sc", "sc"
+GetVariable
+Push 110, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+GotoFrame 2
+loc01cb:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push "sc"
+GetVariable
+Push "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0303
+Push register2, "moved"
+GetMember
+Push "Selected", undefined
+SetMember
+Push register1, "sideframe"
+GetMember
+Push "PlaceTiles"
+Equals2
+Not
+If loc02b5
+Push register1, "PlaceMode", "TileSelect"
+SetMember
+Push register1, "PlacingTile", undefined
+SetMember
+Jump loc02bf
+loc02b5:Push register1, "PlaceMode", "ItemSelect"
+SetMember
+loc02bf:Push register1, "M"
+GetMember
+Push "Window1frame", undefined
+SetMember
+Push register1, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "_y", 1000
+SetMember
+Push "blank", 1, register1, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc0303:SetVariable

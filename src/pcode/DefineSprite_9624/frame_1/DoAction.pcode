@@ -1,0 +1,30 @@
+ConstantPool "onEnterFrame", "StartCourse", "CurrentPlayer", "Luigi", "Mario"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "StartCourse"
+GetMember
+Push true
+Equals2
+Not
+If loc00a0
+Push register1, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc007b
+GoToLabel "Luigi"
+Play
+loc007b:Push register1, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc0099
+GoToLabel "Mario"
+Play
+loc0099:Push "onEnterFrame", null
+SetVariable
+}
+loc00a0:SetVariable

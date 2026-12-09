@@ -1,0 +1,20 @@
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Cannonvar", true
+SetMember
+Push "cannonsetup", true
+SetVariable
+Push "side", "Right"
+SetVariable
+Push "Xpower", 30
+SetVariable
+Push "Ypower", 40
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "firstrun", false
+SetVariable

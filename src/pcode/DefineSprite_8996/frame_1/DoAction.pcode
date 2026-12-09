@@ -1,0 +1,58 @@
+ConstantPool "_root", "LevelDesignerMenu", "", "onEnterFrame", "OrangeBlockPLCount", "Math", "round"
+Push "_root"
+GetVariable
+Push "LevelDesignerMenu"
+GetMember
+Push true
+Equals2
+Not
+If loc0076
+Push "", 6, 50
+SetProperty
+Jump loc013e
+loc0076:Push "", 7, false
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "OrangeBlockPLCount"
+GetMember
+Push 0.0
+Greater
+Not
+If loc013d
+Push register1, "OrangeBlockPLCount"
+GetMember
+Push 1920
+Greater
+PushDuplicate
+If loc0118
+Pop
+Push register1, "OrangeBlockPLCount"
+GetMember
+Push register1, "OrangeBlockPLCount"
+GetMember
+Push 16
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 2
+Modulo
+Push 0.0
+Equals2
+loc0118:Not
+If loc0130
+Push "", 7, true
+SetProperty
+Jump loc013d
+loc0130:Push "", 7, false
+SetProperty
+}
+loc013d:SetVariable
+loc013e:

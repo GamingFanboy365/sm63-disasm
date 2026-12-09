@@ -1,0 +1,123 @@
+ConstantPool "s", "", "charAt", "xc", "_alpha", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "hl", "sc", "sizevar", "txt", "_xscale", "_yscale", "onMouseDown"
+Push "s", 1, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+SetVariable
+Push "xc"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00ec
+Push "hl", true
+SetVariable
+Push "sc", 120
+SetVariable
+Jump loc00ff
+loc00ec:Push "hl", false
+SetVariable
+Push "sc", 100
+SetVariable
+loc00ff:Push register3, "sizevar"
+GetMember
+Push "s"
+GetVariable
+Equals2
+Not
+If loc014a
+Push "xc"
+GetVariable
+Push "_alpha", "xc"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "xc"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+Jump loc017f
+loc014a:Push "xc"
+GetVariable
+Push "_alpha", "xc"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "xc"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+loc017f:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push "sc"
+GetVariable
+Push "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0236
+Push register1, "sizevar", "s"
+GetVariable
+SetMember
+}
+loc0236:SetVariable
+Push "s"
+GetVariable
+GotoFrame2 false, false

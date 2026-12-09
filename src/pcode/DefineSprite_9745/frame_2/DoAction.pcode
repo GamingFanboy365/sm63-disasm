@@ -1,0 +1,37 @@
+ConstantPool "iD", "text", "_root", "LDSelectedLevel", "comment", "Comment", "name", "Name", "unescape", "author", "By: ", "Author", "score", "Score: ", "Score", "/5"
+Stop
+Push "iD"
+GetVariable
+Push "text", "_root"
+GetVariable
+Push "LDSelectedLevel"
+GetMember
+SetMember
+Push "comment"
+GetVariable
+Push "text", "Comment"
+GetVariable
+SetMember
+Push "name"
+GetVariable
+Push "text", "Name"
+GetVariable
+Push 1, "unescape"
+CallFunction
+SetMember
+Push "author"
+GetVariable
+Push "text", "By: ", "Author"
+GetVariable
+Push 1, "unescape"
+CallFunction
+Add2
+SetMember
+Push "score"
+GetVariable
+Push "text", "Score: ", "Score"
+GetVariable
+Add2
+Push "/5"
+Add2
+SetMember

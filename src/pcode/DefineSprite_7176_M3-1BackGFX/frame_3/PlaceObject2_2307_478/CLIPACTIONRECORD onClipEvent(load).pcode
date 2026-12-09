@@ -1,0 +1,6 @@
+Push "t", "Y"
+SetVariable
+Push "amount", 130
+SetVariable
+Push "speed", 12
+SetVariable

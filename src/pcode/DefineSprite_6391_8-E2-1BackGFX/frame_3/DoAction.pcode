@@ -1,0 +1,25 @@
+ConstantPool "_root", "BowserKey1", "Bowser\'s Trap\r<i>(In the Dark World)</i>", "AreaTextClipF", "Bowser\'s First Trap\r<i>(In the Dark World)</i>", "Starnamenum"
+Stop
+Push "_root"
+GetVariable
+Push "BowserKey1"
+GetMember
+Push false
+Equals2
+Not
+If loc00bf
+Push 40, "Bowser\'s Trap\r<i>(In the Dark World)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Jump loc00d8
+loc00bf:Push 40, "Bowser\'s First Trap\r<i>(In the Dark World)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+loc00d8:Push "_root"
+GetVariable
+Push "Starnamenum", 40
+SetMember

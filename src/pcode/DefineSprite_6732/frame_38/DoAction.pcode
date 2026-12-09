@@ -1,0 +1,5 @@
+Stop
+Push "_parent"
+GetVariable
+Push "action", undefined
+SetMember

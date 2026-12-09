@@ -1,0 +1,41 @@
+ConstantPool "_root", "Course", "Char", "yspeed", "saveY", "xspeed", "saveX", "attack", "Dive"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "saveY"
+GetVariable
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "saveX"
+GetVariable
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push "Dive"
+StrictEquals
+Not
+Not
+If loc00b2
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+loc00b2:

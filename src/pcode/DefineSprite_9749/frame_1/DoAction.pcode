@@ -1,0 +1,112 @@
+ConstantPool "N", "fra", "trans", "gotoAndPlay", "count", "onEnterFrame", "LD", "LDMenuFrame", "EraseLevel", "CreateLevelDesigner", "Lev", "TS", "Title", "gotoAndStop", "Sha", "firstrun", "_root", "Page", "Order", "newest"
+Push "N"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "fr" {
+Push "fra", register2
+SetVariable
+Push 2, 1, "trans"
+GetVariable
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 10
+Less2
+Not
+Not
+If loc01c6
+Push "fra"
+GetVariable
+Push "LD"
+Equals2
+Not
+If loc0151
+Push register1, "LDMenuFrame", 1
+SetMember
+Push 0.0, register1, "EraseLevel"
+CallMethod
+Pop
+Push 0.0, register1, "CreateLevelDesigner"
+CallMethod
+Pop
+loc0151:Push "fra"
+GetVariable
+Push "Lev"
+Equals2
+Not
+If loc0177
+Push register1, "LDMenuFrame", 2
+SetMember
+GoToLabel "Lev"
+loc0177:Push "fra"
+GetVariable
+Push "TS"
+Equals2
+Not
+If loc01a6
+Push register1, "LDMenuFrame", 1
+SetMember
+Push "Title", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+loc01a6:Push "fra"
+GetVariable
+Push "Sha"
+Equals2
+Not
+If loc01bf
+GoToLabel "Sha"
+loc01bf:Push "onEnterFrame", null
+SetVariable
+}
+loc01c6:SetVariable
+}
+SetVariable
+Stop
+Push "firstrun"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc020a
+Push "_root"
+GetVariable
+Push "LDMenuFrame"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc0202
+Push "_root"
+GetVariable
+Push "LDMenuFrame"
+GetMember
+GotoFrame2 false, false
+loc0202:Push "firstrun", true
+SetVariable
+loc020a:Push "_root"
+GetVariable
+Push "Page"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0244
+Push "_root"
+GetVariable
+Push "Page", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Order", "newest"
+SetMember
+loc0244:

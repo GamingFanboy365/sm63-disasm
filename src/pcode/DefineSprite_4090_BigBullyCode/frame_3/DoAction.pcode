@@ -1,0 +1,169 @@
+ConstantPool "restart", "", "startX", "startY", "onEnterFrame", "Course", "Char", "charClip", "feet", "box", "hitTest", "attack", "air", "attackFrame", "bosscinema", "_xscale", "playpause", "Camcenter", "PauseGame", "count", "StopBGsong", "Message", "PlayMessage", "KeyZ", "StopMessage", "StartBoss64Music", "Bossmusic", "Edge", "gotoAndStop", "CamEdge"
+Push "restart"
+GetVariable
+Push false
+Equals2
+Not
+If loc039b
+Stop
+Push "", 0.0, "startX"
+GetVariable
+SetProperty
+Push "", 1, "startY"
+GetVariable
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0193
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0193:PushDuplicate
+Not
+If loc01b5
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01b5:Not
+If loc039a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+Push register2, "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push "count", 0.0
+SetVariable
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push "Message"
+GetVariable
+Push 1, register2, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc02af
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc02af:Not
+If loc0398
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0397
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register1, "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register1, "StartBoss64Music"
+CallMethod
+Pop
+Push "Bossmusic", true
+SetVariable
+Push 2, 1, register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+NextFrame
+}
+loc0397:SetVariable
+}
+loc0398:SetVariable
+}
+SetVariable
+}
+loc039a:SetVariable
+loc039b:

@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GotoFrame 0
+Play

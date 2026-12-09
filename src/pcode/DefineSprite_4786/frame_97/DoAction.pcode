@@ -1,0 +1,33 @@
+ConstantPool "onEnterFrame", "Volcano", "PauseGame", "Controll", "Course", "Char", "air", "L5VolStar", "L5VolErupt"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "Volcano"
+CallFunction
+Pop
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Controll", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc00d8
+Push register1, "L5VolStar", true
+SetMember
+Push register1, "L5VolErupt", false
+SetMember
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "Volcano"
+CallFunction
+Pop
+}
+SetVariable
+}
+loc00d8:SetVariable

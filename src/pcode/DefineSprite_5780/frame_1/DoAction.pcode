@@ -1,0 +1,161 @@
+ConstantPool "Y", "this", "_y", "sin", "sin2", "onEnterFrame", "PauseGame", "b", "s", "_rotation", "_xscale", "Math", "_yscale", "Explode", "_alpha"
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "sin", 0.0
+SetVariable
+Push "sin2", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc017c
+Push "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation", "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation"
+GetMember
+Push 0.3
+Add2
+SetMember
+Push "b"
+GetVariable
+Push "_xscale", 80, "sin2"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetMember
+Push "b"
+GetVariable
+Push "_yscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "sin", "sin"
+GetVariable
+Push 0.01
+Add2
+SetVariable
+Push "sin2", "sin2"
+GetVariable
+Push 0.015
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 8
+Multiply
+Add2
+SetMember
+}
+loc017c:SetVariable
+Push "Explode"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02aa
+Push "b"
+GetVariable
+Push "_xscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+Push 1.1
+Multiply
+SetMember
+Push "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation", "b"
+GetVariable
+Push "s"
+GetMember
+Push "_rotation"
+GetMember
+Increment
+SetMember
+Push "b"
+GetVariable
+Push "_alpha", "b"
+GetVariable
+Push "_alpha"
+GetMember
+Push 10
+Subtract
+SetMember
+Push "b"
+GetVariable
+Push "_yscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+NextFrame
+Push "b"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc02aa
+Push "b"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "b"
+GetVariable
+Push "_xscale", 50
+SetMember
+Push "b"
+GetVariable
+Push "_yscale", "b"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02a9
+NextFrame
+}
+loc02a9:SetVariable
+}
+loc02aa:SetVariable
+}
+SetVariable

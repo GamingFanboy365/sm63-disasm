@@ -1,0 +1,6 @@
+Push "movedirection", "left"
+SetVariable
+Push "WalkDistance", 50
+SetVariable
+Push "State", "Flying"
+SetVariable

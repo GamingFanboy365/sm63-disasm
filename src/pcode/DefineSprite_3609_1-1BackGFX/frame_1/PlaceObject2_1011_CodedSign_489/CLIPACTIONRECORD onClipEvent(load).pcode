@@ -1,0 +1,16 @@
+ConstantPool "picture", "signmessage", "1m", "_root", "Starnum", "1mrc"
+Push "picture", true
+SetVariable
+Push "signmessage", "1m"
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 4
+Equals2
+Not
+If loc0062
+Push "signmessage", "1mrc"
+SetVariable
+loc0062:

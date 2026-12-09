@@ -1,0 +1,32 @@
+ConstantPool "onEnterFrame", "txt", "ItemNameArray", "moved", "Selected"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "txt", register1, "ItemNameArray"
+GetMember
+Push register2, "moved"
+GetMember
+Push "Selected"
+GetMember
+GetMember
+SetVariable
+Push register2, "moved"
+GetMember
+Push "Selected"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc0098
+Push register2, "moved"
+GetMember
+Push "Selected"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+Jump loc009d
+loc0098:GotoFrame 0
+}
+loc009d:SetVariable

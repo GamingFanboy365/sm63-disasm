@@ -1,0 +1,15 @@
+Push "wingdive", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc004f
+Play
+Jump loc0050
+loc004f:Stop
+}
+loc0050:SetVariable

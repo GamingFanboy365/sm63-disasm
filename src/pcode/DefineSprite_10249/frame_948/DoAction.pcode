@@ -1,0 +1,4 @@
+Push "_root"
+GetVariable
+Push "RumbleNum", 0.0
+SetMember

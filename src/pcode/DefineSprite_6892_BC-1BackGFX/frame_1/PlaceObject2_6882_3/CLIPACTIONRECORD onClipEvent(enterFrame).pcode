@@ -1,0 +1,41 @@
+ConstantPool "_root", "PauseGame", "playpause", "count", "", "Math", "cos"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc005b
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc005b:Not
+If loc00cb
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push 0.5
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "count"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 0.5
+Multiply
+Add2
+SetProperty
+loc00cb:

@@ -1,0 +1,20 @@
+Push "_root"
+GetVariable
+Push "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc005b
+Stop
+Jump loc0079
+loc005b:Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Play
+}
+loc0079:SetVariable

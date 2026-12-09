@@ -1,0 +1,11 @@
+Stop
+Push "_root"
+GetVariable
+Push "BowserKey3"
+GetMember
+Push true
+Equals2
+Not
+If loc0029
+NextFrame
+loc0029:

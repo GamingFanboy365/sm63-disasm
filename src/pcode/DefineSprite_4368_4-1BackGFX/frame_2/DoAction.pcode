@@ -1,0 +1,6 @@
+Stop
+Push 45, "Boo\'s Mansion\r<i>(Course #4)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

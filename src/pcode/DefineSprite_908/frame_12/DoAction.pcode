@@ -1,0 +1,39 @@
+ConstantPool "_parent", "_x", "Math", "random"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 3
+Divide
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 300
+Multiply
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 300
+Multiply
+Subtract
+Add2
+SetMember

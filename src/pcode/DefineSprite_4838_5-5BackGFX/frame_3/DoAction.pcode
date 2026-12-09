@@ -1,0 +1,171 @@
+ConstantPool "_root", "AutoQuality", "_quality", "HIGH", "BEST", "MEDIUM", "LOW", "SwitchPL", "Lethal Lava Land:\r<i>Inside the Volcano</i>", "AreaTextClipF", "warpframe", "onEnterFrame", "PauseGame", "WaterAmount", "Math", "max", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "uptransition", "attachMovie", "5-6", "uptransition2", "changecourse"
+Stop
+Push "_root"
+GetVariable
+Push "AutoQuality"
+GetMember
+Push true
+Equals2
+Not
+If loc01f6
+Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "HIGH"
+Equals2
+PushDuplicate
+If loc01b7
+Pop
+Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "BEST"
+Equals2
+loc01b7:Not
+If loc01d0
+Push "_root"
+GetVariable
+Push "_quality", "MEDIUM"
+SetMember
+Jump loc01f6
+loc01d0:Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc01f6
+Push "_root"
+GetVariable
+Push "_quality", "LOW"
+SetMember
+loc01f6:Push "SwitchPL", false
+SetVariable
+Push 45, "Lethal Lava Land:\r<i>Inside the Volcano</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0279
+Push register2, "WaterAmount", 0.0, register2, "WaterAmount"
+GetMember
+Push 50
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+loc0279:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0325
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc0325:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0347
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0347:Not
+If loc03ce
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc03c6
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "uptransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "uptransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc03c6:Push "warp", false
+SetVariable
+loc03ce:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc042d
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc042d
+Push 0.0, 0.0, 0.0, 0.0, "5-6", "uptransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+}
+loc042d:SetVariable

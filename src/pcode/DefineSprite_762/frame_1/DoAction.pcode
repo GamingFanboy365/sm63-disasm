@@ -1,0 +1,540 @@
+ConstantPool "hs1", "_root", "RecordCoin1", "hs2", "RecordCoin2", "hs3", "RecordCoin3", "hs4", "RecordCoin4", "hs5", "RecordCoin5", "hs6", "RecordCoin6", "hs7", "RecordCoin7", "hs8", "RecordCoin9", "hs9", "RecordCoin10", "hs10", "RecordCoin11", "Star", "this", "39", "shine", "gotoAndStop", "41", "50", "51", "36", "40", "42", "37", "44", "45", "46", "47", "48", "49", "52", "53", "54", "38", "43", "64"
+Push "hs1", "_root"
+GetVariable
+Push "RecordCoin1"
+GetMember
+SetVariable
+Push "hs2", "_root"
+GetVariable
+Push "RecordCoin2"
+GetMember
+SetVariable
+Push "hs3", "_root"
+GetVariable
+Push "RecordCoin3"
+GetMember
+SetVariable
+Push "hs4", "_root"
+GetVariable
+Push "RecordCoin4"
+GetMember
+SetVariable
+Push "hs5", "_root"
+GetVariable
+Push "RecordCoin5"
+GetMember
+SetVariable
+Push "hs6", "_root"
+GetVariable
+Push "RecordCoin6"
+GetMember
+SetVariable
+Push "hs7", "_root"
+GetVariable
+Push "RecordCoin7"
+GetMember
+SetVariable
+Push "hs8", "_root"
+GetVariable
+Push "RecordCoin9"
+GetMember
+SetVariable
+Push "hs9", "_root"
+GetVariable
+Push "RecordCoin10"
+GetMember
+SetVariable
+Push "hs10", "_root"
+GetVariable
+Push "RecordCoin11"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01da
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 41
+GetMember
+Push true
+Equals2
+loc01da:PushDuplicate
+Not
+If loc01fd
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 50
+GetMember
+Push true
+Equals2
+loc01fd:PushDuplicate
+Not
+If loc0220
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 51
+GetMember
+Push true
+Equals2
+loc0220:PushDuplicate
+Not
+If loc0243
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 36
+GetMember
+Push true
+Equals2
+loc0243:Not
+If loc033e
+Push "this"
+GetVariable
+Push "39"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "39"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "41"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "41"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "50"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "50"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "51"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "51"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "36"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "36"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc033e:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 40
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc037c
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 42
+GetMember
+Push true
+Equals2
+loc037c:PushDuplicate
+Not
+If loc039f
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 37
+GetMember
+Push true
+Equals2
+loc039f:Not
+If loc0438
+Push "this"
+GetVariable
+Push "40"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "40"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "42"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "42"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "37"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "37"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0438:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 44
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0476
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 45
+GetMember
+Push true
+Equals2
+loc0476:PushDuplicate
+Not
+If loc0499
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 46
+GetMember
+Push true
+Equals2
+loc0499:Not
+If loc0532
+Push "this"
+GetVariable
+Push "44"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "44"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "45"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "45"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "46"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "46"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0532:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 47
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0570
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 48
+GetMember
+Push true
+Equals2
+loc0570:PushDuplicate
+Not
+If loc0593
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 49
+GetMember
+Push true
+Equals2
+loc0593:Not
+If loc062c
+Push "this"
+GetVariable
+Push "47"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "47"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "48"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "48"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "49"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "49"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc062c:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 52
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc066a
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 53
+GetMember
+Push true
+Equals2
+loc066a:PushDuplicate
+Not
+If loc068d
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 54
+GetMember
+Push true
+Equals2
+loc068d:Not
+If loc0726
+Push "this"
+GetVariable
+Push "52"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "52"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "53"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "53"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "54"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "54"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0726:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 38
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0764
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 43
+GetMember
+Push true
+Equals2
+loc0764:PushDuplicate
+Not
+If loc0787
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 64
+GetMember
+Push true
+Equals2
+loc0787:Not
+If loc0820
+Push "this"
+GetVariable
+Push "38"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "38"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "43"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "43"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "64"
+GetMember
+Push "shine", true
+SetMember
+Push 3, 1, "this"
+GetVariable
+Push "64"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0820:GotoFrame 1

@@ -1,0 +1,403 @@
+ConstantPool "QuakeX", "QuakeY", "RumbleNum", "BGSpeed", "trumble", "Math", "sqrt", "round", "random", "abs", "camColor", "getTransform", "parentColor1", "setTransform", "parentColor2", "parentColor3", "sX", "Width", "", "sY", "Height", "_parent", "Course", "Stuff", "_x", "_y", "_xscale", "_yscale", "BG", "_rotation", "farBG", "this", "_visible", "oldMode", "Stage", "scaleMode", "cX", "width", "cY", "height", "Color", "onEnterFrame", "camControl"
+DefineFunction2 "camControl", 0, 6, true, true, true, false, true, false, false, true, false {
+Push register2, "QuakeX"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0174
+Push register2, "QuakeX", 0.0
+SetMember
+loc0174:Push register2, "QuakeY"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0198
+Push register2, "QuakeY", 0.0
+SetMember
+loc0198:Push register2, "RumbleNum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc01bc
+Push register2, "RumbleNum", 0.0
+SetMember
+loc01bc:Push register2, "BGSpeed"
+GetMember
+Push undefined
+Equals2
+Not
+If loc01e0
+Push register2, "BGSpeed", 0.5
+SetMember
+loc01e0:Push register2, "RumbleNum"
+GetMember
+Push 0.0
+Greater
+Not
+If loc02a5
+Push "trumble", register2, "RumbleNum"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+Push 1
+Add2
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1.2
+Multiply
+SetVariable
+Push register2, "QuakeX", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push "trumble"
+GetVariable
+Multiply
+Push "trumble"
+GetVariable
+Push 2
+Divide
+Subtract
+SetMember
+Push register2, "QuakeY", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push "trumble"
+GetVariable
+Multiply
+Push "trumble"
+GetVariable
+Push 2
+Divide
+Subtract
+SetMember
+Jump loc0367
+loc02a5:Push register2, "QuakeX", 0.0, register2, "QuakeX"
+GetMember
+Subtract
+Push 0.7
+Multiply
+SetMember
+Push register2, "QuakeY", 0.0, register2, "QuakeY"
+GetMember
+Subtract
+Push 0.7
+Multiply
+SetMember
+Push register2, "QuakeX"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 0.01
+Less2
+Not
+If loc032a
+Push register2, "QuakeX", 0.0
+SetMember
+loc032a:Push register2, "QuakeY"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 0.01
+Less2
+Not
+If loc0367
+Push register2, "QuakeY", 0.0
+SetMember
+loc0367:Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor1"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor2"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor3"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "sX"
+GetVariable
+Push "Width"
+GetVariable
+Push 100
+Divide
+Push "", 2
+GetProperty
+Multiply
+Divide
+StoreRegister 5
+Pop
+Push "sY"
+GetVariable
+Push "Height"
+GetVariable
+Push 100
+Divide
+Push "", 3
+GetProperty
+Multiply
+Divide
+StoreRegister 4
+Pop
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "Stuff"
+GetMember
+Push "_x", 0.0, register1, "_x"
+GetMember
+Subtract
+Push register2, "QuakeX"
+GetMember
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "Stuff"
+GetMember
+Push "_y", 0.0, register1, "_y"
+GetMember
+Subtract
+Push register2, "QuakeY"
+GetMember
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "_xscale", 100, register5
+Multiply
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "_yscale", 100, register4
+Multiply
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push "_xscale", register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "_xscale"
+GetMember
+Push 100
+Subtract
+Push register2, "BGSpeed"
+GetMember
+Multiply
+Push 100
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push "_yscale", register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "Course"
+GetMember
+Push "_yscale"
+GetMember
+Push 100
+Subtract
+Push register2, "BGSpeed"
+GetMember
+Multiply
+Push 100
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push "Stuff"
+GetMember
+Push "_x", 0.0, register1, "_x"
+GetMember
+Subtract
+Push register2, "BGSpeed"
+GetMember
+Multiply
+Push register2, "QuakeX"
+GetMember
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push "Stuff"
+GetMember
+Push "_y", 0.0, register1, "_y"
+GetMember
+Subtract
+Push register2, "BGSpeed"
+GetMember
+Multiply
+Push register2, "QuakeY"
+GetMember
+Add2
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push "_rotation", 0.0, register1, "_rotation"
+GetMember
+Subtract
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "farBG"
+GetMember
+Push "_rotation", 0.0, register1, "_rotation"
+GetMember
+Subtract
+SetMember
+Push register3, "_parent"
+GetMember
+Push "_rotation", 0.0, register1, "_rotation"
+GetMember
+Subtract
+SetMember
+}
+Push "this"
+GetVariable
+Push "_visible", false
+SetMember
+Push "oldMode", "Stage"
+GetVariable
+Push "scaleMode"
+GetMember
+DefineLocal
+Push "cX", "Stage"
+GetVariable
+Push "width"
+GetMember
+Push 2
+Divide
+DefineLocal
+Push "cY", "Stage"
+GetVariable
+Push "height"
+GetMember
+Push 2
+Divide
+DefineLocal
+Push "sX", "Stage"
+GetVariable
+Push "width"
+GetMember
+DefineLocal
+Push "sY", "Stage"
+GetVariable
+Push "height"
+GetMember
+DefineLocal
+Push "Width", 720
+DefineLocal
+Push "Height", 480
+DefineLocal
+Push "camColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor1", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor2", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "BG"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor3", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "farBG"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "this"
+GetVariable
+Push "onEnterFrame", "camControl"
+GetVariable
+SetMember
+Push 0.0, "camControl"
+CallFunction
+Pop

@@ -1,0 +1,40 @@
+ConstantPool "Switchfunction", "Course", "BackGFX", "traingles", "play", "Platforms", "onEnterFrame", "_currentframe"
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "traingles"
+GetMember
+Push "play"
+CallMethod
+Pop
+Push 0.0, register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "traingles"
+GetMember
+Push "play"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "traingles"
+GetMember
+Push "_currentframe"
+GetMember
+Push 1
+Equals2
+Not
+If loc00e9
+Play
+}
+loc00e9:SetVariable
+}
+SetVariable

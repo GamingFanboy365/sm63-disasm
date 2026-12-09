@@ -1,0 +1,63 @@
+ConstantPool "count", "_root", "Starnamenum", "Boo\'s Mansion:\r<i>Secret of the Library</i>", "AreaTextClipF", "onEnterFrame", "PauseGame", "Camspeed", "Camcenter", "star", "playpause", "MaxCamspeed", "warpframe"
+Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnamenum", 20
+SetMember
+Push 3, "Boo\'s Mansion:\r<i>Secret of the Library</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count"
+GetVariable
+Push 48
+Less2
+Not
+If loc0140
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Camspeed", 2
+SetMember
+Push register1, "Camcenter", "star"
+GetVariable
+SetMember
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc01ae
+loc0140:Push "count"
+GetVariable
+Push 150
+Less2
+Not
+If loc0192
+Push register1, "PauseGame", false
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push register1, "playpause", true
+SetMember
+Push register1, "MaxCamspeed", 35
+SetMember
+Push register1, "Camspeed", 30
+SetMember
+Jump loc01ae
+loc0192:Push register1, "playpause", false
+SetMember
+NextFrame
+Push register1, "warpframe", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc01ae:SetVariable

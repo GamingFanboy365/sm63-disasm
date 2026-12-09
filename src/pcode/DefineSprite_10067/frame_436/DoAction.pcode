@@ -1,0 +1,37 @@
+ConstantPool "_root", "Restartcoins", "CharXscale", "CheatCastleRestore", "StarIn", "", "CurrentPlayer", "Castle", "StartChar", "onEnterFrame", "CharCode", "Courseframe", "gotoAndStop"
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CharXscale", 100
+SetMember
+Push "_root"
+GetVariable
+Push "CheatCastleRestore", false
+SetMember
+Push "StarIn", "", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 60, 80, 60, 80, "Castle", 9, "_root"
+GetVariable
+Push "StartChar"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+Push "Courseframe", 1, "_root"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

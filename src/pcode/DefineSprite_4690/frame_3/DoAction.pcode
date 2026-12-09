@@ -1,0 +1,85 @@
+ConstantPool "count", "bubblecount", "onEnterFrame", "rate", "th", "X", "size", "speedith", "Math", "random", "speed", "_x", "_y", "_xscale", "_yscale", "Yheight", "getNextHighestDepth", "B", "LavaBubble", "attachMovie"
+Stop
+Push "count", 0.0
+SetVariable
+Push "bubblecount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 7, false, false, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "rate"
+GetVariable
+Greater
+Not
+If loc01f9
+Push "th"
+GetVariable
+Push false
+Equals2
+Not
+If loc0120
+Push "th", true
+SetVariable
+Push "X", "size"
+GetVariable
+Push 2
+Divide
+RandomNumber
+Push 1
+Add2
+SetVariable
+Jump loc0154
+loc0120:Push "X", "size"
+GetVariable
+Push 2
+Divide
+RandomNumber
+Push "size"
+GetVariable
+Push 2
+Divide
+Add2
+Push 1
+Subtract
+SetVariable
+Push "th", false
+SetVariable
+loc0154:Push "speedith", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Push 1
+Add2
+SetVariable
+Push "bubblecount", "bubblecount"
+GetVariable
+Increment
+SetVariable
+Push "_x", "X"
+GetVariable
+Push "_y", 0.0, "_xscale", 20, "_yscale", 20, "speed", "speedith"
+GetVariable
+Push "Yheight", "Yheight"
+GetVariable
+Push 6
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "B", "bubblecount"
+GetVariable
+Add2
+Push "LavaBubble", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+}
+loc01f9:SetVariable

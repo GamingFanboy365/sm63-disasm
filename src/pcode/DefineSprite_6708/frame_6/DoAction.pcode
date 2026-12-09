@@ -1,0 +1,57 @@
+ConstantPool "lastframeZ", "_root", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "CinemaMessage", "", "Camcenter", "PauseGame", "playpause"
+Stop
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00c1
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc00c1:PushDuplicate
+Not
+If loc00d7
+Pop
+Push register2, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc00d7:Not
+If loc0117
+Push register2, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push register2, "playpause", true
+SetMember
+}
+SetVariable
+Play
+loc0117:Push "lastframeZ", 0.0, register2, "KeyZ"
+CallMethod
+SetVariable
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push register2, "playpause", true
+SetMember
+}
+SetVariable

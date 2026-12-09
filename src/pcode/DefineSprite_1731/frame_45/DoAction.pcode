@@ -1,0 +1,20 @@
+ConstantPool "_root", "Course", "Char", "attack", "blink", "respawnblink"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink", "_root"
+GetVariable
+Push "respawnblink"
+GetMember
+SetMember

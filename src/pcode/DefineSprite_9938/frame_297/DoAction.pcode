@@ -1,0 +1,51 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Toads on the Left:</i></b> No!  That\'s not it!  We\'re here to celebrate the day Mario defeated Bowser...", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Toads on the Left:</i></b> No!  That\'s not it!  We\'re here to celebrate the day Mario defeated Bowser..."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0143
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0143:PushDuplicate
+Not
+If loc0159
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0159:Not
+If loc017b
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc017b:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

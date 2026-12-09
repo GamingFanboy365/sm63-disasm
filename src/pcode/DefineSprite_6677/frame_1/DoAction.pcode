@@ -1,0 +1,64 @@
+ConstantPool "RF", "count", "waitcount", "_parent", "onscreencount", "defeatedcount", "LF", "onEnterFrame", "PauseGame"
+Push "RF"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "count", 0.0
+SetVariable
+Push "waitcount", 5
+RandomNumber
+Push 4
+Add2
+Push register1, "_parent"
+GetMember
+Push "onscreencount"
+GetMember
+Push register1, "_parent"
+GetMember
+Push "defeatedcount"
+GetMember
+Subtract
+Push 4
+Multiply
+Add2
+SetVariable
+GoToLabel "Rwait"
+Play
+}
+SetVariable
+Push "LF"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "count", 0.0
+SetVariable
+Push "waitcount", 5
+RandomNumber
+Push 4
+Add2
+Push register1, "_parent"
+GetMember
+Push "onscreencount"
+GetMember
+Push register1, "_parent"
+GetMember
+Push "defeatedcount"
+GetMember
+Subtract
+Push 4
+Multiply
+Add2
+SetVariable
+GoToLabel "Lwait"
+Play
+}
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc014c
+Play
+Jump loc014d
+loc014c:Stop
+}
+loc014d:SetVariable

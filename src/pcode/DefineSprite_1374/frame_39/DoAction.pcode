@@ -1,0 +1,8 @@
+ConstantPool "_parent", "chargeframe"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "chargeframe", 1
+SetMember
+GotoFrame 0

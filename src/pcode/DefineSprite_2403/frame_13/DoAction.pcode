@@ -1,0 +1,42 @@
+ConstantPool "onEnterFrame", "_parent", "battleArena", "_root", "Course", "BackGFX", "defeatedcount", "removeMovieClip"
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "battleArena"
+GetMember
+Push true
+Equals2
+Not
+If loc00d1
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "defeatedcount", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "defeatedcount"
+GetMember
+Increment
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push 1, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+loc00d1:

@@ -1,0 +1,6 @@
+Push "hi", "Highscore:  ", "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Add2
+SetVariable

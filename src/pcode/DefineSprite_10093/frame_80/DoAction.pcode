@@ -1,0 +1,6 @@
+Push "", 4
+GetProperty
+Push 40
+RandomNumber
+Add2
+GotoFrame2 false, true

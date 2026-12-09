@@ -1,0 +1,13 @@
+Push "_parent"
+GetVariable
+Push "mini"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc002e
+GotoFrame 0
+Jump loc0033
+loc002e:GotoFrame 1
+loc0033:

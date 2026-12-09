@@ -1,0 +1,157 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "air", "KeyUP", "KeyRIGHT", "KeyLEFT", "walk", "front", "xspeed", "far", "attackFrame", "FarDoor", "Door", "door", "doorplace", "KeyDOWN", "FrontDoor"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc010b
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc010b:PushDuplicate
+Not
+If loc012d
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc012d:Not
+If loc02de
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+Not
+If loc015e
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc015e:PushDuplicate
+Not
+If loc0178
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0178:PushDuplicate
+Not
+If loc018d
+Pop
+Push "walk"
+GetVariable
+Push "front"
+StrictEquals
+Not
+loc018d:Not
+If loc0222
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push "walk"
+GetVariable
+Push "far"
+Equals2
+Not
+If loc01f3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FarDoor"
+SetMember
+Jump loc0209
+loc01f3:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Door"
+SetMember
+loc0209:Push register2, "door", "doorplace"
+GetVariable
+SetMember
+GoToLabel "play"
+Play
+Jump loc02de
+loc0222:Push "walk"
+GetVariable
+Push "front"
+Equals2
+PushDuplicate
+Not
+If loc0247
+Pop
+Push 0.0, register2, "KeyDOWN"
+CallMethod
+loc0247:PushDuplicate
+Not
+If loc0261
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc0261:PushDuplicate
+Not
+If loc027b
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc027b:Not
+If loc02de
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FrontDoor"
+SetMember
+Push register2, "door", "doorplace"
+GetVariable
+SetMember
+GoToLabel "play"
+Play
+}
+loc02de:SetVariable

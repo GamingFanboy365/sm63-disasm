@@ -1,0 +1,304 @@
+ConstantPool "turncount", "idlespeed", "chasespeed", "hungry", "scale", "wide", "tall", "", "restartvars", "stopchasing", "chase", "xspeed", "yspeed", "Direction", "count", "frame", "swim", "clip", "gotoAndStop", "gotoAndPlay", "saveY", "saveX", "attached", "_root", "Course", "coincountnum", "coindata", "playingcourse", "coinnum", "HitTest", "coursescale", "_y", "_x", "hitTest", "BPlatforms"
+Push "turncount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0137
+Push "turncount", 96
+SetVariable
+loc0137:Push "idlespeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0153
+Push "idlespeed", 2
+SetVariable
+loc0153:Push "chasespeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0173
+Push "chasespeed", 0.5
+SetVariable
+loc0173:Push "hungry"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018c
+Push "hungry", true
+SetVariable
+loc018c:Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01a8
+Push "scale", 1
+SetVariable
+loc01a8:Push "wide", 9
+SetVariable
+Push "tall", 8
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "restartvars"
+DefineFunction "", 0 {
+Push "stopchasing", 0.0
+SetVariable
+Push "chase", false
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "Direction", 1
+SetVariable
+Push "count", 96
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "frame", "swim"
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 19
+RandomNumber
+Push 1
+Add2
+Push 1, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push 0.0, "restartvars"
+CallFunction
+Pop
+Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable
+Push "attached"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc03f6
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0319
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", 0.0
+SetMember
+Jump loc033b
+loc0319:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc033b:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc038a
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc038a:Push "coinnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc03f0
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+loc03f0:Not
+If loc03f6
+loc03f6:Push "HitTest"
+DefineFunction2 "", 3, 6, true, true, true, false, true, false, true, false, false, 5, "ground", 4, "X", 3, "Y" {
+Push true, register3, register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_y"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register4, register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_x"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "Course"
+GetMember
+Push register5
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc055f
+Pop
+Push true, "", 1
+GetProperty
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_y"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_x"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+loc055f:Not
+If loc056b
+Push true
+Return
+loc056b:Push false
+Return
+}
+SetVariable

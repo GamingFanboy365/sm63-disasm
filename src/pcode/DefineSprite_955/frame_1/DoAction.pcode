@@ -1,0 +1,6 @@
+Stop
+Push "_parent"
+GetVariable
+Push "doortype"
+GetMember
+GotoFrame2 false, false

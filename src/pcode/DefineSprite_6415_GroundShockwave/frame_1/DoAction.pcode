@@ -1,0 +1,65 @@
+ConstantPool "", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "feet", "body", "hitTest", "air", "Mario-Squish", "MarioHit"
+Push "", 7, false
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01a0
+Play
+Push "", 0.0, "", 0.0
+GetProperty
+Push "", 2
+GetProperty
+Push 100
+Divide
+Push 5.3125
+Multiply
+Subtract
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc011c
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc011c:Not
+If loc019b
+Push "", 2
+GetProperty
+Push 0.0
+Less2
+Not
+If loc0170
+Push true, "Mario-Squish", 10, 1, -4, 90, 1, 7, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc019b
+loc0170:Push true, "Mario-Squish", 10, -1, -4, 90, 1, 7, register2, "MarioHit"
+CallMethod
+Pop
+loc019b:Jump loc01a1
+loc01a0:Stop
+}
+loc01a1:SetVariable

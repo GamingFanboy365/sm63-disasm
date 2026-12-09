@@ -1,0 +1,6 @@
+Push "otherstar", "ss1"
+SetVariable
+Push "yblast", -19
+SetVariable
+Push "xblast", 0.0
+SetVariable

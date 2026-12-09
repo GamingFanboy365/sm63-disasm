@@ -1,0 +1,74 @@
+ConstantPool "onEnterFrame", "PauseGame", "star", "base", "_rotation", "star2", "Course", "FrontGFX", "otherstar"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0131
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Push 1
+Add2
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Play
+Jump loc0132
+loc0131:Stop
+}
+loc0132:SetVariable

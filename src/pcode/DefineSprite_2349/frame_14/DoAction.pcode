@@ -1,0 +1,8 @@
+Push "", 4
+GetProperty
+Push "_parent"
+GetVariable
+Push "diff"
+GetMember
+Add2
+GotoFrame2 false, true

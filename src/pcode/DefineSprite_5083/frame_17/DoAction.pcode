@@ -1,0 +1,31 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc007e
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Star"
+Equals2
+Not
+If loc0078
+Stop
+Jump loc0079
+loc0078:Play
+loc0079:Jump loc007f
+loc007e:Stop
+}
+loc007f:SetVariable
+Push "", 4
+GetProperty
+Push 40
+RandomNumber
+Add2
+GotoFrame2 false, true

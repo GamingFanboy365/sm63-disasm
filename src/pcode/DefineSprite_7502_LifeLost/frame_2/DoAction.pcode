@@ -1,0 +1,10 @@
+ConstantPool "_root", "RemoveCourse", "PauseGame"
+Push 0.0, "_root"
+GetVariable
+Push "RemoveCourse"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "PauseGame", false
+SetMember

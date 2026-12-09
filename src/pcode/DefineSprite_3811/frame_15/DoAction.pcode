@@ -1,0 +1,30 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "none", "onEnterFrame", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00a4
+Play
+Jump loc00a5
+loc00a4:Stop
+}
+loc00a5:SetVariable

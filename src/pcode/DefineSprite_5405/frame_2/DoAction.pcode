@@ -1,0 +1,308 @@
+ConstantPool "cosine", "tall", "speed", "Yoffstart", "saveY", "", "i", "currentspeedY", "Math", "cos", "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "this", "_y", "TriangleDippingPLGround", "attachMovie", "landedon", "lessthan", "morethan", "distancecountY", "speedY", "onEnterFrame", "PauseGame", "playpause", "Char", "coursescale", "hitTest", "yspeed"
+Stop
+Push "cosine"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0134
+Push "cosine", -0.5
+SetVariable
+loc0134:Push "tall"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0154
+Push "tall", 0.3
+SetVariable
+loc0154:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0174
+Push "speed", 0.04
+SetVariable
+loc0174:Push "Yoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0194
+Push "Yoffstart", 0.0
+SetVariable
+loc0194:Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "i", 0.0
+SetVariable
+loc01b1:Push "i"
+GetVariable
+Push "Yoffstart"
+GetVariable
+Less2
+Not
+If loc024d
+Push "cosine", "cosine"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "currentspeedY", "cosine"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "tall"
+GetVariable
+Multiply
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push "currentspeedY"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "", 1
+GetProperty
+Push "saveY"
+GetVariable
+Subtract
+Push 50
+Divide
+Subtract
+SetProperty
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01b1
+loc024d:Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "this"
+GetVariable
+Push "_x"
+GetMember
+Push "_y", "this"
+GetVariable
+Push "_y"
+GetMember
+Push 2
+InitObject
+Push "depth"
+GetVariable
+Push "TriangleDippingPLGround", "depth"
+GetVariable
+Add2
+Push "TriangleDippingPLGround", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "TriangleDippingPLGround", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "landedon", false
+SetVariable
+Push "lessthan", false
+SetVariable
+Push "morethan", false
+SetVariable
+SetTarget ""
+Push "currentspeedY", 0.0
+SetVariable
+Push "distancecountY", "speedY"
+GetVariable
+Push "Yoffstart"
+GetVariable
+Add2
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0351
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0351:Not
+If loc055b
+Push "cosine", "cosine"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "currentspeedY", "cosine"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "tall"
+GetVariable
+Multiply
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push "currentspeedY"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "", 1
+GetProperty
+Push "saveY"
+GetVariable
+Subtract
+Push 50
+Divide
+Subtract
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "TriangleDippingPLGround", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push false, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "currentspeedY"
+GetMember
+Add2
+Push 3
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+PushDuplicate
+Not
+If loc0498
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc0498:Not
+If loc04eb
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "currentspeedY"
+GetMember
+Add2
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc04de
+loc04de:Push "landedon", true
+SetVariable
+Jump loc0533
+loc04eb:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc052b
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "currentspeedY"
+GetMember
+Add2
+SetMember
+loc052b:Push "landedon", false
+SetVariable
+loc0533:Push "", 1, register1, "_y"
+GetMember
+SetProperty
+Push "", 0.0, register1, "_x"
+GetMember
+SetProperty
+SetTarget ""
+}
+loc055b:SetVariable

@@ -1,0 +1,73 @@
+ConstantPool "onEnterFrame", "BowserKey2", "CheatCastleUnlock", "BowserKey1", "TotalStars"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BowserKey2"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0078
+Pop
+Push register1, "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc0078:Not
+If loc0088
+GotoFrame 7
+Jump loc0154
+loc0088:Push register1, "BowserKey1"
+GetMember
+Push true
+Equals2
+Not
+If loc00a6
+GotoFrame 6
+Jump loc0154
+loc00a6:Push register1, "TotalStars"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc00c8
+GotoFrame 5
+Jump loc0154
+loc00c8:Push register1, "TotalStars"
+GetMember
+Push 5
+Less2
+Not
+Not
+If loc00ea
+GotoFrame 4
+Jump loc0154
+loc00ea:Push register1, "TotalStars"
+GetMember
+Push 3
+Less2
+Not
+Not
+If loc010c
+GotoFrame 3
+Jump loc0154
+loc010c:Push register1, "TotalStars"
+GetMember
+Push 2
+Less2
+Not
+Not
+If loc012e
+GotoFrame 2
+Jump loc0154
+loc012e:Push register1, "TotalStars"
+GetMember
+Push 1
+Equals2
+Not
+If loc014f
+GotoFrame 1
+Jump loc0154
+loc014f:GotoFrame 0
+}
+loc0154:SetVariable

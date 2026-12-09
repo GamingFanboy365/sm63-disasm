@@ -1,0 +1,9 @@
+Push 40
+RandomNumber
+Push 41
+Add2
+GotoFrame2 false, true
+Push "movement", 0.0
+SetVariable
+Push "moved", "right"
+SetVariable

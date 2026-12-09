@@ -1,0 +1,24 @@
+ConstantPool "onEnterFrame", "_root", "Star", "CalculateStars", "SaveFile", "Restartcoins"
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39, true
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "CalculateStars"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "SaveFile"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop

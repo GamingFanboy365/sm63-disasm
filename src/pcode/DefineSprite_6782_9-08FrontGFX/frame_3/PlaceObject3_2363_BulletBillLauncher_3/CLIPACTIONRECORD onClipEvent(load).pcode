@@ -1,0 +1,12 @@
+Push "frame", "Red"
+SetVariable
+Push "eat", true
+SetVariable
+Push "chase", true
+SetVariable
+Push "waittime", 500
+SetVariable
+Push "addrandomly", true
+SetVariable
+Push "enemyhurt", false
+SetVariable

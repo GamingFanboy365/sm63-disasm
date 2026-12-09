@@ -1,0 +1,122 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "Mariosound", "Sound", "Mario - Snore1", "attachSound", "start", "MarioVolume", "setVolume", "Mario - Snore2", "KeyUP", "KeyRIGHT", "KeyLEFT", "KeyDOWN", "KeySPACE"
+Stop
+Push "count"
+GetVariable
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01f0
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Equals2
+Not
+If loc0161
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Mario - Snore1", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc0161:Push "count"
+GetVariable
+Push 54.4
+Less2
+Not
+Not
+If loc01f0
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Mario - Snore2", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+loc01f0:Stop
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02ae
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+If loc022e
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+loc022e:PushDuplicate
+If loc0246
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+loc0246:PushDuplicate
+If loc025e
+Pop
+Push 0.0, register2, "KeyDOWN"
+CallMethod
+loc025e:PushDuplicate
+If loc0276
+Pop
+Push 0.0, register2, "KeySPACE"
+CallMethod
+loc0276:Not
+If loc02a9
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02a7
+Play
+Jump loc02a8
+loc02a7:Stop
+}
+loc02a8:SetVariable
+loc02a9:Jump loc02ae
+}
+loc02ae:SetVariable

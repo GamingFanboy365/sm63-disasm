@@ -1,0 +1,62 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Koopa:</i></b> Who\'s that over there?", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "", "Camcenter", "Target1", "PauseGame"
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 4
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Koopa:</i></b> Who\'s that over there?"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc011c
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc011c:PushDuplicate
+Not
+If loc0132
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0132:Not
+If loc016b
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2, "Target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Play
+loc016b:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+Push register1, "Camcenter", register2, "Target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

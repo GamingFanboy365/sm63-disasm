@@ -1,0 +1,49 @@
+ConstantPool "movedir", "up", "frame", "move", "HP", "clip", "gotoAndStop", "yspeed", "xspeed", "rotmovement", "rotspeed", "attack", "attackFrame", "shine", "count", "_root", "kingBoodefeated", "onEnterFrame", "none"
+Push "movedir", "up"
+SetVariable
+Push "frame", "move"
+SetVariable
+Push "HP", 3
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "rotmovement", 0.0
+SetVariable
+Push "rotspeed", 2
+SetVariable
+Push "attack", true
+SetVariable
+Push "attackFrame", "shine"
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "kingBoodefeated"
+GetMember
+Push true
+Equals2
+Not
+If loc0163
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push "frame", "none"
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0163:

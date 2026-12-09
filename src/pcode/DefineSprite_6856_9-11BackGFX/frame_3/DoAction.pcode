@@ -1,0 +1,11 @@
+ConstantPool "_root", "Starnamenum", "Castle Secret Star:\r<i>A Galaxy of Stars</i>", "AreaTextClipF"
+Push "_root"
+GetVariable
+Push "Starnamenum", 54
+SetMember
+Push 60, "Castle Secret Star:\r<i>A Galaxy of Stars</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Stop

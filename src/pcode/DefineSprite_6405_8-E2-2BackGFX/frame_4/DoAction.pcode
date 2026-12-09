@@ -1,0 +1,9 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1, "key"
+GetMember
+SetMember
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable

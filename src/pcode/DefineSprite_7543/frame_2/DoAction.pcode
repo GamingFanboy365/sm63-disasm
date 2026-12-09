@@ -1,0 +1,14 @@
+ConstantPool "onEnterFrame", "bg", "_alpha"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "bg"
+GetMember
+Push "_alpha", register1, "bg"
+GetMember
+Push "_alpha"
+GetMember
+Push 10
+Add2
+SetMember
+}
+SetVariable

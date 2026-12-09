@@ -1,0 +1,13 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i> Hold On Mario!!!!", "RumbleNum"
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 2
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Kamek:</i> Hold On Mario!!!!"
+SetMember
+Push "_root"
+GetVariable
+Push "RumbleNum", 3
+SetMember

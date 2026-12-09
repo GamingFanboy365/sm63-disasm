@@ -1,0 +1,200 @@
+ConstantPool "Explode", "Course", "Char", "_x", "", "Math", "abs", "_y", "bgsoundFX", "Sound", "Explode9", "attachSound", "start", "BgVolume", "setVolume", "count", "getNextHighestDepth", "MiniMiniMeteor", "attachMovie", "xspeed", "yspeed", "play", "onEnterFrame", "PauseGame", "charClip", "body", "hitTest", "attackFrame", "SlingStar", "JumpSpin", "attack", "MarioHit"
+Push "Explode"
+DefineFunction2 "", 0, 7, true, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 500
+Less2
+PushDuplicate
+Not
+If loc01ad
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 400
+Less2
+loc01ad:Not
+If loc0219
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Explode9", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc0219:Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register3, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register3, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register3, "attachMovie"
+CallMethod
+Pop
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register3, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register3, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register3, "attachMovie"
+CallMethod
+Pop
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register3, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register3, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register3, "attachMovie"
+CallMethod
+Pop
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push 0.0, register1, "play"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc04bf
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc04b9
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0408
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "JumpSpin"
+StrictEquals
+Not
+loc0408:PushDuplicate
+If loc0429
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0429:Not
+If loc04b9
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc0490
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc04b9
+loc0490:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc04b9:Play
+Jump loc04c0
+loc04bf:Stop
+}
+loc04c0:SetVariable
+}
+SetVariable

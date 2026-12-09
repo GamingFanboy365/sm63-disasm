@@ -1,0 +1,4 @@
+Push "_root"
+GetVariable
+Push "BGSpeed", 0.5
+SetMember

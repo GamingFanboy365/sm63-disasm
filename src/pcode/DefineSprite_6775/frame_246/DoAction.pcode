@@ -1,0 +1,11 @@
+ConstantPool "_root", "StopBGsong", "StartBoss64Music"
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "StartBoss64Music"
+CallMethod
+Pop

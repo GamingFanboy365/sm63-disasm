@@ -1,0 +1,316 @@
+ConstantPool "Mood", "Shocked", "M1Moo", "Happy", "M1Fra", "walk", "M1Txt", "<b>YES!!!</b>", "M1Sta", "BP", "M1End", "M2Fra", "idle", "M2Moo", "M2Txt", "I\'ve been trapped in <b>Bowser\'s Secret Lab</b> for 3 years!  I\'m finally rescued!!", "M2Sta", "M2End", "M3Fra", "M3Moo", "Talk", "M3Txt", "Bowser was just about to experiment on me!  I\'m so glad I could get away before I get mutated...", "M3Sta", "M3End", "M4Fra", "M4Moo", "M4Txt", "Here, give me some of your Invisibility Cap, and I\'ll be able to walk through these bars.", "M4Sta", "M4End", "M5Fra", "M5Moo", "M5Txt", "There we go ....     ...        ..  .....   ..  ....  .   .......  ..  .  Oh!   Too Much Invisibility!", "M5Sta", "M5End", "M5F", "talk", "Course", "Char", "charClip", "frame", "gotoAndPlay", "OEF", "_alpha", "M6Fra", "M6Moo", "M6Txt", "Oh well, I can still get out of here...    ...", "M6Sta", "M6End", "M6F", "", "M7Fra", "M7Moo", "M7Txt", "...  Oh! And before I forget...", "M7Sta", "M7End", "M7F", "M8Fra", "M8Moo", "M8Txt", "There was an <b>Invisible Platform</b> here all along;  ...   ..   .... Good-Bye", "M8Sta", "M8End", "M8F", "BackGFX", "gotoAndStop", "M9Fra", "M9Moo", "M9Txt", "blah", "M9Sta", "M9End", "M9F", "CameraZoom", "ToadMessage", "toaddisp1", "_y", "playpause", "attack", "Phase", "onEnterFrame", "swapDepths", "removeMovieClip"
+Push "Mood", "Shocked"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Fra", "walk"
+SetVariable
+Push "M1Txt", "<b>YES!!!</b>"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Fra", "idle"
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "I\'ve been trapped in <b>Bowser\'s Secret Lab</b> for 3 years!  I\'m finally rescued!!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Fra", "idle"
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "Bowser was just about to experiment on me!  I\'m so glad I could get away before I get mutated..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Fra", "idle"
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "Here, give me some of your Invisibility Cap, and I\'ll be able to walk through these bars."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Fra", "idle"
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "There we go ....     ...        ..  .....   ..  ....  .   .......  ..  .  Oh!   Too Much Invisibility!"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5F"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "talk", 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0621
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 2
+Subtract
+SetMember
+}
+loc0621:SetVariable
+}
+SetVariable
+Push "M6Fra", "idle"
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "Oh well, I can still get out of here...    ..."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "", 7, false
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push 70
+Add2
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "", 0.0
+GetProperty
+Push 1600
+Less2
+Not
+If loc0728
+Push "", 0.0, "", 0.0
+GetProperty
+Push 1
+Add2
+SetProperty
+}
+loc0728:SetVariable
+}
+SetVariable
+Push "M7Fra", "idle"
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "...  Oh! And before I forget..."
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7F"
+DefineFunction "", 0 {
+Push "", 7, false
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "", 0.0
+GetProperty
+Push 1600
+Less2
+Not
+If loc07dd
+Push "", 0.0, "", 0.0
+GetProperty
+Push 1
+Add2
+SetProperty
+}
+loc07dd:SetVariable
+}
+SetVariable
+Push "M8Fra", "idle"
+SetVariable
+Push "M8Moo", "Talk"
+SetVariable
+Push "M8Txt", "There was an <b>Invisible Platform</b> here all along;  ...   ..   .... Good-Bye"
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 4, 1, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "OEF", null
+SetVariable
+Push "", 0.0, 1535
+SetProperty
+Push "", 1, 920
+SetProperty
+}
+SetVariable
+Push "M9Fra", "idle"
+SetVariable
+Push "M9Moo", "Talk"
+SetVariable
+Push "M9Txt", "blah"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9F"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "CameraZoom", 100
+SetMember
+Push register2, "ToadMessage", ""
+SetMember
+Push register3, "toaddisp1", true
+SetMember
+Push register1, "_y", 1000
+SetMember
+Push "M1Moo", undefined
+SetVariable
+Push "M1Txt", undefined
+SetVariable
+Push register2, "playpause", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "Phase", 9000
+SetVariable
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+Push "OEF", null
+SetVariable
+}
+SetVariable

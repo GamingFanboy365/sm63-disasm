@@ -1,0 +1,59 @@
+ConstantPool "count2", "speed", "OEF2", "", "frame", "walk", "Mood", "Mad", "M1Moo", "Crazy", "M1Txt", "....Take that!! Evil Bullies....", "M1Sta", "BP", "M1End"
+Push "count2", 0.0
+SetVariable
+Push "speed", 2
+SetVariable
+Push "OEF2"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 60
+Greater
+Not
+If loc00f7
+Push "count2", 0.0
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc00f7:Push "", 2, "speed"
+GetVariable
+Push 50
+Multiply
+SetProperty
+}
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "....Take that!! Evil Bullies...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

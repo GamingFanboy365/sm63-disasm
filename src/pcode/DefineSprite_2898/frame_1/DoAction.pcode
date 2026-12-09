@@ -1,0 +1,43 @@
+ConstantPool "_root", "Star", "", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+Not
+If loc0051
+Push "", 7, false
+SetProperty
+Jump loc00ce
+loc0051:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+Not
+If loc00cd
+Push "", 6, "", 6
+GetProperty
+Push 5
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc00cd
+Push "", 7, false
+SetProperty
+Push "onEnterFrame", null
+SetVariable
+}
+loc00cd:SetVariable
+loc00ce:

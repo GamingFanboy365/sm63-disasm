@@ -1,0 +1,10 @@
+ConstantPool "_parent", "side", "R", "NextMode"
+Push "_parent"
+GetVariable
+Push "side", "R"
+SetMember
+Push 0.0, "_parent"
+GetVariable
+Push "NextMode"
+CallMethod
+Pop

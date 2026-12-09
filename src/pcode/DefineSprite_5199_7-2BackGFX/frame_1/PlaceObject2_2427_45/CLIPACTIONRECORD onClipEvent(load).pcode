@@ -1,0 +1,4 @@
+Push "distance", 125
+SetVariable
+Push "basesize", 150
+SetVariable

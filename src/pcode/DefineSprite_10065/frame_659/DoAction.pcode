@@ -1,0 +1,51 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Eddie:</i>  Or did he?</b>", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Eddie:</i>  Or did he?</b>"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00f5
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc00f5:PushDuplicate
+Not
+If loc010b
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc010b:Not
+If loc012d
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc012d:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

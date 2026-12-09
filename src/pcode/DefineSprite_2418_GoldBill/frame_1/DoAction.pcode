@@ -1,0 +1,775 @@
+ConstantPool "rotation", "rotspeed", "rot", "rot2", "speed", "rotdiv", "rotmaxspeed", "destroyed", "", "eat", "chase", "enemyhurt", "frame", "counter", "onEnterFrame", "PauseGame", "currentCamX", "_x", "Math", "abs", "currentCamY", "_y", "_yscale", "_xscale", "time", "Course", "Enemyhurt", "getNextHighestDepth", "Box", "EnemyHurtBox", "attachMovie", "Char", "charClip", "water", "body", "hitTest", "attack", "attackFrame", "Spin", "bgsoundFX", "Sound", "flippers", "attachSound", "start", "BgVolume", "setVolume", "Ground", "yspeed", "feet", "air", "KeyUP", "Power", "TotalPower", "min", "body2", "MarioHit", "atan2", "radiansToAngle", "parent", "total", "removeMovieClip", "groundFriction", "max", "moveObjectFromAngle", "clip", "play", "stop"
+Push "rotation"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc026d
+Push "rotation", 0.0
+SetVariable
+Push "rotspeed", 0.0
+SetVariable
+Push "rot", 0.0
+SetVariable
+Push "rot2", 0.0
+SetVariable
+Jump loc027f
+loc026d:Push "rot", "rotation"
+GetVariable
+SetVariable
+Push "rot2", "rotation"
+GetVariable
+SetVariable
+loc027f:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc029b
+Push "speed", 4
+SetVariable
+loc029b:Push "rotdiv"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02b7
+Push "rotdiv", 10
+SetVariable
+loc02b7:Push "rotmaxspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02d3
+Push "rotmaxspeed", 3
+SetVariable
+loc02d3:Push "destroyed", false
+SetVariable
+Push "", 2
+GetProperty
+Push 0.0
+Less2
+Not
+If loc0349
+Push "", 2, 100
+SetProperty
+Push "rotation", "rotation"
+GetVariable
+Push 180
+Add2
+SetVariable
+Push "rot", "rotation"
+GetVariable
+SetVariable
+Push "rot2", "rotation"
+GetVariable
+SetVariable
+Push "", 3, "", 3
+GetProperty
+Push -1
+Multiply
+SetProperty
+loc0349:Push "eat"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0362
+Push "eat", true
+SetVariable
+loc0362:Push "chase"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc037b
+Push "chase", true
+SetVariable
+loc037b:Push "enemyhurt"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0394
+Push "enemyhurt", true
+SetVariable
+loc0394:Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push "counter", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 9, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0db3
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc044b
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc044b:Not
+If loc0d44
+Push "enemyhurt"
+GetVariable
+Push true
+Equals2
+Not
+If loc04f8
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_yscale", 35, "_xscale", 22, "time", 2, 5
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Box", 0.0, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "EnemyHurtBox", 4, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc04f8:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 100
+Less2
+PushDuplicate
+Not
+If loc058a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 100
+Less2
+loc058a:Not
+If loc0a76
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "water"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc05f7
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "water"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+loc05f7:PushDuplicate
+Not
+If loc060b
+Pop
+Push "destroyed"
+GetVariable
+Push false
+Equals2
+loc060b:Not
+If loc078a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc064d
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Spin"
+Equals2
+loc064d:Not
+If loc06c1
+Push "destroyed", true
+SetVariable
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "flippers", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc06c1:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc06fd
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Ground"
+Equals2
+loc06fd:Not
+If loc078a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -10
+SetMember
+Push "destroyed", true
+SetVariable
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "flippers", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc078a:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc07d9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc07d9:PushDuplicate
+Not
+If loc07fe
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc07fe:PushDuplicate
+Not
+If loc0812
+Pop
+Push "destroyed"
+GetVariable
+Push false
+Equals2
+loc0812:Not
+If loc0920
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -11
+SetMember
+Push 0.0, register2, "KeyUP"
+CallMethod
+Not
+If loc0876
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 2
+Subtract
+SetMember
+loc0876:Push "destroyed", true
+SetVariable
+Push register2, "Power", register2, "Power"
+GetMember
+Push 25
+Add2
+SetMember
+Push register2, "Power", register2, "TotalPower"
+GetMember
+Push register2, "Power"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "flippers", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc0920:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body2"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc09ca
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc09a4
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc09a4:PushDuplicate
+Not
+If loc09c9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc09c9:Not
+loc09ca:PushDuplicate
+Not
+If loc09de
+Pop
+Push "destroyed"
+GetVariable
+Push false
+Equals2
+loc09de:Not
+If loc0a76
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc0a45
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc0a6e
+loc0a45:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc0a6e:Push "destroyed", true
+SetVariable
+loc0a76:Push "destroyed"
+GetVariable
+Push false
+Equals2
+Not
+If loc0b04
+Push "rot2", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+Push 1, register2, "radiansToAngle"
+CallMethod
+SetVariable
+Jump loc0b87
+loc0b04:Push "rot2", "rot2"
+GetVariable
+Push 15
+Add2
+SetVariable
+Push "rotation", "rotation"
+GetVariable
+Push 15
+Add2
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push "counter"
+GetVariable
+Add2
+SetProperty
+Push "counter", "counter"
+GetVariable
+Increment
+SetVariable
+Push "counter"
+GetVariable
+Push 32
+Greater
+Not
+If loc0b87
+Push "parent"
+GetVariable
+Push "total", "parent"
+GetVariable
+Push "total"
+GetMember
+Decrement
+SetMember
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+loc0b87:Push "chase"
+GetVariable
+Push true
+Equals2
+Not
+If loc0d15
+Push "rot"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0bfe
+Push "rot", "rot2"
+GetVariable
+SetVariable
+Push "rot"
+GetVariable
+Push -90
+Less2
+Not
+If loc0be2
+Push "rotation", "rotation"
+GetVariable
+Push 360
+Subtract
+SetVariable
+loc0be2:Push "rotspeed", "rot"
+GetVariable
+Push "rotation"
+GetVariable
+Subtract
+Push "rotdiv"
+GetVariable
+Divide
+SetVariable
+Jump loc0c45
+loc0bfe:Push "rot", "rot2"
+GetVariable
+SetVariable
+Push "rot"
+GetVariable
+Push 90
+Greater
+Not
+If loc0c2e
+Push "rotation", "rotation"
+GetVariable
+Push 360
+Add2
+SetVariable
+loc0c2e:Push "rotspeed", "rot"
+GetVariable
+Push "rotation"
+GetVariable
+Subtract
+Push "rotdiv"
+GetVariable
+Divide
+SetVariable
+loc0c45:Push "rotation"
+GetVariable
+Push 520
+Greater
+Not
+If loc0c6c
+Push "rotation", "rotation"
+GetVariable
+Push 360
+Subtract
+SetVariable
+loc0c6c:Push "rotation"
+GetVariable
+Push -520
+Less2
+Not
+If loc0c93
+Push "rotation", "rotation"
+GetVariable
+Push 360
+Add2
+SetVariable
+loc0c93:Push "rotspeed", 1.15, 0.1, "rotspeed"
+GetVariable
+Push 3, register2, "groundFriction"
+CallMethod
+SetVariable
+Push "rotspeed", "rotmaxspeed"
+GetVariable
+Push "rotspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "rotspeed", 0.0, "rotmaxspeed"
+GetVariable
+Subtract
+Push "rotspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "rotation", "rotation"
+GetVariable
+Push "rotspeed"
+GetVariable
+Add2
+SetVariable
+loc0d15:Push "", 10, "rotation"
+GetVariable
+SetProperty
+Push register1, "rotation"
+GetVariable
+Push "speed"
+GetVariable
+Push 3, register2, "moveObjectFromAngle"
+CallMethod
+Pop
+Jump loc0d6a
+loc0d44:Push "parent"
+GetVariable
+Push "total", "parent"
+GetVariable
+Push "total"
+GetMember
+Decrement
+SetMember
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+loc0d6a:Push "eat"
+GetVariable
+Push false
+StrictEquals
+Not
+Not
+If loc0d98
+Push 0.0, "clip"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Jump loc0dae
+loc0d98:Push 0.0, "clip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+loc0dae:Jump loc0dc9
+loc0db3:Push 0.0, "clip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+}
+loc0dc9:SetVariable

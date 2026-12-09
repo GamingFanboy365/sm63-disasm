@@ -1,0 +1,61 @@
+ConstantPool "_parent", "picture", "_xscale", "_yscale", "mini", "PictureClip", "this", "attachMovie", "count", "onEnterFrame", "_width", "signmessage", "gotoAndStop"
+Push "_parent"
+GetVariable
+Push "picture"
+GetMember
+Push false
+Equals2
+Not
+If loc0097
+Stop
+Jump loc016d
+loc0097:GotoFrame 1
+Push "_xscale", 9, "_yscale", 9, "mini", true, 3
+InitObject
+Push 0.0, "PictureClip", "PictureClip", 4, "this"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 3
+Greater
+Not
+If loc014e
+Push register1, "PictureClip"
+GetMember
+Push "_width", 25
+SetMember
+Push register1, "PictureClip"
+GetMember
+Push "_yscale", register1, "PictureClip"
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push "onEnterFrame"
+Delete2
+Pop
+}
+loc014e:SetVariable
+Push "_parent"
+GetVariable
+Push "signmessage"
+GetMember
+Push 1, "PictureClip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc016d:

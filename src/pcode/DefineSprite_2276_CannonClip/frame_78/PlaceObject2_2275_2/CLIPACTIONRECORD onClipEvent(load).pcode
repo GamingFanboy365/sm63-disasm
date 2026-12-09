@@ -1,0 +1,5 @@
+Push "", 10, "_parent"
+GetVariable
+Push "rotdirection"
+GetMember
+SetProperty

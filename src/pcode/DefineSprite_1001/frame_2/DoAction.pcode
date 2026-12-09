@@ -1,0 +1,36 @@
+ConstantPool "_root", "bgsong", "stop", "saveY", "Course", "Char", "yspeed", "saveX", "xspeed", "onEnterFrame", "Camcenter", "playpause", "PauseGame"
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "saveY", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+SetVariable
+Push "saveX", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2
+SetMember
+Push register1, "playpause", true
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

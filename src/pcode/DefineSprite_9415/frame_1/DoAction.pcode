@@ -1,0 +1,418 @@
+ConstantPool "ywave", "rwave", "Y", "this", "_y", "R", "", "r", "onEnterFrame", "Mode", "copying", "HL", "file", "normscale", "largescale", "_ymouse", "_xmouse", "bg", "hitTest", "deleting", "hl", "cl", "_xscale", "txt", "_yscale", "Math", "sin", "_rotation", "onMouseDown", "_currentframe", "m", "MenuRedTrans", "_x", "File", "TotalStars", "depth", "getNextHighestDepth", "trans", "file1", "file2", "MenuGreenTrans", "attachMovie", "red", "Can Only Copy into an Empty File..", "_parent", "Message", "Delete", "em", "gotoAndPlay", "frame"
+Push "ywave", 90
+RandomNumber
+SetVariable
+Push "rwave", 90
+RandomNumber
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "R", "", 10
+GetProperty
+SetVariable
+Push "r", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "", 4
+GetProperty
+Push 5
+Greater
+Not
+If loc0204
+Push "", 4
+GetProperty
+Push 4
+Subtract
+GotoFrame2 false, false
+loc0204:Push register3, "Mode"
+GetMember
+Push "copying"
+Equals2
+Not
+If loc02c3
+Push register3, "HL"
+GetMember
+Push "file"
+GetVariable
+Equals2
+Not
+If loc027a
+Push "normscale", 50
+SetVariable
+Push "largescale", 75
+SetVariable
+Push "", 4
+GetProperty
+Push 6
+Less2
+Not
+If loc0275
+Push "", 4
+GetProperty
+Push 4
+Add2
+GotoFrame2 false, false
+loc0275:Jump loc02be
+loc027a:Push register3, "HL"
+GetMember
+Push undefined
+Equals2
+Not
+If loc02a8
+Push "normscale", 100
+SetVariable
+Push "largescale", 125
+SetVariable
+Jump loc02be
+loc02a8:Push "normscale", 105
+SetVariable
+Push "largescale", 135
+SetVariable
+loc02be:Jump loc0337
+loc02c3:Push register3, "HL"
+GetMember
+Push "file"
+GetVariable
+Equals2
+Not
+If loc02f3
+Push "normscale", 135
+SetVariable
+Push "largescale", 145
+SetVariable
+Jump loc0337
+loc02f3:Push register3, "HL"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0321
+Push "normscale", 100
+SetVariable
+Push "largescale", 125
+SetVariable
+Jump loc0337
+loc0321:Push "normscale", 75
+SetVariable
+Push "largescale", 90
+SetVariable
+loc0337:Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0371
+Pop
+Push register3, "Mode"
+GetMember
+Push "deleting"
+StrictEquals
+Not
+loc0371:Not
+If loc0384
+Push "hl", true
+SetVariable
+Jump loc038c
+loc0384:Push "hl", false
+SetVariable
+loc038c:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc03ad
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc03ad:Not
+If loc0447
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push "largescale"
+GetVariable
+Push register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "r", "r"
+GetVariable
+Push "largescale"
+GetVariable
+Push register1, "_xscale"
+GetMember
+Subtract
+Push 15
+Divide
+Add2
+SetVariable
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.03
+Subtract
+SetVariable
+Jump loc04d3
+loc0447:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc04d3
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push "normscale"
+GetVariable
+Push register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "r", "r"
+GetVariable
+Push "normscale"
+GetVariable
+Push register1, "_xscale"
+GetMember
+Subtract
+Push 15
+Divide
+Add2
+SetVariable
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 80, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc04d3:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.03
+Add2
+SetVariable
+Push "rwave", "rwave"
+GetVariable
+Push 0.025
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5.5
+Multiply
+Add2
+SetMember
+Push register1, "_rotation", "R"
+GetVariable
+Push "r"
+GetVariable
+Add2
+Push "rwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "", 2
+GetProperty
+Multiply
+Push 20
+Divide
+Add2
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 8, true, true, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc05c2
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc05c2:PushDuplicate
+Not
+If loc05f3
+Pop
+Push register2, "_currentframe"
+GetMember
+Push 2
+Less2
+PushDuplicate
+If loc05f3
+Pop
+Push register2, "_currentframe"
+GetMember
+Push 22
+Greater
+loc05f3:PushDuplicate
+Not
+If loc0614
+Pop
+Push register1, "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "_x"
+GetMember
+Push undefined
+Equals2
+loc0614:Not
+If loc074a
+Push register2, "Mode"
+GetMember
+Push "copying"
+StrictEquals
+Not
+Not
+If loc063f
+Push register2, "HL", "file"
+GetVariable
+SetMember
+Jump loc074a
+loc063f:Push register2, "Mode"
+GetMember
+Push "copying"
+Equals2
+Not
+If loc074a
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc068a
+Pop
+Push "file"
+GetVariable
+Push register2, "HL"
+GetMember
+StrictEquals
+Not
+loc068a:Not
+If loc071c
+Push register2, "Mode", ""
+SetMember
+Push "depth", 0.0, register1, "m"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "trans", true, "_x", 0.0, "_y", 0.0, "file1", "file"
+GetVariable
+Push "file2", register2, "HL"
+GetMember
+Push 5
+InitObject
+Push "depth"
+GetVariable
+Push "MenuGreenTrans", "depth"
+GetVariable
+Add2
+Push "MenuGreenTrans", 4, register1, "m"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register2, "HL", undefined
+SetMember
+Jump loc074a
+loc071c:Push "file"
+GetVariable
+Push register2, "HL"
+GetMember
+StrictEquals
+Not
+Not
+If loc074a
+Push "red", "Can Only Copy into an Empty File..", 2, register2, "_parent"
+GetMember
+Push "Message"
+CallMethod
+Pop
+}
+loc074a:SetVariable
+Push "Delete"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "HL", undefined
+SetMember
+Push 2, 1, "em"
+GetVariable
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "frame"
+GetVariable
+Push 1
+Add2
+GotoFrame2 false, false

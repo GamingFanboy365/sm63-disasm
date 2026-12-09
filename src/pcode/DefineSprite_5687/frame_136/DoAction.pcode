@@ -1,0 +1,14 @@
+ConstantPool "_root", "SongIntro", "BowserTrapIntro", "SongRepeat", "BowserTrapRepeat", "PlayMusicAndIntro"
+Push "_root"
+GetVariable
+Push "SongIntro", "BowserTrapIntro"
+SetMember
+Push "_root"
+GetVariable
+Push "SongRepeat", "BowserTrapRepeat"
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "PlayMusicAndIntro"
+CallMethod
+Pop

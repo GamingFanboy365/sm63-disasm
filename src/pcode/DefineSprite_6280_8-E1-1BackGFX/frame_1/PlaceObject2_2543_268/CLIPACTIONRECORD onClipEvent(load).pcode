@@ -1,0 +1,108 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", ".....Did you know that you could also talk to Toads like me with the Z button?", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "M2Sta", "M2End", "M3Moo", "M3Txt", ".... I thought it was the FINAL Fantasy, meaning the LAST...... EVER .......", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "....It should really be Final-but-not-really-final-because-we-will-undoubtably-release-more-and-more-sequels-despite-half-the-games-released-are-spin-offs-of-", "M4Sta", "M4End", "M5Moo", "M5Txt", "-of-other-previous-f-f-titles-so-that-the-number-that-represents-this-new-game-is-so-large-that-it-even-over-takes-this-name-in-terms-of-length- Fantasy...", "M5Sta", "M5End", "M6Moo", "M6Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints...", "M6Sta", "M6End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".....Did you know that you could also talk to Toads like me with the Z button?"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", ".... I thought it was the FINAL Fantasy, meaning the LAST...... EVER ......."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "....It should really be Final-but-not-really-final-because-we-will-undoubtably-release-more-and-more-sequels-despite-half-the-games-released-are-spin-offs-of-"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Mad"
+SetVariable
+Push "M5Txt", "-of-other-previous-f-f-titles-so-that-the-number-that-represents-this-new-game-is-so-large-that-it-even-over-takes-this-name-in-terms-of-length- Fantasy..."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints..."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

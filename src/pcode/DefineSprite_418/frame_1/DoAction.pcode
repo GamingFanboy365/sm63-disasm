@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc0039
+GotoFrame 0
+Jump loc003e
+loc0039:GotoFrame 1
+loc003e:

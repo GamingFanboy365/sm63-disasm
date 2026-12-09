@@ -1,0 +1,63 @@
+ConstantPool "count", "_root", "Starnamenum", "Hzy Maze Cave:\r<i>Secret of the Lake</i>", "AreaTextClipF", "onEnterFrame", "PauseGame", "Camspeed", "Camcenter", "star", "playpause", "MaxCamspeed", "warpframe"
+Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnamenum", 15
+SetMember
+Push 50, "Hzy Maze Cave:\r<i>Secret of the Lake</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count"
+GetVariable
+Push 48
+Less2
+Not
+If loc013d
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Camspeed", 2
+SetMember
+Push register1, "Camcenter", "star"
+GetVariable
+SetMember
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc01ab
+loc013d:Push "count"
+GetVariable
+Push 150
+Less2
+Not
+If loc018f
+Push register1, "PauseGame", false
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push register1, "playpause", true
+SetMember
+Push register1, "MaxCamspeed", 35
+SetMember
+Push register1, "Camspeed", 30
+SetMember
+Jump loc01ab
+loc018f:Push register1, "playpause", false
+SetMember
+NextFrame
+Push register1, "warpframe", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc01ab:SetVariable

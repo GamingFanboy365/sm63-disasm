@@ -1,0 +1,39 @@
+ConstantPool "WaterDeepness", "WaterLength", "polygons", "_root", "Course", "BackGFX", "waterlevel", "Y", ""
+Push "WaterDeepness", 2000
+SetVariable
+Push "WaterLength", 3050
+SetVariable
+Push "polygons", 70
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Push undefined
+Equals2
+Not
+If loc00ac
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel", -60
+SetMember
+loc00ac:Push "Y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+SetVariable
+Push "", 1, "Y"
+GetVariable
+SetProperty

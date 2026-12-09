@@ -1,0 +1,35 @@
+ConstantPool "_parent", "side", "Right", "", "Left"
+Push "_parent"
+GetVariable
+Push "side"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc005b
+Push "", 10, "", 10
+GetProperty
+Push 4.5
+Add2
+SetProperty
+Jump loc00b8
+loc005b:Push "_parent"
+GetVariable
+Push "side"
+GetMember
+Push "Left"
+Equals2
+Not
+If loc0098
+Push "", 10, "", 10
+GetProperty
+Push 4.5
+Subtract
+SetProperty
+Jump loc00b8
+loc0098:Push "", 10, "", 10
+GetProperty
+Push 2.25
+Add2
+SetProperty
+loc00b8:

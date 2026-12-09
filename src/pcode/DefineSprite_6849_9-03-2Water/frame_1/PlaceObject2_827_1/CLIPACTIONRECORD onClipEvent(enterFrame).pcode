@@ -1,0 +1,63 @@
+ConstantPool "_root", "PauseGame", "playpause", "Y", "Course", "BackGFX", "waterlevel", ""
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0068
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0068:Not
+If loc00fc
+Push "Y"
+GetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Subtract
+Push 3
+Greater
+Not
+If loc00ae
+Push "Y", "Y"
+GetVariable
+Push 2
+Subtract
+SetVariable
+loc00ae:Push "Y"
+GetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Subtract
+Push -3
+Less2
+Not
+If loc00ee
+Push "Y", "Y"
+GetVariable
+Push 2
+Add2
+SetVariable
+loc00ee:Push "", 1, "Y"
+GetVariable
+SetProperty
+loc00fc:

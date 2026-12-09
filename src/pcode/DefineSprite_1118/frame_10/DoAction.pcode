@@ -1,0 +1,18 @@
+ConstantPool "_root", "WingCap", "Course", "Char", "attackFrame", "Flying"
+Push "_root"
+GetVariable
+Push "WingCap"
+GetMember
+Push true
+Equals2
+Not
+If loc0064
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Flying"
+SetMember
+loc0064:

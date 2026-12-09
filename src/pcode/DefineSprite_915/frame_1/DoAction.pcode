@@ -1,0 +1,20 @@
+ConstantPool "onEnterFrame", "_parent", "movedir", "up"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "movedir"
+GetMember
+Push "up"
+StrictEquals
+Not
+Not
+If loc005f
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc005f:SetVariable

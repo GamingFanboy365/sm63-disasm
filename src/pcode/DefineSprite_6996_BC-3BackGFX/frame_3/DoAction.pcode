@@ -1,0 +1,122 @@
+ConstantPool "_root", "warpframe", "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "yspeed", "attack", "xspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "uptransition", "attachMovie", "Credits", "gotoAndStop", "RemoveCourse"
+Stop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc015e
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+loc015e:Not
+If loc01dd
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc01dd:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01ff
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc01ff:Not
+If loc0286
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc027e
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "uptransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "uptransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc027e:Push "warp", false
+SetVariable
+loc0286:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc02d1
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02d1
+Push "Credits", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register2, "RemoveCourse"
+CallMethod
+Pop
+}
+loc02d1:SetVariable

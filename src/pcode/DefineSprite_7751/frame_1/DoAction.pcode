@@ -1,0 +1,49 @@
+ConstantPool "sc", "onEnterFrame", "_x", "widt", "_ymouse", "_xmouse", "hitTest", "", "onMouseDown", "sideframe"
+Push "sc", 100
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register1, "_x", register3, "widt"
+GetMember
+SetMember
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00a9
+Push "sc", 120
+SetVariable
+Jump loc00b4
+loc00a9:Push "sc", 100
+SetVariable
+loc00b4:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0125
+Push register1, "sideframe", undefined
+SetMember
+}
+loc0125:SetVariable

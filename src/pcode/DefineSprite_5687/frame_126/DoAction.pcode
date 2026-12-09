@@ -1,0 +1,15 @@
+ConstantPool "OEF", "PauseGame", "_parent", "yspeed", "xspeed"
+Push "OEF"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register2, "_parent"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "_parent"
+GetMember
+Push "xspeed", 0.0
+SetMember
+}
+SetVariable

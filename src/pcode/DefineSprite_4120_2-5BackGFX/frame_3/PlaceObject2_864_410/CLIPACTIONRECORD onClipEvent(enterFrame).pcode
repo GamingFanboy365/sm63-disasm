@@ -1,0 +1,72 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "touch", "Snowman\'s Land:\r<i>The Secret of the Igloo</i>", "AreaTextClipF", "CanSwitchFludd", "Fluddpow", "", "Mariosound", "Sound", "FluddSwitch", "attachSound", "start", "MarioVolume", "setVolume"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc01d6
+Push "touch"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc01d6
+Push 1, "Snowman\'s Land:\r<i>The Secret of the Igloo</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", false
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "FluddSwitch", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "touch", true
+SetVariable
+loc01d6:

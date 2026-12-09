@@ -1,0 +1,392 @@
+ConstantPool "fallspeed", "_root", "gravity", "fallamount", "fallwait", "quakeamount", "depth", "Course", "Platforms", "getNextHighestDepth", "_x", "", "_y", "yspeed", "fall", "FallingblockCode", "attachMovie", "onEnterFrame", "PauseGame", "_alpha", "Math", "min", "Char", "coursescale", "hitTest", "returnX", "returnY", "timefall", "fallcount", "groundFriction", "random", "landedon", "max"
+Push "fallspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0147
+Push "fallspeed", "_root"
+GetVariable
+Push "gravity"
+GetMember
+Push 5
+Divide
+SetVariable
+loc0147:Push "fallamount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0163
+Push "fallamount", 192
+SetVariable
+loc0163:Push "fallwait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc017f
+Push "fallwait", 10
+SetVariable
+loc017f:Push "quakeamount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc019b
+Push "quakeamount", 2
+SetVariable
+loc019b:Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "fallspeed", "fallspeed"
+GetVariable
+Push "fallamount", "fallamount"
+GetVariable
+Push "fallwait", "fallwait"
+GetVariable
+Push "quakeamount", "quakeamount"
+GetVariable
+Push "yspeed", 0.0, "fall", false, 8
+InitObject
+Push "depth"
+GetVariable
+Push "FallingblockCode", "depth"
+GetVariable
+Add2
+Push "FallingblockCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0702
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "FallingblockCode", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "fall"
+GetVariable
+Push false
+Equals2
+Not
+If loc03a9
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 10
+Add2
+SetMember
+Push register1, "_alpha", 100, register1, "_alpha"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "_alpha"
+GetMember
+Push 100
+Less2
+Not
+PushDuplicate
+Not
+If loc035d
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+loc035d:Not
+If loc03a9
+Push "returnX", "", 0.0
+GetProperty
+SetVariable
+Push "returnY", "", 1
+GetProperty
+SetVariable
+Push "timefall", 0.0
+SetVariable
+Push "fallcount", 0.0
+SetVariable
+Push "fall", true
+SetVariable
+loc03a9:Push "fall"
+GetVariable
+Push true
+Equals2
+Not
+If loc06da
+Push "timefall", "timefall"
+GetVariable
+Increment
+SetVariable
+Push "timefall"
+GetVariable
+Push "fallwait"
+GetVariable
+Greater
+Not
+If loc041f
+Push "fallcount", "fallcount"
+GetVariable
+Increment
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push "fallspeed"
+GetVariable
+Add2
+SetVariable
+Push "yspeed", 1.25, 0.01, "yspeed"
+GetVariable
+Push 3, register2, "groundFriction"
+CallMethod
+SetVariable
+Jump loc049a
+loc041f:Push "", 1, "returnY"
+GetVariable
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push "quakeamount"
+GetVariable
+Multiply
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push "quakeamount"
+GetVariable
+Multiply
+Subtract
+Add2
+SetProperty
+Push "timefall"
+GetVariable
+Push "fallwait"
+GetVariable
+Equals2
+Not
+If loc049a
+Push "", 1, "returnY"
+GetVariable
+SetProperty
+Push "", 0.0, "returnX"
+GetVariable
+SetProperty
+loc049a:Push "yspeed"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc04cd
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Subtract
+SetProperty
+loc04cd:Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc0595
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "yspeed"
+GetVariable
+Add2
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc0588
+loc0588:Push "landedon", true
+SetVariable
+Jump loc05db
+loc0595:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc05d3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push "yspeed"
+GetVariable
+Add2
+SetMember
+loc05d3:Push "landedon", false
+SetVariable
+loc05db:Push "yspeed"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc060e
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+loc060e:Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "fallcount"
+GetVariable
+Push "fallamount"
+GetVariable
+Push 10
+Subtract
+Greater
+Not
+If loc0681
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 10
+Subtract
+SetMember
+Push register1, "_alpha", 0.0, register1, "_alpha"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+loc0681:Push "fallcount"
+GetVariable
+Push "fallamount"
+GetVariable
+Greater
+Not
+If loc06da
+Push "fallcount", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "", 0.0, "returnX"
+GetVariable
+SetProperty
+Push "", 1, "returnY"
+GetVariable
+SetProperty
+Push "fall", false
+SetVariable
+loc06da:Push register1, "_y", "", 1
+GetProperty
+SetMember
+Push register1, "_x", "", 0.0
+GetProperty
+SetMember
+SetTarget ""
+}
+loc0702:SetVariable

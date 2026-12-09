@@ -1,0 +1,268 @@
+ConstantPool "", "1", "stopnum", "_parent", "onEnterFrame", "_currentframe", "_ymouse", "_xmouse", "hitTest", "mousemove", "hl", "cl", "rotspeed", "scaly", "Math", "max", "txt", "_xscale", "_yscale", "KeyZ", "KeyX", "KeySPACE", "SAVE", "onMouseDown", "clicked"
+Push "", 13, "1"
+SetProperty
+Push "stopnum", "_parent"
+GetVariable
+Push "stopnum"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "_currentframe"
+GetMember
+Push register3, "stopnum"
+GetMember
+Equals2
+Not
+If loc0412
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc012b
+Pop
+Push register3, "mousemove"
+GetMember
+Push true
+Equals2
+loc012b:Not
+If loc0146
+Push register3, "hl", "", 13
+GetProperty
+SetMember
+Jump loc017f
+loc0146:Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+PushDuplicate
+Not
+If loc0170
+Pop
+Push register3, "mousemove"
+GetMember
+Push true
+Equals2
+loc0170:Not
+If loc017f
+Push register3, "hl", undefined
+SetMember
+loc017f:Push "cl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0235
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "scaly", "scaly"
+GetVariable
+Push 1.2
+Subtract
+Push -50, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push "scaly"
+GetVariable
+Add2
+Push 20, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push 3
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+loc0235:Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+PushDuplicate
+Not
+If loc025e
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc025e:Not
+If loc02cd
+Push "", 2, "", 2
+GetProperty
+Push 125, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 115, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+Add2
+SetMember
+GotoFrame 1
+Jump loc0344
+loc02cd:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0344
+Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+Add2
+SetMember
+GotoFrame 0
+loc0344:Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push 0.0, register2, "KeyZ"
+CallMethod
+PushDuplicate
+If loc0395
+Pop
+Push 0.0, register2, "KeyX"
+CallMethod
+loc0395:PushDuplicate
+If loc03ad
+Pop
+Push 0.0, register2, "KeySPACE"
+CallMethod
+loc03ad:Not
+If loc0412
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc03dc
+Pop
+Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+loc03dc:Not
+If loc0412
+Push 0.0, register3, "SAVE"
+CallMethod
+Pop
+Push "rotspeed", 5
+SetVariable
+Push "cl", true
+SetVariable
+Push "scaly", 14
+SetVariable
+}
+loc0412:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "_currentframe"
+GetMember
+Push register3, "stopnum"
+GetMember
+Equals2
+PushDuplicate
+Not
+If loc044a
+Pop
+Push register3, "clicked"
+GetMember
+Push false
+Equals2
+loc044a:Not
+If loc04c4
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0484
+Pop
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+loc0484:Not
+If loc04c4
+Push register3, "clicked", true
+SetMember
+Push 0.0, register3, "SAVE"
+CallMethod
+Pop
+Push "rotspeed", 5
+SetVariable
+Push "cl", true
+SetVariable
+Push "scaly", 14
+SetVariable
+}
+loc04c4:SetVariable
+Stop

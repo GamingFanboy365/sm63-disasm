@@ -1,0 +1,79 @@
+ConstantPool "bnum", "bcount", "btype", "_root", "CreditsQuiet", "onEnterFrame", "Mariosound", "Sound", "Birdy", "attachSound", "start", "MarioVolume", "Math", "round", "setVolume"
+Push "bnum", 30
+RandomNumber
+Push 30
+Add2
+SetVariable
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "_root"
+GetVariable
+Push "CreditsQuiet"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc01c1
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "bcount", "bcount"
+GetVariable
+Increment
+SetVariable
+Push "bcount"
+GetVariable
+Push "bnum"
+GetVariable
+Greater
+Not
+If loc01c0
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Birdy", "btype"
+GetVariable
+Add2
+Push 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "bnum", 50
+RandomNumber
+Push 15
+Add2
+SetVariable
+}
+loc01c0:SetVariable
+loc01c1:

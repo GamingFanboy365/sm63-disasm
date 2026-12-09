@@ -1,0 +1,8 @@
+Push "doorplace", "C-6-4"
+SetVariable
+Push "locked", true
+SetVariable
+Push "keytype", 2
+SetVariable
+Push "removelock", true
+SetVariable

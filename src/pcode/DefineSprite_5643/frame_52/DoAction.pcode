@@ -1,0 +1,11 @@
+Push "count"
+GetVariable
+Push 192
+Greater
+Not
+If loc0027
+GoToLabel "end"
+Play
+Jump loc0028
+loc0027:PrevFrame
+loc0028:

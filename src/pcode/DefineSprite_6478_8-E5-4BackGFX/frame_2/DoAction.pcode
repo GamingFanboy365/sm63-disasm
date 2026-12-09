@@ -1,0 +1,13 @@
+ConstantPool "_root", "Course", "FrontGFX", "defeated", "CanSwitchFludd"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "defeated", false
+SetMember
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", false
+SetMember

@@ -1,0 +1,17 @@
+ConstantPool "_parent", "HP", "onEnterFrame"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc0057
+GoToLabel "defeated"
+Play
+Push "onEnterFrame", null
+SetVariable
+loc0057:

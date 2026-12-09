@@ -1,0 +1,727 @@
+ConstantPool "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "", "_y", "OrangeBlockPL", "attachMovie", "this", "coindata", "playingcourse", "coinnum", "none", "stuff", "gotoAndStop", "onEnterFrame", "PauseGame", "playpause", "currentCamX", "Math", "abs", "currentCamY", "Char", "charClip", "feet", "box3", "hitTest", "yspeed", "attack", "attackFrame", "Ground", "Water", "Metal", "removeMovieClip", "body", "box2", "xspeed", "hurt2", "box4", "Dive", "HitWall", "_xscale", "frame", "water", "box", "Spin", "coursescale", "Enemyhurt"
+Stop
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push 2
+InitObject
+Push "depth"
+GetVariable
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+Push "OrangeBlockPL", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", "this"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc02af
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+loc02af:Not
+If loc02c9
+Push "none", 1, "stuff"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc02c9:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc02fd
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc02fd:Not
+If loc0b38
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc037d
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc037d:Not
+If loc0b38
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "box3"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc03d5
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Greater
+loc03d5:PushDuplicate
+Not
+If loc03f7
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc03f7:PushDuplicate
+Not
+If loc0419
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Ground"
+Equals2
+loc0419:PushDuplicate
+Not
+If loc0450
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Water"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc0450
+Pop
+Push register2, "Metal"
+GetMember
+Push true
+Equals2
+loc0450:Not
+If loc04f3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.75
+Multiply
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Subtract
+SetMember
+Play
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push 1, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+loc04f3:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box2"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0556
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 2
+Less2
+loc0556:PushDuplicate
+Not
+If loc0578
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc0578:PushDuplicate
+Not
+If loc059a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "hurt2"
+Equals2
+loc059a:Not
+If loc05dd
+Play
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push 1, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+loc05dd:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box4"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc06b9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 9
+Greater
+PushDuplicate
+If loc06b9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 9
+Greater
+PushDuplicate
+Not
+If loc0697
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc0697:PushDuplicate
+Not
+If loc06b9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Dive"
+Equals2
+loc06b9:Not
+If loc0778
+Push 0.0, register2, "HitWall"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Less2
+Not
+If loc0722
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Jump loc073b
+loc0722:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+loc073b:Play
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push 1, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0778:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "water"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc07cd
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Spin"
+Equals2
+loc07cd:PushDuplicate
+Not
+If loc07ef
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc07ef:PushDuplicate
+If loc08ac
+Pop
+Push true, "", 1
+GetProperty
+Push 5
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "hitTest"
+CallMethod
+loc08ac:PushDuplicate
+If loc0972
+Pop
+Push true, "", 1
+GetProperty
+Push 5
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push 10
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "hitTest"
+CallMethod
+loc0972:PushDuplicate
+If loc0a38
+Pop
+Push true, "", 1
+GetProperty
+Push 5
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push 10
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "hitTest"
+CallMethod
+loc0a38:PushDuplicate
+If loc0af5
+Pop
+Push true, "", 1
+GetProperty
+Push 30
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register3, "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "hitTest"
+CallMethod
+loc0af5:Not
+If loc0b38
+Play
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push 1, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "OrangeBlockPL", "depth"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+}
+loc0b38:SetVariable

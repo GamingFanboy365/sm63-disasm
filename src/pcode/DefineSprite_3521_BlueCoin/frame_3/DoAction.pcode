@@ -1,0 +1,189 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "bounce", "bouncefunction", "Course", "Char", "charClip", "body", "hitTest", "coursescale", "hitcoin", "WaterHP", "fallcount", "hpcoincount", "coincount", "Coins", "Power", "min", "clip", "play", "stop"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc03b9
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc018b
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc018b:Not
+If loc03ac
+Push "", 7, true
+SetProperty
+Push "bounce"
+GetVariable
+Push true
+Equals2
+Not
+If loc01d4
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01d4
+Push 0.0, "bouncefunction"
+CallFunction
+Pop
+loc01d4:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+PushDuplicate
+If loc0284
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "hitTest"
+CallMethod
+loc0284:PushDuplicate
+Not
+If loc0298
+Pop
+Push "hitcoin"
+GetVariable
+Push true
+Equals2
+loc0298:Not
+If loc0362
+Push register2, "WaterHP", 8
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "fallcount", 0.0
+SetMember
+Push register2, "hpcoincount", register2, "hpcoincount"
+GetMember
+Push 15
+Add2
+SetMember
+Push register2, "coincount", register2, "coincount"
+GetMember
+Push 5
+Add2
+SetMember
+Push register2, "Coins", register2, "Coins"
+GetMember
+Push 5
+Add2
+SetMember
+Push register2, "Power", 100, register2, "Power"
+GetMember
+Push 50
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0360
+Play
+Jump loc0361
+loc0360:Stop
+}
+loc0361:SetVariable
+loc0362:Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0391
+Push 0.0, "clip"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Jump loc03a7
+loc0391:Push 0.0, "clip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+loc03a7:Jump loc03b9
+loc03ac:Push "", 7, false
+SetProperty
+}
+loc03b9:SetVariable

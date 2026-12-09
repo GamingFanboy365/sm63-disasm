@@ -1,0 +1,6 @@
+Push "speed", 1, "_parent"
+GetVariable
+Push "clockspeed"
+GetMember
+Multiply
+SetVariable

@@ -1,0 +1,6 @@
+Push "invis", true
+SetVariable
+Push "starnum", 8
+SetVariable
+Push "timecount", 0.0
+SetVariable

@@ -1,0 +1,8 @@
+Push "mini"
+GetVariable
+Push true
+Equals2
+Not
+If loc0017
+NextFrame
+loc0017:

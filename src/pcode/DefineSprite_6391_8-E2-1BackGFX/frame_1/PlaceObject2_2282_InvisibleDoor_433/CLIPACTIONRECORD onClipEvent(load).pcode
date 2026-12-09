@@ -1,0 +1,4 @@
+Push "doorplace", "8-E2-2"
+SetVariable
+Push "walk", "warppipe"
+SetVariable

@@ -1,0 +1,12 @@
+Push "frame", "Cyan"
+SetVariable
+Push "eat", false
+SetVariable
+Push "chase", false
+SetVariable
+Push "offset", 160
+SetVariable
+Push "waittime", 256
+SetVariable
+Push "addrandomly", false
+SetVariable

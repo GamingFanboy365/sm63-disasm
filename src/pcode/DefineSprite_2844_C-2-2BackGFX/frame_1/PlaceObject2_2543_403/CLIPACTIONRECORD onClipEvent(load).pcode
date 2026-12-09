@@ -1,0 +1,331 @@
+ConstantPool "_root", "StarCoin", "staramount", "Mood", "Mad", "M1Moo", "Talk", "M1Txt", "........You know..................", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "This room always makes me feel sad.", "M2Sta", "M2End", "M2F", "_xscale", "M3Moo", "M3Txt", "My best friend, Henry, somehow disappeared in this room,", "M3Sta", "M3End", "M4Moo", "Crazy", "M4Txt", "Over 9,000 Years ago.........", "M4Sta", "M4End", "M5Moo", "M5Txt", "...The last thing he said to me was:", "M5Sta", "M5End", "M5F", "count2", "", "M6Moo", "Happy", "M6Txt", "\"<i> I\'m gonna get some Ice Cream in Snowman\'s Land</i>\"", "M6Sta", "M6End", "M7Moo", "M7Txt", "...........He never returned......", "M7Sta", "M7End", "Shocked", "..........HENRY!!!!!", "M1F", "After all these years, I finally see you again.", "<b>Henry:</b> <i>Thank you ", "CurrentPlayer", " for saving me from being stuck in wall.</i>", "M3F", "Thank You!!!", "M4F", "<b>Henry:</b> <i>For saving me, I\'ll let you keep that Star Coin I was trapped with...</i>", "By collecting enough Star Coins, you can unlock stuff for the Level Designer!!", "M6F", "StartMood", "M1Fra", "walk", "Thank You!"
+Push "_root"
+GetVariable
+Push "StarCoin"
+GetMember
+Push 61
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0618
+Push "staramount", 1
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "........You know.................."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", "This room always makes me feel sad."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "My best friend, Henry, somehow disappeared in this room,"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Crazy"
+SetVariable
+Push "M4Txt", "Over 9,000 Years ago........."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "...The last thing he said to me was:"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5F"
+DefineFunction "", 0 {
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "\"<i> I\'m gonna get some Ice Cream in Snowman\'s Land</i>\""
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "...........He never returned......"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc08dc
+loc0618:Push "", 2, 100
+SetProperty
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Shocked"
+SetVariable
+Push "M1Txt", "..........HENRY!!!!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1F"
+DefineFunction "", 0 {
+Push "", 2, -100
+SetProperty
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "After all these years, I finally see you again."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", -100
+SetMember
+}
+SetVariable
+Push "M3Moo", "Happy"
+SetVariable
+Push "M3Txt", "<b>Henry:</b> <i>Thank you ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+Push " for saving me from being stuck in wall.</i>"
+Add2
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", 100
+SetMember
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "Thank You!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4F"
+DefineFunction "", 0 {
+Push "", 2, -100
+SetProperty
+}
+SetVariable
+Push "M5Moo", "Happy"
+SetVariable
+Push "M5Txt", "<b>Henry:</b> <i>For saving me, I\'ll let you keep that Star Coin I was trapped with...</i>"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "By collecting enough Star Coins, you can unlock stuff for the Level Designer!!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6F"
+DefineFunction "", 0 {
+Push "Mood", "Happy"
+SetVariable
+Push "StartMood", "Happy"
+SetVariable
+Push "M1Fra", "walk"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "Thank You!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta", null
+SetVariable
+Push "M2End", null
+SetVariable
+}
+SetVariable
+loc08dc:

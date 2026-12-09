@@ -1,0 +1,13 @@
+Push "changemusic"
+GetVariable
+Push false
+StrictEquals
+Not
+Not
+If loc0065
+Push "InsidetheCastleWalls", 1, "_root"
+GetVariable
+Push "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc0065:

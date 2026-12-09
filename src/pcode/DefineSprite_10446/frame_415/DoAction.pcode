@@ -1,0 +1,26 @@
+ConstantPool "count", "onEnterFrame", "Math", "max", "bgsong", "setVolume"
+Push "count", 100
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Push 2.2
+Subtract
+SetVariable
+Push "count", 0.0, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "count"
+GetVariable
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetVariable

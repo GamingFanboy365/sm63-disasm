@@ -1,0 +1,23 @@
+ConstantPool "_root", "lvl4GreenSwitch", "lvl4YellowSwitch"
+Push "_root"
+GetVariable
+Push "lvl4GreenSwitch"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0058
+Pop
+Push "_root"
+GetVariable
+Push "lvl4YellowSwitch"
+GetMember
+Push true
+Equals2
+loc0058:Not
+If loc0068
+GotoFrame 1
+Jump loc0069
+loc0068:Stop
+loc0069:

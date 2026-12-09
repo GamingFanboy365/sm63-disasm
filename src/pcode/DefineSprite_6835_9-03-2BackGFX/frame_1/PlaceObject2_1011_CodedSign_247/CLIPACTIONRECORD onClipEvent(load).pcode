@@ -1,0 +1,8 @@
+Push "signmessage", "The Invisible Cap turns ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+Push " invisible, so he can travel through certain walls."
+Add2
+SetVariable

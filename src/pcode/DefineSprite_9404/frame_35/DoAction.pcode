@@ -1,0 +1,9 @@
+Stop
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "filem"
+GetMember
+Push "Mode", ""
+SetMember

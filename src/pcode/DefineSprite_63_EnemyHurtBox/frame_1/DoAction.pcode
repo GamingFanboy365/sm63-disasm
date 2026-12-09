@@ -1,0 +1,32 @@
+ConstantPool "count", "", "time", "onEnterFrame", "removeMovieClip"
+Push "count", 0.0
+SetVariable
+Push "", 7, false
+SetProperty
+Push "time"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0066
+Push "time", 1
+SetVariable
+loc0066:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push "time"
+GetVariable
+Less2
+Not
+Not
+If loc009a
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+loc009a:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+SetVariable

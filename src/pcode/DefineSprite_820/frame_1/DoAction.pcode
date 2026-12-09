@@ -1,0 +1,89 @@
+ConstantPool "_root", "PauseGame", "rewind", "presskey", "onEnterFrame", "KeyHome", ""
+Stop
+Push "_root"
+GetVariable
+Push "PauseGame", false
+SetMember
+Push "rewind", false
+SetVariable
+Push "presskey", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "presskey"
+GetVariable
+Push false
+Equals2
+Not
+If loc0108
+Push 0.0, register1, "KeyHome"
+CallMethod
+PushDuplicate
+Not
+If loc00a4
+Pop
+Push register1, "PauseGame"
+GetMember
+Push true
+StrictEquals
+Not
+loc00a4:Not
+If loc00ca
+Push register1, "PauseGame", true
+SetMember
+Push "rewind", false
+SetVariable
+Play
+Push "presskey", true
+SetVariable
+Jump loc0108
+loc00ca:Push 0.0, register1, "KeyHome"
+CallMethod
+PushDuplicate
+Not
+If loc00f2
+Pop
+Push register1, "PauseGame"
+GetMember
+Push false
+StrictEquals
+Not
+loc00f2:Not
+If loc0108
+Push "rewind", true
+SetVariable
+Push "presskey", true
+SetVariable
+loc0108:Push 0.0, register1, "KeyHome"
+CallMethod
+Not
+Not
+If loc0128
+Push "presskey", false
+SetVariable
+loc0128:Push "", 4
+GetProperty
+Push 1
+Greater
+PushDuplicate
+Not
+If loc0153
+Pop
+Push register1, "PauseGame"
+GetMember
+Push true
+StrictEquals
+Not
+loc0153:Not
+If loc0161
+Push "rewind", true
+SetVariable
+loc0161:Push "rewind"
+GetVariable
+Push true
+Equals2
+Not
+If loc0174
+PrevFrame
+}
+loc0174:SetVariable

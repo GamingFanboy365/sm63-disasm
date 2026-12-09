@@ -1,0 +1,7 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "gridframe"
+GetMember
+GotoFrame2 false, false
+}
+SetVariable

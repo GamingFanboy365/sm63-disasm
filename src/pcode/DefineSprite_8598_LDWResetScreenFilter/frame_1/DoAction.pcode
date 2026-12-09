@@ -1,0 +1,64 @@
+ConstantPool "num", "onEnterFrame", "_alpha", "aa", "", "removeMovieClip", "M", "Window1", "frame", "Reset", "LDDeleteF"
+Push "num", 4
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push "aa"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push "num"
+GetVariable
+Divide
+Add2
+SetMember
+Push "aa"
+GetVariable
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc00c0
+Pop
+Push register1, "_alpha"
+GetMember
+Push 2
+Greater
+Not
+loc00c0:Not
+If loc00d8
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+loc00d8:Push register2, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "frame"
+GetMember
+Push "Reset"
+StrictEquals
+Not
+Not
+If loc0104
+Push "aa", -5
+SetVariable
+loc0104:Push register1, "_alpha"
+GetMember
+Push 98
+Less2
+Not
+Not
+If loc0144
+Push 0.0, register2, "LDDeleteF"
+CallMethod
+Pop
+Push "aa", -10
+SetVariable
+Push "num", 30
+SetVariable
+}
+loc0144:SetVariable

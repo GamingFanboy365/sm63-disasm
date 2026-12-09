@@ -1,0 +1,4 @@
+Push "graphic", true
+SetVariable
+Push "angle", -70
+SetVariable

@@ -1,0 +1,101 @@
+ConstantPool "count", "currenthp", "_root", "CharHP", "onEnterFrame", "WaterHP"
+Stop
+Push "count", 0.0
+SetVariable
+Push "currenthp", "_root"
+GetVariable
+Push "CharHP"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "currenthp"
+GetVariable
+Push register1, "CharHP"
+GetMember
+Equals2
+PushDuplicate
+Not
+If loc008e
+Pop
+Push register1, "CharHP"
+GetMember
+Push 8
+Equals2
+loc008e:Not
+If loc00a3
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc00bd
+loc00a3:Push "currenthp", register1, "CharHP"
+GetMember
+SetVariable
+Push "count", 0.0
+SetVariable
+loc00bd:Push register1, "WaterHP"
+GetMember
+Push 7
+Greater
+Not
+Not
+If loc00ea
+GoToLabel "hurtwater"
+Play
+Push "onEnterFrame", null
+SetVariable
+loc00ea:Push "count"
+GetVariable
+Push 160
+Greater
+Not
+If loc0107
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc0107:SetVariable
+Push "_root"
+GetVariable
+Push "WaterHP"
+GetMember
+Push 7
+Greater
+Not
+PushDuplicate
+Not
+If loc013c
+Pop
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 8
+Less2
+Not
+loc013c:Not
+If loc0147
+GotoFrame 44
+loc0147:Push "_root"
+GetVariable
+Push "WaterHP"
+GetMember
+Push 7
+Greater
+Not
+PushDuplicate
+Not
+If loc017b
+Pop
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 7
+Greater
+Not
+loc017b:Not
+If loc0189
+GoToLabel "both"
+loc0189:

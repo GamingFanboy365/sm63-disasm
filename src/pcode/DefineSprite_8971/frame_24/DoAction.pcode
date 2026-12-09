@@ -1,0 +1,87 @@
+ConstantPool "widt", "heigh", "xspeed", "_root", "LDItemArray", "itemnum", "yspeed", "xdirection", "OEF", "xnum", "Math", "round", "ynum"
+Push "widt", 150
+SetVariable
+Push "heigh", 150
+SetVariable
+Push "xspeed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+SetVariable
+Push "yspeed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetVariable
+Push "xdirection", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5
+GetMember
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "xspeed"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "yspeed"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5, "xdirection"
+GetVariable
+SetMember
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+}
+SetVariable

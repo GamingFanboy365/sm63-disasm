@@ -1,0 +1,66 @@
+ConstantPool "_parent", "HP", "_root", "Course", "Platforms", "KingBombombGround", "depth", "removeMovieClip", "coindata", "playingcourse", "coinnum", "onEnterFrame"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Decrement
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc0148
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "KingBombombGround", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "depth"
+GetMember
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "coinnum"
+GetMember
+Push 1
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "onEnterFrame", null
+SetMember
+GoToLabel "fall"
+Play
+loc0148:

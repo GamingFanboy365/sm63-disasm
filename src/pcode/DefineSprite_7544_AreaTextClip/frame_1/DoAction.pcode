@@ -1,0 +1,63 @@
+ConstantPool "frame", "txt", "Area Name Clip", "_root", "AreaTextAppear", "Starnamenum", "this", "removeMovieClip", "bg", "_alpha"
+Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc007a
+Push "frame", 1
+SetVariable
+loc007a:Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push "txt"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc009d
+Push "txt", "Area Name Clip"
+SetVariable
+loc009d:Push "_root"
+GetVariable
+Push "AreaTextAppear"
+GetMember
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc00d2
+Pop
+Push "_root"
+GetVariable
+Push "Starnamenum"
+GetMember
+Push 0.0
+StrictEquals
+Not
+loc00d2:Not
+If loc00ee
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc00ee:Push "_root"
+GetVariable
+Push "Starnamenum"
+GetMember
+Push 0.0
+StrictEquals
+Not
+Not
+If loc011c
+Push "_root"
+GetVariable
+Push "AreaTextAppear", false
+SetMember
+loc011c:Push "bg"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Stop

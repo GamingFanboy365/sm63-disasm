@@ -1,0 +1,23 @@
+ConstantPool "frame", "idle", "Mood", "Mad", "M1Moo", "Talk", "M1Txt", ".......Because the Bully-Toad War ended, this place has been slowly returning to normal.", "M1Sta", "BP", "M1End"
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......Because the Bully-Toad War ended, this place has been slowly returning to normal."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

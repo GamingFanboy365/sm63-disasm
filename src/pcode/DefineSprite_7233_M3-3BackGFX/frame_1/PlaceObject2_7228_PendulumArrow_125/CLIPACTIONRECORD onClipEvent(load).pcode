@@ -1,0 +1,16 @@
+Push "distance", 400
+SetVariable
+Push "angle", 20
+SetVariable
+Push "thickness", 20
+SetVariable
+Push "bellsize", 50
+SetVariable
+Push "basesize", 50
+SetVariable
+Push "speed", 0.3, "_parent"
+GetVariable
+Push "clockspeed"
+GetMember
+Multiply
+SetVariable

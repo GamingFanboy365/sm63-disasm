@@ -1,0 +1,126 @@
+ConstantPool "hi", "Highscore:  ", "_root", "RecordCoin", "lastPlayinglevel", "count", "maxnum", "TotalCoins", "n", "x 0", "coinsound", "Sound", "Coin (Small)", "attachSound", "onEnterFrame", "stopnum", "_currentframe", "start", "x ", "coinsound2", "CoinJingle", "level", "Secret Course", "play", "_parent"
+Push "hi", "Highscore:  ", "_root"
+GetVariable
+Push "RecordCoin", "_root"
+GetVariable
+Push "lastPlayinglevel"
+GetMember
+Add2
+GetMember
+Add2
+SetVariable
+Stop
+Push "count", 0.0
+SetVariable
+Push "maxnum", "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+SetVariable
+Push "n", "x 0"
+SetVariable
+Push "coinsound", 0.0, "Sound"
+NewObject
+SetVariable
+Push "Coin (Small)", 1, "coinsound"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "stopnum"
+GetMember
+Push register3, "_currentframe"
+GetMember
+Equals2
+Not
+If loc028c
+Push "count"
+GetVariable
+Push "maxnum"
+GetVariable
+Less2
+Not
+If loc01d7
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 2
+Modulo
+Push 0.0
+Equals2
+Not
+If loc01c6
+Push 0.0, "coinsound"
+GetVariable
+Push "start"
+CallMethod
+Pop
+loc01c6:Push "n", "x ", "count"
+GetVariable
+Add2
+SetVariable
+Jump loc028c
+loc01d7:Push "coinsound2", 0.0, "Sound"
+NewObject
+SetVariable
+Push "CoinJingle", 1, "coinsound2"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 0.0, "coinsound2"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push "count", "maxnum"
+GetVariable
+SetVariable
+Push "n", "x ", "count"
+GetVariable
+Add2
+SetVariable
+Push register2, "TotalCoins"
+GetMember
+Push register2, "RecordCoin", register2, "lastPlayinglevel"
+GetMember
+Add2
+GetMember
+Greater
+PushDuplicate
+Not
+If loc0256
+Pop
+Push register3, "level"
+GetMember
+Push "Secret Course"
+StrictEquals
+Not
+loc0256:Not
+If loc0273
+Push 0.0, register1, "play"
+CallMethod
+Pop
+Jump loc0285
+loc0273:Push 0.0, register3, "play"
+CallMethod
+Pop
+loc0285:Push "onEnterFrame", null
+SetVariable
+}
+loc028c:SetVariable
+Push "_parent"
+GetVariable
+Push "level"
+GetMember
+Push "Secret Course"
+Equals2
+Not
+If loc02b4
+GoToLabel "nohighscore"
+loc02b4:

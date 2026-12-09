@@ -1,0 +1,93 @@
+ConstantPool "spin", "_root", "Course", "Char", "charClip", "frame", "gotoAndPlay", "FrontGFX", "otherstar", "play", "rotation", "Math", "abs", "_xscale", "attack", "onEnterFrame", "attackFrame", "SlingStar"
+Push "spin", 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "play"
+CallMethod
+Pop
+Push "rotation"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 3
+Greater
+Not
+If loc0166
+Push "rotation"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0149
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Jump loc0166
+loc0149:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+loc0166:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+Not
+If loc0197
+GotoFrame 0
+Play
+Push "onEnterFrame", null
+SetVariable
+loc0197:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+StrictEquals
+Not
+Not
+If loc01c9
+GotoFrame 0
+Play
+Push "onEnterFrame", null
+SetVariable
+loc01c9:

@@ -1,0 +1,31 @@
+ConstantPool "_parent", "frame", "Walk", "movedirection", "right", "left"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "frame", "Walk"
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "movedirection"
+GetMember
+Push "right"
+Equals2
+Not
+If loc007c
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "movedirection", "left"
+SetMember
+Jump loc0090
+loc007c:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "movedirection", "right"
+SetMember
+loc0090:

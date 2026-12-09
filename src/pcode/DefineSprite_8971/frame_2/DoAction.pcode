@@ -1,0 +1,17 @@
+Push "OEF", null
+SetVariable
+Push "FunctionKeep", null
+SetVariable
+Push "FunctionDelete", null
+SetVariable
+Push "FunctionContinue", null
+SetVariable
+Push "FunctionQuit", null
+SetVariable
+Push "na", undefined
+SetVariable
+Push "speed", undefined
+SetVariable
+Push "frame"
+GetVariable
+GotoFrame2 false, false

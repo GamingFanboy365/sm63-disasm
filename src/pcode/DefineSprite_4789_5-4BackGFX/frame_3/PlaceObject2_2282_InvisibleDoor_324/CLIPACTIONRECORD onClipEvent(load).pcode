@@ -1,0 +1,23 @@
+ConstantPool "doorplace", "5-5", "_root", "L5VolErupt", "L5VolStar", ""
+Push "doorplace", "5-5"
+SetVariable
+Push "_root"
+GetVariable
+Push "L5VolErupt"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0062
+Pop
+Push "_root"
+GetVariable
+Push "L5VolStar"
+GetMember
+Push true
+Equals2
+loc0062:Not
+If loc0078
+Push "", 1, 2000
+SetProperty
+loc0078:

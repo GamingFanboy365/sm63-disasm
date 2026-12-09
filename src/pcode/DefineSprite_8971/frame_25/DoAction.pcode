@@ -1,0 +1,438 @@
+ConstantPool "widt", "heigh", "xnum", "_root", "LDItemArray", "itemnum", "Math", "round", "ynum", "xspeednum", "yspeednum", "xlengthnum", "ylengthnum", "xoffsetnum", "yoffsetnum", "xdirection", "ydirection", "accel", "sizevar", "touchngo", "Boolean", "disapearcount", "DeleteF", "DeleteItem", "frame", "", "Deleted", "PlayF", "clip", "DirectionX", "DirectionY", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "scale", "Start", "OEF", "ApplyF", "RestartItems", "CancelF"
+Push "widt", 250
+SetVariable
+Push "heigh", 230
+SetVariable
+Push "xnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "xspeednum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+SetVariable
+Push "yspeednum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetVariable
+Push "xlengthnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5
+GetMember
+SetVariable
+Push "ylengthnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6
+GetMember
+SetVariable
+Push "xoffsetnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7
+GetMember
+SetVariable
+Push "yoffsetnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 8
+GetMember
+SetVariable
+Push "xdirection", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 9
+GetMember
+SetVariable
+Push "ydirection", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 10
+GetMember
+SetVariable
+Push "accel", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 11
+GetMember
+SetVariable
+Push "sizevar", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 12
+GetMember
+SetVariable
+Push "touchngo", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 13
+GetMember
+ToNumber
+Push 1, "Boolean"
+CallFunction
+SetVariable
+Push "disapearcount", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 14
+GetMember
+SetVariable
+Push "DeleteF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "itemnum"
+GetVariable
+Push 1, register1, "DeleteItem"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "PlayF"
+DefineFunction "", 0 {
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "DirectionX", "xdirection"
+GetVariable
+ToString
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "DirectionY", "ydirection"
+GetVariable
+ToString
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "distanceX", "xlengthnum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "distanceY", "ylengthnum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "accelX", "accel"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "accelY", "accel"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "speedX", "xspeednum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "speedY", "yspeednum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "Xoffstart", "xoffsetnum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "Yoffstart", "yoffsetnum"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "scale", "sizevar"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "touchngo", "touchngo"
+GetVariable
+Push 1, "Boolean"
+CallFunction
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "disapearcount", "disapearcount"
+GetVariable
+ToNumber
+SetMember
+Push 0.0, "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "Start"
+CallMethod
+Pop
+}
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+}
+SetVariable
+Push "ApplyF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "xspeednum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "yspeednum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5, "xlengthnum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6, "ylengthnum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7, "xoffsetnum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 8, "yoffsetnum"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 9, "xdirection"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 10, "ydirection"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 11, "accel"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 12, "sizevar"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 13, "touchngo"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 14, "disapearcount"
+GetVariable
+SetMember
+Push 0.0, register1, "RestartItems"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "CancelF"
+DefineFunction "", 0 {
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable

@@ -1,0 +1,66 @@
+ConstantPool "onEnterFrame", "X", "", "_x", "Course", "Char", "_root", "bgsoundFX", "this", "Sound", "Door - Creak", "attachSound", "start", "BgVolume", "setVolume"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Door - Creak", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

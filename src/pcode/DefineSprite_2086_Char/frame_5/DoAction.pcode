@@ -1,0 +1,191 @@
+ConstantPool "started", "onEnterFrame", "KeySPACE", "PauseGame", "playpause", "Power", "WaterAmount", "Fluddpow", "H", "T", "Course", "Char", "attack", "attackFrame", "Dive", "frontflip", "watersoundclip", "Sound", "fluddrepeat", "attachSound", "start", "MarioVolume", "setVolume", "onSoundComplete", "panX", "setPan", "stop"
+Push "started"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0107
+Push "started", false
+SetVariable
+loc0107:Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "KeySPACE"
+CallMethod
+PushDuplicate
+Not
+If loc013f
+Pop
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+loc013f:PushDuplicate
+Not
+If loc0155
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0155:PushDuplicate
+Not
+If loc0172
+Pop
+Push register2, "Power"
+GetMember
+Push 0.0
+Greater
+loc0172:PushDuplicate
+Not
+If loc018f
+Pop
+Push register2, "WaterAmount"
+GetMember
+Push 0.0
+Greater
+loc018f:PushDuplicate
+Not
+If loc01ba
+Pop
+Push register2, "Fluddpow"
+GetMember
+Push "H"
+Equals2
+PushDuplicate
+If loc01ba
+Pop
+Push register2, "Fluddpow"
+GetMember
+Push "T"
+Equals2
+loc01ba:PushDuplicate
+Not
+If loc0240
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc0240
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0240
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Dive"
+Equals2
+PushDuplicate
+If loc0240
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "frontflip"
+Equals2
+loc0240:Not
+If loc035a
+Push "started"
+GetVariable
+Push false
+Equals2
+Not
+If loc034d
+Push "watersoundclip", register1, 1, "Sound"
+NewObject
+SetVariable
+Push "fluddrepeat", 1, "watersoundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "watersoundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1.5
+Divide
+Push 1, "watersoundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "watersoundclip"
+GetVariable
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "fluddrepeat", 1, "watersoundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "watersoundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register1, "MarioVolume"
+GetMember
+Push 1.5
+Divide
+Push 1, "watersoundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX"
+GetVariable
+Push 1, "watersoundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+}
+SetMember
+loc034d:Push "started", true
+SetVariable
+Jump loc0397
+loc035a:Push "started"
+GetVariable
+Push true
+Equals2
+Not
+If loc0382
+Push 0.0, "watersoundclip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+loc0382:Push "started", false
+SetVariable
+Push "watersoundclip"
+GetVariable
+Push "onSoundComplete", null
+SetMember
+}
+loc0397:SetVariable

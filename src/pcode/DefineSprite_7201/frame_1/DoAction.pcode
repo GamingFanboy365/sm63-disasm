@@ -1,0 +1,63 @@
+ConstantPool "speed", "frame", "onEnterFrame", "Math", "round"
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0057
+Push "speed", 1
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push 4
+Multiply
+SetVariable
+loc0057:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0073
+Push "frame", 1
+SetVariable
+loc0073:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "frame", "frame"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "frame"
+GetVariable
+Push 1
+Less2
+Not
+If loc00bc
+Push "frame", "frame"
+GetVariable
+Push 32
+Add2
+SetVariable
+Jump loc00e3
+loc00bc:Push "frame"
+GetVariable
+Push 32
+Greater
+Not
+If loc00e3
+Push "frame", "frame"
+GetVariable
+Push 32
+Subtract
+SetVariable
+loc00e3:Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+GotoFrame2 false, false
+}
+SetVariable
+Stop

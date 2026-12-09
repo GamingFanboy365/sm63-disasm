@@ -1,0 +1,14 @@
+ConstantPool "_root", "RumbleNum", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "RumbleNum", 15
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "RumbleNum", register1, "RumbleNum"
+GetMember
+Push 0.97
+Multiply
+SetMember
+}
+SetVariable

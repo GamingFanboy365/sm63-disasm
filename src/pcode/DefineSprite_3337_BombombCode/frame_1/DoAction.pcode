@@ -1,0 +1,312 @@
+ConstantPool "scale", "walkspeed", "movedirection", "randomnum", "right", "left", "WalkDistance", "powerhit", "seeing", "see", "hurt", "frame", "Idle", "xspeed", "yspeed", "wide", "tall", "air", "tumble", "tumblerot", "", "explodetimer", "exploding", "this", "getNextHighestDepth", "soundclip", "createEmptyMovieClip", "attached", "coinappear", "deadcount", "_root", "Course", "coincountnum", "coindata", "playingcourse", "coinnum", "saveY", "saveX", "restartvars"
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0171
+Push "scale", 1
+SetVariable
+loc0171:Push "walkspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0191
+Push "walkspeed", 0.5
+SetVariable
+loc0191:Push "movedirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01e1
+Push "randomnum", 2
+RandomNumber
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc01d4
+Push "movedirection", "right"
+SetVariable
+Jump loc01dc
+loc01d4:Push "movedirection", "left"
+SetVariable
+loc01dc:Jump loc01f0
+loc01e1:Push "randomnum", 0.0
+SetVariable
+loc01f0:Push "WalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc020c
+Push "WalkDistance", 100
+SetVariable
+loc020c:Push "powerhit"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0225
+Push "powerhit", false
+SetVariable
+loc0225:Push "seeing", false
+SetVariable
+Push "see", false
+SetVariable
+Push "hurt", false
+SetVariable
+Push "frame", "Idle"
+SetVariable
+Push "xspeed"
+GetVariable
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc0263
+Pop
+Push "yspeed"
+GetVariable
+Push undefined
+Equals2
+loc0263:Not
+If loc0287
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+loc0287:Push "wide", 10, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "air", false
+SetVariable
+Push "tumble"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02d5
+Push "tumble", false
+SetVariable
+Push "tumblerot", 0.0
+SetVariable
+loc02d5:Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "explodetimer"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0323
+Push "explodetimer", 0.0
+SetVariable
+loc0323:Push "exploding"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc033c
+Push "exploding", false
+SetVariable
+loc033c:Push 0.0, "this"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "soundclip", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "attached"
+GetVariable
+Push true
+Equals2
+Not
+If loc037f
+Push "coinappear", true
+SetVariable
+loc037f:Push "deadcount", 0.0
+SetVariable
+Push "tumble"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+Not
+If loc03af
+Pop
+Push "attached"
+GetVariable
+Push true
+StrictEquals
+Not
+loc03af:Not
+If loc05dc
+Push "coinappear", true
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc03fa
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", 0.0
+SetMember
+Jump loc041c
+loc03fa:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc041c:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc046b
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc046b:Push "coinnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc04d1
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+loc04d1:Not
+If loc04d7
+loc04d7:Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable
+Push "restartvars"
+DefineFunction "", 0 {
+Push "deadcount", 0.0
+SetVariable
+Push "powerhit", false
+SetVariable
+Push "seeing", false
+SetVariable
+Push "see", false
+SetVariable
+Push "hurt", false
+SetVariable
+Push "frame", "Idle"
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "wide", 10, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "air", false
+SetVariable
+Push "tumble", false
+SetVariable
+Push "tumblerot", 0.0
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "explodetimer", 0.0
+SetVariable
+Push "exploding", false
+SetVariable
+}
+SetVariable
+loc05dc:

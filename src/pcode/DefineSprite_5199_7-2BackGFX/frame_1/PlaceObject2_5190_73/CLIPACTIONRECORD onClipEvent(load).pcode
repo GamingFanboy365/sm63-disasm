@@ -1,0 +1,7 @@
+Push "fallspeed", "_root"
+GetVariable
+Push "gravity"
+GetMember
+Push 3
+Divide
+SetVariable

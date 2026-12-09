@@ -1,0 +1,922 @@
+ConstantPool "DirectionX", "Right", "DirectionY", "Up", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "", "scale", "blocktype", "angleoffset", "rotamount", "rotdirection", "Left", "rotspeed", "rotwait", "quake", "depth2", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "_y", "_yscale", "_xscale", "count", "spincount", "Rotating Triangle Ice", "Ice", "attachMovie", "depth", "Rotating Triangle Code", "landedon", "lessthan", "morethan", "this", "_rotation", "currentspeedX", "distancecountX", "currentspeedY", "distancecountY", "onEnterFrame", "PauseGame", "playpause", "Char", "coursescale", "hitTest", "Math", "round", "random", "Down", "max", "min", "air", "xspeed", "groundFriction", "yspeed"
+Stop
+Push "DirectionX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc024b
+Push "DirectionX", "Right"
+SetVariable
+loc024b:Push "DirectionY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0264
+Push "DirectionY", "Up"
+SetVariable
+loc0264:Push "distanceX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0284
+Push "distanceX", 0.0
+SetVariable
+loc0284:Push "distanceY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02a4
+Push "distanceY", 0.0
+SetVariable
+loc02a4:Push "accelX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02c4
+Push "accelX", 0.0
+SetVariable
+loc02c4:Push "accelY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02e4
+Push "accelY", 0.0
+SetVariable
+loc02e4:Push "speedX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0304
+Push "speedX", 0.0
+SetVariable
+loc0304:Push "speedY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0324
+Push "speedY", 0.0
+SetVariable
+loc0324:Push "Xoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0344
+Push "Xoffstart", 0.0
+SetVariable
+loc0344:Push "Yoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0364
+Push "Yoffstart", 0.0
+SetVariable
+loc0364:Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc0395
+Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Subtract
+SetProperty
+Jump loc03af
+loc0395:Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Add2
+SetProperty
+loc03af:Push "DirectionY"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc03e8
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Subtract
+SetProperty
+Jump loc040a
+loc03e8:Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Add2
+SetProperty
+loc040a:Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0426
+Push "scale", 100
+SetVariable
+loc0426:Push "blocktype"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0442
+Push "blocktype", 1
+SetVariable
+loc0442:Push "angleoffset"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0462
+Push "angleoffset", 0.0
+SetVariable
+loc0462:Push "rotamount"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc047e
+Push "rotamount", 120
+SetVariable
+loc047e:Push "rotdirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0497
+Push "rotdirection", "Left"
+SetVariable
+loc0497:Push "rotspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc04b3
+Push "rotspeed", 3
+SetVariable
+loc04b3:Push "rotwait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc04cf
+Push "rotwait", 92
+SetVariable
+loc04cf:Push "quake"
+GetVariable
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc04f1
+Pop
+Push "rotwait"
+GetVariable
+Push 20
+Greater
+loc04f1:Not
+If loc0504
+Push "quake", true
+SetVariable
+Jump loc050c
+loc0504:Push "quake", true
+SetVariable
+loc050c:Push "", 3, "scale"
+GetVariable
+SetProperty
+Push "", 2, "scale"
+GetVariable
+SetProperty
+Push "blocktype"
+GetVariable
+GotoFrame2 false, false
+Push "", 10, "angleoffset"
+GetVariable
+SetProperty
+Push "depth2", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_yscale", "", 3
+GetProperty
+Push "_xscale", "", 2
+GetProperty
+Push "count", 0.0, "spincount", 0.0, "DirectionX", "DirectionX"
+GetVariable
+Push "distanceX", "distanceX"
+GetVariable
+Push "accelX", "accelX"
+GetVariable
+Push "speedX", "speedX"
+GetVariable
+Push "DirectionY", "DirectionY"
+GetVariable
+Push "distanceY", "distanceY"
+GetVariable
+Push "accelY", "accelY"
+GetVariable
+Push "speedY", "speedY"
+GetVariable
+Push "Xoffstart", "Xoffstart"
+GetVariable
+Push "Yoffstart", "Yoffstart"
+GetVariable
+Push 16
+InitObject
+Push "depth2"
+GetVariable
+Push "Rotating Triangle Ice", "depth2"
+GetVariable
+Add2
+Push "Rotating Triangle Ice", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_yscale", "", 3
+GetProperty
+Push "_xscale", "", 2
+GetProperty
+Push "count", 0.0, "spincount", 0.0, "DirectionX", "DirectionX"
+GetVariable
+Push "distanceX", "distanceX"
+GetVariable
+Push "accelX", "accelX"
+GetVariable
+Push "speedX", "speedX"
+GetVariable
+Push "DirectionY", "DirectionY"
+GetVariable
+Push "distanceY", "distanceY"
+GetVariable
+Push "accelY", "accelY"
+GetVariable
+Push "speedY", "speedY"
+GetVariable
+Push "Xoffstart", "Xoffstart"
+GetVariable
+Push "Yoffstart", "Yoffstart"
+GetVariable
+Push 16
+InitObject
+Push "depth"
+GetVariable
+Push "Rotating Triangle Code", "depth"
+GetVariable
+Add2
+Push "Rotating Triangle Code", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "Rotating Triangle Code", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "landedon", false
+SetVariable
+Push "lessthan", false
+SetVariable
+Push "morethan", false
+SetVariable
+Push "", 10, "this"
+GetVariable
+Push "_rotation"
+GetMember
+SetProperty
+SetTarget ""
+Push "currentspeedX", 0.0
+SetVariable
+Push "distancecountX", "speedX"
+GetVariable
+Push "Xoffstart"
+GetVariable
+Add2
+SetVariable
+Push "currentspeedY", 0.0
+SetVariable
+Push "distancecountY", "speedY"
+GetVariable
+Push "Yoffstart"
+GetVariable
+Add2
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc07f3
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc07f3:Not
+If loc0b54
+Push register2, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "Rotating Triangle Ice", "depth2"
+GetVariable
+Add2
+GetMember
+Push "_rotation", "", 10
+GetProperty
+SetMember
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "Rotating Triangle Code", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push register1, "rotwait"
+GetMember
+Greater
+Not
+If loc0a71
+Push "spincount", "spincount"
+GetVariable
+Increment
+SetVariable
+Push "spincount"
+GetVariable
+Push register1, "rotspeed"
+GetMember
+Multiply
+Push register1, "rotamount"
+GetMember
+Greater
+Not
+Not
+If loc09f8
+Push register1, "rotdirection"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc08b0
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotspeed"
+GetMember
+Add2
+SetProperty
+loc08b0:Push register1, "rotdirection"
+GetMember
+Push "Left"
+Equals2
+Not
+If loc08e0
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotspeed"
+GetMember
+Subtract
+SetProperty
+loc08e0:Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc09f3
+Push register1, "rotdirection"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc09a8
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "rotspeed"
+GetMember
+Push 2
+Divide
+Add2
+SetMember
+loc09a8:Push register1, "rotdirection"
+GetMember
+Push "Left"
+Equals2
+Not
+If loc09f3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "rotspeed"
+GetMember
+Push 2
+Divide
+Subtract
+SetMember
+loc09f3:Jump loc0a71
+loc09f8:Push "count", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "", 10, "", 10
+GetProperty
+Push register1, "angleoffset"
+GetMember
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotamount"
+GetMember
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push register1, "rotamount"
+GetMember
+Multiply
+Push register1, "angleoffset"
+GetMember
+Add2
+SetProperty
+loc0a71:Push "count"
+GetVariable
+Push 20
+Add2
+Push register1, "rotwait"
+GetMember
+Greater
+PushDuplicate
+Not
+If loc0aa0
+Pop
+Push "count"
+GetVariable
+Push register1, "rotwait"
+GetMember
+Less2
+loc0aa0:Not
+If loc0b40
+Push "", 10, "", 10
+GetProperty
+Push register1, "angleoffset"
+GetMember
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push register1, "rotamount"
+GetMember
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push register1, "rotamount"
+GetMember
+Multiply
+Push register1, "angleoffset"
+GetMember
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Push 2.5
+Subtract
+Add2
+SetProperty
+loc0b40:SetTarget ""
+Push register1, "_rotation", "", 10
+GetProperty
+SetMember
+loc0b54:Push "distancecountX", "distancecountX"
+GetVariable
+Increment
+SetVariable
+Push "distancecountX"
+GetVariable
+Push "distanceX"
+GetVariable
+Less2
+Not
+Not
+If loc0ba8
+Push "distancecountX", 0.0
+SetVariable
+Push "DirectionX"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc0ba0
+Push "DirectionX", "Left"
+SetVariable
+Jump loc0ba8
+loc0ba0:Push "DirectionX", "Right"
+SetVariable
+loc0ba8:Push "DirectionX"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc0bcf
+Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "accelX"
+GetVariable
+Add2
+SetVariable
+Jump loc0bdf
+loc0bcf:Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "accelX"
+GetVariable
+Subtract
+SetVariable
+loc0bdf:Push "distancecountY", "distancecountY"
+GetVariable
+Increment
+SetVariable
+Push "distancecountY"
+GetVariable
+Push "distanceY"
+GetVariable
+Less2
+Not
+Not
+If loc0c33
+Push "distancecountY", 0.0
+SetVariable
+Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc0c2b
+Push "DirectionY", "Down"
+SetVariable
+Jump loc0c33
+loc0c2b:Push "DirectionY", "Up"
+SetVariable
+loc0c33:Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc0c5a
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "accelY"
+GetVariable
+Subtract
+SetVariable
+Jump loc0c6a
+loc0c5a:Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "accelY"
+GetVariable
+Add2
+SetVariable
+loc0c6a:Push "currentspeedX", "currentspeedX"
+GetVariable
+Push 0.0, "speedX"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "speedX"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push 0.0, "speedY"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "speedY"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push "currentspeedX"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "currentspeedY"
+GetVariable
+Add2
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "Rotating Triangle Code", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+PushDuplicate
+Not
+If loc0dec
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0dec:Not
+If loc0edf
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "currentspeedX"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "currentspeedY"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 1.05, 0.15, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 3, register2, "groundFriction"
+CallMethod
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc0ed2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "currentspeedX"
+GetMember
+Subtract
+SetMember
+loc0ed2:Push "landedon", true
+SetVariable
+Jump loc0f5e
+loc0edf:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc0f56
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "currentspeedX"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "currentspeedY"
+GetMember
+Push 2
+Divide
+Add2
+SetMember
+loc0f56:Push "landedon", false
+SetVariable
+loc0f5e:Push "", 1, register1, "_y"
+GetMember
+SetProperty
+Push "", 0.0, register1, "_x"
+GetMember
+SetProperty
+Push register1, "currentspeedY"
+GetMember
+Push 0.0
+Less2
+Not
+If loc0fb9
+Push "", 1, "", 1
+GetProperty
+Push register1, "currentspeedY"
+GetMember
+Add2
+SetProperty
+loc0fb9:Push register1, "_rotation", "", 10
+GetProperty
+SetMember
+SetTarget ""
+}
+SetVariable

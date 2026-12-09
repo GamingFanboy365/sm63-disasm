@@ -1,0 +1,25 @@
+ConstantPool "_root", "QuakeX", "Math", "random", "QuakeY", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "QuakeX", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 6
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "QuakeY", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 6
+Subtract
+SetMember
+Push "onEnterFrame", null
+SetVariable

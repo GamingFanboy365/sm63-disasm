@@ -1,0 +1,601 @@
+ConstantPool "this", "stop", "Start", "", "Res", "i", "OEF", "onEnterFrame", "gonecount", "Start2", "DirectionX", "Right", "DirectionY", "Up", "saveDX", "saveDY", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "scale", "rotdirection", "Left", "rotspeed", "rotwait", "quake", "currentspeedX", "distancecountX", "currentspeedY", "distancecountY", "count", "spincount", "Math", "round", "random", "Down", "max", "min"
+Push 0.0, "this"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+Push "Start"
+DefineFunction "", 0 {
+Push "", 0.0, 0.0
+SetProperty
+Push "", 1, 0.0
+SetProperty
+Push 0.0, "Res"
+CallFunction
+Pop
+Push "i", 0.0
+SetVariable
+loc01b5:Push "i"
+GetVariable
+Push 5
+Less2
+Not
+If loc01e9
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01b5
+loc01e9:Push "", 0.0
+GetProperty
+Trace
+Push "", 1
+GetProperty
+Trace
+Push "", 0.0
+GetProperty
+Push 1
+Greater
+Not
+If loc023c
+Push "", 0.0, -48
+SetProperty
+Jump loc028b
+loc023c:Push "", 0.0
+GetProperty
+Push -1
+Less2
+Not
+If loc0273
+Push "", 0.0, 48
+SetProperty
+Jump loc028b
+loc0273:Push "", 0.0, 0.0
+SetProperty
+loc028b:Push "", 1
+GetProperty
+Push 1
+Greater
+Not
+If loc02ba
+Push "", 1, -48
+SetProperty
+Jump loc02fd
+loc02ba:Push "", 1
+GetProperty
+Push -1
+Less2
+Not
+If loc02e9
+Push "", 1, 48
+SetProperty
+Jump loc02fd
+loc02e9:Push "", 1, 0.0
+SetProperty
+loc02fd:Push 0.0, "Res"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push "gonecount"
+GetVariable
+Push 20
+Greater
+Not
+If loc034f
+Push 0.0, "Start"
+CallFunction
+Pop
+}
+loc034f:SetVariable
+}
+SetVariable
+Push "Start2"
+DefineFunction "", 0 {
+Push "", 0.0, 0.0
+SetProperty
+Push "", 1, 0.0
+SetProperty
+Push 0.0, "Res"
+CallFunction
+Pop
+Push "", 6, 50
+SetProperty
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push "gonecount"
+GetVariable
+Push 20
+Greater
+Not
+If loc03ec
+Push 0.0, "Start2"
+CallFunction
+Pop
+}
+loc03ec:SetVariable
+}
+SetVariable
+Push "Res"
+DefineFunction "", 0 {
+Push "DirectionX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0414
+Push "DirectionX", "Right"
+SetVariable
+loc0414:Push "DirectionY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc042d
+Push "DirectionY", "Up"
+SetVariable
+loc042d:Push "saveDX"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0451
+Push "DirectionX", "saveDX"
+GetVariable
+SetVariable
+Push "DirectionY", "saveDY"
+GetVariable
+SetVariable
+loc0451:Push "saveDX", "DirectionX"
+GetVariable
+SetVariable
+Push "saveDY", "DirectionY"
+GetVariable
+SetVariable
+Push "distanceX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc047f
+Push "distanceX", 25
+SetVariable
+loc047f:Push "distanceY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc049f
+Push "distanceY", 0.0
+SetVariable
+loc049f:Push "accelX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc04bb
+Push "accelX", 1
+SetVariable
+loc04bb:Push "accelY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc04db
+Push "accelY", 0.0
+SetVariable
+loc04db:Push "speedX"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc04f7
+Push "speedX", 5
+SetVariable
+loc04f7:Push "speedY"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0517
+Push "speedY", 0.0
+SetVariable
+loc0517:Push "Xoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0537
+Push "Xoffstart", 0.0
+SetVariable
+loc0537:Push "Yoffstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0557
+Push "Yoffstart", 0.0
+SetVariable
+loc0557:Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0573
+Push "scale", 80
+SetVariable
+loc0573:Push "rotdirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc058c
+Push "rotdirection", "Left"
+SetVariable
+loc058c:Push "rotspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc05a8
+Push "rotspeed", 3
+SetVariable
+loc05a8:Push "rotwait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc05c4
+Push "rotwait", 72
+SetVariable
+loc05c4:Push "quake"
+GetVariable
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc05e6
+Pop
+Push "rotwait"
+GetVariable
+Push 20
+Greater
+loc05e6:Not
+If loc05f9
+Push "quake", true
+SetVariable
+Jump loc0601
+loc05f9:Push "quake", true
+SetVariable
+loc0601:Push "", 3, "scale"
+GetVariable
+SetProperty
+Push "", 2, "scale"
+GetVariable
+SetProperty
+Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc064e
+Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Subtract
+SetProperty
+Jump loc0668
+loc064e:Push "", 1, "", 1
+GetProperty
+Push "speedY"
+GetVariable
+Add2
+SetProperty
+loc0668:Push "DirectionY"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc06a1
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Subtract
+SetProperty
+Jump loc06c3
+loc06a1:Push "", 0.0, "", 0.0
+GetProperty
+Push "speedX"
+GetVariable
+Add2
+SetProperty
+loc06c3:Push "currentspeedX", 0.0
+SetVariable
+Push "distancecountX", "speedX"
+GetVariable
+Push "Xoffstart"
+GetVariable
+Add2
+SetVariable
+Push "currentspeedY", 0.0
+SetVariable
+Push "distancecountY", "speedY"
+GetVariable
+Push "Yoffstart"
+GetVariable
+Add2
+SetVariable
+Push "gonecount", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "", 10, 0.0
+SetProperty
+Push "", 6, 100
+SetProperty
+Push "", 7, true
+SetProperty
+}
+SetVariable
+Push "OEF"
+DefineFunction "", 0 {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "rotwait"
+GetVariable
+Greater
+Not
+If loc0862
+Push "spincount", "spincount"
+GetVariable
+Increment
+SetVariable
+Push "spincount"
+GetVariable
+Push "rotspeed"
+GetVariable
+Multiply
+Push 90
+Greater
+Not
+Not
+If loc080e
+Push "rotdirection"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc07dd
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+loc07dd:Push "rotdirection"
+GetVariable
+Push "Left"
+Equals2
+Not
+If loc0809
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Subtract
+SetProperty
+loc0809:Jump loc0862
+loc080e:Push "count", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "", 10, "", 10
+GetProperty
+Push 90
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 90
+Multiply
+SetProperty
+loc0862:Push "count"
+GetVariable
+Push 20
+Add2
+Push "rotwait"
+GetVariable
+Greater
+PushDuplicate
+Not
+If loc088d
+Pop
+Push "count"
+GetVariable
+Push "rotwait"
+GetVariable
+Less2
+loc088d:Not
+If loc0908
+Push "", 10, "", 10
+GetProperty
+Push 90
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 90
+Multiply
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Push 2.5
+Subtract
+Add2
+SetProperty
+loc0908:Push "distancecountX", "distancecountX"
+GetVariable
+Increment
+SetVariable
+Push "distancecountX"
+GetVariable
+Push "distanceX"
+GetVariable
+Less2
+Not
+Not
+If loc095c
+Push "distancecountX", 0.0
+SetVariable
+Push "DirectionX"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc0954
+Push "DirectionX", "Left"
+SetVariable
+Jump loc095c
+loc0954:Push "DirectionX", "Right"
+SetVariable
+loc095c:Push "DirectionX"
+GetVariable
+Push "Right"
+Equals2
+Not
+If loc0983
+Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "accelX"
+GetVariable
+Add2
+SetVariable
+Jump loc0993
+loc0983:Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "accelX"
+GetVariable
+Subtract
+SetVariable
+loc0993:Push "distancecountY", "distancecountY"
+GetVariable
+Increment
+SetVariable
+Push "distancecountY"
+GetVariable
+Push "distanceY"
+GetVariable
+Less2
+Not
+Not
+If loc09e7
+Push "distancecountY", 0.0
+SetVariable
+Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc09df
+Push "DirectionY", "Down"
+SetVariable
+Jump loc09e7
+loc09df:Push "DirectionY", "Up"
+SetVariable
+loc09e7:Push "DirectionY"
+GetVariable
+Push "Up"
+Equals2
+Not
+If loc0a0e
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "accelY"
+GetVariable
+Subtract
+SetVariable
+Jump loc0a1e
+loc0a0e:Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "accelY"
+GetVariable
+Add2
+SetVariable
+loc0a1e:Push "currentspeedX", "currentspeedX"
+GetVariable
+Push 0.0, "speedX"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "currentspeedX", "currentspeedX"
+GetVariable
+Push "speedX"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push 0.0, "speedY"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "currentspeedY", "currentspeedY"
+GetVariable
+Push "speedY"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push "currentspeedX"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "currentspeedY"
+GetVariable
+Add2
+SetProperty
+}
+SetVariable

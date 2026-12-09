@@ -1,0 +1,44 @@
+ConstantPool "onEnterFrame", "Course", "BackGFX", "waterlevel", "Switchfunction"
+GoToLabel "end"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Push -60
+StrictEquals
+Not
+Not
+If loc0077
+Play
+}
+loc0077:SetVariable
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel", -60
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Push -60
+StrictEquals
+Not
+Not
+If loc00d6
+Play
+}
+loc00d6:SetVariable
+}
+SetVariable

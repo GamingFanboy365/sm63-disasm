@@ -1,0 +1,35 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "air", "changemusic", "InsidetheCastleWalls", "StartNewMusicAndIntroNoVar"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc00e2
+Push "changemusic"
+GetVariable
+Push false
+StrictEquals
+Not
+Not
+If loc00c6
+Push "InsidetheCastleWalls", 1, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+loc00c6:Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+}
+loc00e2:SetVariable

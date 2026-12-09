@@ -1,0 +1,76 @@
+ConstantPool "staramount", "frame", "idle", "Mood", "Sad", "M1Moo", "M1Txt", "..............................................................", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", ".............................................................", "M2Sta", "M2End", "M3Moo", "Happy", "M3Txt", "Welcome to the Toad Fortress!!!", "M3Sta", "M3End", "M4Moo", "Talk", "M4Txt", "It is one of the few Safe Haven\'s here in Lethal Lava Land ever since the Bully-Toad War started.", "M4Sta", "M4End"
+Push "staramount", 0.0
+SetVariable
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Sad"
+SetVariable
+Push "M1Txt", ".............................................................."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Sad"
+SetVariable
+Push "M2Txt", "............................................................."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Happy"
+SetVariable
+Push "M3Txt", "Welcome to the Toad Fortress!!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "It is one of the few Safe Haven\'s here in Lethal Lava Land ever since the Bully-Toad War started."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

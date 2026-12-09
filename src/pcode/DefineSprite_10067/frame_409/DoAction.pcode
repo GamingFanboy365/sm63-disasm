@@ -1,0 +1,78 @@
+ConstantPool "_root", "bgsong", "onSoundComplete", "stop", "Sound", "PrincessPeachesCastle-Intro", "attachSound", "start", "setVolume", "PrincessPeachesCastle-Repeat", "BGSpeed", "Skip"
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "_root"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "PrincessPeachesCastle-Intro", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "PrincessPeachesCastle-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register1, "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "BGSpeed", 0.1
+SetMember
+Push "Skip"
+DefineFunction "", 0 {
+GoToLabel "scene3"
+}
+SetVariable

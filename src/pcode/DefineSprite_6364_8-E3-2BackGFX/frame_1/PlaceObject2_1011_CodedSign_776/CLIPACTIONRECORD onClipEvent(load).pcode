@@ -1,0 +1,13 @@
+Push "picture", true
+SetVariable
+Push "signmessage", "rocket"
+SetVariable
+Push "othercamcenter", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "target2"
+GetMember
+SetVariable

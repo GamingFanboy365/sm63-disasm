@@ -1,0 +1,34 @@
+ConstantPool "onEnterFrame", "X", "", "_x", "Course", "Char"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+}
+SetVariable

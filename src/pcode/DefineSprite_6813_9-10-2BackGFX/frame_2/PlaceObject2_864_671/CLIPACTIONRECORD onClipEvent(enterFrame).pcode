@@ -1,0 +1,78 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "BackGFX", "StartClip", "_y", "restart1", "_x", "xspeed", "Math", "random", "yspeed"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc016a
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "restart1"
+GetMember
+Push "_y"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "restart1"
+GetMember
+Push "_x"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", -5, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", -20
+SetMember
+loc016a:

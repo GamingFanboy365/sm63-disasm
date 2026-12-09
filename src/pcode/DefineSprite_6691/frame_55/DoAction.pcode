@@ -1,0 +1,30 @@
+ConstantPool "onEnterFrame", "", "Camcenter", "Course", "BackGFX", "Target2", "Target3", "PauseGame", "playpause"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+Not
+If loc009c
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Target2"
+GetMember
+SetMember
+Jump loc00b5
+loc009c:Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Target3"
+GetMember
+SetMember
+loc00b5:Push register1, "PauseGame", false
+SetMember
+Push register1, "playpause", true
+SetMember
+}
+SetVariable

@@ -1,0 +1,99 @@
+ConstantPool "Switchfunction", "count", "onEnterFrame", "Oh No! The Castle\'s Lake Drain has been opened!  Now Water is going to be flooding in! Swim! Swim! Before you drown!", "PlayMessage", "playpause", "KeySPACE", "KeyZ", "KeyX", "StopMessage", "C8Switch", "Course", "Char", "attack"
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0285
+Push "count", 0.0
+SetVariable
+Push "Oh No! The Castle\'s Lake Drain has been opened!  Now Water is going to be flooding in! Swim! Swim! Before you drown!", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc01a7
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+loc01a7:PushDuplicate
+If loc01bf
+Pop
+Push 0.0, register1, "KeyX"
+CallMethod
+loc01bf:PushDuplicate
+Not
+If loc01d6
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc01d6:Not
+If loc0284
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0283
+Push register1, "C8Switch", true
+SetMember
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "C8Switch"
+GetMember
+Push false
+Equals2
+Not
+If loc027b
+Play
+}
+loc027b:SetVariable
+GoToLabel "end"
+}
+loc0283:SetVariable
+}
+loc0284:SetVariable
+}
+loc0285:SetVariable
+}
+SetVariable

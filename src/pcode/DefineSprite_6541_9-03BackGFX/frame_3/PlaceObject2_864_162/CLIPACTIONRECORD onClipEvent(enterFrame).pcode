@@ -1,0 +1,26 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "BackGFX", "Switched", "gone"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc0097
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Switched", "gone"
+SetMember
+loc0097:

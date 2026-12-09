@@ -1,0 +1,28 @@
+ConstantPool "_parent", "file", "_root", "DeleteFile", "onEnterFrame", "m", "filem", "Mode", "", "HL"
+Push "_parent"
+GetVariable
+Push "file"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "DeleteFile"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "filem"
+GetMember
+Push "Mode", ""
+SetMember
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "filem"
+GetMember
+Push "HL", undefined
+SetMember

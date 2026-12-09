@@ -1,0 +1,6 @@
+Push "angleoffset", 60
+SetVariable
+Push "rotamount", 60
+SetVariable
+Push "rotwait", 32
+SetVariable

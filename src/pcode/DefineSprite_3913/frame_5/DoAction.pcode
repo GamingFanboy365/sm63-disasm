@@ -1,0 +1,5 @@
+Push "defeated", 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

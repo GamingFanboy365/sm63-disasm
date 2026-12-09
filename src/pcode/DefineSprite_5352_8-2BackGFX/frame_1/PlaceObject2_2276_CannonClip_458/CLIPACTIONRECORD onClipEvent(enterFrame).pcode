@@ -1,0 +1,35 @@
+ConstantPool "count", "keycount", "_root", "coindata", "playingcourse", "coinnum", "cannonsetup"
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "keycount"
+GetVariable
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc0076
+Pop
+Push "count"
+GetVariable
+Push 12
+Greater
+loc0076:Not
+If loc00a9
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Push "cannonsetup", true
+SetVariable
+loc00a9:

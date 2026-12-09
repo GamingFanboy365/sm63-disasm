@@ -1,0 +1,105 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "Hello, ", "_root", "CurrentPlayer", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "Since the Shine Sprites are starting to return to the Castle, most of the Toads are returning too.", "M2Sta", "M2End", "TotalStars", "M3Moo", "M3Txt", "Before Bowser came, this place was full of Toads running all over the place.", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "Now it feels empty and secluded.", "M4Sta", "M4End", "Happy", "With all the other Toads returning, this place is starting to feel lively again! "
+Push "staramount", 3
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "Hello, ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "Since the Shine Sprites are starting to return to the Castle, most of the Toads are returning too."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 20
+Less2
+Not
+If loc0326
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "Before Bowser came, this place was full of Toads running all over the place."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "Now it feels empty and secluded."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0368
+loc0326:Push "M3Moo", "Happy"
+SetVariable
+Push "M3Txt", "With all the other Toads returning, this place is starting to feel lively again! "
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+loc0368:

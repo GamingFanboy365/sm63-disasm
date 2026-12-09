@@ -1,0 +1,266 @@
+ConstantPool "ywave", "rwave", "Y", "this", "_y", "R", "", "r", "_root", "MaxStarCoins", "locked", "onEnterFrame", "_ymouse", "_xmouse", "bg", "hitTest", "clicked", "sc", "txt", "_xscale", "_yscale", "Math", "sin", "_rotation", "onMouseDown", "LDMenuFrame", "nosong", "LDMenu", "gotoAndStop", "rspeed"
+Push "ywave", 90
+RandomNumber
+SetVariable
+Push "rwave", 90
+RandomNumber
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "R", "", 10
+GetProperty
+SetVariable
+Push "r", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "MaxStarCoins"
+GetMember
+Push 5
+Less2
+PushDuplicate
+Not
+If loc0133
+Pop
+Push false
+loc0133:Not
+If loc014b
+GotoFrame 2
+Push "locked", true
+SetVariable
+Jump loc0158
+loc014b:GotoFrame 1
+Push "locked", false
+SetVariable
+loc0158:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc019f
+Pop
+Push "locked"
+GetVariable
+Push false
+Equals2
+loc019f:PushDuplicate
+Not
+If loc01b6
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc01b6:Not
+If loc01cc
+Push "sc", 120
+SetVariable
+Jump loc01d7
+loc01cc:Push "sc", 100
+SetVariable
+loc01d7:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 4
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push "sc"
+GetVariable
+Push "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Add2
+SetVariable
+Push "rwave", "rwave"
+GetVariable
+Push 0.025
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 6
+Multiply
+Add2
+SetMember
+Push register1, "_rotation", "R"
+GetVariable
+Push "rwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "", 2
+GetProperty
+Multiply
+Push 20
+Divide
+Add2
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+PushDuplicate
+Not
+If loc0327
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0327:Not
+If loc04d4
+Push register2, "LDMenuFrame", "nosong"
+SetMember
+Push "LDMenu", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push register3, "clicked", true
+SetMember
+Push "sc", 120
+SetVariable
+Push "", 2, 150
+SetProperty
+Push "", 3, 150
+SetProperty
+Push "r", 0.0
+SetVariable
+Push "rspeed", 12
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "r", "r"
+GetVariable
+Push "rspeed"
+GetVariable
+Add2
+SetVariable
+Push "rspeed", "rspeed"
+GetVariable
+Push 0.97
+Multiply
+SetVariable
+Push "sc"
+GetVariable
+Push 10
+Greater
+Not
+If loc03f3
+Push "sc", "sc"
+GetVariable
+Push 10
+Subtract
+SetVariable
+loc03f3:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 4
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Add2
+SetVariable
+Push "rwave", "rwave"
+GetVariable
+Push 0.025
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 6
+Multiply
+Add2
+SetMember
+Push register1, "_rotation", "R"
+GetVariable
+Push "r"
+GetVariable
+Add2
+Push "rwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "", 2
+GetProperty
+Multiply
+Push 20
+Divide
+Add2
+SetMember
+}
+SetVariable
+Push "onMouseDown", null
+SetVariable
+}
+loc04d4:SetVariable

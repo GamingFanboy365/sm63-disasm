@@ -1,0 +1,51 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Peach</i></b> The Cake for Mario is still sittting in the Fridge?  We\'ll need heat it up for when Mario gets here....", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 4
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Peach</i></b> The Cake for Mario is still sittting in the Fridge?  We\'ll need heat it up for when Mario gets here...."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0150
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0150:PushDuplicate
+Not
+If loc0166
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0166:Not
+If loc0188
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc0188:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

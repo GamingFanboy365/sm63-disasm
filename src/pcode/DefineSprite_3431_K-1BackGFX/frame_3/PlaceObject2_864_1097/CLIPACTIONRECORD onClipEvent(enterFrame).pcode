@@ -1,0 +1,21 @@
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc0076
+Push "_parent"
+GetVariable
+Push "inroom", false
+SetMember
+loc0076:

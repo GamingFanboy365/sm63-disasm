@@ -1,0 +1,103 @@
+ConstantPool "", "_root", "CharHP", "Course", "Char", "attack", "attackFrame", "Respawn", "_xscale", "SlingStar", "_x", "BackGFX", "_y"
+Push "", 7, false
+SetProperty
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 0.0
+Greater
+PushDuplicate
+Not
+If loc00cd
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00cc
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Respawn"
+Equals2
+loc00cc:Not
+loc00cd:Not
+If loc019f
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "SlingStar"
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", "", 0.0
+GetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "", 1
+GetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetMember
+Jump loc01a0
+loc019f:Stop
+loc01a0:

@@ -1,0 +1,6 @@
+ConstantPool ""
+Stop
+Push "", 7, true
+SetProperty
+Push "", 6, 100
+SetProperty

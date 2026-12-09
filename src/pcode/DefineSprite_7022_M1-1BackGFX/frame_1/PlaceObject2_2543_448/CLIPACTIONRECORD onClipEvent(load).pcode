@@ -1,0 +1,48 @@
+ConstantPool "staramount", "", "Mood", "Shocked", "M1Moo", "M1Txt", "........................<b>So</b>.......<b>High</b>.......<b>Up</b>.......", "M1Sta", "BP", "M1End", "M2Moo", "Mad", "M2Txt", ".......<i>Why Did I even take that Sling Star!!</i>........", "M2Sta", "M2End"
+Push "staramount", 0.0
+SetVariable
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0117
+Push "", 1, 500
+SetProperty
+loc0117:Push "Mood", "Shocked"
+SetVariable
+Push "M1Moo", "Shocked"
+SetVariable
+Push "M1Txt", "........................<b>So</b>.......<b>High</b>.......<b>Up</b>......."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", ".......<i>Why Did I even take that Sling Star!!</i>........"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

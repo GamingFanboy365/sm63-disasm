@@ -1,0 +1,138 @@
+ConstantPool "onEnterFrame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "Course", "Char", "charClip", "body", "box", "hitTest", "coindata", "playingcourse", "coinnum", "RedCoins", "WaterHP", "min", "cointext", "fallcount", "hpcoincount", "coincount", "Coins", "PauseGame", "clip", "play", "stop"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc0167
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc0167:Not
+If loc02f2
+Push "", 7, true
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc02a8
+Push register2, "coindata", register2, "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Play
+Push register2, "RedCoins", register2, "RedCoins"
+GetMember
+Increment
+SetMember
+Push register2, "WaterHP", register2, "WaterHP"
+GetMember
+Push 2
+Add2
+SetMember
+Push register2, "WaterHP", 8, register2, "WaterHP"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push "cointext", register2, "RedCoins"
+GetMember
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "fallcount", 0.0
+SetMember
+Push register2, "hpcoincount", register2, "hpcoincount"
+GetMember
+Push 5
+Add2
+SetMember
+Push register2, "coincount", register2, "coincount"
+GetMember
+Push 2
+Add2
+SetMember
+Push register2, "Coins", register2, "Coins"
+GetMember
+Push 2
+Add2
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02a6
+Play
+Jump loc02a7
+loc02a6:Stop
+}
+loc02a7:SetVariable
+loc02a8:Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02d7
+Push 0.0, "clip"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Jump loc02ed
+loc02d7:Push 0.0, "clip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+loc02ed:Jump loc02ff
+loc02f2:Push "", 7, false
+SetProperty
+}
+loc02ff:SetVariable

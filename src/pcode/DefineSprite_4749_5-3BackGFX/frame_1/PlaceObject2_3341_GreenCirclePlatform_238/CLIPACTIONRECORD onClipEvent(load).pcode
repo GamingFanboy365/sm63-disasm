@@ -1,0 +1,10 @@
+Push "distance", 100
+SetVariable
+Push "speed", -1.5
+SetVariable
+Push "scale", 2
+SetVariable
+Push "angle", 0.0
+SetVariable
+Push "dotdistance", 10
+SetVariable

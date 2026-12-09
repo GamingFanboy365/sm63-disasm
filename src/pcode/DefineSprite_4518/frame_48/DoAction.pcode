@@ -1,0 +1,16 @@
+ConstantPool "_root", "Fluddpow", "R", "StopBGsong", "4-11", "StarIn", "changecourse"
+Push "_root"
+GetVariable
+Push "Fluddpow", "R"
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push true, 0.0, 0.0, 0.0, 0.0, "4-11", "StarIn", 7, "_root"
+GetVariable
+Push "changecourse"
+CallMethod
+Pop
+Stop

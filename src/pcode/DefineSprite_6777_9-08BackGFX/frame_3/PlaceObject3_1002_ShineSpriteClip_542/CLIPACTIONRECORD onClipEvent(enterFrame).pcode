@@ -1,0 +1,48 @@
+ConstantPool "timecount", "_parent", "bully1", "deadcount", "_root", "Course", "FrontGFX", "gotoAndStop", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "_parent"
+GetVariable
+Push "bully1"
+GetMember
+Push "deadcount"
+GetMember
+Push 32
+Greater
+PushDuplicate
+Not
+If loc0095
+Pop
+Push "_parent"
+GetVariable
+Push "bully1"
+GetMember
+Push "deadcount"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0095:PushDuplicate
+Not
+If loc00ac
+Pop
+Push "timecount"
+GetVariable
+Push 12
+Greater
+loc00ac:Not
+If loc00dd
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "invis", false
+SetVariable
+loc00dd:

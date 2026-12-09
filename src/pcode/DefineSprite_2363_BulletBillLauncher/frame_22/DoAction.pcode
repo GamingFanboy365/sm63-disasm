@@ -1,0 +1,180 @@
+ConstantPool "onlyright", "LD", "right", "onlyleft", "left", "_x", "", "_root", "angleToRadians", "Math", "cos", "_y", "sin", "_xscale", "rotation", "eat", "chase", "frame", "speed", "rotdiv", "rotmaxspeed", "enemyhurt", "parent", "this", "Course", "FrontGFX", "getNextHighestDepth", "GoldBill", "attachMovie", "total"
+Push "onlyright"
+GetVariable
+Push true
+Equals2
+Not
+If loc00f8
+Push "LD", "right"
+SetVariable
+loc00f8:Push "onlyleft"
+GetVariable
+Push true
+Equals2
+Not
+If loc0112
+Push "LD", "left"
+SetVariable
+loc0112:Push "LD"
+GetVariable
+Push "right"
+Equals2
+Not
+If loc0277
+Push "_x", "", 0.0
+GetProperty
+Push "", 10
+GetProperty
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 15
+Multiply
+Add2
+Push "_y", "", 1
+GetProperty
+Push "", 10
+GetProperty
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 15
+Multiply
+Add2
+Push "_xscale", 100, "rotation", "", 10
+GetProperty
+Push "eat", "eat"
+GetVariable
+Push "chase", "chase"
+GetVariable
+Push "frame", "frame"
+GetVariable
+Push "speed", "speed"
+GetVariable
+Push "rotdiv", "rotdiv"
+GetVariable
+Push "rotmaxspeed", "rotmaxspeed"
+GetVariable
+Push "enemyhurt", "enemyhurt"
+GetVariable
+Push "parent", "this"
+GetVariable
+Push 12
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldBill", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldBill", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc03c5
+loc0277:Push "_x", "", 0.0
+GetProperty
+Push "", 10
+GetProperty
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 15
+Multiply
+Subtract
+Push "_y", "", 1
+GetProperty
+Push "", 10
+GetProperty
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 15
+Multiply
+Subtract
+Push "_xscale", -100, "rotation", "", 10
+GetProperty
+Push "eat", "eat"
+GetVariable
+Push "chase", "chase"
+GetVariable
+Push "frame", "frame"
+GetVariable
+Push "speed", "speed"
+GetVariable
+Push "rotdiv", "rotdiv"
+GetVariable
+Push "rotmaxspeed", "rotmaxspeed"
+GetVariable
+Push "enemyhurt", "enemyhurt"
+GetVariable
+Push "parent", "this"
+GetVariable
+Push 12
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldBill", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldBill", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc03c5:Push "total", "total"
+GetVariable
+Increment
+SetVariable

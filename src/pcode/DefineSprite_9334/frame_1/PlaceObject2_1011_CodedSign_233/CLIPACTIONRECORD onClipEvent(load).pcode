@@ -1,0 +1,16 @@
+ConstantPool "_root", "Starnum", "signmessage", "Cave-in Ahead", "Notice:\nCave-in\nhas been cleared"
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 2
+Greater
+Not
+Not
+If loc0077
+Push "signmessage", "Cave-in Ahead"
+SetVariable
+Jump loc007f
+loc0077:Push "signmessage", "Notice:\nCave-in\nhas been cleared"
+SetVariable
+loc007f:

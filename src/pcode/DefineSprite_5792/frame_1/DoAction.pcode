@@ -1,0 +1,85 @@
+ConstantPool "frame", "onEnterFrame", "PauseGame", "_parent", "HP", "Math", "round"
+Push "frame", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc016e
+Push register2, "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 3
+Less2
+Not
+Not
+If loc0097
+Push "frame", "frame"
+GetVariable
+Push 2
+Add2
+SetVariable
+loc0097:Push register2, "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc00c6
+Push "frame", "frame"
+GetVariable
+Push 3
+Add2
+SetVariable
+loc00c6:Push register2, "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Greater
+Not
+Not
+If loc00f6
+Push "frame", "frame"
+GetVariable
+Push 5
+Add2
+SetVariable
+loc00f6:Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Multiply
+Push 1
+Divide
+GotoFrame2 false, false
+Push "frame"
+GetVariable
+Push 70
+Less2
+Not
+Not
+If loc0144
+Push "frame", 1
+SetVariable
+loc0144:Push "frame"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc0169
+Push "frame", 70
+SetVariable
+loc0169:Jump loc016f
+loc016e:Stop
+}
+loc016f:SetVariable

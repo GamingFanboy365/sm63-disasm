@@ -1,0 +1,6 @@
+Stop
+Push 0.0, "_root"
+GetVariable
+Push "nextFrame"
+CallMethod
+Pop

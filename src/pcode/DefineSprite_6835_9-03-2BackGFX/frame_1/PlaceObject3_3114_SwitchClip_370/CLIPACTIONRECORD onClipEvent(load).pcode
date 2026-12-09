@@ -1,0 +1,29 @@
+ConstantPool "Switchfunction", "Course", "BackGFX", "waterlevel", "_y", "onEnterFrame"
+Push "Switchfunction"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel", register1, "_y"
+GetMember
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "waterlevel"
+GetMember
+Push register1, "_y"
+GetMember
+StrictEquals
+Not
+Not
+If loc009c
+Play
+}
+loc009c:SetVariable
+}
+SetVariable

@@ -1,0 +1,97 @@
+ConstantPool "restartvar", "onEnterFrame", "restart", "num", "Green PL Animate", "clip", "speed", "LDItemArray", "distance", "angle", "scale", "Start", "_alpha"
+Push "restartvar", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "restartvar"
+GetVariable
+Push true
+Equals2
+Not
+If loc00b1
+Push 0.0, "restart"
+CallFunction
+Pop
+Push "onEnterFrame", null
+SetVariable
+loc00b1:Push "restartvar", true
+SetVariable
+}
+SetVariable
+Push "restart"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "num"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc01b3
+Push "Green PL Animate"
+Trace
+Push "clip"
+GetVariable
+Push "speed", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "num", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "distance", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 5
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "angle", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 6
+GetMember
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "scale", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 7
+GetMember
+ToNumber
+SetMember
+Push 0.0, "clip"
+GetVariable
+Push "Start"
+CallMethod
+Pop
+Push "clip"
+GetVariable
+Push "_alpha", 50
+SetMember
+}
+loc01b3:SetVariable

@@ -1,0 +1,31 @@
+ConstantPool "_root", "Course", "Char", "Squish", "count", ""
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Squish"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0064
+Pop
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 48
+Less2
+loc0064:Not
+If loc0082
+Push "", 4
+GetProperty
+Push 1
+Subtract
+GotoFrame2 false, true
+loc0082:

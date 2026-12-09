@@ -1,0 +1,83 @@
+ConstantPool "_root", "FluddArray", "Playinglevel", "SaveFluddT", "_x", "", "_y", "_parent", "getNextHighestDepth", "Hnozzle", "Tnozzle", "attachMovie", "Mariosound", "this", "Sound", "Nozzle Box Break", "attachSound", "start", "MarioVolume", "setVolume", "onEnterFrame", "PauseGame"
+Push "_root"
+GetVariable
+Push "FluddArray"
+GetMember
+Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+GetMember
+Push 3, true
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddT", true
+SetMember
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push 10
+Add2
+Push 2
+InitObject
+Push 0.0, "_parent"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "Hnozzle", 0.0, "_parent"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "Tnozzle", 4, "_parent"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Nozzle Box Break", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc021e
+Play
+Jump loc021f
+loc021e:Stop
+}
+loc021f:SetVariable

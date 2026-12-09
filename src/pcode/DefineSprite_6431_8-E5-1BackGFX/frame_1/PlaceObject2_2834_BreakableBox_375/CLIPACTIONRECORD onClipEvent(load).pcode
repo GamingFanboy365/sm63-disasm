@@ -1,0 +1,4 @@
+Push "blocknum", 5
+SetVariable
+Push "stuffinside", "10coins"
+SetVariable

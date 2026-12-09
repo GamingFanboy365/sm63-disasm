@@ -1,0 +1,4 @@
+Push "file", "A"
+SetVariable
+Push "frame", 1
+SetVariable

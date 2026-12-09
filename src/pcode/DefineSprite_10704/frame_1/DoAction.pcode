@@ -1,0 +1,13 @@
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 64
+Less2
+Not
+Not
+If loc0035
+GotoFrame 2
+Jump loc003a
+loc0035:GotoFrame 1
+loc003a:

@@ -1,0 +1,34 @@
+ConstantPool "OnWait", "OffWait", "graphic", "startOff"
+Push "OnWait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0041
+Push "OnWait", 64
+SetVariable
+loc0041:Push "OffWait"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc005d
+Push "OffWait", 92
+SetVariable
+loc005d:Push "graphic"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0076
+Push "graphic", false
+SetVariable
+loc0076:Push "startOff"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc008f
+Push "startOff", true
+SetVariable
+loc008f:

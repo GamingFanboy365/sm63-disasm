@@ -1,0 +1,30 @@
+ConstantPool "lives", "_root", "CharLives", "saveX", "Course", "BackGFX", "StartClip", "_x", "saveY", "_y"
+Push "lives", "_root"
+GetVariable
+Push "CharLives"
+GetMember
+Push 1
+Add2
+SetVariable
+Push "saveX", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x"
+GetMember
+SetVariable
+Push "saveY", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y"
+GetMember
+SetVariable

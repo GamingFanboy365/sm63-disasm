@@ -1,0 +1,37 @@
+ConstantPool "_parent", "bar", "tabbing", "moved", "onMouseDown", "_ymouse", "_xmouse", "hitTest"
+Push "_parent"
+GetVariable
+Push "bar"
+GetMember
+Push "tabbing", false
+SetMember
+Push "_parent"
+GetVariable
+Push "moved"
+GetMember
+Push "tabbing", false
+SetMember
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 2, register1, "hitTest"
+CallMethod
+Not
+If loc00c6
+Play
+Push register3, "bar"
+GetMember
+Push "tabbing", true
+SetMember
+Push register3, "moved"
+GetMember
+Push "tabbing", true
+SetMember
+Push "onMouseDown", null
+SetVariable
+}
+loc00c6:SetVariable
+Stop

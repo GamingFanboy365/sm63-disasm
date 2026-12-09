@@ -1,0 +1,113 @@
+ConstantPool "_parent", "toaddisp2", "top", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "Whenever you get hurt by an attack, your HP is displayed on the top of the screen in a Pie shape.", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "Above it, it says POWER....", "M2Sta", "M2End", "M3Moo", "M3Txt", "...Did you know that when you collect a Yellow Coin, one of the letters on POWER glows...", "M3Sta", "M3End", "M4Moo", "Happy", "M4Txt", "...And when all 5 letters glow, you <b>heal 1 HP!!!</b>", "M4Sta", "M4End", "bottom", "this", "_y"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0206
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp2"
+GetMember
+Push "top"
+Equals2
+PushDuplicate
+If loc0206
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp2"
+GetMember
+Push undefined
+Equals2
+loc0206:Not
+If loc0344
+Push "_parent"
+GetVariable
+Push "toaddisp2", "top"
+SetMember
+Push "staramount", 4
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "Whenever you get hurt by an attack, your HP is displayed on the top of the screen in a Pie shape."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "Above it, it says POWER...."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "...Did you know that when you collect a Yellow Coin, one of the letters on POWER glows..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "...And when all 5 letters glow, you <b>heal 1 HP!!!</b>"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0363
+loc0344:Push "_parent"
+GetVariable
+Push "toaddisp2", "bottom"
+SetMember
+Push "this"
+GetVariable
+Push "_y", 400
+SetMember
+loc0363:

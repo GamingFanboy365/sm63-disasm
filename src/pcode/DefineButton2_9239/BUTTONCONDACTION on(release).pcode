@@ -1,0 +1,5 @@
+Push "_blank", "http://runouw.com", 2, "_root"
+GetVariable
+Push "getURL"
+CallMethod
+Pop

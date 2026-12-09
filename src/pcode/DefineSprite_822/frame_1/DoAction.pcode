@@ -1,0 +1,322 @@
+ConstantPool "_root", "_quality", "BEST", "HIGH", "AutoQuality", "Qualitynum", "qn", "qn2", "QualityArray", "time", "count", "frtxt", "fps: unknown", "onEnterFrame", "PauseGame", "LOW", "MEDIUM", "diff", "Math", "round", "fps: 0", "fps: ", ".0", "min", "max"
+Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "BEST"
+Equals2
+PushDuplicate
+If loc00dc
+Pop
+Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "HIGH"
+Equals2
+loc00dc:PushDuplicate
+Not
+If loc00f6
+Pop
+Push "_root"
+GetVariable
+Push "AutoQuality"
+GetMember
+Push true
+Equals2
+loc00f6:Not
+If loc0112
+Push "_root"
+GetVariable
+Push "Qualitynum", "_root"
+GetVariable
+Push "Qualitynum"
+GetMember
+Decrement
+SetMember
+loc0112:Push "qn", "_root"
+GetVariable
+Push "Qualitynum"
+GetMember
+SetVariable
+Push "qn2", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "_quality", "_root"
+GetVariable
+Push "QualityArray"
+GetMember
+Push "qn"
+GetVariable
+GetMember
+SetMember
+Push "time"
+GetTime
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "frtxt", "fps: unknown"
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0456
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 4
+Less2
+Not
+Not
+If loc0451
+Push register1, "_quality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc01d9
+Push register1, "Qualitynum", 0.0
+SetMember
+Jump loc0246
+loc01d9:Push register1, "_quality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc01ff
+Push register1, "Qualitynum", 1
+SetMember
+Jump loc0246
+loc01ff:Push register1, "_quality"
+GetMember
+Push "HIGH"
+Equals2
+Not
+If loc0225
+Push register1, "Qualitynum", 2
+SetMember
+Jump loc0246
+loc0225:Push register1, "_quality"
+GetMember
+Push "BEST"
+Equals2
+Not
+If loc0246
+Push register1, "Qualitynum", 3
+SetMember
+loc0246:Push "qn", register1, "Qualitynum"
+GetMember
+SetVariable
+Push "diff", 10000
+GetTime
+Push "time"
+GetVariable
+Subtract
+Divide
+Push "count"
+GetVariable
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 10
+Divide
+SetVariable
+Push "time"
+GetTime
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "diff"
+GetVariable
+Push 10
+Less2
+Not
+If loc02c2
+Push "frtxt", "fps: 0", "diff"
+GetVariable
+Add2
+SetVariable
+Jump loc02ce
+loc02c2:Push "frtxt", "fps: ", "diff"
+GetVariable
+Add2
+SetVariable
+loc02ce:Push "diff"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "diff"
+GetVariable
+Equals2
+Not
+If loc0301
+Push "frtxt", "frtxt"
+GetVariable
+Push ".0"
+Add2
+SetVariable
+loc0301:Push "diff"
+GetVariable
+Push 32
+Divide
+Push 0.7
+Less2
+Not
+If loc0332
+Push "qn2", "qn2"
+GetVariable
+Decrement
+SetVariable
+Jump loc035e
+loc0332:Push "diff"
+GetVariable
+Push 32
+Divide
+Push 0.9
+Greater
+Not
+If loc035e
+Push "qn2", "qn2"
+GetVariable
+Increment
+SetVariable
+loc035e:Push "qn2"
+GetVariable
+Push 30
+Greater
+Not
+If loc03af
+Push "qn2", 0.0
+SetVariable
+Push "qn", 3, "qn"
+GetVariable
+Push 1
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Jump loc03ff
+loc03af:Push "qn2"
+GetVariable
+Push -15
+Less2
+Not
+If loc03ff
+Push "qn2", 0.0
+SetVariable
+Push "qn", 0.0, "qn"
+GetVariable
+Push 1
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc03ff:Push register1, "AutoQuality"
+GetMember
+Push true
+Equals2
+Not
+If loc0451
+Push register1, "_quality"
+GetMember
+Push register1, "QualityArray"
+GetMember
+Push "qn"
+GetVariable
+GetMember
+StrictEquals
+Not
+Not
+If loc0446
+Push register1, "_quality", register1, "QualityArray"
+GetMember
+Push "qn"
+GetVariable
+GetMember
+SetMember
+loc0446:Push register1, "Qualitynum", "qn"
+GetVariable
+SetMember
+loc0451:Jump loc0526
+loc0456:Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 4
+Less2
+Not
+Not
+If loc0526
+Push "diff", 10000
+GetTime
+Push "time"
+GetVariable
+Subtract
+Divide
+Push "count"
+GetVariable
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 10
+Divide
+SetVariable
+Push "time"
+GetTime
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "diff"
+GetVariable
+Push 10
+Less2
+Not
+If loc04e7
+Push "frtxt", "fps: 0", "diff"
+GetVariable
+Add2
+SetVariable
+Jump loc04f3
+loc04e7:Push "frtxt", "fps: ", "diff"
+GetVariable
+Add2
+SetVariable
+loc04f3:Push "diff"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "diff"
+GetVariable
+Equals2
+Not
+If loc0526
+Push "frtxt", "frtxt"
+GetVariable
+Push ".0"
+Add2
+SetVariable
+}
+loc0526:SetVariable

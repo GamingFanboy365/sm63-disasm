@@ -1,0 +1,285 @@
+ConstantPool "rot", "", "_root", "Course", "Char", "_xscale", "FrontGFX", "Bowser", "xspeed", "Math", "cos", "yspeed", "sin", "attack", "attackFrame", "tossed", "_x", "_y", "gettingbackoncourse", "onEnterFrame", "PauseGame"
+Push "rot", "", 10
+GetProperty
+Push 50
+Add2
+Push 3.141592653589793
+Multiply
+Push 180
+Divide
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0181
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "xspeed", 0.0, "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Subtract
+Push 14
+Multiply
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed", 0.0, "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push 15
+Multiply
+SetMember
+Jump loc0201
+loc0181:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "xspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 14
+Multiply
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed", 0.0, "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push 15
+Multiply
+SetMember
+loc0201:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+Not
+If loc0278
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.5
+Multiply
+SetMember
+loc0278:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0
+Greater
+Not
+If loc02d1
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_xscale", -100
+SetMember
+Jump loc02f4
+loc02d1:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_xscale", 100
+SetMember
+loc02f4:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "attackFrame", "tossed"
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Multiply
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "yspeed"
+GetMember
+Push 2
+Multiply
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "gettingbackoncourse", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0466
+Play
+Jump loc0467
+loc0466:Stop
+}
+loc0467:SetVariable

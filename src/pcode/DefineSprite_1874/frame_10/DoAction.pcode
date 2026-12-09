@@ -1,0 +1,46 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "air", "Water"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c6
+Play
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc0086
+Pop
+Push register1, "Water"
+GetMember
+Push true
+Equals2
+loc0086:Not
+If loc00c1
+GoToLabel "land"
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00bf
+Play
+Jump loc00c0
+loc00bf:Stop
+}
+loc00c0:SetVariable
+loc00c1:Jump loc00c7
+loc00c6:Stop
+}
+loc00c7:SetVariable

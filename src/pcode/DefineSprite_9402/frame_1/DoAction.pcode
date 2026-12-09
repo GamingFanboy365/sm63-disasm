@@ -1,0 +1,42 @@
+ConstantPool "num", "i", "_root", "File", "_parent", "file", "BowserKey"
+Push "num", 2
+SetVariable
+Push "i", 1
+SetVariable
+loc0043:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc00a6
+Push "_root"
+GetVariable
+Push "File", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "file"
+GetMember
+Add2
+Push "BowserKey"
+Add2
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc0097
+Push "num", "num"
+GetVariable
+Increment
+SetVariable
+loc0097:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0043
+loc00a6:Push "num"
+GetVariable
+GotoFrame2 false, false

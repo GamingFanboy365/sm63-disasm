@@ -1,0 +1,3 @@
+Push "varplay", false
+SetVariable
+GotoFrame 1

@@ -1,0 +1,203 @@
+ConstantPool "sin", "speed", "count", "onEnterFrame", "PauseGame", "OEF", "i", "", "_xscale", "Math", "Course", "Char", "charClip", "body", "hitTest", "lastframehit", "air", "xspeed", "abs", "MarioHit", "round", "hpcoincount"
+Push "sin", 1.5707963267948966
+SetVariable
+Push "speed", 1
+SetVariable
+Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0277
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push "i", 0.0
+SetVariable
+loc0106:Push "i"
+GetVariable
+Push "speed"
+GetVariable
+Less2
+Not
+If loc0188
+NextFrame
+Push "sin", "", 4
+GetProperty
+Push 1
+Subtract
+Push 22.5
+Add2
+Push 4
+Multiply
+Push 0.017453292519943295
+Multiply
+SetVariable
+Push register1, "_xscale", "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 100
+Multiply
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0106
+loc0188:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01c9
+Pop
+Push "lastframehit"
+GetVariable
+Push false
+Equals2
+loc01c9:PushDuplicate
+Not
+If loc01eb
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01eb:PushDuplicate
+Not
+If loc0221
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 2
+Greater
+loc0221:Not
+If loc0247
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "MarioHit"
+CallFunction
+Pop
+loc0247:Push "lastframehit", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+SetVariable
+}
+loc0277:SetVariable
+Push "MarioHit"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "xspeed" {
+Push "count", 0.0
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push 1
+Subtract
+Push 0.5
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push register2, 2
+Multiply
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Add2
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "count"
+GetVariable
+Push 24
+Greater
+Not
+If loc0360
+Push "count", 0.0
+SetVariable
+Push register1, "hpcoincount", register1, "hpcoincount"
+GetMember
+Push 5
+Add2
+SetMember
+loc0360:Push "speed", "speed"
+GetVariable
+Push 0.2
+Subtract
+SetVariable
+Push "speed"
+GetVariable
+Push 1
+Greater
+Not
+Not
+If loc03b4
+Push register1, "hpcoincount", register1, "hpcoincount"
+GetMember
+Push 5
+Add2
+SetMember
+Push "speed", 1
+SetVariable
+Push "OEF", null
+SetVariable
+}
+loc03b4:SetVariable
+}
+SetVariable

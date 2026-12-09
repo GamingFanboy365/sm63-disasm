@@ -1,0 +1,119 @@
+ConstantPool "onEnterFrame", "camCenter", "_x", "Course", "FrontGFX", "Bowser", "Char", "", "_y", "distance", "Math", "pow", "sqrt", "defeated"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "camCenter"
+GetVariable
+Push "_x", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Subtract
+Push 2
+Multiply
+Add2
+Push 3
+Divide
+SetMember
+Push "camCenter"
+GetVariable
+Push "_y", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push 2
+Multiply
+Add2
+Push 3
+Divide
+SetMember
+Push "distance", 2, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "defeated"
+GetMember
+Push true
+Equals2
+Not
+If loc0203
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc0203:SetVariable

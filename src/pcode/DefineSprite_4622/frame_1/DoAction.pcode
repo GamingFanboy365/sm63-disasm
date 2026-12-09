@@ -1,0 +1,58 @@
+ConstantPool "fallspeed1", "fallspeed2", "risespeed1", "risespeed2", "deepness", "frame", "sinktime"
+Push "fallspeed1"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0069
+Push "fallspeed1", 0.2
+SetVariable
+loc0069:Push "fallspeed2"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0089
+Push "fallspeed2", 0.8
+SetVariable
+loc0089:Push "risespeed1"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00a9
+Push "risespeed1", 0.1
+SetVariable
+loc00a9:Push "risespeed2"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00c9
+Push "risespeed2", 0.85
+SetVariable
+loc00c9:Push "deepness"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00e5
+Push "deepness", 32
+SetVariable
+loc00e5:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0101
+Push "frame", 1
+SetVariable
+loc0101:Push "sinktime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc011d
+Push "sinktime", 32
+SetVariable
+loc011d:

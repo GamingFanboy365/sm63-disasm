@@ -1,0 +1,14 @@
+ConstantPool "onEnterFrame", "_y", "Course", "BackGFX", "lavarock2"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register1, "_y", register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "lavarock2"
+GetMember
+Push "_y"
+GetMember
+SetMember
+}
+SetVariable

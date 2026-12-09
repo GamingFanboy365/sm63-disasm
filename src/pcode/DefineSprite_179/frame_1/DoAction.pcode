@@ -1,0 +1,343 @@
+ConstantPool "CloseFunction", "onEnterFrame", "mm", "clip", "_currentframe", "touch", "i", "_ymouse", "_xmouse", "q", "hitTest", "larger", "qnum", "_xscale", "_yscale", "onMouseDown", "_quality", "QualityArray", "_y", "nextFrame", "prevFrame"
+Push "CloseFunction", null
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+Not
+If loc01b0
+Push "touch", false
+SetVariable
+Push "i", 0.0
+SetVariable
+loc00fe:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc019a
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0150
+Pop
+Push "touch"
+GetVariable
+Push false
+Equals2
+loc0150:Not
+If loc0177
+Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "larger", true
+SetMember
+Push "touch", true
+SetVariable
+Jump loc018b
+loc0177:Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "larger", false
+SetMember
+loc018b:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc00fe
+loc019a:Push register1, "q", register3, "qnum"
+GetMember
+Add2
+GetMember
+Push "larger", true
+SetMember
+loc01b0:Push "i", 0.0
+SetVariable
+loc01bf:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc02f3
+Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "larger"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0211
+Pop
+Push register3, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+loc0211:Not
+If loc0280
+Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale", register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+Push 130, register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_yscale", register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+Jump loc02e4
+loc0280:Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale", register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+Push 100, register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_yscale", register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+loc02e4:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01bf
+loc02f3:Push 0.0, "CloseFunction"
+CallFunction
+Pop
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "touch", false
+SetVariable
+Push "i", 0.0
+SetVariable
+loc032b:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc03de
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "q", "i"
+GetVariable
+Add2
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc037d
+Pop
+Push "touch"
+GetVariable
+Push false
+Equals2
+loc037d:PushDuplicate
+Not
+If loc03a2
+Pop
+Push register3, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+loc03a2:Not
+If loc03cf
+Push register2, "_quality", register2, "QualityArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+SetMember
+Push register3, "qnum", "i"
+GetVariable
+SetMember
+Push "touch", true
+SetVariable
+loc03cf:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc032b
+loc03de:Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register3, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc041d
+Pop
+Push "touch"
+GetVariable
+Push false
+Equals2
+loc041d:PushDuplicate
+Not
+If loc0430
+Pop
+Push "CloseFunction"
+GetVariable
+Push null
+Equals2
+loc0430:Not
+If loc0562
+Push register3, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+Not
+If loc04e0
+Push "CloseFunction"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_y", register1, "_y"
+GetMember
+Push 1
+Add2
+SetMember
+Push register2, "mm"
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push 0.0, register2, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push register2, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 22
+Equals2
+Not
+If loc04da
+Push "CloseFunction", null
+SetVariable
+}
+loc04da:SetVariable
+Jump loc0562
+loc04e0:Push "CloseFunction"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_y", register1, "_y"
+GetMember
+Push 1
+Subtract
+SetMember
+Push register2, "mm"
+GetMember
+Push "_y", register1, "_y"
+GetMember
+SetMember
+Push 0.0, register2, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "prevFrame"
+CallMethod
+Pop
+Push register2, "mm"
+GetMember
+Push "clip"
+GetMember
+Push "_currentframe"
+GetMember
+Push 1
+Equals2
+Not
+If loc0561
+Push "CloseFunction", null
+SetVariable
+}
+loc0561:SetVariable
+}
+loc0562:SetVariable

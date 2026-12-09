@@ -1,0 +1,272 @@
+ConstantPool "", "Mood", "Sad", "M1Moo", "Talk", "M1Txt", "I heard that underneath a painting of clouds is a secret....", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "If you stomp, it\'ll reveal a secret passageway to a secret course....", "M2Sta", "M2End", "M3Moo", "Mad", "M3Txt", "....But there are several different cloud paintings!  Which one is it?!?!", "M3Sta", "M3End", "M5Moo", "M5Txt", "Hungry Hungry Hungry Hungry Hungry", "M5Sta", "M5End", "M6Moo", "M6Txt", "Hungry Hungry Hungry Hungry Hungry Hungry", "M6Sta", "M6End", "M9Moo", "M9Txt", "I thought you were a nice person!!", "M9Sta", "M9End", "M9F", "M10Moo", "M10Txt", "And then you come here and Destroyed all my Dreams!", "M10Sta", "M10End", "M11Moo", "Crazy", "M11Txt", "DESTROYED IT!!!!", "M11Sta", "M11End", "M11F", "noo", "Course", "Char", "charClip", "frame", "gotoAndPlay", "M12Moo", "M12Txt", "......", "M12Sta", "M12End", "M12F", "talk", "M13Moo", "M13Txt", "...Gee, Thanks for ruining my life...", "M13Sta", "M13End", "M13F", "_xscale", "StartMood", "......Go Away!!", "this", "_y"
+Push "", 2, -100
+SetProperty
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc075e
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "I heard that underneath a painting of clouds is a secret...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "If you stomp, it\'ll reveal a secret passageway to a secret course...."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "....But there are several different cloud paintings!  Which one is it?!?!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "Hungry Hungry Hungry Hungry Hungry"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "Hungry Hungry Hungry Hungry Hungry Hungry"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Moo", "Mad"
+SetVariable
+Push "M9Txt", "I thought you were a nice person!!"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9F"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "M10Moo", "Sad"
+SetVariable
+Push "M10Txt", "And then you come here and Destroyed all my Dreams!"
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11Moo", "Crazy"
+SetVariable
+Push "M11Txt", "DESTROYED IT!!!!"
+SetVariable
+Push "M11Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M11End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "noo", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M12Moo", "Mad"
+SetVariable
+Push "M12Txt", "......"
+SetVariable
+Push "M12Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M12End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M12F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "talk", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M13Moo", "Mad"
+SetVariable
+Push "M13Txt", "...Gee, Thanks for ruining my life..."
+SetVariable
+Push "M13Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M13End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M13F"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 1, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+Push "Mood", "Mad"
+SetVariable
+Push "StartMood", "Mad"
+SetVariable
+Push "M1Moo", "Mad"
+SetVariable
+Push "M1Txt", "......Go Away!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta", null
+SetVariable
+Push "M2End", null
+SetVariable
+}
+SetVariable
+Jump loc076f
+loc075e:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc076f:

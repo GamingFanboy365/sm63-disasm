@@ -1,0 +1,84 @@
+ConstantPool "shine", "_root", "Star", "", "CheatStarToggle", "onMouseDown", "Math", "abs", "CalculateStars"
+Push "shine"
+GetVariable
+Push true
+Equals2
+Not
+If loc0067
+GotoFrame 3
+Jump loc009a
+loc0067:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "", 13
+GetProperty
+GetMember
+Push true
+Equals2
+Not
+If loc0095
+GotoFrame 2
+Jump loc009a
+loc0095:GotoFrame 1
+loc009a:Push "_root"
+GetVariable
+Push "CheatStarToggle"
+GetMember
+Push true
+Equals2
+Not
+If loc0185
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 20
+GetProperty
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 10
+Less2
+PushDuplicate
+Not
+If loc0114
+Pop
+Push "", 21
+GetProperty
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 10
+Less2
+loc0114:Not
+If loc0184
+Push register1, "Star"
+GetMember
+Push "", 13
+GetProperty
+Push register1, "Star"
+GetMember
+Push "", 13
+GetProperty
+GetMember
+Not
+SetMember
+Push 0.0, register1, "CalculateStars"
+CallMethod
+Pop
+Push register1, "Star"
+GetMember
+Push "", 13
+GetProperty
+GetMember
+Push true
+Equals2
+Not
+If loc017f
+GotoFrame 2
+Jump loc0184
+loc017f:GotoFrame 1
+}
+loc0184:SetVariable
+loc0185:

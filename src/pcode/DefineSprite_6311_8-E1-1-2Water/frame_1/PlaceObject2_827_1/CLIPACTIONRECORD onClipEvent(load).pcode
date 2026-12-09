@@ -1,0 +1,6 @@
+Push "WaterLength", 490
+SetVariable
+Push "polygons", 32
+SetVariable
+Push "WaterDeepness", 200
+SetVariable

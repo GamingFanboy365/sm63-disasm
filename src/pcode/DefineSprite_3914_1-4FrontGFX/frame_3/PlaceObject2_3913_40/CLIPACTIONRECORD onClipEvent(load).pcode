@@ -1,0 +1,10 @@
+Push "_root"
+GetVariable
+Push "kingBombdefeated"
+GetMember
+Push true
+Equals2
+Not
+If loc0032
+GotoFrame 4
+loc0032:

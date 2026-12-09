@@ -1,0 +1,17 @@
+ConstantPool "", "_root", "Starnum", "Math", "max"
+Push "", 6, "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 10
+Multiply
+Push 20
+Subtract
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push 0.0, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty

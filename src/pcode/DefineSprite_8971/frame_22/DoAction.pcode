@@ -1,0 +1,85 @@
+ConstantPool "widt", "heigh", "_root", "LDItemArray", "itemnum", "clip", "gotoAndStop", "itemname", "ItemNameArray", "mess", "unescape", "OEF", "escape", "xnum", "Math", "round", "ynum"
+Push "widt", 300
+SetVariable
+Push "heigh", 180
+SetVariable
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+ToNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "itemname", "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+GetMember
+SetVariable
+Push "mess", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+Push 1, "unescape"
+CallFunction
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "mess"
+GetVariable
+Push 1, "escape"
+CallFunction
+SetMember
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+}
+SetVariable

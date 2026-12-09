@@ -1,0 +1,26 @@
+ConstantPool "", "rotspeed", "count"
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "count", "count"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "count"
+GetVariable
+Push 80
+Greater
+Not
+If loc0077
+Push "rotspeed", "rotspeed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+Push "count", 0.0
+SetVariable
+loc0077:

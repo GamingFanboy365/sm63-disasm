@@ -1,0 +1,294 @@
+ConstantPool "yspeed", "count", "onEnterFrame", "PauseGame", "Course", "Char", "_y", "coursescale", "_x", "hitTest", "Fluddpow", "H", "WaterAmount", "TotalWater", "Mariosound", "Sound", "Fludd Nozzle", "attachSound", "start", "MarioVolume", "setVolume", "removeMovieClip", "", "Platforms", "BPlatforms", "Math", "min"
+Push "yspeed", -3
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc056c
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc0230
+Push register2, "Fluddpow", "H"
+SetMember
+Push register2, "WaterAmount", register2, "TotalWater"
+GetMember
+SetMember
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Fludd Nozzle", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+loc0230:Push true, "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 7
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+PushDuplicate
+Not
+If loc035e
+Pop
+Push true, "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 7
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+loc035e:Not
+If loc03aa
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.95
+Multiply
+SetVariable
+loc03aa:Push true, "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 5
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc04d5
+Pop
+Push true, "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 5
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register2, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+loc04d5:Not
+If loc0517
+Push "", 1, "", 1
+GetProperty
+Decrement
+SetProperty
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.0, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Jump loc03aa
+loc0517:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 900
+Greater
+Not
+If loc0547
+Push "", 6, 100
+RandomNumber
+SetProperty
+loc0547:Push "count"
+GetVariable
+Push 1000
+Greater
+Not
+If loc056c
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc056c:SetVariable

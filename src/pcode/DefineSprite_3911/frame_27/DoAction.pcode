@@ -1,0 +1,12 @@
+ConstantPool "_parent", "attack", "gotoAndStop"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "attack", false
+SetMember
+Push 1, 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

@@ -1,0 +1,159 @@
+ConstantPool "rotto", "_parent", "_x", "_root", "Course", "Char", "BackGFX", "_y", "Math", "atan2", "_xscale", "min", "max", "speed", "fireball", "loops", "length", "onEnterFrame", "PauseGame", ""
+Push "rotto", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Subtract
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+Push 180
+Multiply
+Push 3.141592653589793
+Divide
+SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc019c
+Push "rotto", 45, "rotto"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "rotto", -45, "rotto"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Jump loc0216
+loc019c:Push "rotto"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc01c9
+Push "rotto", 180, "rotto"
+GetVariable
+Subtract
+SetVariable
+Jump loc01d8
+loc01c9:Push "rotto", -180, "rotto"
+GetVariable
+Subtract
+SetVariable
+loc01d8:Push "rotto", 45, "rotto"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "rotto", -45, "rotto"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc0216:Push "speed", 10
+SetVariable
+Push "fireball"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0259
+Push "fireball", 0.0, 0.0, 0.0, 3
+InitArray
+SetVariable
+loc0259:Push "loops"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0279
+Push "loops", "fireball"
+GetVariable
+Push "length"
+GetMember
+SetVariable
+loc0279:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02d0
+Push "", 10, "", 10
+GetProperty
+Push "", 10
+GetProperty
+Push "rotto"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Subtract
+SetProperty
+Play
+Jump loc02d1
+loc02d0:Stop
+}
+loc02d1:SetVariable

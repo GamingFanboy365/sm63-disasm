@@ -1,0 +1,39 @@
+ConstantPool "count", "_root", "TotalStars", "Course", "Char", "attack", "cannonsetup"
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 63
+Less2
+Not
+PushDuplicate
+Not
+If loc0081
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0081:PushDuplicate
+Not
+If loc0098
+Pop
+Push "count"
+GetVariable
+Push 12
+Greater
+loc0098:Not
+If loc00a6
+Push "cannonsetup", true
+SetVariable
+loc00a6:

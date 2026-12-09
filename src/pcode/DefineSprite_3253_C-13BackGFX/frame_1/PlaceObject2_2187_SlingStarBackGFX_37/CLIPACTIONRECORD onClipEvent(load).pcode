@@ -1,0 +1,8 @@
+Push "trackclip", "sst1"
+SetVariable
+Push "otherstar", "ss1"
+SetVariable
+Push "yblast", 0.0
+SetVariable
+Push "xblast", 0.0
+SetVariable

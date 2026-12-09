@@ -1,0 +1,4 @@
+Push "rotto", -5
+SetVariable
+Push "speed", 15
+SetVariable

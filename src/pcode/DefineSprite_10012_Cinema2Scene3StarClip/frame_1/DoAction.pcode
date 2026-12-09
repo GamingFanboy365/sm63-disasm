@@ -1,0 +1,299 @@
+ConstantPool "xspeed", "yspeed", "rot", "Math", "random", "clip", "_rotation", "rotspeed", "speed", "trail", "_yscale", "clip3", "_visible", "clip2", "_x", "cos", "_y", "sin", "count", "onEnterFrame", "abs", "swapDepths", "removeMovieClip", "_xscale"
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "rot", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 3.141592653589793
+Multiply
+Push 2
+Multiply
+Push 3.141592653589793
+Subtract
+SetVariable
+Push "clip"
+GetVariable
+Push "_rotation", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 360
+Multiply
+SetMember
+Push "rotspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 30
+Multiply
+Push 15
+Subtract
+SetVariable
+Push "speed", 17, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 2
+Multiply
+Add2
+SetVariable
+Push "trail"
+GetVariable
+Push "_rotation", "rot"
+GetVariable
+Push 180
+Multiply
+Push 3.141592653589793
+Divide
+Push 90
+Add2
+SetMember
+Push "trail"
+GetVariable
+Push "_yscale", 25
+SetMember
+Push "clip3"
+GetVariable
+Push "_visible", false
+SetMember
+Push "clip2"
+GetVariable
+Push "_visible", false
+SetMember
+Push "clip"
+GetVariable
+Push "_x", "clip"
+GetVariable
+Push "_x"
+GetMember
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Push 2
+Divide
+Add2
+SetMember
+Push "clip"
+GetVariable
+Push "_y", "clip"
+GetVariable
+Push "_y"
+GetMember
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Push 2
+Divide
+Add2
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 2
+Equals2
+Not
+If loc029e
+Push "clip2"
+GetVariable
+Push "_visible", true
+SetMember
+loc029e:Push "count"
+GetVariable
+Push 3
+Equals2
+Not
+If loc02c1
+Push "clip3"
+GetVariable
+Push "_visible", true
+SetMember
+loc02c1:Push "clip3"
+GetVariable
+Push "_rotation", "clip2"
+GetVariable
+Push "_rotation"
+GetMember
+SetMember
+Push "clip3"
+GetVariable
+Push "_x", "clip2"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "clip3"
+GetVariable
+Push "_y", "clip2"
+GetVariable
+Push "_y"
+GetMember
+SetMember
+Push "clip2"
+GetVariable
+Push "_rotation", "clip"
+GetVariable
+Push "_rotation"
+GetMember
+SetMember
+Push "clip2"
+GetVariable
+Push "_x", "clip"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "clip2"
+GetVariable
+Push "_y", "clip"
+GetVariable
+Push "_y"
+GetMember
+SetMember
+Push "clip"
+GetVariable
+Push "_rotation", "clip"
+GetVariable
+Push "_rotation"
+GetMember
+Push "rotspeed"
+GetVariable
+Add2
+SetMember
+Push "clip"
+GetVariable
+Push "_x", "clip"
+GetVariable
+Push "_x"
+GetMember
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Add2
+SetMember
+Push "clip"
+GetVariable
+Push "_y", "clip"
+GetVariable
+Push "_y"
+GetMember
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+Add2
+SetMember
+Push "trail"
+GetVariable
+Push "_x", "clip"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "trail"
+GetVariable
+Push "_y", "clip"
+GetVariable
+Push "_y"
+GetMember
+SetMember
+Push "clip"
+GetVariable
+Push "_x"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 300
+Greater
+Not
+If loc0442
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+loc0442:Push "clip"
+GetVariable
+Push "_y"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 300
+Greater
+Not
+If loc0497
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+loc0497:Push "trail"
+GetVariable
+Push "_xscale", "trail"
+GetVariable
+Push "_xscale"
+GetMember
+Push 50, "trail"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+Push "trail"
+GetVariable
+Push "_yscale", "trail"
+GetVariable
+Push "_yscale"
+GetMember
+Push 150, "trail"
+GetVariable
+Push "_yscale"
+GetMember
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+}
+SetVariable

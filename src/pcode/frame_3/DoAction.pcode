@@ -1,0 +1,3014 @@
+ConstantPool "StartChar", "playingcourse", "a", "Starnamenum", "AreaTextAppear", "CinemaMessage", "", "CinemaMessageFrame", "TextHint", "ToadMessage", "Gravity", "gravity", "defaultstep", "Mario-Step", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "FarBackground", "attachMovie", "BGCourse", "createEmptyMovieClip", "BG", "Background", "MidBackground", "BGCloseCourse", "CloseBackground", "Course", "Puddle", "Ice", "BackGFX", "_visible", "Platforms", "BPlatforms", "Char", "Water", "Lava", "FrontGFX", "_alpha", "Edge", "CamEdge", "Enemyhurt", "StartClip", "StartY", "StartX", "tall", "wide", "yspeed", "xspeed", "air", "frame", "lockon", "attack", "attackFrame", "DiveRot", "hurt", "blink", "StunTime", "doublejump", "doublejumpcount", "playpause", "spinattackcount", "spincount", "spinattackcounter", "Squish", "underwatercount", "abovewatercount", "swimup", "changeFludd", "canChangeFludd", "landtime", "fallcount", "hurtfallcount", "divewaitcount", "swimupcount", "JumpPress", "LastFrameJumpPress", "CharXscale", "Camcenter", "Controll", "CameraZoom", "coursescale2", "coursescale", "CameraZoom2", "CamYchange", "CamXchange", "StepSound", "changestep", "Fluddpow", "CanSwitchFludd", "Maxzoomout", "Maxzoomin", "Stats", "Stats Clip", "Transition", "pointer", "Pointer", "CurrentPlayer", "Mario", "gotoAndStop", "jumpspeed", "Mariojumpspeed", "Luigi", "Luigijumpspeed", "AntiSquish", "PlayingChar", "Invincible", "Metal", "Invisible", "WingCap", "PowerTimer", "MusicIntro", "None", "StopBGsong", "bgsong", "stop", "Sound", "attachSound", "MuteBGMusic", "start", "BgVolume", "setVolume", "SongIntro", "SongRepeat", "Music", "PlayingIntro", "onSoundComplete", "CharCode", "lastcoinsound", "Math", "max", "Power", "TotalPower", "min", "WaterAmount", "TotalWater", "_yscale", "_xscale", "Waterpercent", "Powerpercent", "KeyPlus", "KeyMinus", "coincount", "CharLives", "1up", "1upAnimation", "hpcoincount", "CharHP", "hpcoinplay", "Dive", "PauseGame", "UnpausedCharEngine", "camYspeed", "Camspeed", "camXspeed", "currentCamY", "currentCamX", "_parent", "KeySPACE", "T", "Flying", "MaxCamspeed", "round", "groundFriction", "hitTest", "count", "MoveAllPlats", "nullCam", "abs", "StartCreditsCourse", "CreditsQuiet", "CreditsCamFirstFrame", "onEnterFrame", "CreditsEnterFrame", "CreditsCourseScaleY", "CreditsCourseScaleX", "CreditsCourseY", "CreditsCourseX", "_rotation", "CreditsCourseRot", "_root", "RemoveCreditsCourse", "removeMovieClip", "playedStepSound", "playWalkSound", "walksound", "MarioVolume", "panX", "setPan"
+Push "StartChar"
+DefineFunction2 "", 10, 15, false, true, true, false, true, false, false, true, false, 0, "a", 4, "b", 3, "c", 6, "d", 5, "e", 14, "f", 0, "g", 13, "h", 12, "i", 11, "resetmusic" {
+Push register2, "playingcourse", "a"
+GetVariable
+SetMember
+Push register2, "Starnamenum"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc0811
+Push register2, "AreaTextAppear", true
+SetMember
+loc0811:Push register2, "CinemaMessage", ""
+SetMember
+Push register2, "CinemaMessageFrame", 1
+SetMember
+Push register2, "TextHint", ""
+SetMember
+Push register2, "ToadMessage", ""
+SetMember
+Push register2, "a"
+GetVariable
+Push "Gravity"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc0868
+Push register2, "gravity", 1
+SetMember
+Jump loc087c
+loc0868:Push register2, "gravity", register2, "a"
+GetVariable
+Push "Gravity"
+Add2
+GetMember
+SetMember
+loc087c:Push register2, "a"
+GetVariable
+Push "defaultstep"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc08a5
+Push register2, "defaultstep", "Mario-Step"
+SetMember
+Jump loc08b9
+loc08a5:Push register2, "defaultstep", register2, "a"
+GetVariable
+Push "defaultstep"
+Add2
+GetMember
+SetMember
+loc08b9:Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "FarBackground", register2, "a"
+GetVariable
+Push "FarBackground"
+Add2
+GetMember
+Push 4, register2, "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "BGCourse", 2, register2, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "BGCourse"
+GetMember
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "BGCourse"
+GetMember
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 10
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 10
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "BGCourse"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register2, "a"
+GetVariable
+Push "Background"
+Add2
+GetMember
+Push 4, register2, "BGCourse"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "MidBackground", 2, register2, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "MidBackground"
+GetMember
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "MidBackground"
+GetMember
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 5
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 5
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "MidBackground"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register2, "a"
+GetVariable
+Push "MidBackground"
+Add2
+GetMember
+Push 4, register2, "MidBackground"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "BGCloseCourse", 2, register2, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "BGCloseCourse"
+GetMember
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "BGCloseCourse"
+GetMember
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 2
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "BGCloseCourse"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register2, "a"
+GetVariable
+Push "CloseBackground"
+Add2
+GetMember
+Push 4, register2, "BGCloseCourse"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Course", 2, register2, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register2, "Course"
+GetMember
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push 0.0, register4
+Subtract
+StoreRegister 4
+Pop
+Push 0.0, register3
+Subtract
+StoreRegister 3
+Pop
+Push 0.0, register6
+Subtract
+StoreRegister 6
+Pop
+Push 0.0, register5
+Subtract
+StoreRegister 5
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Puddle", "a"
+GetVariable
+Push "Puddle"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Ice", "a"
+GetVariable
+Push "Ice"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BackGFX", "a"
+GetVariable
+Push "BackGFX"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Platforms", "a"
+GetVariable
+Push "Platforms"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BPlatforms", "a"
+GetVariable
+Push "BPlatforms"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, register6
+Subtract
+Push "_y", register3, register5
+Subtract
+Push 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Char", "Char", 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Water", "a"
+GetVariable
+Push "Water"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Lava", "a"
+GetVariable
+Push "Lava"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "FrontGFX", "a"
+GetVariable
+Push "FrontGFX"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0f57
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "FrontGFX", 2, register2, "Course"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x", register4
+SetMember
+Push register2, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y", register3
+SetMember
+loc0f57:Push "_x", register4, "_y", register3, "_alpha", 0.0, 3
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Edge", "a"
+GetVariable
+Push "Edge"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_alpha", 0.0, 3
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "CamEdge", "a"
+GetVariable
+Push "CamEdge"
+Add2
+Push 4, register2, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Enemyhurt", 2, register2, "Course"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_x", register4
+SetMember
+Push register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_y", register3
+SetMember
+Push 0.0, register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "StartClip", 2, register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetMember
+Push register2, "StartY", register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetMember
+Push register2, "StartX", register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push "tall", 35
+SetVariable
+Push "wide", 10
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "air", true
+SetVariable
+Push "frame", 1
+SetVariable
+Push "lockon", true
+SetVariable
+Push "Ice", false
+SetVariable
+Push "Puddle", false
+SetVariable
+Push "Water", false
+SetVariable
+Push "attack", false
+SetVariable
+Push "attackFrame", ""
+SetVariable
+Push register2, "DiveRot", 0.0
+SetMember
+Push "hurt", false
+SetVariable
+Push "blink", 0.0
+SetVariable
+Push "StunTime", 0.0
+SetVariable
+Push "doublejump", 0.0
+SetVariable
+Push "doublejumpcount", 0.0
+SetVariable
+Push register2, "playpause", false
+SetMember
+Push "spinattackcount", 0.0
+SetVariable
+Push "spincount", 0.0
+SetVariable
+Push "spinattackcounter", 0.0
+SetVariable
+Push "Squish", false
+SetVariable
+Push "underwatercount", 0.0
+SetVariable
+Push "abovewatercount", 0.0
+SetVariable
+Push "swimup", false
+SetVariable
+Push "changeFludd", false
+SetVariable
+Push "canChangeFludd", true
+SetVariable
+Push "landtime", 0.0
+SetVariable
+Push "fallcount", 0.0
+SetVariable
+Push "hurtfallcount", 0.0
+SetVariable
+Push "divewaitcount", 7
+SetVariable
+Push "swimupcount", 0.0
+SetVariable
+Push "swimup", false
+SetVariable
+Push register2, "JumpPress", false
+SetMember
+Push register2, "LastFrameJumpPress", false
+SetMember
+Push "", 2, register2, "CharXscale"
+GetMember
+SetProperty
+SetTarget ""
+Push register2, "Camcenter", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+SetMember
+Push register2, "Controll", true
+SetMember
+Push register2, "CameraZoom", 100
+SetMember
+Push register2, "coursescale2", register14, 100
+Subtract
+SetMember
+Push register2, "coursescale", register2, "coursescale2"
+GetMember
+SetMember
+Push register2, "CameraZoom2", register2, "CameraZoom"
+GetMember
+SetMember
+Push register2, "CamYchange", 50
+SetMember
+Push register2, "CamXchange", 0.0
+SetMember
+Push register2, "StepSound", register2, "defaultstep"
+GetMember
+SetMember
+Push register2, "changestep", 0.0
+SetMember
+Push register2, "Fluddpow", register13
+SetMember
+Push register2, "CanSwitchFludd", true
+SetMember
+Push register2, "a"
+GetVariable
+Push "Maxzoomout"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc1412
+Push register2, "Maxzoomout", 50
+SetMember
+Jump loc1426
+loc1412:Push register2, "Maxzoomout", register2, "a"
+GetVariable
+Push "Maxzoomout"
+Add2
+GetMember
+SetMember
+loc1426:Push register2, "a"
+GetVariable
+Push "Maxzoomin"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc1452
+Push register2, "Maxzoomin", 200
+SetMember
+Jump loc1466
+loc1452:Push register2, "Maxzoomin", register2, "a"
+GetVariable
+Push "Maxzoomin"
+Add2
+GetMember
+SetMember
+loc1466:Push "_x", 0.0, "_y", 0.0, 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Stats", "Stats Clip", 4, register2, "attachMovie"
+CallMethod
+Pop
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Transition", register12, 4, register2, "attachMovie"
+CallMethod
+Pop
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "pointer", "Pointer", 4, register2, "attachMovie"
+CallMethod
+Pop
+Push register2, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc158c
+Push 1, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register2, "jumpspeed", register2, "Mariojumpspeed"
+GetMember
+SetMember
+loc158c:Push register2, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc15cc
+Push 4, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register2, "jumpspeed", register2, "Luigijumpspeed"
+GetMember
+SetMember
+loc15cc:Push register2, "AntiSquish", 0.0
+SetMember
+Push register2, "PlayingChar", register2, "CurrentPlayer"
+GetMember
+SetMember
+Push register11, true
+Equals2
+Not
+If loc195b
+Push register2, "Invincible", false
+SetMember
+Push register2, "Metal", false
+SetMember
+Push register2, "Invisible", false
+SetMember
+Push register2, "WingCap", false
+SetMember
+Push register2, "PowerTimer", 0.0
+SetMember
+Push register2, "a"
+GetVariable
+Push "MusicIntro"
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc1664
+Pop
+Push register2, "a"
+GetVariable
+Push "MusicIntro"
+Add2
+GetMember
+Push "None"
+StrictEquals
+Not
+loc1664:Not
+If loc17ea
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "a"
+GetVariable
+Push "MusicIntro"
+Add2
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc16ff
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc16ff:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "SongIntro", register2, "a"
+GetVariable
+Push "MusicIntro"
+Add2
+GetMember
+SetMember
+Push register2, "SongRepeat", register2, "a"
+GetVariable
+Push "Music"
+Add2
+GetMember
+SetMember
+Push register2, "PlayingIntro", true
+SetMember
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingIntro", false
+SetMember
+Push register1, "a"
+GetVariable
+Push "Music"
+Add2
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc17c8
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc17c8:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc195b
+loc17ea:Push register2, "PlayingIntro", false
+SetMember
+Push register2, "SongIntro", "None"
+SetMember
+Push register2, "SongRepeat", register2, "a"
+GetVariable
+Push "Music"
+Add2
+GetMember
+SetMember
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "a"
+GetVariable
+Push "Music"
+Add2
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc18a7
+Push 999, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc18a7:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingIntro", false
+SetMember
+Push register1, "a"
+GetVariable
+Push "Music"
+Add2
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc193e
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc193e:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+}
+loc195b:SetVariable
+Push "CharCode"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register1, "lastcoinsound", register1, "lastcoinsound"
+GetMember
+Decrement
+SetMember
+Push register1, "lastcoinsound", 0.0, register1, "lastcoinsound"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "StartY", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetMember
+Push register1, "StartX", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetMember
+Push register1, "Power", register1, "TotalPower"
+GetMember
+Push register1, "Power"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "Power", 0.0, register1, "Power"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "WaterAmount", register1, "TotalWater"
+GetMember
+Push register1, "WaterAmount"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "WaterAmount", 0.0, register1, "WaterAmount"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "Course"
+GetMember
+Push "_yscale", register1, "coursescale"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "_xscale", register1, "coursescale"
+GetMember
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_yscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_xscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_yscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_xscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_yscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 1
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_xscale", register1, "coursescale"
+GetMember
+Push 100
+Subtract
+Push 1
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "Waterpercent", register1, "WaterAmount"
+GetMember
+Push register1, "TotalWater"
+GetMember
+Divide
+Push 100
+Multiply
+SetMember
+Push register1, "Powerpercent", register1, "Power"
+GetMember
+Push register1, "TotalPower"
+GetMember
+Divide
+Push 100
+Multiply
+SetMember
+Push 0.0, register1, "KeyPlus"
+CallMethod
+Not
+If loc1c64
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 2
+Add2
+SetMember
+loc1c64:Push 0.0, register1, "KeyMinus"
+CallMethod
+Not
+If loc1c91
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 2
+Subtract
+SetMember
+loc1c91:Push register1, "coincount"
+GetMember
+Push 100
+Less2
+Not
+Not
+If loc1d8a
+Push register1, "coincount", register1, "coincount"
+GetMember
+Push 100
+Subtract
+SetMember
+Push register1, "CharLives", register1, "CharLives"
+GetMember
+Increment
+SetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "1up", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "1upAnimation", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc1c91
+loc1d8a:Push register1, "hpcoincount"
+GetMember
+Push 5
+Less2
+Not
+PushDuplicate
+Not
+If loc1db5
+Pop
+Push register1, "CharHP"
+GetMember
+Push 8
+Less2
+loc1db5:Not
+If loc1dee
+Push register1, "hpcoincount", register1, "hpcoincount"
+GetMember
+Push 5
+Subtract
+SetMember
+Push register1, "CharHP", register1, "CharHP"
+GetMember
+Increment
+SetMember
+Push register1, "hpcoinplay", true
+SetMember
+Jump loc1d8a
+loc1dee:Push register1, "hpcoincount", 5, register1, "hpcoincount"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "Invincible"
+GetMember
+Push true
+Equals2
+Not
+If loc1e33
+Push register1, "CharHP", register1, "CharHP"
+GetMember
+Increment
+SetMember
+loc1e33:Push register1, "CharHP", 8, register1, "CharHP"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "CharHP"
+GetMember
+Push 8
+Equals2
+Not
+If loc1e7e
+Push register1, "hpcoincount", 0.0
+SetMember
+loc1e7e:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push register1, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc1f1c
+Push register1, "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc1ec5
+Push "tall", 34
+SetVariable
+Jump loc1ed0
+loc1ec5:Push "tall", 40
+SetVariable
+loc1ed0:Push "attack"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc1ef0
+Pop
+Push "attackFrame"
+GetVariable
+Push "Dive"
+Equals2
+loc1ef0:Not
+If loc1f11
+Push "tall", 25
+SetVariable
+Push "wide", 8
+SetVariable
+Jump loc1f1c
+loc1f11:Push "wide", 10
+SetVariable
+loc1f1c:Push register1, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc1fab
+Push register1, "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc1f54
+Push "tall", 36
+SetVariable
+Jump loc1f5f
+loc1f54:Push "tall", 43
+SetVariable
+loc1f5f:Push "attack"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc1f7f
+Pop
+Push "attackFrame"
+GetVariable
+Push "Dive"
+Equals2
+loc1f7f:Not
+If loc1fa0
+Push "tall", 23
+SetVariable
+Push "wide", 8
+SetVariable
+Jump loc1fab
+loc1fa0:Push "wide", 9
+SetVariable
+loc1fab:SetTarget ""
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc1fdf
+Push 0.0, register1, "UnpausedCharEngine"
+CallMethod
+Pop
+Push register1, "Controll", true
+SetMember
+loc1fdf:Push register1, "Camcenter"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Equals2
+Not
+If loc214c
+Push "camYspeed", 0.0, register1, "Camcenter"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push register1, "CamYchange"
+GetMember
+Add2
+Push register1, "Camspeed"
+GetMember
+Divide
+SetVariable
+Push "camXspeed", 0.0, register1, "Camcenter"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push register1, "CamXchange"
+GetMember
+Add2
+Push register1, "Camspeed"
+GetMember
+Divide
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+Not
+If loc2097
+Push register1, "CamYchange", 80, register1, "CamYchange"
+GetMember
+Subtract
+Push 10
+Divide
+SetMember
+Jump loc20b3
+loc2097:Push register1, "CamYchange", 50, register1, "CamYchange"
+GetMember
+Subtract
+Push 10
+Divide
+SetMember
+loc20b3:Push register1, "CamXchange", 0.0, register1, "CamXchange"
+GetMember
+Subtract
+Push 10
+Divide
+SetMember
+Push "camYspeed", "camYspeed"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 4
+Divide
+Subtract
+SetVariable
+Push "camXspeed", "camXspeed"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 4
+Divide
+Subtract
+SetVariable
+Push register1, "currentCamY", register1, "Camcenter"
+GetMember
+Push "_y"
+GetMember
+SetMember
+Push register1, "currentCamX", register1, "Camcenter"
+GetMember
+Push "_x"
+GetMember
+SetMember
+Jump loc220e
+loc214c:Push "camYspeed", 0.0, register1, "Camcenter"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Camcenter"
+GetMember
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+Subtract
+Push register1, "Camspeed"
+GetMember
+Divide
+SetVariable
+Push "camXspeed", 0.0, register1, "Camcenter"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Camcenter"
+GetMember
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+Subtract
+Push register1, "Camspeed"
+GetMember
+Divide
+SetVariable
+Push register1, "currentCamY", register1, "Camcenter"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Camcenter"
+GetMember
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetMember
+Push register1, "currentCamX", register1, "Camcenter"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Camcenter"
+GetMember
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetMember
+loc220e:Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+Not
+If loc2239
+Pop
+Push register1, "Power"
+GetMember
+Push 100
+Less2
+Not
+loc2239:PushDuplicate
+Not
+If loc2256
+Pop
+Push register1, "WaterAmount"
+GetMember
+Push 0.0
+Greater
+loc2256:PushDuplicate
+Not
+If loc226c
+Pop
+Push register1, "Fluddpow"
+GetMember
+Push "T"
+Equals2
+loc226c:PushDuplicate
+Not
+If loc228b
+Pop
+Push register1, "Camcenter"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Equals2
+loc228b:PushDuplicate
+Not
+If loc22a1
+Pop
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+loc22a1:PushDuplicate
+Not
+If loc22b7
+Pop
+Push register1, "Controll"
+GetMember
+Push true
+Equals2
+loc22b7:Not
+If loc2305
+Push "camXspeed", 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+SetVariable
+Push "camXspeed", "camXspeed"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Subtract
+SetVariable
+loc2305:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc2341
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Flying"
+Equals2
+loc2341:Not
+If loc23bb
+Push "camXspeed", "camXspeed"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1.5
+Multiply
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 40
+Divide
+Subtract
+Subtract
+SetVariable
+Push "camYspeed", "camYspeed"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 1.5
+Multiply
+Subtract
+SetVariable
+loc23bb:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc23f7
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Lava"
+Equals2
+loc23f7:PushDuplicate
+Not
+If loc2416
+Pop
+Push register1, "Camcenter"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Equals2
+loc2416:Not
+If loc243d
+Push "camYspeed", 0.0, "", 1
+GetProperty
+Subtract
+Push 500
+Divide
+SetVariable
+loc243d:Push "camYspeed", "camYspeed"
+GetVariable
+Push 0.0, register1, "MaxCamspeed"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "camYspeed", "camYspeed"
+GetVariable
+Push register1, "MaxCamspeed"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "camXspeed", "camXspeed"
+GetVariable
+Push 0.0, register1, "MaxCamspeed"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "camXspeed", "camXspeed"
+GetVariable
+Push register1, "MaxCamspeed"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push register1, "Maxzoomin"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push register1, "Maxzoomout"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "CameraZoom2", register1, "CameraZoom2"
+GetMember
+Push register1, "CameraZoom"
+GetMember
+Push register1, "CameraZoom2"
+GetMember
+Subtract
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 20
+Divide
+Add2
+SetMember
+Push register1, "coursescale2", 1.01, 3, register1, "coursescale2"
+GetMember
+Push 3, register1, "groundFriction"
+CallMethod
+SetMember
+Push register1, "coursescale", register1, "coursescale2"
+GetMember
+Push register1, "CameraZoom2"
+GetMember
+Add2
+SetMember
+Push register1, "Camspeed"
+GetMember
+Push 1
+Greater
+Not
+If loc2a34
+Push true, register1, "screensizeY"
+GetMember
+Push 0.0, "camYspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Subtract
+Push 1
+Add2
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc2636
+Push "camYspeed", "camYspeed"
+GetVariable
+Push -1, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc2636:Push true, 0.0, 0.0, "camYspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Subtract
+Push 1
+Subtract
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc26ae
+Pop
+Push register1, "Camspeed"
+GetMember
+Push 1
+Greater
+loc26ae:Not
+If loc26d3
+Push "camYspeed", "camYspeed"
+GetVariable
+Push 1, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+loc26d3:Push true, register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 0.0, "camXspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Subtract
+Push 1
+Add2
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc2756
+Push "camXspeed", "camXspeed"
+GetVariable
+Push -1, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc2756:Push true, register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 0.0, 0.0, "camXspeed"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Subtract
+Push 1
+Subtract
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc27da
+Push "camXspeed", "camXspeed"
+GetVariable
+Push 1, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+loc27da:Push "count", 0.0
+SetVariable
+loc27e9:Push true, register1, "screensizeY"
+GetMember
+Push "count"
+GetVariable
+Subtract
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc2853
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 50
+Greater
+Not
+If loc284e
+Jump loc2853
+loc284e:Jump loc27e9
+loc2853:Push 0.0, "count"
+GetVariable
+Push 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+loc287f:Push true, "count"
+GetVariable
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc28e0
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 50
+Greater
+Not
+If loc28db
+Jump loc28e0
+loc28db:Jump loc287f
+loc28e0:Push 0.0, 0.0, "count"
+GetVariable
+Subtract
+Push 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+loc2916:Push true, register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push "count"
+GetVariable
+Subtract
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc2980
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 50
+Greater
+Not
+If loc297b
+Jump loc2980
+loc297b:Jump loc2916
+loc2980:Push "count"
+GetVariable
+Push 0.0, 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+loc29ac:Push true, register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push "count"
+GetVariable
+Push 3, register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc2a0d
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 50
+Greater
+Not
+If loc2a08
+Jump loc2a0d
+loc2a08:Jump loc29ac
+loc2a0d:Push 0.0, "count"
+GetVariable
+Subtract
+Push 0.0, 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+loc2a34:Push register1, "nullCam"
+GetMember
+Not
+Push true
+Equals2
+Not
+If loc2acd
+Push "camYspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1
+Less2
+Not
+If loc2a7e
+Push "camYspeed", 0.0
+SetVariable
+loc2a7e:Push "camXspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1
+Less2
+Not
+If loc2ab3
+Push "camXspeed", 0.0
+SetVariable
+loc2ab3:Push "camXspeed"
+GetVariable
+Push "camYspeed"
+GetVariable
+Push 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+loc2acd:Push register1, "Camspeed", 10
+SetMember
+Push register1, "MaxCamspeed", 1200
+SetMember
+Push register1, "nullCam", false
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+SetMember
+}
+SetVariable
+Push "StartCreditsCourse"
+DefineFunction2 "", 6, 11, false, true, true, false, true, false, true, false, false, 2, "a", 4, "b", 3, "c", 6, "d", 5, "e", 0, "f" {
+Push register1, "playingcourse", register2
+SetMember
+Push register1, "Starnamenum"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc2b56
+Push register1, "AreaTextAppear", true
+SetMember
+loc2b56:Push register1, "CinemaMessage", ""
+SetMember
+Push register1, "CinemaMessageFrame", 1
+SetMember
+Push register1, "TextHint", ""
+SetMember
+Push register1, "ToadMessage", ""
+SetMember
+Push register1, register2, "Gravity"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc2ba9
+Push register1, "gravity", 1
+SetMember
+Jump loc2bb9
+loc2ba9:Push register1, "gravity", register1, register2, "Gravity"
+Add2
+GetMember
+SetMember
+loc2bb9:Push register1, register2, "defaultstep"
+Add2
+GetMember
+Push undefined
+Equals2
+Not
+If loc2bde
+Push register1, "defaultstep", "Mario-Step"
+SetMember
+Jump loc2bee
+loc2bde:Push register1, "defaultstep", register1, register2, "defaultstep"
+Add2
+GetMember
+SetMember
+loc2bee:Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "FarBackground", register1, register2, "FarBackground"
+Add2
+GetMember
+Push 4, register1, "attachMovie"
+CallMethod
+Pop
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "BGCourse", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "BGCourse"
+GetMember
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 10
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 10
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "BGCourse"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register1, register2, "Background"
+Add2
+GetMember
+Push 4, register1, "BGCourse"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "MidBackground", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "MidBackground"
+GetMember
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 5
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 5
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "MidBackground"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register1, register2, "MidBackground"
+Add2
+GetMember
+Push 4, register1, "MidBackground"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "BGCloseCourse", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "BGCloseCourse"
+GetMember
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_x", 0.0, register4
+Subtract
+Push 2
+Divide
+Push "_y", 0.0, register3
+Subtract
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "BGCloseCourse"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BG", register1, register2, "CloseBackground"
+Add2
+GetMember
+Push 4, register1, "BGCloseCourse"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Course", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+SetMember
+Push register1, "Course"
+GetMember
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+SetMember
+Push 0.0, register4
+Subtract
+StoreRegister 4
+Pop
+Push 0.0, register3
+Subtract
+StoreRegister 3
+Pop
+Push 0.0, register6
+Subtract
+StoreRegister 6
+Pop
+Push 0.0, register5
+Subtract
+StoreRegister 5
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Puddle", register2, "Puddle"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Ice", register2, "Ice"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BackGFX", register2, "BackGFX"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Platforms", register2, "Platforms"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BPlatforms", register2, "BPlatforms"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Water", register2, "Water"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_visible", false, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Lava", register2, "Lava"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, 2
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "FrontGFX", register2, "FrontGFX"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Push undefined
+Equals2
+Not
+If loc3210
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "FrontGFX", 2, register1, "Course"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x", register4
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y", register3
+SetMember
+loc3210:Push "_x", register4, "_y", register3, "_alpha", 0.0, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Edge", register2, "Edge"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_x", register4, "_y", register3, "_alpha", 0.0, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "CamEdge", register2, "CamEdge"
+Add2
+Push 4, register1, "Course"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push 0.0, register1, "Course"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Enemyhurt", 2, register1, "Course"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_x", register4
+SetMember
+Push register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_y", register3
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push register1, "CreditsQuiet", true
+SetMember
+Push register1, "CreditsCamFirstFrame", 0.0
+SetMember
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CreditsEnterFrame"
+CallMethod
+Pop
+}
+SetMember
+}
+SetVariable
+Push "CreditsEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "_yscale", register1, "CreditsCourseScaleY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "_xscale", register1, "CreditsCourseScaleX"
+GetMember
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_yscale", register1, "CreditsCourseScaleY"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_xscale", register1, "CreditsCourseScaleX"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_yscale", register1, "CreditsCourseScaleY"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_xscale", register1, "CreditsCourseScaleX"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_y", register1, "CreditsCourseScaleY"
+GetMember
+Push 100
+Subtract
+Push 1
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_x", register1, "CreditsCourseScaleX"
+GetMember
+Push 100
+Subtract
+Push 1
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "coursescale", register1, "CreditsCourseScaleY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+SetMember
+Push register1, "FarBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+Push 100
+Subtract
+Push 10
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "FarBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+Push 100
+Subtract
+Push 10
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+Push 100
+Subtract
+Push 5
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+Push 100
+Subtract
+Push 3
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+Push 100
+Subtract
+Push 3
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "CreditsCourseY"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "CreditsCourseX"
+GetMember
+Push 100
+Subtract
+Push 2
+Divide
+Push 100
+Add2
+SetMember
+Push register1, "currentCamX", 0.0
+SetMember
+Push register1, "currentCamY", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "_rotation", register1, "CreditsCourseRot"
+GetMember
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "_rotation", register1, "CreditsCourseRot"
+GetMember
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "_rotation", register1, "CreditsCourseRot"
+GetMember
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "_rotation", register1, "CreditsCourseRot"
+GetMember
+SetMember
+Push register1, "FarBackground"
+GetMember
+Push "_rotation", register1, "CreditsCourseRot"
+GetMember
+SetMember
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "RemoveCreditsCourse"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CreditsQuiet", false
+SetMember
+Push register1, "Course"
+GetMember
+Push 1, register1, "Course"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "BGCourse"
+GetMember
+Push 1, register1, "BGCourse"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "MidBackground"
+GetMember
+Push 1, register1, "MidBackground"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "BGCloseCourse"
+GetMember
+Push 1, register1, "BGCloseCourse"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "FarBackground"
+GetMember
+Push 1, register1, "FarBackground"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "onEnterFrame", null
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "playedStepSound", ""
+SetMember
+Push "_root"
+GetVariable
+Push "playWalkSound"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "playedStepSound"
+GetMember
+Push register2, "StepSound"
+GetMember
+Equals2
+Not
+Not
+If loc39f0
+Push register2, "playedStepSound", register2, "StepSound"
+GetMember
+SetMember
+Push register2, "walksound", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "StepSound"
+GetMember
+Push 1, register2, "walksound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+loc39f0:Push 1, 0.0, 2, register2, "walksound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "walksound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "panX", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 1
+Multiply
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -100, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "panX"
+GetVariable
+Push 1, register2, "walksound"
+GetMember
+Push "setPan"
+CallMethod
+Pop
+}
+SetMember

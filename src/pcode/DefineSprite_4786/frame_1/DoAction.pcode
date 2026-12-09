@@ -1,0 +1,32 @@
+ConstantPool "_root", "L5VolErupt", "L5VolStar"
+Stop
+Push "_root"
+GetVariable
+Push "L5VolErupt"
+GetMember
+Push true
+Equals2
+Not
+If loc004d
+Push "_root"
+GetVariable
+Push "L5VolStar", false
+SetMember
+Play
+Jump loc0080
+loc004d:Push "_root"
+GetVariable
+Push "L5VolErupt", false
+SetMember
+Push "_root"
+GetVariable
+Push "L5VolStar"
+GetMember
+Push true
+Equals2
+Not
+If loc007f
+GoToLabel "End"
+Jump loc0080
+loc007f:Stop
+loc0080:

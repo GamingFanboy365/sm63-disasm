@@ -1,0 +1,25 @@
+ConstantPool "_root", "RedCoins", "coindata", "playingcourse", "coinnum", "invis"
+Push "_root"
+GetVariable
+Push "RedCoins"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc0082
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Push "invis", false
+SetVariable
+loc0082:

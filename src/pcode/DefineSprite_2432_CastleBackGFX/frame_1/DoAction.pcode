@@ -1,0 +1,212 @@
+ConstantPool "_root", "StopBGsong", "Fluddpow", "", "Restartcoins", "SaveFluddH", "SaveFluddR", "SaveFluddT", "Playinglevel", "Starnamenum", "Castle Grounds:\r<i>Outside the Castle</i>", "AreaTextClipF", "color", "TotalStars", "Math", "round", "color2", "abs", "myColor", "this", "Color", "colorTrans", "Object", "ra", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "setTransform", "onEnterFrame", "CheatCastleRestore", "max", "min"
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "SaveFluddH", false
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddR", false
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddT", false
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "Playinglevel", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Starnamenum", 0.0
+SetMember
+Push 35, "Castle Grounds:\r<i>Outside the Castle</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "color", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 1.5
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 25
+Add2
+SetVariable
+Push "color2", 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "myColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+SetVariable
+Push "colorTrans", 0.0, "Object"
+NewObject
+SetVariable
+Push "colorTrans", "ra", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "rb", 0.0, "ga", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "gb", 0.0, "ba", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 10, false, true, true, false, true, false, true, false, false {
+Push "color", "color"
+GetVariable
+Push register1, "TotalStars"
+GetMember
+Push 1.5
+Multiply
+Push 25
+Add2
+Push "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 7
+Divide
+Add2
+SetVariable
+Push register1, "CheatCastleRestore"
+GetMember
+Push true
+Equals2
+Not
+If loc03c2
+Push "color", 100
+SetVariable
+loc03c2:Push "color", 0.0, "color"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "color", 100, "color"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "color2", 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "colorTrans", "ra", "color"
+GetVariable
+Push 0.75
+Multiply
+Push 25
+Add2
+Push "color2"
+GetVariable
+Push 5
+Divide
+Subtract
+Push "rb", 0.0, "ga", "color"
+GetVariable
+Push 0.9
+Multiply
+Push 10
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "gb", 0.0, "ba", "color"
+GetVariable
+Push 0.9
+Multiply
+Push 10
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+}
+SetVariable

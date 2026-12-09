@@ -1,0 +1,164 @@
+ConstantPool "rotation", "speed", "Math", "random", "explodesize", "small", "color", "ra", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "explodecolor", "bounce", "bounceboost", "follow", "bouncemax", "frame", "lifetime", "_root", "framerate", "clip", "gotoAndStop", "bouncecount", "count", "myColor", "this", "Color", "colorTrans", "Object", "setTransform", "", "yspeed", "angleToRadians", "sin", "xspeed", "cos"
+Push "rotation"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc013b
+Push "rotation", 0.0
+SetVariable
+loc013b:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0173
+Push "speed", 5, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Add2
+SetVariable
+loc0173:Push "explodesize"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018c
+Push "explodesize", "small"
+SetVariable
+loc018c:Push "color"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01f1
+Push "color", "ra", 100, "rb", 0.0, "ga", 100, "gb", 0.0, "ba", 100, "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+loc01f1:Push "explodecolor"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0256
+Push "explodecolor", "ra", 100, "rb", 0.0, "ga", 100, "gb", 0.0, "ba", 100, "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+loc0256:Push "bounce"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc026f
+Push "bounce", false
+SetVariable
+loc026f:Push "bounceboost"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc028f
+Push "bounceboost", 0.0
+SetVariable
+loc028f:Push "follow"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02a8
+Push "follow", false
+SetVariable
+loc02a8:Push "bouncemax"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02c4
+Push "bouncemax", 3
+SetVariable
+loc02c4:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02e0
+Push "frame", 1
+SetVariable
+loc02e0:Push "lifetime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0309
+Push "lifetime", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 3
+Multiply
+SetVariable
+loc0309:Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "bouncecount", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "myColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+SetVariable
+Push "colorTrans", 0.0, "Object"
+NewObject
+SetVariable
+Push "colorTrans", "color"
+GetVariable
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "", 10, "rotation"
+GetVariable
+SetProperty
+Push "yspeed", 0.0, "rotation"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "xspeed", 0.0, "rotation"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Subtract
+Push "speed"
+GetVariable
+Multiply
+SetVariable

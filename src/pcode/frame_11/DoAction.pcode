@@ -1,0 +1,641 @@
+ConstantPool "_root", "Restartcoins", "coi", "RecordCoin", "Playinglevel", "sta", "starname", "", "stardescription", "i", "StarCoin", "starcount", "Star", "Fluddpow", "StartCourse", "Selected", "Math", "min", "count", "kingBombdefeated", "kingBoodefeated", "lvl4GreenSwitch", "lvl4YellowSwitch", "lvl4BooMessage", "lvl4keyA", "lvl4keyB", "L5VolErupt", "L5VolStar", "lestpressed", "keytimer", "onEnterFrame", "max", "r", "Key", "isDown", "l", "Coursename", "gotoAndStop", "star1", "starnum", "star2", "star3", "star4", "star5", "FluddH", "FluddR", "FluddT", "Mariosound", "Sound", "CurrentPlayer", "Luigi", "Luigi - Okey", "attachSound", "Mario", "Mario-LetsGo", "start", "MarioVolume", "setVolume", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "Transition", "Whiteout", "attachMovie", "Starnamenum", "Starnum", "removeMovieClip", "Fromwhite", "-1", "StartNewCourse"
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "coi", "_root"
+GetVariable
+Push "RecordCoin", "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Add2
+GetMember
+SetVariable
+Push "sta", 0.0
+SetVariable
+Push "starname", ""
+SetVariable
+Push "stardescription", ""
+SetVariable
+Push "i", 1
+SetVariable
+loc02f0:Push "i"
+GetVariable
+Push 7
+Less2
+Not
+If loc035c
+Push "_root"
+GetVariable
+Push "StarCoin"
+GetMember
+Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 6
+Multiply
+Push 6
+Subtract
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc034d
+Push "sta", "sta"
+GetVariable
+Increment
+SetVariable
+loc034d:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc02f0
+loc035c:Push "starcount", 0.0
+SetVariable
+Push "i", 0.0
+SetVariable
+loc037a:Push "i"
+GetVariable
+Push 6
+Less2
+Not
+If loc03ee
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc03df
+Push "starcount", "starcount"
+GetVariable
+Push 1
+Add2
+SetVariable
+loc03df:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc037a
+loc03ee:Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "StartCourse", false
+SetMember
+Push "_root"
+GetVariable
+Push "Selected", 1
+SetMember
+Push "i", 1
+SetVariable
+loc0426:Push "i"
+GetVariable
+Push 6
+Less2
+Not
+If loc04d5
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+Not
+If loc04c1
+Push "_root"
+GetVariable
+Push "Selected", "i"
+GetVariable
+Push 1
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Selected", 5, "_root"
+GetVariable
+Push "Selected"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Jump loc04c6
+loc04c1:Jump loc04d5
+loc04c6:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0426
+loc04d5:Push "count", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 1
+Equals2
+Not
+If loc050d
+Push "_root"
+GetVariable
+Push "kingBombdefeated", false
+SetMember
+loc050d:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 4
+Equals2
+Not
+If loc057c
+Push "_root"
+GetVariable
+Push "kingBoodefeated", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl4GreenSwitch", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl4YellowSwitch", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl4BooMessage", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl4keyA", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl4keyB", false
+SetMember
+loc057c:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 5
+Equals2
+Not
+If loc05b3
+Push "_root"
+GetVariable
+Push "L5VolErupt", false
+SetMember
+Push "_root"
+GetVariable
+Push "L5VolStar", false
+SetMember
+loc05b3:Push "lestpressed", ""
+SetVariable
+Push "keytimer", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push "keytimer", "keytimer"
+GetVariable
+Decrement
+SetVariable
+Push "keytimer", 0.0, "keytimer"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "lestpressed"
+GetVariable
+Push "r"
+Equals2
+PushDuplicate
+Not
+If loc0632
+Pop
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+loc0632:Not
+If loc0640
+Push "lestpressed", ""
+SetVariable
+loc0640:Push "lestpressed"
+GetVariable
+Push "l"
+Equals2
+PushDuplicate
+Not
+If loc066b
+Pop
+Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+loc066b:Not
+If loc0679
+Push "lestpressed", ""
+SetVariable
+loc0679:Push "starcount"
+GetVariable
+Push 1
+Less2
+Not
+PushDuplicate
+Not
+If loc06b8
+Pop
+Push "keytimer"
+GetVariable
+Push 0.0
+Greater
+Not
+PushDuplicate
+If loc06b8
+Pop
+Push "lestpressed"
+GetVariable
+Push ""
+Equals2
+loc06b8:Not
+If loc0976
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+Not
+If loc06f3
+Pop
+Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+loc06f3:Not
+If loc082e
+Push "keytimer", 15
+SetVariable
+Push "lestpressed", "r"
+SetVariable
+Push register2, "Selected"
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc0757
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push 1
+Add2
+GetMember
+Push true
+Equals2
+loc0757:Not
+If loc0770
+Push register2, "Selected", register2, "Selected"
+GetMember
+Increment
+SetMember
+Jump loc082e
+loc0770:Push "i", register2, "Selected"
+GetMember
+Push 1
+Add2
+SetVariable
+loc0784:Push "i"
+GetVariable
+Push 6
+Less2
+Not
+If loc082e
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0809
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Push 1
+Subtract
+Add2
+GetMember
+Push true
+Equals2
+loc0809:Not
+If loc081f
+Push register2, "Selected", "i"
+GetVariable
+SetMember
+Jump loc082e
+loc081f:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0784
+loc082e:Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+Not
+If loc0863
+Pop
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+loc0863:Not
+If loc0976
+Push "keytimer", 15
+SetVariable
+Push "lestpressed", "l"
+SetVariable
+Push "i", register2, "Selected"
+GetMember
+Push 1
+Subtract
+SetVariable
+loc0890:Push "i"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0976
+Push "i"
+GetVariable
+Push 1
+StrictEquals
+Not
+Not
+If loc095a
+Push "i"
+GetVariable
+Push register2, "Selected"
+GetMember
+StrictEquals
+Not
+Not
+If loc0955
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Add2
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc093f
+Pop
+Push register2, "Star"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push "i"
+GetVariable
+Push 1
+Subtract
+Add2
+GetMember
+loc093f:Not
+If loc0955
+Push register2, "Selected", "i"
+GetVariable
+SetMember
+Jump loc0976
+loc0955:Jump loc0967
+loc095a:Push register2, "Selected", 1
+SetMember
+loc0967:Push "i", "i"
+GetVariable
+Decrement
+SetVariable
+Jump loc0890
+loc0976:Push register2, "Selected", 1, register2, "Selected"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register2, "Selected", 5, register2, "Selected"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register2, "Playinglevel"
+GetMember
+Push 1, register2, "Coursename"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register2, "star1"
+GetMember
+Push "starnum", 1
+SetMember
+Push register2, "star2"
+GetMember
+Push "starnum", 2
+SetMember
+Push register2, "star3"
+GetMember
+Push "starnum", 3
+SetMember
+Push register2, "star4"
+GetMember
+Push "starnum", 4
+SetMember
+Push register2, "star5"
+GetMember
+Push "starnum", 5
+SetMember
+Push register2, "FluddH", true
+SetMember
+Push register2, "FluddR", true
+SetMember
+Push register2, "FluddT", true
+SetMember
+Push register2, "StartCourse"
+GetMember
+Push true
+Equals2
+Not
+If loc0c0d
+Push "count"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc0b78
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc0abe
+Push "Luigi - Okey", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+loc0abe:Push register2, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc0ae8
+Push "Mario-LetsGo", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+loc0ae8:Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Transition", "Whiteout", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0b78:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc0c0d
+Push register2, "Starnamenum", register2, "Playinglevel"
+GetMember
+Push 5
+Multiply
+Push 5
+Subtract
+Push register2, "Starnum"
+GetMember
+Add2
+SetMember
+Push register2, "Transition"
+GetMember
+Push 1, register2, "Transition"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push "Fromwhite", false, register2, "Playinglevel"
+GetMember
+Push "-1"
+Add2
+Push 3, register2, "StartNewCourse"
+CallMethod
+Pop
+}
+loc0c0d:SetVariable

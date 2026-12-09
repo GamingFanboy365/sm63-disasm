@@ -1,0 +1,14 @@
+ConstantPool "_parent", "movedir", "gotoAndStop"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "movedir"
+GetMember
+Push 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

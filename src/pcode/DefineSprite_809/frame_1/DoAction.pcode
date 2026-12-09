@@ -1,0 +1,116 @@
+ConstantPool "al", "sc", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "", "onMouseDown", "LOW", "MEDIUM", "HIGH", "BGquality"
+Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00bd
+Push "al", 100
+SetVariable
+Push "sc", 100
+SetVariable
+Jump loc00d3
+loc00bd:Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+loc00d3:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 100
+Equals2
+Not
+If loc0232
+Push "LOW"
+GetVariable
+Push "sc"
+GetMember
+Push 120
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc019e
+Pop
+Push "MEDIUM"
+GetVariable
+Push "sc"
+GetMember
+Push 120
+StrictEquals
+Not
+loc019e:PushDuplicate
+Not
+If loc01bc
+Pop
+Push "HIGH"
+GetVariable
+Push "sc"
+GetMember
+Push 120
+StrictEquals
+Not
+loc01bc:Not
+If loc0232
+Push "", 2, 110
+SetProperty
+Push "", 3, 110
+SetProperty
+Push register1, "BGquality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc0205
+Push register1, "BGquality", "MEDIUM"
+SetMember
+Jump loc0232
+loc0205:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc0228
+Push register1, "BGquality", "HIGH"
+SetMember
+Jump loc0232
+loc0228:Push register1, "BGquality", "LOW"
+SetMember
+}
+loc0232:SetVariable

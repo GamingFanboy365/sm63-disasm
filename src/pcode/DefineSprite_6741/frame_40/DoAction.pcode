@@ -1,0 +1,41 @@
+ConstantPool "_root", "Course", "BackGFX", "_currentframe", "onEnterFrame", "playpause", "count", "waittime"
+PrevFrame
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_currentframe"
+GetMember
+Push 6
+Less2
+Not
+Not
+If loc0084
+Stop
+Push "onEnterFrame", null
+SetVariable
+Jump loc00c5
+loc0084:Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+Not
+If loc00a6
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc00a6:Push "count"
+GetVariable
+Push "waittime"
+GetVariable
+Greater
+Not
+If loc00c5
+GoToLabel "restart"
+Play
+loc00c5:

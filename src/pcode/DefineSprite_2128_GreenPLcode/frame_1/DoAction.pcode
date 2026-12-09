@@ -1,0 +1,26 @@
+ConstantPool "scale", ""
+Push "scale"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0031
+Push "", 2, 100
+SetProperty
+loc0031:Push "scale"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0056
+Push "", 2, 150
+SetProperty
+loc0056:Push "scale"
+GetVariable
+Push 3
+Equals2
+Not
+If loc007b
+Push "", 2, 200
+SetProperty
+loc007b:Stop

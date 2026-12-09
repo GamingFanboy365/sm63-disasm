@@ -1,0 +1,44 @@
+ConstantPool "count", "onEnterFrame", "Math", "min", "PauseGame", "Course", "Char", "yspeed", "max", "CameraZoom", "Maxzoomin"
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+Push "count", 7, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push "count"
+GetVariable
+Add2
+SetMember
+Push register1, "Maxzoomin", 200
+SetMember
+}
+SetVariable

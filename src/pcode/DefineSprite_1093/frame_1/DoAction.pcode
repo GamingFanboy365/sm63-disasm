@@ -1,0 +1,209 @@
+ConstantPool "frame", "onEnterFrame", "PauseGame", "oldframe", "Course", "Char", "xspeed", "Math", "abs", "count", "playWalkSound", "Ice", "Key", "isDown", "round", "CharHP"
+Push "frame", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc034f
+Push "oldframe", "frame"
+GetVariable
+SetVariable
+Push "frame", "frame"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1
+Less2
+Not
+If loc0110
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc011f
+loc0110:Push "count", 0.0
+SetVariable
+loc011f:Push "frame"
+GetVariable
+Push 10
+Greater
+PushDuplicate
+Not
+If loc0146
+Pop
+Push "frame"
+GetVariable
+Push 20
+Greater
+Not
+loc0146:PushDuplicate
+Not
+If loc0176
+Pop
+Push "oldframe"
+GetVariable
+Push 10
+Greater
+PushDuplicate
+Not
+If loc0175
+Pop
+Push "oldframe"
+GetVariable
+Push 20
+Greater
+Not
+loc0175:Not
+loc0176:PushDuplicate
+If loc01d4
+Pop
+Push "frame"
+GetVariable
+Push 50
+Greater
+PushDuplicate
+Not
+If loc01a4
+Pop
+Push "frame"
+GetVariable
+Push 60
+Greater
+Not
+loc01a4:PushDuplicate
+Not
+If loc01d4
+Pop
+Push "oldframe"
+GetVariable
+Push 50
+Greater
+PushDuplicate
+Not
+If loc01d3
+Pop
+Push "oldframe"
+GetVariable
+Push 60
+Greater
+Not
+loc01d3:Not
+loc01d4:Not
+If loc01ec
+Push 0.0, register1, "playWalkSound"
+CallMethod
+Pop
+loc01ec:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Ice"
+GetMember
+Push true
+Equals2
+Not
+If loc028f
+Push "frame", "frame"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Divide
+Subtract
+SetVariable
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc0261
+Push "frame", "frame"
+GetVariable
+Push 3
+Add2
+SetVariable
+loc0261:Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc028f
+Push "frame", "frame"
+GetVariable
+Push 3
+Subtract
+SetVariable
+loc028f:Push "count"
+GetVariable
+Push 92
+Less2
+Not
+If loc02d6
+Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Multiply
+Push 1
+Divide
+GotoFrame2 false, false
+Jump loc0304
+loc02d6:Push register1, "CharHP"
+GetMember
+Push 3
+Greater
+Not
+Not
+If loc02fc
+GoToLabel "Idle2"
+Jump loc0304
+loc02fc:GoToLabel "Idle"
+loc0304:Push "frame"
+GetVariable
+Push 80
+Less2
+Not
+Not
+If loc0325
+Push "frame", 1
+SetVariable
+loc0325:Push "frame"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc034a
+Push "frame", 80
+SetVariable
+loc034a:Jump loc0350
+loc034f:Stop
+}
+loc0350:SetVariable

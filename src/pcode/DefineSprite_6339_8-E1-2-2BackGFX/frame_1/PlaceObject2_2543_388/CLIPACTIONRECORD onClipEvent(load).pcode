@@ -1,0 +1,114 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "...Hello ", "_root", "CurrentPlayer", ", How are you?", "M1Sta", "BP", "M1End", "M2Moo", "Confused", "M2Txt", "...What... What you say??", "M2Sta", "M2End", "M3Moo", "Shocked", "M3Txt", "...Huh?  You mean we are both standing 100\'s of feet off the ground on a floating cloud?!?!", "M3Sta", "M3End", "M4Moo", "M4Txt", "..........................................How did I end up here?!?!?!", "M4Sta", "M4End", "M5Moo", "M5Txt", "M5Sta", "M5End", "M6Moo", "M6Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints...", "M6Sta", "M6End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "...Hello ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+Push ", How are you?"
+Add2
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Confused"
+SetVariable
+Push "M2Txt", "...What... What you say??"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Shocked"
+SetVariable
+Push "M3Txt", "...Huh?  You mean we are both standing 100\'s of feet off the ground on a floating cloud?!?!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Shocked"
+SetVariable
+Push "M4Txt", "..........................................How did I end up here?!?!?!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", undefined
+SetVariable
+Push "M5Txt", undefined
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints..."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

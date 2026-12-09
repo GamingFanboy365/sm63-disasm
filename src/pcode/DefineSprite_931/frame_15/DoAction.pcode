@@ -1,0 +1,40 @@
+ConstantPool "_parent", "attack", "_x", "_xscale"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "attack", false
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 100
+Divide
+Add2
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember

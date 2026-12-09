@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 50
+Less2
+Not
+Not
+If loc003e
+Push "cannonsetup", true
+SetVariable
+loc003e:

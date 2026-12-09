@@ -1,0 +1,35 @@
+ConstantPool "X", "onEnterFrame", "bg1", "_x", "bg2"
+Push "X", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "X", "X"
+GetVariable
+Decrement
+SetVariable
+Push "bg1"
+GetVariable
+Push "_x", "X"
+GetVariable
+SetMember
+Push "bg2"
+GetVariable
+Push "_x", "X"
+GetVariable
+Push 450
+Add2
+SetMember
+Push "X"
+GetVariable
+Push -450
+Greater
+Not
+Not
+If loc0094
+Push "X", "X"
+GetVariable
+Push 450
+Add2
+SetVariable
+}
+loc0094:SetVariable

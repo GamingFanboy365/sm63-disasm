@@ -1,0 +1,216 @@
+ConstantPool "", "aa", "txt", "txt2", "num", "bz", "_alpha", "onEnterFrame", "ToadMessage", "lasttm", "length", " \r ", "i", "charAt", "KeyZ"
+Push "", 6, 0.0
+SetProperty
+Push "aa", 0.0
+SetVariable
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push "num", 0.0
+SetVariable
+Push "bz"
+GetVariable
+Push "aa", 0.0
+SetMember
+Push "bz"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 6, "", 6
+GetProperty
+Push "aa"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 4
+Divide
+Add2
+SetProperty
+Push register1, "ToadMessage"
+GetMember
+Push ""
+Equals2
+Not
+If loc012c
+Push "aa", 0.0
+SetVariable
+Jump loc0137
+loc012c:Push "aa", 100
+SetVariable
+loc0137:Push "bz"
+GetVariable
+Push "_alpha", "bz"
+GetVariable
+Push "_alpha"
+GetMember
+Push "bz"
+GetVariable
+Push "aa"
+GetMember
+Push "bz"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+Push "", 6
+GetProperty
+Push 98
+Greater
+Not
+If loc0376
+Push "lasttm"
+GetVariable
+Push register1, "ToadMessage"
+GetMember
+StrictEquals
+Not
+Not
+If loc01ea
+Push "num", 0.0
+SetVariable
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push register1, "ToadMessage"
+GetMember
+Push "length"
+GetMember
+Push 40
+Less2
+Not
+If loc01ea
+Push "txt2", "txt2"
+GetVariable
+Push " \r "
+Add2
+SetVariable
+loc01ea:Push "i", 0.0
+SetVariable
+loc01f9:Push "i"
+GetVariable
+Push 2
+Less2
+Not
+If loc0298
+Push "num"
+GetVariable
+Push register1, "ToadMessage"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc027e
+Push "txt", "txt"
+GetVariable
+Push "num"
+GetVariable
+Push 1, register1, "ToadMessage"
+GetMember
+Push "charAt"
+CallMethod
+Add2
+SetVariable
+Push "txt2", "txt2"
+GetVariable
+Push "num"
+GetVariable
+Push 1, register1, "ToadMessage"
+GetMember
+Push "charAt"
+CallMethod
+Add2
+SetVariable
+Push "num", "num"
+GetVariable
+Increment
+SetVariable
+Jump loc0289
+loc027e:Push "txt", register1, "ToadMessage"
+GetMember
+SetVariable
+loc0289:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01f9
+loc0298:Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+Not
+If loc031f
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push register1, "ToadMessage"
+GetMember
+Push "length"
+GetMember
+Push 40
+Less2
+Not
+If loc02f1
+Push "txt2", "txt2"
+GetVariable
+Push " \r "
+Add2
+SetVariable
+loc02f1:Push "txt", register1, "ToadMessage"
+GetMember
+SetVariable
+Push "txt2", "txt2"
+GetVariable
+Push register1, "ToadMessage"
+GetMember
+Add2
+SetVariable
+Push "num", register1, "ToadMessage"
+GetMember
+Push "length"
+GetMember
+SetVariable
+loc031f:Push "num"
+GetVariable
+Push register1, "ToadMessage"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+Not
+If loc0351
+Push "bz"
+GetVariable
+Push "aa", 100
+SetMember
+Jump loc0366
+loc0351:Push "bz"
+GetVariable
+Push "aa", 0.0
+SetMember
+loc0366:Push "lasttm", register1, "ToadMessage"
+GetMember
+SetVariable
+Jump loc0399
+loc0376:Push "", 6
+GetProperty
+Push 2
+Greater
+Not
+Not
+If loc0399
+Push "txt", ""
+SetVariable
+}
+loc0399:SetVariable

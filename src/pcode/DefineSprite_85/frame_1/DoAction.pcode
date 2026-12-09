@@ -1,0 +1,18 @@
+ConstantPool "", "onEnterFrame"
+Stop
+Push "", 6, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc005e
+GotoFrame 0
+Jump loc0063
+loc005e:GotoFrame 1
+}
+loc0063:SetVariable

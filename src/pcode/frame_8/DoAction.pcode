@@ -1,0 +1,77 @@
+ConstantPool "_root", "bgsong", "stop", "this", "Sound", "FileSelectSong-Intro", "attachSound", "start", "BgVolume", "setVolume", "onSoundComplete", "FileSelectSong-Repeat", "RemoveCreditsCourse", "Title", "removeMovieClip"
+Stop
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "FileSelectSong-Intro", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "FileSelectSong-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+NextFrame
+Push 0.0, "_root"
+GetVariable
+Push "RemoveCreditsCourse"
+CallMethod
+Pop
+Push 0.0, "Title"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop

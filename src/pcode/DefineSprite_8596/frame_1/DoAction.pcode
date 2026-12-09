@@ -1,0 +1,1077 @@
+ConstantPool "gridframe", "_root", "GridYSize", "GridXSize", "MaxY", "MaxX", "MinY", "MinX", "Y", "X", "Check", "hold", "_ymouse", "_xmouse", "hitTest", "clicktime", "Math", "round", "Function", "_xscale", "_yscale", "CheckClick", "CheckUp", "Functionup", "i", "LDItemNum", "LDItemArray", "39", "40", "Scene2", "Item", "_x", "_y", "TileArray", "length", "BlankTile", "unshift", "Functiondp", "push", "Functionlp", "array", "Functionrp", "Functionum", "shift", "Functiondm", "pop", "Functionlm", "Functionrm", "onEnterFrame", "min", "max", "gfx", "clip", "xx", "x: ", "yy", "y: ", "up", "dp", "lp", "rp", "um", "dm", "lm", "rm", "onMouseDown", "onMouseUp"
+Push "gridframe", 100
+SetVariable
+Push "_root"
+GetVariable
+Push "GridYSize"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0203
+Push "_root"
+GetVariable
+Push "GridYSize", 40
+SetMember
+Push "_root"
+GetVariable
+Push "GridXSize", 40
+SetMember
+loc0203:Push "MaxY", 999
+SetVariable
+Push "MaxX", 999
+SetVariable
+Push "MinY", 16
+SetVariable
+Push "MinX", 24
+SetVariable
+Push "Y", "_root"
+GetVariable
+Push "GridYSize"
+GetMember
+SetVariable
+Push "X", "_root"
+GetVariable
+Push "GridXSize"
+GetMember
+SetVariable
+Push "Check"
+DefineFunction2 "", 1, 4, false, true, true, false, true, false, false, true, false, 3, "clip" {
+Push "hold"
+GetVariable
+Push register3
+Equals2
+Not
+If loc033d
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, register3
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0327
+Push "clicktime", "clicktime"
+GetVariable
+Increment
+SetVariable
+Push "clicktime"
+GetVariable
+Push 12
+Greater
+PushDuplicate
+Not
+If loc0307
+Pop
+Push "clicktime"
+GetVariable
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "clicktime"
+GetVariable
+Push 2
+Divide
+Equals2
+PushDuplicate
+If loc0307
+Pop
+Push "clicktime"
+GetVariable
+Push 120
+Greater
+loc0307:Not
+If loc0322
+Push 0.0, register1, "Function", register3
+Add2
+CallMethod
+Pop
+loc0322:Jump loc033d
+loc0327:Push "clicktime", 0.0
+SetVariable
+Push "hold", undefined
+SetVariable
+loc033d:Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, register3
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc03a4
+Push register1, register3
+GetMember
+Push "_xscale", register1, register3
+GetMember
+Push "_xscale"
+GetMember
+Push 150, register1, register3
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Jump loc03db
+loc03a4:Push register1, register3
+GetMember
+Push "_xscale", register1, register3
+GetMember
+Push "_xscale"
+GetMember
+Push 100, register1, register3
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc03db:Push register1, register3
+GetMember
+Push "_yscale", register1, register3
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+}
+SetVariable
+Push "CheckClick"
+DefineFunction2 "", 1, 4, false, true, true, false, true, false, false, true, false, 3, "clip" {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, register3
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0462
+Push 0.0, register1, "Function", register3
+Add2
+CallMethod
+Pop
+Push "hold", register3
+SetVariable
+Push "clicktime", 0.0
+SetVariable
+}
+loc0462:SetVariable
+Push "CheckUp"
+DefineFunction "", 0 {
+Push "hold", undefined
+SetVariable
+}
+SetVariable
+Push "Functionup"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Y"
+GetVariable
+Push "MaxY"
+GetVariable
+Push 1
+Subtract
+Less2
+Not
+If loc065e
+Push "Y", "Y"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "i", 0.0
+SetVariable
+loc04c5:Push "i"
+GetVariable
+Push register1, "LDItemNum"
+GetMember
+Less2
+Not
+If loc0602
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+ToNumber
+Push 32
+Add2
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "39"
+Equals2
+PushDuplicate
+If loc055c
+Pop
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "40"
+Equals2
+loc055c:Not
+If loc0599
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 4, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+Push 32
+Add2
+SetMember
+loc0599:Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+SetMember
+Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc04c5
+loc0602:Push "i", 0.0
+SetVariable
+loc0611:Push "i"
+GetVariable
+Push register1, "TileArray"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc065e
+Push register1, "BlankTile"
+GetMember
+Push 1, register1, "TileArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push "unshift"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0611
+}
+loc065e:SetVariable
+Push "Functiondp"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Y"
+GetVariable
+Push "MaxY"
+GetVariable
+Push 1
+Subtract
+Less2
+Not
+If loc06f9
+Push "Y", "Y"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "i", 0.0
+SetVariable
+loc06ac:Push "i"
+GetVariable
+Push register1, "TileArray"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc06f9
+Push register1, "BlankTile"
+GetMember
+Push 1, register1, "TileArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc06ac
+}
+loc06f9:SetVariable
+Push "Functionlp"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "X"
+GetVariable
+Push "MaxX"
+GetVariable
+Push 1
+Subtract
+Less2
+Not
+If loc08f9
+Push "i", 0.0
+SetVariable
+loc0735:Push "i"
+GetVariable
+Push register1, "LDItemNum"
+GetMember
+Less2
+Not
+If loc0872
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+ToNumber
+Push 32
+Add2
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "39"
+Equals2
+PushDuplicate
+If loc07cc
+Pop
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "40"
+Equals2
+loc07cc:Not
+If loc0809
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 3, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Push 32
+Add2
+SetMember
+loc0809:Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+SetMember
+Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0735
+loc0872:Push "X", "X"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "array", 0.0
+InitArray
+SetVariable
+Push "i", 0.0
+SetVariable
+loc08a3:Push "i"
+GetVariable
+Push "Y"
+GetVariable
+Less2
+Not
+If loc08df
+Push register1, "BlankTile"
+GetMember
+Push 1, "array"
+GetVariable
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc08a3
+loc08df:Push "array"
+GetVariable
+Push 1, register1, "TileArray"
+GetMember
+Push "unshift"
+CallMethod
+Pop
+}
+loc08f9:SetVariable
+Push "Functionrp"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "X"
+GetVariable
+Push "MaxX"
+GetVariable
+Push 1
+Subtract
+Less2
+Not
+If loc09ad
+Push "X", "X"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "array", 0.0
+InitArray
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0957:Push "i"
+GetVariable
+Push "Y"
+GetVariable
+Less2
+Not
+If loc0993
+Push register1, "BlankTile"
+GetMember
+Push 1, "array"
+GetVariable
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0957
+loc0993:Push "array"
+GetVariable
+Push 1, register1, "TileArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+}
+loc09ad:SetVariable
+Push "Functionum"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Y"
+GetVariable
+Push "MinY"
+GetVariable
+Push 1
+Add2
+Greater
+Not
+If loc0b94
+Push "i", 0.0
+SetVariable
+loc09e9:Push "i"
+GetVariable
+Push register1, "LDItemNum"
+GetMember
+Less2
+Not
+If loc0b26
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+ToNumber
+Push 32
+Subtract
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "39"
+Equals2
+PushDuplicate
+If loc0a80
+Pop
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "40"
+Equals2
+loc0a80:Not
+If loc0abd
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 4, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+Push 32
+Subtract
+SetMember
+loc0abd:Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+SetMember
+Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc09e9
+loc0b26:Push "Y", "Y"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0b47:Push "i"
+GetVariable
+Push register1, "TileArray"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc0b94
+Push register1, "BlankTile"
+GetMember
+Push 1, register1, "TileArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push "shift"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0b47
+}
+loc0b94:SetVariable
+Push "Functiondm"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Y"
+GetVariable
+Push "MinY"
+GetVariable
+Push 1
+Add2
+Greater
+Not
+If loc0c2f
+Push "Y", "Y"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0be2:Push "i"
+GetVariable
+Push register1, "TileArray"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc0c2f
+Push register1, "BlankTile"
+GetMember
+Push 1, register1, "TileArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push "pop"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0be2
+}
+loc0c2f:SetVariable
+Push "Functionlm"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "X"
+GetVariable
+Push "MinX"
+GetVariable
+Push 1
+Add2
+Greater
+Not
+If loc0e2f
+Push "i", 0.0
+SetVariable
+loc0c6b:Push "i"
+GetVariable
+Push register1, "LDItemNum"
+GetMember
+Less2
+Not
+If loc0da8
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+ToNumber
+Push 32
+Subtract
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "39"
+Equals2
+PushDuplicate
+If loc0d02
+Pop
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "40"
+Equals2
+loc0d02:Not
+If loc0d3f
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 3, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Push 32
+Subtract
+SetMember
+loc0d3f:Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 1
+GetMember
+SetMember
+Push register1, "Scene2"
+GetMember
+Push "Item", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push 2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0c6b
+loc0da8:Push "X", "X"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "array", 0.0
+InitArray
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0dd9:Push "i"
+GetVariable
+Push "Y"
+GetVariable
+Less2
+Not
+If loc0e15
+Push register1, "BlankTile"
+GetMember
+Push 1, "array"
+GetVariable
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0dd9
+loc0e15:Push "array"
+GetVariable
+Push 1, register1, "TileArray"
+GetMember
+Push "shift"
+CallMethod
+Pop
+}
+loc0e2f:SetVariable
+Push "Functionrm"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "X"
+GetVariable
+Push "MinX"
+GetVariable
+Push 1
+Add2
+Greater
+Not
+If loc0ee3
+Push "X", "X"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "array", 0.0
+InitArray
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0e8d:Push "i"
+GetVariable
+Push "Y"
+GetVariable
+Less2
+Not
+If loc0ec9
+Push register1, "BlankTile"
+GetMember
+Push 1, "array"
+GetVariable
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0e8d
+loc0ec9:Push "array"
+GetVariable
+Push 1, register1, "TileArray"
+GetMember
+Push "pop"
+CallMethod
+Pop
+}
+loc0ee3:SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "TileArray"
+GetMember
+Push "length"
+GetMember
+Trace
+Push register1, "TileArray"
+GetMember
+Push 0.0
+GetMember
+Push "length"
+GetMember
+Trace
+Push "Y", "MinY"
+GetVariable
+Push "MaxY"
+GetVariable
+Push "Y"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "X", "MinX"
+GetVariable
+Push "MaxX"
+GetVariable
+Push "X"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "gfx"
+GetVariable
+Push "clip"
+GetMember
+Push "_xscale", 100, 1.5, "X"
+GetVariable
+Push 20
+Subtract
+Multiply
+Add2
+SetMember
+Push "gfx"
+GetVariable
+Push "clip"
+GetMember
+Push "_yscale", 100, 1.5, "Y"
+GetVariable
+Push 20
+Subtract
+Multiply
+Add2
+SetMember
+Push "xx", "x: ", "X"
+GetVariable
+Add2
+SetVariable
+Push "yy", "y: ", "Y"
+GetVariable
+Add2
+SetVariable
+Push register1, "GridYSize", "Y"
+GetVariable
+SetMember
+Push register1, "GridXSize", "X"
+GetVariable
+SetMember
+Push "up", 1, "Check"
+CallFunction
+Pop
+Push "dp", 1, "Check"
+CallFunction
+Pop
+Push "lp", 1, "Check"
+CallFunction
+Pop
+Push "rp", 1, "Check"
+CallFunction
+Pop
+Push "um", 1, "Check"
+CallFunction
+Pop
+Push "dm", 1, "Check"
+CallFunction
+Pop
+Push "lm", 1, "Check"
+CallFunction
+Pop
+Push "rm", 1, "Check"
+CallFunction
+Pop
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction "", 0 {
+Push "up", 1, "CheckClick"
+CallFunction
+Pop
+Push "dp", 1, "CheckClick"
+CallFunction
+Pop
+Push "lp", 1, "CheckClick"
+CallFunction
+Pop
+Push "rp", 1, "CheckClick"
+CallFunction
+Pop
+Push "um", 1, "CheckClick"
+CallFunction
+Pop
+Push "dm", 1, "CheckClick"
+CallFunction
+Pop
+Push "lm", 1, "CheckClick"
+CallFunction
+Pop
+Push "rm", 1, "CheckClick"
+CallFunction
+Pop
+}
+SetVariable
+Push "onMouseUp"
+DefineFunction "", 0 {
+Push 0.0, "CheckUp"
+CallFunction
+Pop
+}
+SetVariable

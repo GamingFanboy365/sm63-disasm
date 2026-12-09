@@ -1,0 +1,12 @@
+Push "small"
+GetVariable
+Push true
+Equals2
+Not
+If loc001c
+GotoFrame 6
+loc001c:Push 6
+RandomNumber
+Push 1
+Add2
+GotoFrame2 false, false

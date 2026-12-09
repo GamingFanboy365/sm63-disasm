@@ -1,0 +1,86 @@
+ConstantPool "HL", "Move", "_root", "m", "MenuRedTrans", "_x", "YesF", "Mode", "deleting", "", "onEnterFrame", "bach", "StopCoding", "RestartCoding"
+Stop
+Push "HL", undefined
+SetVariable
+Push "Move", null
+SetVariable
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "_x"
+GetMember
+Push undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc00b7
+Pop
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "YesF"
+GetMember
+Push null
+StrictEquals
+Not
+loc00b7:Not
+If loc00ca
+Push "Mode", "deleting"
+SetVariable
+Jump loc00d2
+loc00ca:Push "Mode", ""
+SetVariable
+loc00d2:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "Move"
+CallFunction
+Pop
+Push "HL"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0145
+Push "", 4
+GetProperty
+Push 2
+Less2
+Not
+If loc0140
+Push 0.0, "bach"
+GetVariable
+Push "StopCoding"
+CallMethod
+Pop
+Push "Move"
+DefineFunction "", 0 {
+NextFrame
+}
+SetVariable
+loc0140:Jump loc0184
+loc0145:Push "", 4
+GetProperty
+Push 22
+Greater
+Not
+If loc0184
+Push 0.0, "bach"
+GetVariable
+Push "RestartCoding"
+CallMethod
+Pop
+Push "Move"
+DefineFunction "", 0 {
+PrevFrame
+}
+SetVariable
+}
+loc0184:SetVariable

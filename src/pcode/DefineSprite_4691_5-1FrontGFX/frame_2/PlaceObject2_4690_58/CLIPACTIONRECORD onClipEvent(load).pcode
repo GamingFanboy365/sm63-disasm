@@ -1,0 +1,8 @@
+Push "size", 4568
+SetVariable
+Push "rate", 7
+SetVariable
+Push "Yheight", 100
+SetVariable
+Push "speed", 1
+SetVariable

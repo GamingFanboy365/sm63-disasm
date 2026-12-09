@@ -1,0 +1,6 @@
+Push "rotwait", 30
+SetVariable
+Push "rotdirection", "Left"
+SetVariable
+Push "scale", 90
+SetVariable

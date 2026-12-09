@@ -1,0 +1,222 @@
+ConstantPool "staramount", "", "count2", "frame", "walk", "Y", "this", "_y", "sin", "OEF", "Math", "Mood", "Shocked", "M1Moo", "M1Txt", "....*gulp*...............*gulp*................*gulp*...........", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "...........Help Me I\'m Drowning!!!!!!!.............*gulp*.........", "M2Sta", "M2End", "M3Moo", "M3Txt", "..........*gulp*..........*gulp*..............*gulp*..................", "M3Sta", "M3End", "M4Moo", "Happy", "M4Txt", "...Just Kidding!!!!", "M4Sta", "M4End", "M5Moo", "Talk", "M5Txt", "I\'m not really drowning;  You see...", "M5Sta", "M5End", "M6Fra", "idle", "M6Moo", "Sad", "M6Txt", "I\'m not even a Toad!!! .......I\'m just disguised as one....... I\'m really a.......", "M6Sta", "M6End", "M7Fra", "M7Moo", "M7Txt", ".......a Platypus!!!!!.........Yeah..... I\'m a Platypus in a Toad Costume!!!", "M7Sta", "M7End", "M8Fra", "M8Moo", "M8Txt", "......I\'m here to investigate the water quality at the Castle.....", "M8Sta", "M8End", "M9Fra", "M9Moo", "M9Txt", ".....It\'s part of my role at the Aquatics Sanitary Society!!", "M9Sta", "M9End"
+Push "staramount", 0.0
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 400
+RandomNumber
+Add2
+SetProperty
+Push "count2", 0.0
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "sin", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "sin", "sin"
+GetVariable
+Push 0.05
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetMember
+Push "count2"
+GetVariable
+Push 32
+Greater
+Not
+If loc0477
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+}
+loc0477:SetVariable
+Push "Mood", "Shocked"
+SetVariable
+Push "M1Moo", "Shocked"
+SetVariable
+Push "M1Txt", "....*gulp*...............*gulp*................*gulp*..........."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Shocked"
+SetVariable
+Push "M2Txt", "...........Help Me I\'m Drowning!!!!!!!.............*gulp*........."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Shocked"
+SetVariable
+Push "M3Txt", "..........*gulp*..........*gulp*..............*gulp*.................."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "...Just Kidding!!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "I\'m not really drowning;  You see..."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Fra", "idle"
+SetVariable
+Push "M6Moo", "Sad"
+SetVariable
+Push "M6Txt", "I\'m not even a Toad!!! .......I\'m just disguised as one....... I\'m really a......."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Fra", "walk"
+SetVariable
+Push "M7Moo", "Happy"
+SetVariable
+Push "M7Txt", ".......a Platypus!!!!!.........Yeah..... I\'m a Platypus in a Toad Costume!!!"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8Fra", "idle"
+SetVariable
+Push "M8Moo", "Talk"
+SetVariable
+Push "M8Txt", "......I\'m here to investigate the water quality at the Castle....."
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9Fra", "walk"
+SetVariable
+Push "M9Moo", "Happy"
+SetVariable
+Push "M9Txt", ".....It\'s part of my role at the Aquatics Sanitary Society!!"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

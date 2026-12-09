@@ -1,0 +1,12 @@
+ConstantPool "", "distance", "basesize", "angle"
+Push "", 0.0, "", 0.0
+GetProperty
+Push 20
+Add2
+SetProperty
+Push "distance", 200
+SetVariable
+Push "basesize", 150
+SetVariable
+Push "angle", -50
+SetVariable

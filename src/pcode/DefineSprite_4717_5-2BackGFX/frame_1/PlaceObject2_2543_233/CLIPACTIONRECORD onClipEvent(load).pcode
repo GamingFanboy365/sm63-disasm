@@ -1,0 +1,89 @@
+ConstantPool "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "This is our Lava-Wheel!!", "M1Sta", "BP", "M1End", "M2Moo", "Happy", "M2Txt", "The Current of the Lava spins it so that we can generate power!", "M2Sta", "M2End", "M3Moo", "Mad", "M3Txt", "However, after Bowser invaded the castle, 5 Silver Stars have gotten themselves trapped within our Lava Wheel.", "M3Sta", "M3End", "M4Moo", "M4Txt", "If you can get them all, we\'ll let you keep them!", "M4Sta", "M4End", "M5Moo", "M5Txt", "But <b>Beware:</b>  The Lava Wheel can easily pull you into the lava, resulting in an <b>Instant Death.....</b>", "M5Sta", "M5End"
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "This is our Lava-Wheel!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "The Current of the Lava spins it so that we can generate power!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "However, after Bowser invaded the castle, 5 Silver Stars have gotten themselves trapped within our Lava Wheel."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "If you can get them all, we\'ll let you keep them!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "But <b>Beware:</b>  The Lava Wheel can easily pull you into the lava, resulting in an <b>Instant Death.....</b>"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

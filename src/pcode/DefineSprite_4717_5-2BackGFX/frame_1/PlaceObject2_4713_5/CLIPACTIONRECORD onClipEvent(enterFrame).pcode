@@ -1,0 +1,11 @@
+Push "", 10, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "Wheel"
+GetMember
+Push "_rotation"
+GetMember
+SetProperty

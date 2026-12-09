@@ -1,0 +1,73 @@
+ConstantPool "onEnterFrame", "Course", "FrontGFX", "_alpha", "BackGFX", "Math", "max", "CameraZoom", "Camcenter", "target1", "PauseGame"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_alpha", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_alpha", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_alpha", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_alpha"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_alpha", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_alpha"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "CameraZoom", 250
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

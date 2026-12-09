@@ -1,0 +1,98 @@
+ConstantPool "ywave", "rwave", "Y", "this", "_y", "R", "", "r", "onEnterFrame", "sc", "txt", "_xscale", "_yscale", "Math", "sin", "_rotation"
+Push "ywave", 90
+RandomNumber
+SetVariable
+Push "rwave", 90
+RandomNumber
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "R", "", 10
+GetProperty
+SetVariable
+Push "r", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "sc", 100
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 4
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push "sc"
+GetVariable
+Push "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Add2
+SetVariable
+Push "rwave", "rwave"
+GetVariable
+Push 0.025
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 6
+Multiply
+Add2
+SetMember
+Push register1, "_rotation", "R"
+GetVariable
+Push "rwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "", 2
+GetProperty
+Multiply
+Push 20
+Divide
+Add2
+SetMember
+}
+SetVariable

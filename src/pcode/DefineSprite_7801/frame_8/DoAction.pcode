@@ -1,0 +1,8 @@
+Stop
+Push "selecting", true
+SetVariable
+Push "onMouseDown"
+DefineFunction "", 0 {
+Play
+}
+SetVariable

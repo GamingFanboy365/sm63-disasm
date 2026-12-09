@@ -1,0 +1,38 @@
+ConstantPool "onEnterFrame", "_root", "bgsong", "onSoundComplete", "stop", "QuakeX", "Math", "random", "QuakeY"
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "QuakeX", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 6
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "QuakeY", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 6
+Subtract
+SetMember

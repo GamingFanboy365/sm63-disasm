@@ -1,0 +1,5 @@
+Push "lives", "_root"
+GetVariable
+Push "CharLives"
+GetMember
+SetVariable

@@ -1,0 +1,105 @@
+ConstantPool "_parent", "bounce", "_root", "Course", "Char", "_y", "scale", "landtime", "KeyUP", "Mariosound", "this", "Sound", "Goomba-Die", "attachSound", "start", "MarioVolume", "setVolume"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+Not
+If loc00eb
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 5, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "scale"
+GetMember
+Multiply
+Subtract
+SetMember
+loc00eb:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc012c
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+loc012c:Not
+If loc0137
+Jump loc016f
+loc0137:Push 0.0, "_root"
+GetVariable
+Push "KeyUP"
+CallMethod
+Not
+If loc016f
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime", 2
+SetMember
+loc016f:Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Goomba-Die", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

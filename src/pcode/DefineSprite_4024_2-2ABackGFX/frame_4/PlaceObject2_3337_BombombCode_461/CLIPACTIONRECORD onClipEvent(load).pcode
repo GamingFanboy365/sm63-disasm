@@ -1,0 +1,10 @@
+Push "tumble", true
+SetVariable
+Push "xspeed", 1
+SetVariable
+Push "yspeed", -1
+SetVariable
+Push "exploding", true
+SetVariable
+Push "explodetimer", 0.0
+SetVariable

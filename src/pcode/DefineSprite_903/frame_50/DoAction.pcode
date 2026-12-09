@@ -1,0 +1,15 @@
+ConstantPool "onEnterFrame", "Camcenter", "_parent", "CameraZoom", "PauseGame"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Push register1, "CameraZoom", register1, "CameraZoom"
+GetMember
+Push 10
+Subtract
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

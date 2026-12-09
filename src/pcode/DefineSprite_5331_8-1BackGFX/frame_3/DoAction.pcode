@@ -1,0 +1,11 @@
+ConstantPool "Bowser\'s Castle\r<i>(The Final Challange)</i>", "_root", "AreaTextClipF", "Starnamenum"
+Stop
+Push 30, "Bowser\'s Castle\r<i>(The Final Challange)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Starnamenum", 36
+SetMember

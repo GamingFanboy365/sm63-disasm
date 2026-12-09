@@ -1,0 +1,12 @@
+ConstantPool "count", ""
+Push "count", "count"
+GetVariable
+Push 0.97
+Multiply
+SetVariable
+Push "", 10, "", 10
+GetProperty
+Push "count"
+GetVariable
+Add2
+SetProperty

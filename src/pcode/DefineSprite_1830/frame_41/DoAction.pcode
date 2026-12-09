@@ -1,0 +1,10 @@
+ConstantPool "_root", "newstar", "CalculateStars"
+Push "_root"
+GetVariable
+Push "newstar", false
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "CalculateStars"
+CallMethod
+Pop

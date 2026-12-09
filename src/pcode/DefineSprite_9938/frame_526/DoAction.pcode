@@ -1,0 +1,70 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>A Toad:</i> What\'s that noise?</b>", "lastframeZ", "KeyZ", "onEnterFrame", "count", "Math", "max", "bgsong", "setVolume", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>A Toad:</i> What\'s that noise?</b>"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "count", 0.0, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "count"
+GetVariable
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc016c
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc016c:PushDuplicate
+Not
+If loc0182
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0182:Not
+If loc01a4
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc01a4:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

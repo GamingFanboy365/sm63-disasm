@@ -1,0 +1,10 @@
+ConstantPool "ground", ""
+Push "ground", true
+SetVariable
+GotoFrame 0
+Play
+Push "", 0.0, "", 0.0
+GetProperty
+Push 50
+Add2
+SetProperty

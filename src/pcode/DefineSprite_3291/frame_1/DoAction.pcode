@@ -1,0 +1,19 @@
+ConstantPool "onEnterFrame", "_parent", "explodetimer", "Math", "round"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "explodetimer"
+GetMember
+Push 10
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+GotoFrame2 false, false
+}
+SetVariable

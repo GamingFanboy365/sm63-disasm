@@ -1,0 +1,16 @@
+Push "graphic", true
+SetVariable
+Push "distance", 32
+SetVariable
+Push "angle", 18
+SetVariable
+Push "thickness", 7
+SetVariable
+Push "bellsize", 15
+SetVariable
+Push "basesize", 9
+SetVariable
+Push "speed", 300
+SetVariable
+Push "offstart", 0.0
+SetVariable

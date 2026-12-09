@@ -1,0 +1,132 @@
+ConstantPool "widt", "heigh", "_root", "LDItemArray", "itemnum", "clip", "gotoAndStop", "itemname", "ItemNameArray", "speed", "rot", "OEF", "xnum", "Math", "round", "ynum", "DeleteF", "DeleteItem", "frame", "", "Deleted"
+Push "widt", 150
+SetVariable
+Push "heigh", 160
+SetVariable
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+ToNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "itemname", "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+GetMember
+SetVariable
+Push "speed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+SetVariable
+Push "rot", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "speed"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "rot"
+GetVariable
+ToNumber
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+ToNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable
+Push "DeleteF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "itemnum"
+GetVariable
+Push 1, register1, "DeleteItem"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable

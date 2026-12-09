@@ -1,0 +1,119 @@
+ConstantPool "Mode", "Off", "_root", "MuteBGMusic", "On", "al", "sc", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "", "onMouseDown", "ON", "OFF", "PlayMusicAndIntro", "StopBGsong"
+Push "Mode", "Off"
+SetVariable
+Push "_root"
+GetVariable
+Push "MuteBGMusic"
+GetMember
+Push true
+Equals2
+Not
+If loc00ac
+Push "Mode", "On"
+SetVariable
+Jump loc00b4
+loc00ac:Push "Mode", "Off"
+SetVariable
+loc00b4:Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc011a
+Push "al", 100
+SetVariable
+Push "sc", 100
+SetVariable
+Jump loc0130
+loc011a:Push "al", 50
+SetVariable
+Push "sc", 75
+SetVariable
+loc0130:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 100
+Equals2
+Not
+If loc027e
+Push "ON"
+GetVariable
+Push "sc"
+GetMember
+Push 100
+Equals2
+PushDuplicate
+Not
+If loc01f9
+Pop
+Push "OFF"
+GetVariable
+Push "sc"
+GetMember
+Push 100
+Equals2
+loc01f9:Not
+If loc027e
+Push "", 2, 110
+SetProperty
+Push "", 3, 110
+SetProperty
+Push "Mode"
+GetVariable
+Push "On"
+Equals2
+Not
+If loc025a
+Push "Mode", "Off"
+SetVariable
+Push register1, "MuteBGMusic", false
+SetMember
+Push 0.0, register1, "PlayMusicAndIntro"
+CallMethod
+Pop
+Jump loc027e
+loc025a:Push "Mode", "On"
+SetVariable
+Push register1, "MuteBGMusic", true
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+}
+loc027e:SetVariable

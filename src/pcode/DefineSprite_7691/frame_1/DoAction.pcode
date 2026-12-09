@@ -1,0 +1,148 @@
+ConstantPool "_parent", "txt", "hl", "_alpha", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "Y", "array", "length", "Math", "round", "min", "max", "_y", "cl", "rev", "onMouseDown", "", "isNaN", "M", "arrayf"
+Push "_parent"
+GetVariable
+Push "txt"
+GetMember
+GotoFrame2 false, false
+Push "hl"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc01ab
+Push "hl"
+GetVariable
+Push "_alpha", "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push "Y", 0.0, "array"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Push register1, "_ymouse"
+GetMember
+Push 7.5
+Subtract
+Push 15
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "Y", "Y"
+GetVariable
+Push 15
+Multiply
+SetVariable
+Push "hl"
+GetVariable
+Push "_y", "Y"
+GetVariable
+SetMember
+Jump loc01e0
+loc01ab:Push "hl"
+GetVariable
+Push "_alpha", "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc01e0:Push register3, "_parent"
+GetMember
+Push "cl"
+GetMember
+Push register3, "txt"
+GetMember
+StrictEquals
+Not
+Not
+If loc0208
+Push register3, "rev", true
+SetMember
+}
+loc0208:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "_parent"
+GetMember
+Push "cl"
+GetMember
+Push register3, "txt"
+GetMember
+Equals2
+Not
+If loc0246
+Push register3, "_parent"
+GetMember
+Push "cl", ""
+SetMember
+loc0246:Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0284
+Pop
+Push "Y"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Push false
+Equals2
+loc0284:Not
+If loc02bd
+Push 0.0, register2, "M"
+GetMember
+Push "arrayf"
+GetVariable
+Push "Y"
+GetVariable
+Push 15
+Divide
+GetMember
+CallMethod
+Pop
+Push register3, "rev", true
+SetMember
+}
+loc02bd:SetVariable

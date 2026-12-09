@@ -1,0 +1,46 @@
+ConstantPool "_root", "RumbleNum", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "CinemaMessage", ""
+Push "_root"
+GetVariable
+Push "RumbleNum", 2
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00bd
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc00bd:PushDuplicate
+Not
+If loc00d3
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc00d3:Not
+If loc00eb
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc00eb:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

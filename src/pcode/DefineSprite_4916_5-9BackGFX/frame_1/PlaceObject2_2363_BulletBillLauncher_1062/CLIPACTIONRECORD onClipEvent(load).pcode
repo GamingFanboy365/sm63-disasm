@@ -1,0 +1,22 @@
+Push "frame", "Gold"
+SetVariable
+Push "eat", false
+SetVariable
+Push "chase", false
+SetVariable
+Push "limit", 30
+SetVariable
+Push "rot", 270
+SetVariable
+Push "offset", 0.0
+SetVariable
+Push "waittime", 64
+SetVariable
+Push "addrandomly", false
+SetVariable
+Push "enemyhurt", false
+SetVariable
+Push "onlyright", true
+SetVariable
+Push "lockedside", true
+SetVariable

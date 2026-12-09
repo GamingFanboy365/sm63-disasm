@@ -1,0 +1,36 @@
+ConstantPool "h", "Re", "", "X", "1"
+Push "h"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc009e
+Push "Re"
+DefineFunction "", 0 {
+Push "", 0.0, "X"
+GetVariable
+Push 200
+Add2
+Push 100
+RandomNumber
+Subtract
+SetProperty
+Push "", 2, 200, 2
+RandomNumber
+Push 0.5
+Subtract
+Multiply
+SetProperty
+}
+SetVariable
+Push "X", "", 0.0
+GetProperty
+SetVariable
+Push "h", "1"
+SetVariable
+Push 100
+RandomNumber
+GotoFrame2 false, true
+loc009e:Push 0.0, "Re"
+CallFunction
+Pop

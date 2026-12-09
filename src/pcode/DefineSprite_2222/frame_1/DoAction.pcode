@@ -1,0 +1,118 @@
+ConstantPool "onEnterFrame", "BGquality", "LOW", "MEDIUM", "HIGH", "s", "_xscale", "TotalStars", "_yscale", "_rotation", "_alpha", "st", "swapDepths", "removeMovieClip"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc00a1
+GotoFrame 0
+loc00a1:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc00ba
+GotoFrame 1
+loc00ba:Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+Not
+If loc00d3
+GotoFrame 2
+loc00d3:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc0191
+Push "s"
+GetVariable
+Push "_xscale", register1, "TotalStars"
+GetMember
+Push 100
+Multiply
+Push 64
+Divide
+Push 2
+Divide
+Push 25
+Add2
+SetMember
+Push "s"
+GetVariable
+Push "_yscale", "s"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "s"
+GetVariable
+Push "_rotation", "s"
+GetVariable
+Push "_rotation"
+GetMember
+Push 2
+Add2
+SetMember
+Push "s"
+GetVariable
+Push "_alpha", register1, "TotalStars"
+GetMember
+Push 100
+Multiply
+Push 64
+Divide
+Push 25
+Add2
+Push 1.5
+Divide
+Push 40
+Add2
+SetMember
+loc0191:Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+PushDuplicate
+If loc01b4
+Pop
+Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+loc01b4:Not
+If loc01fb
+Push "st"
+GetVariable
+Push "_xscale", register1, "TotalStars"
+GetMember
+Push 2
+Divide
+Push 68
+Add2
+Push 2
+Divide
+SetMember
+Push "st"
+GetVariable
+Push "_yscale", "st"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+}
+loc01fb:SetVariable
+Push 0.0, 1, "s"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "s"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Stop

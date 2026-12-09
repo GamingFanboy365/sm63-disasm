@@ -1,0 +1,79 @@
+ConstantPool "i", "Math", "random", "GoombaSummon", "BobombSummon", "BlueCoinSummon", "_x", "_y", "bounce", "Course", "BackGFX", "getNextHighestDepth", "BlueCoin", "attachMovie"
+Push "i", 0.0
+SetVariable
+loc0090:Push "i"
+GetVariable
+Push 2
+Less2
+Not
+If loc0161
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc010c
+Push 9, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "GoombaSummon"
+CallFunction
+Pop
+Jump loc0152
+loc010c:Push 9, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+Push -600, 0.0, 4, "BobombSummon"
+CallFunction
+Pop
+loc0152:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0090
+loc0161:Push "BlueCoinSummon"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "_x", 600
+RandomNumber
+Push 300
+Subtract
+Push "_y", -300, 50
+RandomNumber
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BlueCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BlueCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 0.0, "BlueCoinSummon"
+CallFunction
+Pop

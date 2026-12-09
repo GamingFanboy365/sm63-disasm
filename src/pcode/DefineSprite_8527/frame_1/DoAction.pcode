@@ -1,0 +1,10 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_width", register2, "widt"
+GetMember
+SetMember
+Push register1, "_height", register2, "heigh"
+GetMember
+SetMember
+}
+SetVariable

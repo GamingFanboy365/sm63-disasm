@@ -1,0 +1,13 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "", "Fluddpow", "H"
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", ""
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", "H"
+SetMember

@@ -1,0 +1,6 @@
+Push "walk", "front"
+SetVariable
+Push "doorplace", "outCastle"
+SetVariable
+Push "", 6, 30
+SetProperty

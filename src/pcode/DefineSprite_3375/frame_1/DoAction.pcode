@@ -1,0 +1,234 @@
+ConstantPool "count", "_parent", "bounce", "_root", "Course", "Char", "attack", "KeyUP", "landtime", "attackFrame", "EJump", "PauseGame", "playpause", "Math", "max", "onEnterFrame", "yspeed", "xdivide", "xspeed", "abs", "Y", "_y", "X", "_x"
+Push "count", 12
+SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+Not
+If loc03bb
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+Not
+If loc0181
+Push 0.0, "_root"
+GetVariable
+Push "KeyUP"
+CallMethod
+Not
+If loc012c
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime", 1
+SetMember
+Jump loc014d
+loc012c:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime", 0.0
+SetMember
+loc014d:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "EJump"
+SetMember
+loc0181:Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc01ad
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc01ad:Not
+If loc03ba
+Play
+Push "count", "count"
+GetVariable
+Push 1.5
+Subtract
+SetVariable
+Push "count", 3, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push "xdivide", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 5
+Add2
+SetVariable
+Push "Y", register2, "_parent"
+GetMember
+Push "_y"
+GetMember
+Push register2, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetVariable
+Push "Y", "Y"
+GetVariable
+Push "count"
+GetVariable
+Subtract
+SetVariable
+Push "Y"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 15
+Less2
+Not
+If loc030b
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "Y"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+loc030b:Push "X", register2, "_parent"
+GetMember
+Push "_x"
+GetMember
+Push register2, "_parent"
+GetMember
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetVariable
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 15
+Less2
+Not
+If loc03b4
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push "xdivide"
+GetVariable
+Divide
+Add2
+SetMember
+}
+loc03b4:SetVariable
+Jump loc03bb
+loc03ba:Stop
+loc03bb:

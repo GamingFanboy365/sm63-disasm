@@ -1,0 +1,16 @@
+ConstantPool "re"
+Push "re"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0036
+Push "re"
+GetVariable
+Push 1
+Equals2
+Pop
+Push 20
+RandomNumber
+GotoFrame2 false, true
+loc0036:

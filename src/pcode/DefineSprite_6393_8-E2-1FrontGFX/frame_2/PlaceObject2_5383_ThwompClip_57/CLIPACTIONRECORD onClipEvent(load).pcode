@@ -1,0 +1,24 @@
+ConstantPool "risespeed", "waittime", "_root", "framerate", "count", "groundwaittime"
+Push "risespeed", 7
+SetVariable
+Push "waittime", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 5
+Multiply
+SetVariable
+Push "count", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 2
+Multiply
+SetVariable
+Push "groundwaittime", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 0.5
+Multiply
+SetVariable

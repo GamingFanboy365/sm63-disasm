@@ -1,0 +1,4 @@
+Push "count", 26
+SetVariable
+Push "waittime", 33
+SetVariable

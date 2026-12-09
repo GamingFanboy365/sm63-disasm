@@ -1,0 +1,31 @@
+Push "rotwait", 32
+SetVariable
+Push "rotdirection", "Right"
+SetVariable
+Push "rotspeed", 6
+SetVariable
+Push "DirectionX", "Left"
+SetVariable
+Push "DirectionY", "Up"
+SetVariable
+Push "distanceX", 0.0
+SetVariable
+Push "distanceY", 0.0
+SetVariable
+Push "accelX", 0.0
+SetVariable
+Push "accelY", 0.0
+SetVariable
+Push "speedX", 0.0
+SetVariable
+Push "speedY", 0.0
+SetVariable
+Push "Xoffstart", 0.0
+SetVariable
+Push "Yoffstart", 0.0
+SetVariable
+Push "scale", "", 2
+GetProperty
+SetVariable
+Push "blocktype", 2
+SetVariable

@@ -1,0 +1,102 @@
+ConstantPool "_root", "coindata", "playingcourse", "_parent", "coinnum", "battleArena", "_x", "_y", "bounce", "Course", "BackGFX", "getNextHighestDepth", "GoldCoin", "attachMovie"
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "coinnum"
+GetMember
+GetMember
+Push 1
+StrictEquals
+Not
+PushDuplicate
+If loc00d5
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "battleArena"
+GetMember
+Push true
+Equals2
+loc00d5:Not
+If loc01ce
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "battleArena"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc012b
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "coinnum"
+GetMember
+Push 1
+SetMember
+loc012b:Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 12
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc01ce:

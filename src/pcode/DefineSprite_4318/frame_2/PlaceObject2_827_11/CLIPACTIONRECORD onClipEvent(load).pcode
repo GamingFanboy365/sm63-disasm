@@ -1,0 +1,14 @@
+Push "WaterLength", 50
+SetVariable
+Push "polygons", 12
+SetVariable
+Push "randomwave", 0.5
+SetVariable
+Push "redcolor", 111
+SetVariable
+Push "greencolor", 221
+SetVariable
+Push "bluecolor", 0.0
+SetVariable
+Push "waterstength", 0.1
+SetVariable

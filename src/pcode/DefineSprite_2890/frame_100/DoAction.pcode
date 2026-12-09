@@ -1,0 +1,7 @@
+Push "num"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "StartLevelDesigner"
+CallMethod
+Pop

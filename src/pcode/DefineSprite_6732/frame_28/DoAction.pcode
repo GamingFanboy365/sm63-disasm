@@ -1,0 +1,85 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "myColor", "Color", "colorTrans", "Object", "ra", "hp", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "setTransform", "_xscale", "_yscale"
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 12, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0207
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push register3
+SetTarget2
+Push "myColor", register3, 1, "Color"
+NewObject
+SetVariable
+Push "colorTrans", 0.0, "Object"
+NewObject
+SetVariable
+Push "colorTrans", "ra", 100, register3, "hp"
+GetMember
+Push 10
+Multiply
+Subtract
+Push "rb", register3, "hp"
+GetMember
+Push 25
+Multiply
+Push register1, "count"
+GetMember
+Push 5
+Multiply
+Add2
+Push "ga", 100, register3, "hp"
+GetMember
+Push 10
+Multiply
+Subtract
+Push "gb", 0.0, "ba", 100, register3, "hp"
+GetMember
+Push 10
+Multiply
+Subtract
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+SetTarget ""
+Push register3, "_xscale"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01d5
+Push register3, "_xscale", register3, "_xscale"
+GetMember
+Push 2
+Add2
+SetMember
+Jump loc01eb
+loc01d5:Push register3, "_xscale", register3, "_xscale"
+GetMember
+Push 2
+Subtract
+SetMember
+loc01eb:Push register3, "_yscale", register3, "_yscale"
+GetMember
+Push 2
+Add2
+SetMember
+Play
+Jump loc0208
+loc0207:Stop
+}
+loc0208:SetVariable

@@ -1,0 +1,91 @@
+ConstantPool "read", "count", "picture", "signmessage", "Start", "depth", "_root", "Course", "BackGFX", "getNextHighestDepth", "sign2center", "createEmptyMovieClip", "_x", "sign2", "_y", "othercamcenter", "waiting", "replacey"
+Push "read", false
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "picture", true
+SetVariable
+Push "signmessage", "Start"
+SetVariable
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "depth"
+GetVariable
+Push "sign2center", "depth"
+GetVariable
+Add2
+Push 2, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sign2center", "depth"
+GetVariable
+Add2
+GetMember
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sign2"
+GetMember
+Push "_x"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sign2center", "depth"
+GetVariable
+Add2
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sign2"
+GetMember
+Push "_y"
+GetMember
+Push 60
+Subtract
+SetMember
+Push "othercamcenter", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "sign2center", "depth"
+GetVariable
+Add2
+GetMember
+SetVariable
+Push "waiting", 0.0
+SetVariable
+Push "replacey", false
+SetVariable

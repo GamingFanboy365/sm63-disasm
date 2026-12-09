@@ -1,0 +1,34 @@
+ConstantPool "size", "rate", "Yheight", "speed"
+Push "size"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0039
+Push "size", 100
+SetVariable
+loc0039:Push "rate"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0055
+Push "rate", 50
+SetVariable
+loc0055:Push "Yheight"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0071
+Push "Yheight", 100
+SetVariable
+loc0071:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc008d
+Push "speed", 1
+SetVariable
+loc008d:

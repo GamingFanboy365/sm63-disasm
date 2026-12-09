@@ -1,0 +1,39 @@
+ConstantPool "_root", "BossCheckpoint", "Course", "BackGFX", "gotoAndStop", "Lava", "CamEdge"
+Stop
+Push "_root"
+GetVariable
+Push "BossCheckpoint"
+GetMember
+Push true
+Equals2
+Not
+If loc00cc
+GoToLabel "boss"
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc00cc:

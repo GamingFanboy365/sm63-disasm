@@ -1,0 +1,389 @@
+ConstantPool "ywave", "rwave", "Y", "this", "_y", "R", "", "r", "StartCoding", "onEnterFrame", "_ymouse", "_xmouse", "bg", "hitTest", "m", "clicked", "hl", "cl", "rspeed", "_xscale", "scalespeed", "txt", "_yscale", "Math", "sin", "_rotation", "onMouseDown", "Start", "TransitionF", "StopCoding", "RestartCoding"
+Push "ywave", 90
+RandomNumber
+SetVariable
+Push "rwave", 90
+RandomNumber
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "R", "", 10
+GetProperty
+SetVariable
+Push "r", 0.0
+SetVariable
+Push "StartCoding"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0178
+Pop
+Push register2, "m"
+GetMember
+Push "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0178:Not
+If loc018b
+Push "hl", true
+SetVariable
+Jump loc0193
+loc018b:Push "hl", false
+SetVariable
+loc0193:Push "cl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0242
+Push "rspeed", "rspeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "r", "r"
+GetVariable
+Push "rspeed"
+GetVariable
+Subtract
+SetVariable
+Push "rspeed", "rspeed"
+GetVariable
+Push 0.95
+Multiply
+SetVariable
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push "scalespeed"
+GetVariable
+Add2
+SetMember
+Push "scalespeed", "scalespeed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push register1, "_xscale"
+GetMember
+Push 60
+Less2
+Not
+If loc0242
+Push "scalespeed", "scalespeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "scalespeed", "scalespeed"
+GetVariable
+Push 0.7
+Multiply
+SetVariable
+loc0242:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0263
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0263:Not
+If loc0324
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "r", "r"
+GetVariable
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 10
+Divide
+Subtract
+SetVariable
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 125, register1, "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Subtract
+SetVariable
+Jump loc03d7
+loc0324:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc03d7
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "r", "r"
+GetVariable
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 10
+Divide
+Subtract
+SetVariable
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 100, register1, "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc03d7:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Add2
+SetVariable
+Push "rwave", "rwave"
+GetVariable
+Push 0.025
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 4
+Multiply
+Add2
+SetMember
+Push register1, "_rotation", "R"
+GetVariable
+Push "r"
+GetVariable
+Add2
+Push "rwave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "", 2
+GetProperty
+Multiply
+Push 50
+Divide
+Add2
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc04ad
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc04ad:PushDuplicate
+Not
+If loc04ca
+Pop
+Push register1, "m"
+GetMember
+Push "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc04ca:Not
+If loc0518
+Push "cl", true
+SetVariable
+Push "rspeed", 0.0
+SetVariable
+Push "scalespeed", 8
+SetVariable
+Push register1, "m"
+GetMember
+Push "clicked", true
+SetMember
+Push "Start", 1, register1, "m"
+GetMember
+Push "TransitionF"
+CallMethod
+Pop
+}
+loc0518:SetVariable
+}
+SetVariable
+Push 0.0, "StartCoding"
+CallFunction
+Pop
+Push "StopCoding"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "", 10, "", 10
+GetProperty
+Push 1
+Add2
+SetProperty
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 5
+Add2
+SetMember
+Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "", 6, "", 6
+GetProperty
+Push 9
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc05e4
+Push "", 6, 0.0
+SetProperty
+GotoFrame 2
+Push "onEnterFrame", null
+SetVariable
+}
+loc05e4:SetVariable
+Push "onMouseDown", null
+SetVariable
+}
+SetVariable
+Push "RestartCoding"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+GotoFrame 1
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "", 10, "", 10
+GetProperty
+Push 1
+Subtract
+SetProperty
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 5
+Subtract
+SetMember
+Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "", 6, "", 6
+GetProperty
+Push 9
+Add2
+SetProperty
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+Not
+If loc06a8
+Push "", 6, 100
+SetProperty
+Push 0.0, "StartCoding"
+CallFunction
+Pop
+}
+loc06a8:SetVariable
+Push "onMouseDown", null
+SetVariable
+}
+SetVariable
+GotoFrame 1

@@ -1,0 +1,1136 @@
+ConstantPool "backwindow", "midwindow", "frontwindow", "onEnterFrame", "Window1NotTouching", "_ymouse", "_xmouse", "M", "Window1", "hitTest", "MWindow1", "Bar", "swapDepths", "WInfoF", "blank", "gotoAndStop", "frame", "Info", "_x", "_y", "LastItemClicked", "", "WResetF", "Reset", "WSaveF", "Save", "WLoadF", "Load", "WExitF", "Exit", "WCloseWindowsF", "sideframe", "WMovementSettingsF", "MovementSettings", "WToggleLayeringF", "WPlaceTilesF", "PlaceTiles", "PlaceMode", "TileSelect", "Scene2", "getDepth", "Scene", "WGridSizeF", "GridSize", "WPlaceItemsF", "PlaceItems", "ItemSelect", "WSelectItemsF", "WEraseItemsF", "ItemErase", "WEraseTilesF", "Tile", "PlacingTile", "BlankTile", "WTestF", "TestLevel", "WControlsF", "Controls", "WUnlockF", "Unlock", "WInstructionsF", "Inst", "ReCenterCameraF", "LDcentercam", "_root", "TileNameArray0", "9 Jungle Corner Left", "8 Jungle Corner Right", "7 Jungle Corner Left", "6 Jungle Ground", " 5 Jungle Ground", "4 Jungle Bottom half", "3 Jungle Ground", "2 Jungle Tile Top half", "1 Jungle Tile Top", "19 Jungle Invert Corner Left", "18 Jungle Invert Corner Right", "17 Jungle Invert Corner Left", "16 Jungle Wall Right", "15 Jungle Wall Left", "14 Jungle Corner Right", "13 Jungle Corner Left", "12 Jungle Corner Right", "11 Jungle Corner Left", "10 Jungle Corner Right", "push", "29 Jungle Slope Alpha bottom", "28 Jungle Slope Alpha Left", "27 Jungle Slope Alpha Right", "26 Jungle Slope Beta Left", "25 Jungle Slope Beta Right", "24 Jungle Slope Alpha Left", "23 Jungle Slope Alpha Right", "22 Jungle Invert Corner Bottom Half", "21 Jungle Invert Corner Bottom Half", "20 Jungle Invert Corner Right", "39 Jungle Ceiling Slope Left", "38 Jungle Ceiling Slope Right", "37 Jungle Ceiling", "36 Jungle Slope bottom corner", "35 Jungle Slope bottom corner", "34 Jungle Slope Beta bottom", "33 Jungle Slope Beta bottom", "32 Jungle Slope Beta Left", "31 Jungle Slope Beta Right", "30 Jungle Slope Alpha bottom", "45 Jungle Ceiling Corner", "44 Jungle Ceiling Corner", "43 Jungle Ceiling Corner", "42 Jungle Ceiling Corner", "41 Jungle Ceiling Slope Left", "40 Jungle Ceiling Slope Right", "TileNameArray1", "9 Ice 10 Coins", "8 Ice 5 Coins", "7 Ice 3 Coins", "6 Ice 0 Coins", " 5 Breakable Block 30 Coins", "4 Breakable Block 10 Coins", "3 Breakable Block 5 Coins", "2 Breakable Block 3 Coins", "1 Breakable Block 0 Coins", "19 Stone Block 10 Coins", "18 Stone Block 5 Coins", "17 Stone Block 3 Coins", "16 Stone Block 0 Coins", "15 Force Field 30 Coins", "14 Force Field 10 Coins", "13 Force Field 5 Coins", "12 Force Field 3 Coins", "11 Force Field 0 Coins", "10 Ice 30 Coins", "29 Blue Brick 10 Coins", "28 Blue Brick 5 Coins", "27 Blue Brick 3 Coins", "26 Blue Brick 0 Coins", "25 Grey Brick 30 Coins", "24 Grey Brick 10 Coins", "23 Grey Brick 5 Coins", "22 Grey Brick 3 Coins", "21 Grey Brick 0 Coins", "20 Stone Block 30 Coins", "32 Switch Controlled Block", "31 Cannon", "30 Blue Brick 30 Coins", "TileNameArray2", "9 Blue Brick Stairs Left Small", "8 Blue Brick Stairs Right Small", "7 Blue Brick Stairs Left Small", "6 Blue Brick Stairs Right Small", "5 Blue Brick Stairs Right", "4 Blue Brick Stairs Left", "3 Blue Brick Top Half", "2 Blue Brick Bottom Half", "1 Blue Brick", "19 Wall Tile", "18 Green Brick Stairs Left Small", "17 Green Brick Stairs Right Small", "16 Green Brick Stairs Left Small", "15 Green Brick Stairs Right Small", "14 Green Brick Stairs Right", "13 Green Brick Stairs Left", "12 Green Brick Top Half", "11 Green Brick Bottom Half", "10 Green Brick", "29 Grey Brick Bottom Half", "28 Grey Brick", "27 Wall Tile Stairs Left Small", "26 Wall Tile Stairs Right Small", "25 Wall Tile Stairs Left Small", "24 Wall Tile Stairs Right Small", "23 Wall Tile Stairs Right", "22 Wall Tile Stairs Left", "21 Wall Tile Top Half", "20 Wall Tile Bottom Half", "39 Dark Grey Brick Top Half", "38 Dark Grey Brick Bottom Half", "37 Dark Grey Brick", "36 Grey Brick Stairs Left Small", "35 Grey Brick Stairs Right Small", "34 Grey Brick Stairs Left Small", "33 Grey Brick Stairs Right Small", "32 Grey Brick Stairs Right", "31 Grey Brick Stairs Left", "30 Grey Brick Top Half", "50 Brown Brick Stairs Right", "49 Brown Brick Stairs Left", "48 Brown Brick Bottom Half", "47 Brown Brick Top Half", "46 Brown Brick", "45 Dark Grey Brick Stairs Left Small", "44 Dark Grey Brick Stairs Right Small", "43 Dark Grey Brick Stairs Left Small", "42 Dark Grey Brick Stairs Right Small", "41 Dark Grey Brick Stairs Right", "40 Dark Grey Brick Stairs Left", "TileNameArray3", "9 Red Brick Stairs Left Small", "8 Red Brick Stairs Right Small", "7 Red Brick Stairs Left Small", "6 Red Brick Stairs Right Small", "5 Red Brick Stairs Right", "4 Red Brick Stairs Left", "3 Red Brick Top Half", "2 Red Brick Bottom Half", "1 Red Brick", "19 Faded Brick Stairs Right", "18 Faded Brick Stairs Left", "17 Faded Brick Top Half", "16 Faded Brick Bottom Half", "15 Faded Brick", "14 Large Brick Stairs Right", "13 Large Brick Stairs Left", "12 Large Brick Top Half", "11 Large Brick Bottom Half", "10 Large Brick", "29 Dark Stone Stairs Right", "28 Dark Stone Stairs Left", "27 Dark Stone Top Half", "26 Dark Stone Bottom Half", "25 Dark Stone", "24 Indented Brick Stairs Right", "23 Indented Brick Stairs Left", "22 Indented Brick Top Half", "21 Indented Brick Bottom Half", "20 Indented Brick", "39 Blue Metal #1", "38 Hide Fledge #2", "37 Hide Fledge #1", "36 Koopa Statue", "35 Goomba Statue", "34 Smooth Stone Stairs Right", "33 Smooth Stone Stairs Left", "32 Smooth Stone Top Half", "31 Smooth Stone Bottom Half", "30 Smooth Stone", "48 Bowser Texture Right Edge", "47 Bowser Texture Left Edge", "46 Bowser Texture", "45 Blue Rock", "44 Mossy Rock", "43 Metal Cage", "42 Metal Mesh", "41 Metal Box", "40 Blue Metal #2", "TileNameArray4", "9 Grass Corner Left", "8 Grass Corner Right", "7 Grass Corner Left", "6 Grass Ground", " 5 Grass Ground", "4 Grass Bottom half", "3 Grass Ground", "2 Grass Tile Top half", "1 Grass Tile Top", "19 Grass Invert Corner Left", "18 Grass Invert Corner Right", "17 Grass Invert Corner Left", "16 Grass Wall Right", "15 Grass Wall Left", "14 Grass Corner Right", "13 Grass Corner Left", "12 Grass Corner Right", "11 Grass Corner Left", "10 Grass Corner Right", "29 Grass Slope Alpha bottom", "28 Grass Slope Alpha Left", "27 Grass Slope Alpha Right", "26 Grass Slope Beta Left", "25 Grass Slope Beta Right", "24 Grass Slope Alpha Left", "23 Grass Slope Alpha Right", "22 Grass Invert Corner Bottom Half", "21 Grass Invert Corner Bottom Half", "20 Grass Invert Corner Right", "39 Grass Ceiling Slope Left", "38 Grass Ceiling Slope Right", "37 Grass Ceiling", "36 Grass Wall #2 Right", "35 Grass Wall #2 Left", "34 Grass Slope Beta bottom", "33 Grass Slope Beta bottom", "32 Grass Slope Beta Left", "31 Grass Slope Beta Right", "30 Grass Slope Alpha bottom", "45 Grass Ceiling Corner", "44 Grass Ceiling Corner", "43 Grass Ceiling Corner", "42 Grass Ceiling Corner", "41 Grass Ceiling Slope Left", "40 Grass Ceiling Slope Right", "TileNameArray5", "9 Cave Jagged Slope Left", "8 Cave Slope Alpha Right", "7 Cave Slope Alpha Left", "6 Cave Slope Alpha Right", "5 Cave Slope Alpha Left", "4 Cave Ground #2", "3 Cave Ground #1", "2 Cave Top Half", "1 Cave Top", "19 Cave Wall", "18 Cave Invert Corner", "17 Cave Invert Corner", "16 Cave Slope Beta Right", "15 Cave Slope Beta Left", "14 Cave Slope Beta Right", "13 Cave Slope Beta Left", "12 Cave Jagged Slope Right", "11 Cave Jagged Slope Left", "10 Cave Jagged Slope Right", "29 Cave Floor-Wall Corner", "28 Cave Ceiling Corner", "27 Cave Ceiling Corner", "26 Cave Stalactite", "25 Cave Ceiling", "24 Cave Ceiling Corner", "23 Cave Ceiling Corner", "22 Cave Wall Corner", "21 Cave Wall Corner", "20 Cave Wall", "39 Cave Ceiling Slope", "38 Cave Wall Slope", "37 Cave Wall Slope", "36 Cave Wall Slope", "35 Cave Wall Slope", "34 Cave Corner", "33 Cave Corner", "32 Cave Corner", "31 Cave Corner", "30 Cave Floor-Wall Corner", "47 Cave Shiny Ground", "46 Cave Ceiling Slope", "45 Cave Ceiling Slope", "44 Cave Wall Slope", "43 Cave Wall Slope", "42 Cave Wall Slope", "41 Cave Wall Slope", "40 Cave Ceiling Slope", "TileNameArray6", "9 Snow Corner", "8 Snow Corner", "7 Snow Corner", "6 Snow Ground #3", "5 Snow Ground #2", "4 Snow Top Second Half", "3 Snow Ground #1", "2 Snow Top Half", "1 Snow Top", "19 Snow Invert Corner", "18 Snow Invert Corner", "17 Snow Invert Corner", "16 Snow Wall", "15 Snow Wall", "14 Snow Corner-Wall Piece", "13 Snow Corner-Wall Piece", "12 Snow Corner", "11 Snow Corner", "10 Snow Corner", "29 Snow Slope Alpha Bottom", "28 Snow Slope Alpha Top", "27 Snow Slope Alpha Top", "26 Snow Slope Beta", "25 Snow Slope Beta", "24 Snow Slope Alpha", "23 Snow Slope Alpha", "22 Snow Invert Corner Bottom Piece", "21 Snow Invert Corner Bottom Piece", "20 Snow Invert Corner", "39 Snow Steep Slope Top Third", "38 Snow Steep Slope Bottom", "37 Snow Steep Slope Bottom", "36 Snow Steep Slope Top", "35 Snow Steep Slope Top", "34 Snow Slope Beta Bottom", "33 Snow Slope Beta Bottom", "32 Snow Slope Beta Top", "31 Snow Slope Beta Top", "30 Snow Slope Alpha Bottom", "44 Snow Steep Slope Bottom Third", "43 Snow Steep Slope Bottom Third", "42 Snow Steep Slope Middle Third", "41 Snow Steep Slope Middle Third", "40 Snow Steep Slope Top Third", "TileNameArray7", "9 Snow Ledge Bottom Third", "8 Snow Ledge Middle Third", "7 Snow Ledge Middle Third", "6 Snow Ledge Top Third", "5 Snow Ledge Top Third", "4 Snow Ledge Bottom Half", "3 Snow Ledge Bottom Half", "2 Snow Ledge Top Half", "1 Snow Ledge Top Half", "19 Snow Ceiling Corner", "18 Snow Ceiling Corner", "17 Snow Ceiling Corner", "16 Snow Ceiling Corner", "15 Snow Ceiling Slope", "14 Snow Ceiling Slope", "13 Snow Ceiling Slope", "12 Snow Ceiling Slope", "11 Snow Ceiling", "10 Snow Ledge Bottom Third", "29 Alternate Snow 1", "28 Cracked Ice", "27 Cracked Ice", "26 Cracked Ice", "25 Ice Wall", "24 Ice Wall", "23 Ice Wall", "22 Ice Platform", "21 Ice Platform", "20 Ice Platform", "39 Cabin Stairs", "38 Cabin Block", "37 Cabin Block", "36 Cabin Block ", "35 Ice Cube", "34 Alternate Snow 2", "33 Alternate Snow 2", "32 Alternate Snow 2", "31 Alternate Snow 1", "30 Alternate Snow 1", "45 ", "44 ", "43 ", "42 ", "41 Cabin Window", "40 Cabin Stairs", "TileNameArray8", "9 Volcano Slope", "8 Volcano Slope", "7 Volcano Slope", "6 Volcano Slope", "5 Volcano Steep Slope", "4 Volcano Steep Slope", "3 Volcano Top Half", "2 Volcano Bottom Half", "1 Volcano Full", "19 Plateau Slope", "18 Plateau Steep Slope", "17 Plateau Steep Slope", "16 Plateau Top Half", "15 Plateau Botom Half", "14 Plateau Full", "13 Volcano Steep Slope", "12 Volcano Steep Slope", "11 Volcano Steep Slope", "10 Volcano Steep Slope", "29 Hot Rock Top", "28 Hot Rock Bottom", "27 Hot Rock Full", "26 Plateau Steep Slope", "25 Plateau Steep Slope", "24 Plateau Steep Slope", "23 Plateau Steep Slope", "22 Plateau Slope", "21 Plateau Slope", "20 Plateau Slope", "39 Lava Mini Cube", "38 Lava Cube", "37 Lava", "36 Lava", "35 Hot Rock Slope", "34 Hot Rock Slope", "33 Hot Rock Slope", "32 Hot Rock Slope", "31 Hot Rock Steep Slope", "30 Hot Rock Steep Slope", "49 Lava Mini Cube", "48 Lava Mini Cube", "47 Lava Mini Cube", "46 Lava Mini Cube", "45 Lava Mini Cube", "44 Lava Mini Cube", "43 Lava Mini Cube", "42 Lava Mini Cube", "41 Lava Mini Cube", "40 Lava Mini Cube", "TileNameArray9", "9 Sand Slope", "8 Sand Slope", "7 Sand Slope", "6 Sand Slope", "5 Sand Steep Slope", "4 Sand Steep Slope", "3 Sand Top Half", "2 Sand Bottom Half", "1 Sand", "19 Ancient Brick Slope", "18 Ancient Brick Stairs", "17 Ancient Brick Stairs", "16 Ancient Brick", "15 Ancient Brick", "14 Ancient Brick", "13 Sand Steep Slope", "12 Sand Steep Slope", "11 Sand Steep Slope", "10 Sand Steep Slope", "29 Sanskrit Slope", "28 Sanskrit Top", "27 Sanskrit Bottom", "26 Sanskrit", "25 Pyramid Brick Slope", "24 Pyramid Brick Slope", "23 Pyramid Brick Top", "22 Pyramid Brick Bottom", "21 Pyramid Brick", "20 Ancient Brick Slope", "39 Checkerboard Corner", "38 Checkerboard Top", "37 Checkerboard Bottom", "36 Checkerboard", "35 Pyramid Texture Slope", "34 Pyramid Texture Slope", "33 Pyramid Texture Top", "32 Pyramid Texture Bottom", "31 Pyramid Texture", "30 Sanskrit Slope", "48 Desert Brick Slope", "47 Desert Brick Slope", "46 Desert Brick Top", "45 Desert Brick Bottom", "44 Desert Brick", "43 Ancient Glyph", "42 Checkerboard Corner", "41 Checkerboard Corner", "40 Checkerboard Corner", "TileNameArray10", "9 Castle Window", "8 Castle Edge", "7 Castle Edge", "6 Castle", "5  Evil Brick Stairs", "4  Evil Brick Stairs", "3  Evil Brick Top", "2  Evil Brick Bottom", "1 Evil Brick", "19 Castle Roof Side", "18 Castle Roof Side", "17 Castle Roof Side", "16 Castle Roof Side", "15 Castle Short Roof", "14 Castle Short Roof", "13 Castle Tall Roof", "12 Castle Border Edge", "11 Castle Border Edge", "10 Castle Border", "29 Castle Carpet", "28 Basement Tile", "27 Basement Tile", "26 Hex Brick Slope", "25 Hex Brick Slope", "24 Hex Brick Top", "23 Hex Brick Bottom", "22 Hex Brick", "21 Castle Roof Side", "20 Castle Roof Side", "39 Landscape Mosaic 1", "38 Pillar Repeat", "37 Pillar Top", "36 Pillar", "35 Golden Tile", "34 Inside Wall", "33 Castle Carpet Stairs", "32 Castle Carpet Stairs", "31 Castle Carpet Top", "30 Castle Carpet Bottom", "50 Stone Honeycomb", "49 Outside Brick Slope", "48 Outside Brick Slope", "47 Outside Brick Top", "46 Outside Brick Bottom", "45 Outside Brick", "44 Room Wall Bottom", "43 Room Wall Top", "42 Landscape Mosaic 4", "41 Landscape Mosaic 3", "40 Landscape Mosaic 2", "TileNameArray11", "9 Happy Tile Slope", "8 Happy Tile Top", "7 Happy Tile Bottom", "6 Happy Tile", "5 Grey Brick Stairs", "4 Grey Brick Stairs", "3 Grey Brick Top", "2 Grey Brick Bottom", "1 Grey Brick", "19 Bookcase Top", "18 Castle Night Mosaic 8", "17 Castle Night Mosaic 7", "16 Castle Night Mosaic 6", "15 Castle Night Mosaic 5", "14 Castle Night Mosaic 4", "13 Castle Night Mosaic 3", "12 Castle Night Mosaic 2", "11 Castle Night Mosaic 1", "10 Happy Tile Slope", "29 Mansion Brick Inside Top", "28 Mansion Brick Inside Bottom", "27 Mansion Brick Inside", "26 Mansion Brick Slope", "25 Mansion Brick Slope", "24 Mansion Brick Top", "23 Mansion Brick Bottom", "22 Mansion Brick", "21 Bookcase Bottom", "20 Diamond Texture", "39 Mansion Window", "38 Mansion Inside Wall", "37 Mansion Inside Wall", "36 Mansion Brick #2 Stairs", "35 Mansion Brick #2 Stairs", "34 Mansion Brick #2 Top", "33 Mansion Brick #2 Bottom", "32 Mansion Brick #2", "31 Mansion Brick Inside Stairs", "30 Mansion Brick Inside Stairs", "49 Battery Inside Slope", "48 Battery Inside Slope", "47 Battery Inside Top", "46 Battery Inside Bottom", "45 Battery Inside", "44 Lego Tile Slope", "43 Lego Tile Slope", "42 Lego Tile Top", "41 Lego Tile Bottom", "40 Lego Tile", "59 Yellow Brick Stairs", "58 Yellow Brick Top", "57 Yellow Brick Bottom", "56 Yellow Brick", "55  Clock Tile", "54  Battery Slope", "53  Battery Slope", "52  Battery Top", "51 Battery Bottom", "50 Battery Wall", "69 Gravel Slope", "68 Gravel Slope", "67 Gravel Top", "66 Gravel Bottom", "65  Gravel", "64  Yellow Brick Stairs Short", "63  Yellow Brick Stairs Short", "62  Yellow Brick Stairs Short", "61 Yellow Brick Stairs Short", "60 Yellow Brick Stairs", "79 Jagged Rock Slope", "78 Jagged Rock Slope", "77 Jagged Rock Top", "76 Jagged Rock Bottom", "75 Jagged Rock", "74 Rock Texture Slope", "73  Rock Texture Slope", "72  Rock Texture Top", "71 Rock Texture Bottom", "70 Rock Texture", "89 Clock Cube", "88 Twisted Wire", "87 Colored Wall", "86 Cross Texture", "85 Awkward Wall", "84 Metal Bloak", "83  Underwater Tile", "82  Underwater Tile", "81 Underwater Wall 2", "80 Underwater Wall", "94 Castle Checker Tile Stairs", "93 Castle Checker Tile Stairs", "92 Castle Checker Tile Top", "91 Castle Checker Tile Bottom", "90 Castle Checker Tile", "ItemNameArray", "9 Rotating Block", "8 Circle Platform", "7 Moving Green Platform", "6 Shine Sprite", "5 Silver Star", "4 Blue Coin", "3 Red Coin", "2 Yellow Coin", "1 Start Position", "19 Flipping Platform Large", "18 Flipping Platform", "17 Floating Platform Large", "16 Floating Platform", "15 Tipping Log Extra Large", "14 Tipping Log Large", "13 Tipping Log Medium", "12 Tipping Log Small", "11 Falling Log", "10 Log", "29 Metal Platform", "28 Bone Platform", "27 triangle", "26 triangle", "25 triangle", "24 triangle", "23 clock", "22 clock", "21 clock", "20 clock", "39 Door", "38 Water", "37 Sling Star", "6 Snowy Platform", "35 Bridge", "34 Cloud Extra Large", "33 Cloud Large", "32 Cloud Medium", "31 Cloud Small", "30 Metal Platform Large", "45 Flame Tower", "44 Thwomp", "43 Horizontal Level Transition", "42 Warp Pipe Top (no warp)", "41 Warp Pipe Base", "40 Warp Pipe Top", "9 Bob-omb", "8 Koopa Shell", "7 Flying Koopa", "6 Koopa", "5 Flying Shy-guy", "4 Shy-guy", "3 Mini Goomba", "2 Huge Goomba", "1 Goomba", "0", "19 Skelegoon", "18 Goonie", "17 Flying Penguin", "16 Penguin", "15 Big Boo", "14 Boo", "13 Mega Cheep Cheep", "12 Cheep Cheep", "11 Big Bully", "10 Bully", "29 Invisibility Cap", "28 Wing Cap", "27 1-up Mushroom", "26 Mega Water Bottle", "25 Water Bottle", "24 Orange Block Switch", "23 Sign", "22 Butterfly", "21 Bullet Bill Base", "20 Wingless Skelegoonie", "39 Cloud Medium", "38 Cloud Small", "37 Metal Platform Large", "36 Metal Power-up", "35 Invisibility Power-up", "34 Turbo Fludd ", "33 Rocket Fludd", "32 Hover Fludd", "31 Invincibility Power-up", "30 Metal Power-up", "49", "48 ", "47 ", "46 ", "45 Sling Star", "44 Snowy Platform", "43 Floating Platform", "42 Bridge", "41 Cloud Extra Large", "40 Cloud Large", "9 Small Tree", "8 Tree", "7 Mega Bushes", "6 Bushes", "5 Bushy Tree", "4 Bushy Tree Tall", "3 Cactus Tree", "2 Mega Tree 64", "1 Tree 64", "19 Vine End", "18 Twisted Tree Base", "17 Twisted Tree Body", "16 Twisted Tree Top", "15 Mushrooom Curve", "14 Mushroom Body", "13 Mushroom Top", "12 Moss Log", "11 Tall Leafy Tree", "10 Flowery Tree", "29 Large Grey Rock", "28 Large Snowy Tree", "27 Snowy Tree", "26 Unblossomed Cave Tree", "25 Cave Tree", "24 Tall Cave Tree", "23 Cave Plant", "22 Cave Spore Mini", "21 Cave Spore", "20 Vine Body", "39 Wide Mountain Rock", "38 Tall Mountain Rock", "37 Mossy Rock", "36 Large Brown Rock", "35 Brown Rock", "34 Flat Brown Rock", "33 Small Square Rock", "32 Square Grey Rock", "31 Flat Grey Rock", "30 Grey Rock", "48 Sling Star", "47 Snowy Platform", "46  ", "45 Long Fence", "44 Fence", "43 Metal Arrow", "42 Invisibility Arrow", "41 Moving Arrow", "40 Arrow"
+Push "backwindow", 100
+SetVariable
+Push "midwindow", 200
+SetVariable
+Push "frontwindow", 300
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "Window1NotTouching"
+CallFunction
+Pop
+}
+SetVariable
+Push "Window1NotTouching"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push false, register1, "_ymouse"
+GetMember
+Push register1, "_xmouse"
+GetMember
+Push 3, register1, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc3f26
+Push register1, "MWindow1", false
+SetMember
+Jump loc3f30
+loc3f26:Push register1, "MWindow1", true
+SetMember
+}
+loc3f30:SetVariable
+Push "backwindow"
+GetVariable
+Push 1, "Bar"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "midwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "WInfoF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Info"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WResetF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Reset"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 60, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 60, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WSaveF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Save"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 40, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 40, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WLoadF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Load"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 40, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 40, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WExitF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Exit"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 70, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 70, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WCloseWindowsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", undefined
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 1000
+SetMember
+Push register1, "sideframe", undefined
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WMovementSettingsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "MovementSettings"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WToggleLayeringF"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "WPlaceTilesF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LastItemClicked", ""
+SetMember
+Push register1, "sideframe", "PlaceTiles"
+SetMember
+Push register1, "PlaceMode"
+GetMember
+Push "TileSelect"
+Equals2
+Pop
+Push 0.0, register1, "Scene2"
+GetMember
+Push "getDepth"
+CallMethod
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Greater
+Not
+If loc438e
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+}
+loc438e:SetVariable
+Push "WGridSizeF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "GridSize"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+}
+SetVariable
+Push "WPlaceItemsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LastItemClicked", ""
+SetMember
+Push register1, "sideframe", "PlaceItems"
+SetMember
+Push register1, "PlaceMode", "ItemSelect"
+SetMember
+Push 0.0, register1, "Scene2"
+GetMember
+Push "getDepth"
+CallMethod
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Less2
+Not
+If loc44a2
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+}
+loc44a2:SetVariable
+Push "WSelectItemsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "sideframe", "PlaceItems"
+SetMember
+Push register1, "PlaceMode", "ItemSelect"
+SetMember
+Push 0.0, register1, "Scene2"
+GetMember
+Push "getDepth"
+CallMethod
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Less2
+Not
+If loc4527
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+}
+loc4527:SetVariable
+Push "WEraseItemsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "sideframe", "PlaceItems"
+SetMember
+Push register1, "PlaceMode", "ItemErase"
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+Push 0.0, register1, "Scene2"
+GetMember
+Push "getDepth"
+CallMethod
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Less2
+Not
+If loc45b6
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+}
+loc45b6:SetVariable
+Push "WEraseTilesF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "sideframe", "PlaceTiles"
+SetMember
+Push register1, "LastItemClicked", ""
+SetMember
+Push 0.0, register1, "Scene2"
+GetMember
+Push "getDepth"
+CallMethod
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Greater
+Not
+If loc463b
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+loc463b:Push register1, "PlaceMode", "Tile"
+SetMember
+Push register1, "PlacingTile", register1, "BlankTile"
+GetMember
+SetMember
+}
+SetVariable
+Push "WTestF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "TestLevel"
+CallMethod
+Pop
+}
+SetVariable
+Push "WToggleLayeringF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "Scene"
+GetMember
+Push "getDepth"
+CallMethod
+Push 1, register1, "Scene2"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+}
+SetVariable
+Push "WControlsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LastItemClicked", ""
+SetMember
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Controls"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+}
+SetVariable
+Push "WUnlockF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LastItemClicked", ""
+SetMember
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Unlock"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+}
+SetVariable
+Push "WInstructionsF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LastItemClicked", ""
+SetMember
+Push "frontwindow"
+GetVariable
+Push 1, "Window1"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "blank", 1, "Window1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "Window1"
+GetVariable
+Push "frame", "Inst"
+SetMember
+Push "Window1"
+GetVariable
+Push "_x", 50, 10
+RandomNumber
+Add2
+SetMember
+Push "Window1"
+GetVariable
+Push "_y", 50, 10
+RandomNumber
+Add2
+SetMember
+}
+SetVariable
+Push "ReCenterCameraF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "LDcentercam"
+CallMethod
+Pop
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "TileNameArray0", "9 Jungle Corner Left", "8 Jungle Corner Right", "7 Jungle Corner Left", "6 Jungle Ground", " 5 Jungle Ground", "4 Jungle Bottom half", "3 Jungle Ground", "2 Jungle Tile Top half", "1 Jungle Tile Top", "", 10
+InitArray
+SetMember
+Push "19 Jungle Invert Corner Left", "18 Jungle Invert Corner Right", "17 Jungle Invert Corner Left", "16 Jungle Wall Right", "15 Jungle Wall Left", "14 Jungle Corner Right", "13 Jungle Corner Left", "12 Jungle Corner Right", "11 Jungle Corner Left", "10 Jungle Corner Right", 10, "_root"
+GetVariable
+Push "TileNameArray0"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Jungle Slope Alpha bottom", "28 Jungle Slope Alpha Left", "27 Jungle Slope Alpha Right", "26 Jungle Slope Beta Left", "25 Jungle Slope Beta Right", "24 Jungle Slope Alpha Left", "23 Jungle Slope Alpha Right", "22 Jungle Invert Corner Bottom Half", "21 Jungle Invert Corner Bottom Half", "20 Jungle Invert Corner Right", 10, "_root"
+GetVariable
+Push "TileNameArray0"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Jungle Ceiling Slope Left", "38 Jungle Ceiling Slope Right", "37 Jungle Ceiling", "36 Jungle Slope bottom corner", "35 Jungle Slope bottom corner", "34 Jungle Slope Beta bottom", "33 Jungle Slope Beta bottom", "32 Jungle Slope Beta Left", "31 Jungle Slope Beta Right", "30 Jungle Slope Alpha bottom", 10, "_root"
+GetVariable
+Push "TileNameArray0"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "45 Jungle Ceiling Corner", "44 Jungle Ceiling Corner", "43 Jungle Ceiling Corner", "42 Jungle Ceiling Corner", "41 Jungle Ceiling Slope Left", "40 Jungle Ceiling Slope Right", 6, "_root"
+GetVariable
+Push "TileNameArray0"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray1", "9 Ice 10 Coins", "8 Ice 5 Coins", "7 Ice 3 Coins", "6 Ice 0 Coins", " 5 Breakable Block 30 Coins", "4 Breakable Block 10 Coins", "3 Breakable Block 5 Coins", "2 Breakable Block 3 Coins", "1 Breakable Block 0 Coins", "", 10
+InitArray
+SetMember
+Push "19 Stone Block 10 Coins", "18 Stone Block 5 Coins", "17 Stone Block 3 Coins", "16 Stone Block 0 Coins", "15 Force Field 30 Coins", "14 Force Field 10 Coins", "13 Force Field 5 Coins", "12 Force Field 3 Coins", "11 Force Field 0 Coins", "10 Ice 30 Coins", 10, "_root"
+GetVariable
+Push "TileNameArray1"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Blue Brick 10 Coins", "28 Blue Brick 5 Coins", "27 Blue Brick 3 Coins", "26 Blue Brick 0 Coins", "25 Grey Brick 30 Coins", "24 Grey Brick 10 Coins", "23 Grey Brick 5 Coins", "22 Grey Brick 3 Coins", "21 Grey Brick 0 Coins", "20 Stone Block 30 Coins", 10, "_root"
+GetVariable
+Push "TileNameArray1"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Jungle Ceiling Slope Left", "38 Jungle Ceiling Slope Right", "37 Jungle Ceiling", "36 Jungle Slope bottom corner", "35 Jungle Slope bottom corner", "34 Jungle Slope Beta bottom", "33 Jungle Slope Beta bottom", "32 Switch Controlled Block", "31 Cannon", "30 Blue Brick 30 Coins", 10, "_root"
+GetVariable
+Push "TileNameArray1"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "45 Jungle Ceiling Corner", "44 Jungle Ceiling Corner", "43 Jungle Ceiling Corner", "42 Jungle Ceiling Corner", "41 Jungle Ceiling Slope Left", "40 Jungle Ceiling Slope Right", 6, "_root"
+GetVariable
+Push "TileNameArray1"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray2", "9 Blue Brick Stairs Left Small", "8 Blue Brick Stairs Right Small", "7 Blue Brick Stairs Left Small", "6 Blue Brick Stairs Right Small", "5 Blue Brick Stairs Right", "4 Blue Brick Stairs Left", "3 Blue Brick Top Half", "2 Blue Brick Bottom Half", "1 Blue Brick", "", 10
+InitArray
+SetMember
+Push "19 Wall Tile", "18 Green Brick Stairs Left Small", "17 Green Brick Stairs Right Small", "16 Green Brick Stairs Left Small", "15 Green Brick Stairs Right Small", "14 Green Brick Stairs Right", "13 Green Brick Stairs Left", "12 Green Brick Top Half", "11 Green Brick Bottom Half", "10 Green Brick", 10, "_root"
+GetVariable
+Push "TileNameArray2"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Grey Brick Bottom Half", "28 Grey Brick", "27 Wall Tile Stairs Left Small", "26 Wall Tile Stairs Right Small", "25 Wall Tile Stairs Left Small", "24 Wall Tile Stairs Right Small", "23 Wall Tile Stairs Right", "22 Wall Tile Stairs Left", "21 Wall Tile Top Half", "20 Wall Tile Bottom Half", 10, "_root"
+GetVariable
+Push "TileNameArray2"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Dark Grey Brick Top Half", "38 Dark Grey Brick Bottom Half", "37 Dark Grey Brick", "36 Grey Brick Stairs Left Small", "35 Grey Brick Stairs Right Small", "34 Grey Brick Stairs Left Small", "33 Grey Brick Stairs Right Small", "32 Grey Brick Stairs Right", "31 Grey Brick Stairs Left", "30 Grey Brick Top Half", 10, "_root"
+GetVariable
+Push "TileNameArray2"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "50 Brown Brick Stairs Right", "49 Brown Brick Stairs Left", "48 Brown Brick Bottom Half", "47 Brown Brick Top Half", "46 Brown Brick", "45 Dark Grey Brick Stairs Left Small", "44 Dark Grey Brick Stairs Right Small", "43 Dark Grey Brick Stairs Left Small", "42 Dark Grey Brick Stairs Right Small", "41 Dark Grey Brick Stairs Right", "40 Dark Grey Brick Stairs Left", 11, "_root"
+GetVariable
+Push "TileNameArray2"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray3", "9 Red Brick Stairs Left Small", "8 Red Brick Stairs Right Small", "7 Red Brick Stairs Left Small", "6 Red Brick Stairs Right Small", "5 Red Brick Stairs Right", "4 Red Brick Stairs Left", "3 Red Brick Top Half", "2 Red Brick Bottom Half", "1 Red Brick", "", 10
+InitArray
+SetMember
+Push "19 Faded Brick Stairs Right", "18 Faded Brick Stairs Left", "17 Faded Brick Top Half", "16 Faded Brick Bottom Half", "15 Faded Brick", "14 Large Brick Stairs Right", "13 Large Brick Stairs Left", "12 Large Brick Top Half", "11 Large Brick Bottom Half", "10 Large Brick", 10, "_root"
+GetVariable
+Push "TileNameArray3"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Dark Stone Stairs Right", "28 Dark Stone Stairs Left", "27 Dark Stone Top Half", "26 Dark Stone Bottom Half", "25 Dark Stone", "24 Indented Brick Stairs Right", "23 Indented Brick Stairs Left", "22 Indented Brick Top Half", "21 Indented Brick Bottom Half", "20 Indented Brick", 10, "_root"
+GetVariable
+Push "TileNameArray3"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Blue Metal #1", "38 Hide Fledge #2", "37 Hide Fledge #1", "36 Koopa Statue", "35 Goomba Statue", "34 Smooth Stone Stairs Right", "33 Smooth Stone Stairs Left", "32 Smooth Stone Top Half", "31 Smooth Stone Bottom Half", "30 Smooth Stone", 10, "_root"
+GetVariable
+Push "TileNameArray3"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "48 Bowser Texture Right Edge", "47 Bowser Texture Left Edge", "46 Bowser Texture", "45 Blue Rock", "44 Mossy Rock", "43 Metal Cage", "42 Metal Mesh", "41 Metal Box", "40 Blue Metal #2", 9, "_root"
+GetVariable
+Push "TileNameArray3"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray4", "9 Grass Corner Left", "8 Grass Corner Right", "7 Grass Corner Left", "6 Grass Ground", " 5 Grass Ground", "4 Grass Bottom half", "3 Grass Ground", "2 Grass Tile Top half", "1 Grass Tile Top", "", 10
+InitArray
+SetMember
+Push "19 Grass Invert Corner Left", "18 Grass Invert Corner Right", "17 Grass Invert Corner Left", "16 Grass Wall Right", "15 Grass Wall Left", "14 Grass Corner Right", "13 Grass Corner Left", "12 Grass Corner Right", "11 Grass Corner Left", "10 Grass Corner Right", 10, "_root"
+GetVariable
+Push "TileNameArray4"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Grass Slope Alpha bottom", "28 Grass Slope Alpha Left", "27 Grass Slope Alpha Right", "26 Grass Slope Beta Left", "25 Grass Slope Beta Right", "24 Grass Slope Alpha Left", "23 Grass Slope Alpha Right", "22 Grass Invert Corner Bottom Half", "21 Grass Invert Corner Bottom Half", "20 Grass Invert Corner Right", 10, "_root"
+GetVariable
+Push "TileNameArray4"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Grass Ceiling Slope Left", "38 Grass Ceiling Slope Right", "37 Grass Ceiling", "36 Grass Wall #2 Right", "35 Grass Wall #2 Left", "34 Grass Slope Beta bottom", "33 Grass Slope Beta bottom", "32 Grass Slope Beta Left", "31 Grass Slope Beta Right", "30 Grass Slope Alpha bottom", 10, "_root"
+GetVariable
+Push "TileNameArray4"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "45 Grass Ceiling Corner", "44 Grass Ceiling Corner", "43 Grass Ceiling Corner", "42 Grass Ceiling Corner", "41 Grass Ceiling Slope Left", "40 Grass Ceiling Slope Right", 6, "_root"
+GetVariable
+Push "TileNameArray4"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray5", "9 Cave Jagged Slope Left", "8 Cave Slope Alpha Right", "7 Cave Slope Alpha Left", "6 Cave Slope Alpha Right", "5 Cave Slope Alpha Left", "4 Cave Ground #2", "3 Cave Ground #1", "2 Cave Top Half", "1 Cave Top", "", 10
+InitArray
+SetMember
+Push "19 Cave Wall", "18 Cave Invert Corner", "17 Cave Invert Corner", "16 Cave Slope Beta Right", "15 Cave Slope Beta Left", "14 Cave Slope Beta Right", "13 Cave Slope Beta Left", "12 Cave Jagged Slope Right", "11 Cave Jagged Slope Left", "10 Cave Jagged Slope Right", 10, "_root"
+GetVariable
+Push "TileNameArray5"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Cave Floor-Wall Corner", "28 Cave Ceiling Corner", "27 Cave Ceiling Corner", "26 Cave Stalactite", "25 Cave Ceiling", "24 Cave Ceiling Corner", "23 Cave Ceiling Corner", "22 Cave Wall Corner", "21 Cave Wall Corner", "20 Cave Wall", 10, "_root"
+GetVariable
+Push "TileNameArray5"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Cave Ceiling Slope", "38 Cave Wall Slope", "37 Cave Wall Slope", "36 Cave Wall Slope", "35 Cave Wall Slope", "34 Cave Corner", "33 Cave Corner", "32 Cave Corner", "31 Cave Corner", "30 Cave Floor-Wall Corner", 10, "_root"
+GetVariable
+Push "TileNameArray5"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "47 Cave Shiny Ground", "46 Cave Ceiling Slope", "45 Cave Ceiling Slope", "44 Cave Wall Slope", "43 Cave Wall Slope", "42 Cave Wall Slope", "41 Cave Wall Slope", "40 Cave Ceiling Slope", 8, "_root"
+GetVariable
+Push "TileNameArray5"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray6", "9 Snow Corner", "8 Snow Corner", "7 Snow Corner", "6 Snow Ground #3", "5 Snow Ground #2", "4 Snow Top Second Half", "3 Snow Ground #1", "2 Snow Top Half", "1 Snow Top", "", 10
+InitArray
+SetMember
+Push "19 Snow Invert Corner", "18 Snow Invert Corner", "17 Snow Invert Corner", "16 Snow Wall", "15 Snow Wall", "14 Snow Corner-Wall Piece", "13 Snow Corner-Wall Piece", "12 Snow Corner", "11 Snow Corner", "10 Snow Corner", 10, "_root"
+GetVariable
+Push "TileNameArray6"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Snow Slope Alpha Bottom", "28 Snow Slope Alpha Top", "27 Snow Slope Alpha Top", "26 Snow Slope Beta", "25 Snow Slope Beta", "24 Snow Slope Alpha", "23 Snow Slope Alpha", "22 Snow Invert Corner Bottom Piece", "21 Snow Invert Corner Bottom Piece", "20 Snow Invert Corner", 10, "_root"
+GetVariable
+Push "TileNameArray6"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Snow Steep Slope Top Third", "38 Snow Steep Slope Bottom", "37 Snow Steep Slope Bottom", "36 Snow Steep Slope Top", "35 Snow Steep Slope Top", "34 Snow Slope Beta Bottom", "33 Snow Slope Beta Bottom", "32 Snow Slope Beta Top", "31 Snow Slope Beta Top", "30 Snow Slope Alpha Bottom", 10, "_root"
+GetVariable
+Push "TileNameArray6"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "44 Snow Steep Slope Bottom Third", "43 Snow Steep Slope Bottom Third", "42 Snow Steep Slope Middle Third", "41 Snow Steep Slope Middle Third", "40 Snow Steep Slope Top Third", 5, "_root"
+GetVariable
+Push "TileNameArray6"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray7", "9 Snow Ledge Bottom Third", "8 Snow Ledge Middle Third", "7 Snow Ledge Middle Third", "6 Snow Ledge Top Third", "5 Snow Ledge Top Third", "4 Snow Ledge Bottom Half", "3 Snow Ledge Bottom Half", "2 Snow Ledge Top Half", "1 Snow Ledge Top Half", "", 10
+InitArray
+SetMember
+Push "19 Snow Ceiling Corner", "18 Snow Ceiling Corner", "17 Snow Ceiling Corner", "16 Snow Ceiling Corner", "15 Snow Ceiling Slope", "14 Snow Ceiling Slope", "13 Snow Ceiling Slope", "12 Snow Ceiling Slope", "11 Snow Ceiling", "10 Snow Ledge Bottom Third", 10, "_root"
+GetVariable
+Push "TileNameArray7"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Alternate Snow 1", "28 Cracked Ice", "27 Cracked Ice", "26 Cracked Ice", "25 Ice Wall", "24 Ice Wall", "23 Ice Wall", "22 Ice Platform", "21 Ice Platform", "20 Ice Platform", 10, "_root"
+GetVariable
+Push "TileNameArray7"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Cabin Stairs", "38 Cabin Block", "37 Cabin Block", "36 Cabin Block ", "35 Ice Cube", "34 Alternate Snow 2", "33 Alternate Snow 2", "32 Alternate Snow 2", "31 Alternate Snow 1", "30 Alternate Snow 1", 10, "_root"
+GetVariable
+Push "TileNameArray7"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "45 ", "44 ", "43 ", "42 ", "41 Cabin Window", "40 Cabin Stairs", 6, "_root"
+GetVariable
+Push "TileNameArray7"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray8", "9 Volcano Slope", "8 Volcano Slope", "7 Volcano Slope", "6 Volcano Slope", "5 Volcano Steep Slope", "4 Volcano Steep Slope", "3 Volcano Top Half", "2 Volcano Bottom Half", "1 Volcano Full", "", 10
+InitArray
+SetMember
+Push "19 Plateau Slope", "18 Plateau Steep Slope", "17 Plateau Steep Slope", "16 Plateau Top Half", "15 Plateau Botom Half", "14 Plateau Full", "13 Volcano Steep Slope", "12 Volcano Steep Slope", "11 Volcano Steep Slope", "10 Volcano Steep Slope", 10, "_root"
+GetVariable
+Push "TileNameArray8"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Hot Rock Top", "28 Hot Rock Bottom", "27 Hot Rock Full", "26 Plateau Steep Slope", "25 Plateau Steep Slope", "24 Plateau Steep Slope", "23 Plateau Steep Slope", "22 Plateau Slope", "21 Plateau Slope", "20 Plateau Slope", 10, "_root"
+GetVariable
+Push "TileNameArray8"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Lava Mini Cube", "38 Lava Cube", "37 Lava", "36 Lava", "35 Hot Rock Slope", "34 Hot Rock Slope", "33 Hot Rock Slope", "32 Hot Rock Slope", "31 Hot Rock Steep Slope", "30 Hot Rock Steep Slope", 10, "_root"
+GetVariable
+Push "TileNameArray8"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "49 Lava Mini Cube", "48 Lava Mini Cube", "47 Lava Mini Cube", "46 Lava Mini Cube", "45 Lava Mini Cube", "44 Lava Mini Cube", "43 Lava Mini Cube", "42 Lava Mini Cube", "41 Lava Mini Cube", "40 Lava Mini Cube", 10, "_root"
+GetVariable
+Push "TileNameArray8"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray9", "9 Sand Slope", "8 Sand Slope", "7 Sand Slope", "6 Sand Slope", "5 Sand Steep Slope", "4 Sand Steep Slope", "3 Sand Top Half", "2 Sand Bottom Half", "1 Sand", "", 10
+InitArray
+SetMember
+Push "19 Ancient Brick Slope", "18 Ancient Brick Stairs", "17 Ancient Brick Stairs", "16 Ancient Brick", "15 Ancient Brick", "14 Ancient Brick", "13 Sand Steep Slope", "12 Sand Steep Slope", "11 Sand Steep Slope", "10 Sand Steep Slope", 10, "_root"
+GetVariable
+Push "TileNameArray9"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Sanskrit Slope", "28 Sanskrit Top", "27 Sanskrit Bottom", "26 Sanskrit", "25 Pyramid Brick Slope", "24 Pyramid Brick Slope", "23 Pyramid Brick Top", "22 Pyramid Brick Bottom", "21 Pyramid Brick", "20 Ancient Brick Slope", 10, "_root"
+GetVariable
+Push "TileNameArray9"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Checkerboard Corner", "38 Checkerboard Top", "37 Checkerboard Bottom", "36 Checkerboard", "35 Pyramid Texture Slope", "34 Pyramid Texture Slope", "33 Pyramid Texture Top", "32 Pyramid Texture Bottom", "31 Pyramid Texture", "30 Sanskrit Slope", 10, "_root"
+GetVariable
+Push "TileNameArray9"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "48 Desert Brick Slope", "47 Desert Brick Slope", "46 Desert Brick Top", "45 Desert Brick Bottom", "44 Desert Brick", "43 Ancient Glyph", "42 Checkerboard Corner", "41 Checkerboard Corner", "40 Checkerboard Corner", 9, "_root"
+GetVariable
+Push "TileNameArray9"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray10", "9 Castle Window", "8 Castle Edge", "7 Castle Edge", "6 Castle", "5  Evil Brick Stairs", "4  Evil Brick Stairs", "3  Evil Brick Top", "2  Evil Brick Bottom", "1 Evil Brick", "", 10
+InitArray
+SetMember
+Push "19 Castle Roof Side", "18 Castle Roof Side", "17 Castle Roof Side", "16 Castle Roof Side", "15 Castle Short Roof", "14 Castle Short Roof", "13 Castle Tall Roof", "12 Castle Border Edge", "11 Castle Border Edge", "10 Castle Border", 10, "_root"
+GetVariable
+Push "TileNameArray10"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Castle Carpet", "28 Basement Tile", "27 Basement Tile", "26 Hex Brick Slope", "25 Hex Brick Slope", "24 Hex Brick Top", "23 Hex Brick Bottom", "22 Hex Brick", "21 Castle Roof Side", "20 Castle Roof Side", 10, "_root"
+GetVariable
+Push "TileNameArray10"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Landscape Mosaic 1", "38 Pillar Repeat", "37 Pillar Top", "36 Pillar", "35 Golden Tile", "34 Inside Wall", "33 Castle Carpet Stairs", "32 Castle Carpet Stairs", "31 Castle Carpet Top", "30 Castle Carpet Bottom", 10, "_root"
+GetVariable
+Push "TileNameArray10"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "50 Stone Honeycomb", "49 Outside Brick Slope", "48 Outside Brick Slope", "47 Outside Brick Top", "46 Outside Brick Bottom", "45 Outside Brick", "44 Room Wall Bottom", "43 Room Wall Top", "42 Landscape Mosaic 4", "41 Landscape Mosaic 3", "40 Landscape Mosaic 2", 11, "_root"
+GetVariable
+Push "TileNameArray10"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "TileNameArray11", "9 Happy Tile Slope", "8 Happy Tile Top", "7 Happy Tile Bottom", "6 Happy Tile", "5 Grey Brick Stairs", "4 Grey Brick Stairs", "3 Grey Brick Top", "2 Grey Brick Bottom", "1 Grey Brick", "", 10
+InitArray
+SetMember
+Push "19 Bookcase Top", "18 Castle Night Mosaic 8", "17 Castle Night Mosaic 7", "16 Castle Night Mosaic 6", "15 Castle Night Mosaic 5", "14 Castle Night Mosaic 4", "13 Castle Night Mosaic 3", "12 Castle Night Mosaic 2", "11 Castle Night Mosaic 1", "10 Happy Tile Slope", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Mansion Brick Inside Top", "28 Mansion Brick Inside Bottom", "27 Mansion Brick Inside", "26 Mansion Brick Slope", "25 Mansion Brick Slope", "24 Mansion Brick Top", "23 Mansion Brick Bottom", "22 Mansion Brick", "21 Bookcase Bottom", "20 Diamond Texture", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Mansion Window", "38 Mansion Inside Wall", "37 Mansion Inside Wall", "36 Mansion Brick #2 Stairs", "35 Mansion Brick #2 Stairs", "34 Mansion Brick #2 Top", "33 Mansion Brick #2 Bottom", "32 Mansion Brick #2", "31 Mansion Brick Inside Stairs", "30 Mansion Brick Inside Stairs", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "49 Battery Inside Slope", "48 Battery Inside Slope", "47 Battery Inside Top", "46 Battery Inside Bottom", "45 Battery Inside", "44 Lego Tile Slope", "43 Lego Tile Slope", "42 Lego Tile Top", "41 Lego Tile Bottom", "40 Lego Tile", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "59 Yellow Brick Stairs", "58 Yellow Brick Top", "57 Yellow Brick Bottom", "56 Yellow Brick", "55  Clock Tile", "54  Battery Slope", "53  Battery Slope", "52  Battery Top", "51 Battery Bottom", "50 Battery Wall", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "69 Gravel Slope", "68 Gravel Slope", "67 Gravel Top", "66 Gravel Bottom", "65  Gravel", "64  Yellow Brick Stairs Short", "63  Yellow Brick Stairs Short", "62  Yellow Brick Stairs Short", "61 Yellow Brick Stairs Short", "60 Yellow Brick Stairs", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "79 Jagged Rock Slope", "78 Jagged Rock Slope", "77 Jagged Rock Top", "76 Jagged Rock Bottom", "75 Jagged Rock", "74 Rock Texture Slope", "73  Rock Texture Slope", "72  Rock Texture Top", "71 Rock Texture Bottom", "70 Rock Texture", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "89 Clock Cube", "88 Twisted Wire", "87 Colored Wall", "86 Cross Texture", "85 Awkward Wall", "84 Metal Bloak", "83  Underwater Tile", "82  Underwater Tile", "81 Underwater Wall 2", "80 Underwater Wall", 10, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "94 Castle Checker Tile Stairs", "93 Castle Checker Tile Stairs", "92 Castle Checker Tile Top", "91 Castle Checker Tile Bottom", "90 Castle Checker Tile", 5, "_root"
+GetVariable
+Push "TileNameArray11"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "ItemNameArray", "9 Rotating Block", "8 Circle Platform", "7 Moving Green Platform", "6 Shine Sprite", "5 Silver Star", "4 Blue Coin", "3 Red Coin", "2 Yellow Coin", "1 Start Position", "", 10
+InitArray
+SetMember
+Push "19 Flipping Platform Large", "18 Flipping Platform", "17 Floating Platform Large", "16 Floating Platform", "15 Tipping Log Extra Large", "14 Tipping Log Large", "13 Tipping Log Medium", "12 Tipping Log Small", "11 Falling Log", "10 Log", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Metal Platform", "28 Bone Platform", "27 triangle", "26 triangle", "25 triangle", "24 triangle", "23 clock", "22 clock", "21 clock", "20 clock", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Door", "38 Water", "37 Sling Star", "6 Snowy Platform", "35 Bridge", "34 Cloud Extra Large", "33 Cloud Large", "32 Cloud Medium", "31 Cloud Small", "30 Metal Platform Large", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "", "", "", "", "45 Flame Tower", "44 Thwomp", "43 Horizontal Level Transition", "42 Warp Pipe Top (no warp)", "41 Warp Pipe Base", "40 Warp Pipe Top", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "9 Bob-omb", "8 Koopa Shell", "7 Flying Koopa", "6 Koopa", "5 Flying Shy-guy", "4 Shy-guy", "3 Mini Goomba", "2 Huge Goomba", "1 Goomba", "0", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "19 Skelegoon", "18 Goonie", "17 Flying Penguin", "16 Penguin", "15 Big Boo", "14 Boo", "13 Mega Cheep Cheep", "12 Cheep Cheep", "11 Big Bully", "10 Bully", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Invisibility Cap", "28 Wing Cap", "27 1-up Mushroom", "26 Mega Water Bottle", "25 Water Bottle", "24 Orange Block Switch", "23 Sign", "22 Butterfly", "21 Bullet Bill Base", "20 Wingless Skelegoonie", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Cloud Medium", "38 Cloud Small", "37 Metal Platform Large", "36 Metal Power-up", "35 Invisibility Power-up", "34 Turbo Fludd ", "33 Rocket Fludd", "32 Hover Fludd", "31 Invincibility Power-up", "30 Metal Power-up", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "49", "48 ", "47 ", "46 ", "45 Sling Star", "44 Snowy Platform", "43 Floating Platform", "42 Bridge", "41 Cloud Extra Large", "40 Cloud Large", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "9 Small Tree", "8 Tree", "7 Mega Bushes", "6 Bushes", "5 Bushy Tree", "4 Bushy Tree Tall", "3 Cactus Tree", "2 Mega Tree 64", "1 Tree 64", "0", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "19 Vine End", "18 Twisted Tree Base", "17 Twisted Tree Body", "16 Twisted Tree Top", "15 Mushrooom Curve", "14 Mushroom Body", "13 Mushroom Top", "12 Moss Log", "11 Tall Leafy Tree", "10 Flowery Tree", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "29 Large Grey Rock", "28 Large Snowy Tree", "27 Snowy Tree", "26 Unblossomed Cave Tree", "25 Cave Tree", "24 Tall Cave Tree", "23 Cave Plant", "22 Cave Spore Mini", "21 Cave Spore", "20 Vine Body", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "39 Wide Mountain Rock", "38 Tall Mountain Rock", "37 Mossy Rock", "36 Large Brown Rock", "35 Brown Rock", "34 Flat Brown Rock", "33 Small Square Rock", "32 Square Grey Rock", "31 Flat Grey Rock", "30 Grey Rock", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "49", "48 Sling Star", "47 Snowy Platform", "46  ", "45 Long Fence", "44 Fence", "43 Metal Arrow", "42 Invisibility Arrow", "41 Moving Arrow", "40 Arrow", 10, "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "push"
+CallMethod
+Pop

@@ -1,0 +1,6 @@
+Push "Xpower", 15
+SetVariable
+Push "Ypower", 35
+SetVariable
+Push "cannonsetup", true
+SetVariable

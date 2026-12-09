@@ -1,0 +1,220 @@
+ConstantPool "trans", "", "onEnterFrame", "_alpha", "Refresh", "m", "gotoAndStop", "this", "swapDepths", "removeMovieClip", "file", "_root", "filem", "HL", "txtt", "Are you sure you want to Delete File ", "?", "YesF", "Story", "SpecialDeleteFile", "no", "_xscale", "_yscale", "yes", "NoF"
+Push "trans"
+GetVariable
+Push true
+Equals2
+Not
+If loc0162
+Push "", 6, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 5
+Add2
+SetMember
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+Not
+If loc015c
+Push "", 6, 100
+SetProperty
+Push "Refresh", 1, register2, "m"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc015c:SetVariable
+Jump loc0193
+loc0162:Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0193:Push "file", "_root"
+GetVariable
+Push "m"
+GetMember
+Push "filem"
+GetMember
+Push "HL"
+GetMember
+SetVariable
+Push "txtt", "Are you sure you want to Delete File ", "file"
+GetVariable
+Add2
+Push "?"
+Add2
+SetVariable
+Push "YesF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "Story", 1, register2, "m"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "file"
+GetVariable
+Push 1, register2, "m"
+GetMember
+Push "SpecialDeleteFile"
+CallMethod
+Pop
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_xscale", "no"
+GetVariable
+Push "_xscale"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_yscale", "no"
+GetVariable
+Push "_yscale"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "yes"
+GetVariable
+Push "_xscale", "yes"
+GetVariable
+Push "_xscale"
+GetMember
+Push 2
+Add2
+SetMember
+Push "yes"
+GetVariable
+Push "_yscale", "yes"
+GetVariable
+Push "_yscale"
+GetMember
+Push 2
+Add2
+SetMember
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc0302
+Push "", 6, 0.0
+SetProperty
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0302:SetVariable
+}
+SetVariable
+Push "NoF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "YesF", null
+SetVariable
+Push "Story", 1, register2, "m"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+GotoFrame 39
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "yes"
+GetVariable
+Push "_xscale", "yes"
+GetVariable
+Push "_xscale"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "yes"
+GetVariable
+Push "_yscale", "yes"
+GetVariable
+Push "_yscale"
+GetMember
+Push 2
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_xscale", "no"
+GetVariable
+Push "_xscale"
+GetMember
+Push 2
+Add2
+SetMember
+Push "no"
+GetVariable
+Push "_yscale", "no"
+GetVariable
+Push "_yscale"
+GetMember
+Push 2
+Add2
+SetMember
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc0438
+Push "", 6, 0.0
+SetProperty
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0438:SetVariable
+}
+SetVariable

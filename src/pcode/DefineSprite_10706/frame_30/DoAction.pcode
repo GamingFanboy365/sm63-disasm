@@ -1,0 +1,123 @@
+ConstantPool "1-1", "_root", "StartCreditsCourse", "getNextHighestDepth", "this", "swapDepths", "starttime", "bgsong", "position", "endtime", "duration", "frame", "count", "onEnterFrame", "lastframe", "Position ", "Frame ", "", "isNaN"
+Push 100, 0.0, 0.0, 0.0, 0.0, "1-1", 6, "_root"
+GetVariable
+Push "StartCreditsCourse"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push "starttime", "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "position"
+GetMember
+SetVariable
+Push "endtime", "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "duration"
+GetMember
+SetVariable
+Push "frame", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "position", register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push "starttime"
+GetVariable
+Subtract
+SetVariable
+Push "lastframe", "frame"
+GetVariable
+SetVariable
+Push "frame", 1, "endtime"
+GetVariable
+Push "starttime"
+GetVariable
+Push "position"
+GetVariable
+Add2
+Subtract
+Push "endtime"
+GetVariable
+Push "starttime"
+GetVariable
+Subtract
+Divide
+Subtract
+Push 4562
+Multiply
+SetVariable
+Push "Position ", "position"
+GetVariable
+Add2
+Trace
+Push "Frame ", "frame"
+GetVariable
+Add2
+Trace
+loc01d2:Push "", 4
+GetProperty
+Push "frame"
+GetVariable
+Less2
+Not
+If loc01f0
+NextFrame
+Jump loc01d2
+loc01f0:Push "lastframe"
+GetVariable
+Push "frame"
+GetVariable
+Less2
+Not
+PushDuplicate
+If loc0216
+Pop
+Push "frame"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+loc0216:Not
+If loc023c
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc023c
+NextFrame
+loc023c:Push register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push "endtime"
+GetVariable
+Less2
+Not
+Not
+If loc0260
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc0260:SetVariable

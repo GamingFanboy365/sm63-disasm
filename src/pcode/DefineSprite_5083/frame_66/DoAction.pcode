@@ -1,0 +1,9 @@
+ConstantPool ""
+Push "", 2, 40
+RandomNumber
+Push 80
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty

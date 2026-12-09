@@ -1,0 +1,8 @@
+Stop
+Push "_root"
+GetVariable
+Push "starcount"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false

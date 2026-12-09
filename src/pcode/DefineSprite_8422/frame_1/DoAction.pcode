@@ -1,0 +1,124 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "sc", "PlacingTile", "BlankTile", "sideframe", "PlaceTiles", "PlaceMode", "ItemErase", "PlaceItems", "Math", "max", "", "onMouseDown", "moved", "Selected", "Tile", "M", "Window1frame", "Window1", "_y", "blank", "gotoAndStop"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+GotoFrame 1
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0120
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc0120:Not
+If loc0136
+Push "sc", 120
+SetVariable
+Jump loc0141
+loc0136:Push "sc", 100
+SetVariable
+loc0141:Push register2, "PlacingTile"
+GetMember
+Push register2, "BlankTile"
+GetMember
+Equals2
+PushDuplicate
+Not
+If loc0168
+Pop
+Push register2, "sideframe"
+GetMember
+Push "PlaceTiles"
+Equals2
+loc0168:PushDuplicate
+If loc0193
+Pop
+Push register2, "PlaceMode"
+GetMember
+Push "ItemErase"
+Equals2
+PushDuplicate
+Not
+If loc0193
+Pop
+Push register2, "sideframe"
+GetMember
+Push "PlaceItems"
+Equals2
+loc0193:Not
+If loc01bd
+Push "sc", "sc"
+GetVariable
+Push 110, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+GotoFrame 2
+loc01bd:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc02b2
+Push register2, "moved"
+GetMember
+Push "Selected", undefined
+SetMember
+Push register1, "sideframe"
+GetMember
+Push "PlaceTiles"
+Equals2
+Not
+If loc0264
+Push register1, "PlaceMode", "Tile"
+SetMember
+Push register1, "PlacingTile", register1, "BlankTile"
+GetMember
+SetMember
+Jump loc026e
+loc0264:Push register1, "PlaceMode", "ItemErase"
+SetMember
+loc026e:Push register1, "M"
+GetMember
+Push "Window1frame", undefined
+SetMember
+Push register1, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "_y", 1000
+SetMember
+Push "blank", 1, register1, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc02b2:SetVariable

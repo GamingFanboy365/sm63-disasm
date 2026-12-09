@@ -1,0 +1,355 @@
+ConstantPool "_root", "PauseGame", "playpause", "started", "", "speed", "fallspeed", "xspeed", "ydistance", "_parent", "_y", "Course", "Char", "xdistance", "_x", "distance", "Math", "pow", "sqrt", "rot", "atan2", "xdiff", "cos", "this", "angleToRadians", "ydiff", "sin", "coursescale", "hitTest", "air", "landedon", "FrontGFX", "fall2", "yspeed"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0119
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0119:Not
+If loc055a
+Push "started"
+GetVariable
+Push true
+Equals2
+Not
+If loc0187
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "fallspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+loc0187:Push "ydistance", "", 1
+GetProperty
+Push "_parent"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetVariable
+Push "xdistance", "", 0.0
+GetProperty
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetVariable
+Push "distance", 2, "xdistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "rot", "xdistance"
+GetVariable
+Push "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "xdiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push "this"
+GetVariable
+Push "speed"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push "ydiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push "this"
+GetVariable
+Push "speed"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push true, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 3
+Add2
+Push "_root"
+GetVariable
+Push "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+PushDuplicate
+Not
+If loc03da
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc03da:Not
+If loc04d1
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "xdiff"
+GetVariable
+Push "xspeed"
+GetVariable
+Add2
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "ydiff"
+GetVariable
+Push "fallspeed"
+GetVariable
+Add2
+Add2
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc049c
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Subtract
+SetMember
+loc049c:Push "landedon", true
+SetVariable
+Push "started", true
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "fall2"
+GetMember
+Push "started", true
+SetMember
+Jump loc055a
+loc04d1:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc0552
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Push "xspeed"
+GetVariable
+Add2
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push "ydiff"
+GetVariable
+Add2
+SetMember
+loc0552:Push "landedon", false
+SetVariable
+loc055a:

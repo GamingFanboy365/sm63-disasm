@@ -1,0 +1,15 @@
+Stop
+Push "_parent"
+GetVariable
+Push "_xscale"
+GetMember
+Push -50
+Equals2
+Not
+If loc0050
+Push 2, 1, "this"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0050:

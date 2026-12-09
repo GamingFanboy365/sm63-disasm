@@ -1,0 +1,114 @@
+ConstantPool "staramount", "", "Mood", "Sad", "M1Moo", "Talk", "M1Txt", "It\'s kind of sad...", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "That Toad over there near the Tall Tall Mountain Painting...", "M2Sta", "M2End", "M3Moo", "M3Txt", "...keeps on pretending that he\'s James Bond!!", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "He <i>\'Claims\'</i> that there is a secret passage that leads to this room.", "M4Sta", "M4End", "M5Moo", "M5Txt", "<b>Nonsense!</b>", "M5Sta", "M5End", "M6Moo", "M6Txt", "There\'s no such thing as a Secret Passage in Princess Peach\'s Castle!", "M6Sta", "M6End"
+Push "staramount", 10
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 50
+RandomNumber
+Subtract
+SetProperty
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "It\'s kind of sad..."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "That Toad over there near the Tall Tall Mountain Painting..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "...keeps on pretending that he\'s James Bond!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "He <i>\'Claims\'</i> that there is a secret passage that leads to this room."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "<b>Nonsense!</b>"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "There\'s no such thing as a Secret Passage in Princess Peach\'s Castle!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

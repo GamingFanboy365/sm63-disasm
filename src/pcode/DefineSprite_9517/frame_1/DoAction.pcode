@@ -1,0 +1,35 @@
+ConstantPool "Move", "onEnterFrame", "HL", ""
+Push "Move", null
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "Move"
+CallFunction
+Pop
+Push "HL"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0065
+Push "Move"
+DefineFunction "", 0 {
+NextFrame
+}
+SetVariable
+Jump loc008e
+loc0065:Push "", 4
+GetProperty
+Push 1
+Greater
+Not
+If loc008e
+Push "Move"
+DefineFunction "", 0 {
+PrevFrame
+}
+SetVariable
+}
+loc008e:SetVariable
+Stop

@@ -1,0 +1,6 @@
+Push "array", "Instructions", "Controls", "Unlock", 3
+InitArray
+SetVariable
+Push "arrayf", "WInstructionsF", "WControlsF", "WUnlockF", 3
+InitArray
+SetVariable

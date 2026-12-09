@@ -1,0 +1,125 @@
+ConstantPool "staramount", "", "count2", "OEF", "Mood", "Sad", "M1Moo", "Talk", "M1Txt", "...I heard that there\'s a hidden door somewhere here.", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "It\'s a door that almost perfectly camouflages itself against a wall.", "M2Sta", "M2End", "M3Moo", "M3Txt", "All you can see is a small outline for the doorframe...", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "I\'m absolutely sure it\'s in this hallway;", "M4Sta", "M4End", "M5Moo", "Crazy", "M5Txt", "But I can\'t seem to find it!", "M5Sta", "M5End"
+Push "staramount", 0.0
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 180
+RandomNumber
+Push 2
+RandomNumber
+Push 330
+Multiply
+Add2
+Add2
+SetProperty
+Push "count2", 0.0
+SetVariable
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 32
+Greater
+Not
+If loc0256
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+}
+loc0256:SetVariable
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "...I heard that there\'s a hidden door somewhere here."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "It\'s a door that almost perfectly camouflages itself against a wall."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "All you can see is a small outline for the doorframe..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "I\'m absolutely sure it\'s in this hallway;"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Crazy"
+SetVariable
+Push "M5Txt", "But I can\'t seem to find it!"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

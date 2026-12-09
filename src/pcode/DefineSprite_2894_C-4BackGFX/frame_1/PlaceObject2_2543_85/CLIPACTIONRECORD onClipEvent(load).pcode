@@ -1,0 +1,50 @@
+ConstantPool "staramount", "this", "_y", "Mood", "Smile", "M1Moo", "Shocked", "M1Txt", ".....I don\'t remember a hallway being here before!", "M1Sta", "BP", "M1End", "M3Moo", "Mad", "M3Txt", "............I got a paper cut...", "M3Sta", "M3End"
+Push "staramount", 0.0
+SetVariable
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc00f2
+Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc00f2:Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Shocked"
+SetVariable
+Push "M1Txt", ".....I don\'t remember a hallway being here before!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "............I got a paper cut..."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

@@ -1,0 +1,11 @@
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+}
+SetVariable

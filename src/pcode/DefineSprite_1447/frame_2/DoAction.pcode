@@ -1,0 +1,53 @@
+ConstantPool "_root", "Course", "Char", "hitwall", "onEnterFrame", "PauseGame", "xspeed", "yspeed", "gravity"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hitwall"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc009e
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hitwall", false
+SetMember
+GoToLabel "afterwall"
+Play
+Jump loc0108
+loc009e:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hitwall", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0106
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0, register1, "gravity"
+GetMember
+Subtract
+SetVariable
+Play
+Jump loc0107
+loc0106:Stop
+}
+loc0107:SetVariable
+loc0108:

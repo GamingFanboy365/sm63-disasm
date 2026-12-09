@@ -1,0 +1,157 @@
+ConstantPool "object", "Button", "TextField", "MovieClip", "Boolean", "prototype", "valueOf", "call", "Number", "String", "__constructor__", "clone", "function", "__proto__", "Array", "hasOwnProperty", "callee"
+DefineFunction2 "deepObjectCopy", 1, 5, false, false, true, false, false, true, true, false, false, 2, "obj" {
+Push register2
+TypeOf
+Push "object"
+Equals2
+Not
+PushDuplicate
+If loc00d8
+Pop
+Push "object"
+GetVariable
+Push "Button"
+GetVariable
+InstanceOf
+loc00d8:PushDuplicate
+If loc00ec
+Pop
+Push "object"
+GetVariable
+Push "TextField"
+GetVariable
+InstanceOf
+loc00ec:PushDuplicate
+If loc0100
+Pop
+Push "object"
+GetVariable
+Push "MovieClip"
+GetVariable
+InstanceOf
+loc0100:Not
+If loc010c
+Push register2
+Return
+loc010c:Push undefined
+StoreRegister 3
+Pop
+Push register2, "Boolean"
+GetVariable
+InstanceOf
+Not
+If loc0158
+Push register2, 1, "Boolean"
+GetVariable
+Push "prototype"
+GetMember
+Push "valueOf"
+GetMember
+Push "call"
+CallMethod
+Push 1, "Boolean"
+NewObject
+StoreRegister 3
+Pop
+Jump loc0287
+loc0158:Push register2, "Number"
+GetVariable
+InstanceOf
+Not
+If loc019b
+Push register2, 1, "Number"
+GetVariable
+Push "prototype"
+GetMember
+Push "valueOf"
+GetMember
+Push "call"
+CallMethod
+Push 1, "Number"
+NewObject
+StoreRegister 3
+Pop
+Jump loc0287
+loc019b:Push register2, "String"
+GetVariable
+InstanceOf
+Not
+If loc01de
+Push register2, 1, "String"
+GetVariable
+Push "prototype"
+GetMember
+Push "valueOf"
+GetMember
+Push "call"
+CallMethod
+Push 1, "String"
+NewObject
+StoreRegister 3
+Pop
+Jump loc0287
+loc01de:Push register2, "__constructor__"
+GetMember
+Not
+If loc024f
+Push register2, "clone"
+GetMember
+TypeOf
+Push "function"
+Equals2
+Not
+If loc0234
+Push 0.0, register2, "clone"
+CallMethod
+StoreRegister 3
+Pop
+Push register3, "__proto__"
+GetMember
+Push register2, "__proto__"
+GetMember
+Equals2
+Not
+If loc0234
+Push register3
+Return
+loc0234:Push 0.0, register2, "__constructor__"
+NewMethod
+StoreRegister 3
+Pop
+Jump loc0287
+loc024f:Push register2, "Array"
+GetVariable
+InstanceOf
+Not
+If loc0275
+Push 0.0
+InitArray
+StoreRegister 3
+Pop
+Jump loc0287
+loc0275:Push 0.0
+InitObject
+StoreRegister 3
+Pop
+loc0287:Push register2
+Enumerate2
+loc028d:StoreRegister 0
+Push null
+Equals2
+If loc02d9
+Push register0
+StoreRegister 4
+Pop
+Push register4, 1, register2, "hasOwnProperty"
+CallMethod
+Not
+If loc02d4
+Push register3, register4, register2, register4
+GetMember
+Push 1, register1, "callee"
+CallMethod
+SetMember
+loc02d4:Jump loc028d
+loc02d9:Push register3
+Return
+}

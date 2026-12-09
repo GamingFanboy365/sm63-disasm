@@ -1,0 +1,104 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "_quality", "LOW", "PauseGame", "playpause", "savezoom", "CameraZoom"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00b1
+Pop
+Push "_root"
+GetVariable
+Push "_quality"
+GetMember
+Push "LOW"
+StrictEquals
+Not
+loc00b1:Not
+If loc0147
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00e3
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc00e3:Not
+If loc0142
+Push "savezoom"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0109
+Push "savezoom", "_root"
+GetVariable
+Push "CameraZoom"
+GetMember
+SetVariable
+loc0109:Push "_root"
+GetVariable
+Push "CameraZoom"
+GetMember
+Push 60
+Greater
+Not
+If loc0142
+Push "_root"
+GetVariable
+Push "CameraZoom", "_root"
+GetVariable
+Push "CameraZoom"
+GetMember
+Push 1
+Subtract
+SetMember
+loc0142:Jump loc019c
+loc0147:Push "savezoom"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc019c
+Push "_root"
+GetVariable
+Push "CameraZoom"
+GetMember
+Push "savezoom"
+GetVariable
+Less2
+Not
+If loc0195
+Push "_root"
+GetVariable
+Push "CameraZoom", "_root"
+GetVariable
+Push "CameraZoom"
+GetMember
+Push 1
+Add2
+SetMember
+Jump loc019c
+loc0195:Push "savezoom", undefined
+SetVariable
+loc019c:

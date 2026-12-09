@@ -1,0 +1,66 @@
+ConstantPool "_parent", "toaddisp1", "staramount", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "(Singing) Spider-Toad! Spider-Toad!", "M1Sta", "BP", "M1End", "M2Fra", "walk", "M2Moo", "M2Txt", "Does whatever a Spider-Toad can!", "M2Sta", "M2End", ""
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc00e6
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp1"
+GetMember
+Push undefined
+Equals2
+loc00e6:Not
+If loc019e
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "(Singing) Spider-Toad! Spider-Toad!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Fra", "walk"
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "Does whatever a Spider-Toad can!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc01bc
+loc019e:Push "_parent"
+GetVariable
+Push "toaddisp1", true
+SetMember
+Push "", 1, 500
+SetProperty
+loc01bc:

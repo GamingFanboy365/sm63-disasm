@@ -1,0 +1,6 @@
+Stop
+Push 40, "Shifting Sand Land\r<i>(Mini Course #1)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

@@ -1,0 +1,39 @@
+ConstantPool "_root", "TotalStars", "Course", "Char", "attack", "attackFrame", "Respawn"
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+StrictEquals
+Not
+PushDuplicate
+If loc00a2
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00a2
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Respawn"
+Equals2
+loc00a2:Not
+If loc00af
+GoToLabel "end"
+loc00af:

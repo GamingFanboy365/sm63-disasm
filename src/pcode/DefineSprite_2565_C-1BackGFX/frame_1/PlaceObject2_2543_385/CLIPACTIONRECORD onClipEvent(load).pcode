@@ -1,0 +1,105 @@
+ConstantPool "_root", "BowserKey2", "CheatCastleUnlock", "Mood", "Mad", "M1Moo", "Crazy", "M1Txt", "<b>AAAAAHHHHH!!!!!!!!!!</b>", "M1Sta", "BP", "M1End", "M2Fra", "walk", "M2Moo", "M2Txt", "<b>Apocalypse is coming!!    Run!!!        Run before it\'s too late!!!!!!!!</b>", "M2Sta", "M2End", "M4Moo", "M4Txt", "Now it feels empty and secluded.", "M4Sta", "M4End", "M5Moo", "Happy", "M5Txt", "With all the other Toads returning, this place is starting to feel lively again! ", "M5Sta", "M5End", "this", "_y"
+Push 3
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc01db
+Pop
+Push "_root"
+GetVariable
+Push "BowserKey2"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc01db
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc01db:Not
+If loc0308
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "<b>AAAAAHHHHH!!!!!!!!!!</b>"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Fra", "walk"
+SetVariable
+Push "M2Moo", "Crazy"
+SetVariable
+Push "M2Txt", "<b>Apocalypse is coming!!    Run!!!        Run before it\'s too late!!!!!!!!</b>"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "Now it feels empty and secluded."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Happy"
+SetVariable
+Push "M5Txt", "With all the other Toads returning, this place is starting to feel lively again! "
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0319
+loc0308:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc0319:

@@ -1,0 +1,4 @@
+Push "picture", true
+SetVariable
+Push "signmessage", "5m"
+SetVariable

@@ -1,0 +1,105 @@
+ConstantPool "changemusic", "_root", "LastItemGot", "count", "onEnterFrame", "Course", "Char", "xspeed", "yspeed", "gravity", "PauseGame", "PaintingSound2", "gotStar", "oldStar", "Key", "Exit", "GameOver", "BowserKey1"
+Stop
+Push "changemusic", true
+SetVariable
+Push "_root"
+GetVariable
+Push "LastItemGot"
+GetMember
+Trace
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0, register1, "gravity"
+GetMember
+Subtract
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc023d
+Push "changemusic"
+GetVariable
+Push false
+StrictEquals
+Not
+Not
+If loc0161
+Push 0.0, register1, "PaintingSound2"
+CallMethod
+Pop
+loc0161:Push register1, "LastItemGot"
+GetMember
+Push "gotStar"
+Equals2
+Not
+If loc0181
+GoToLabel "gotstar"
+Play
+loc0181:Push register1, "LastItemGot"
+GetMember
+Push "oldStar"
+Equals2
+Not
+If loc01a1
+GoToLabel "oldstar"
+Play
+loc01a1:Push register1, "LastItemGot"
+GetMember
+Push "Key"
+Equals2
+Not
+If loc01c1
+GoToLabel "gotitem"
+Play
+loc01c1:Push register1, "LastItemGot"
+GetMember
+Push "Exit"
+Equals2
+Not
+If loc01de
+GoToLabel "exit"
+Play
+loc01de:Push register1, "LastItemGot"
+GetMember
+Push "GameOver"
+Equals2
+Not
+If loc01ff
+GoToLabel "GameOver"
+Play
+loc01ff:Push register1, "LastItemGot"
+GetMember
+Push "BowserKey1"
+Equals2
+Not
+If loc0222
+GoToLabel "bowserkey1"
+Play
+loc0222:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+}
+loc023d:SetVariable

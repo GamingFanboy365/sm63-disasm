@@ -1,0 +1,13 @@
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+Not
+If loc0037
+Push "", 7, false
+SetProperty
+loc0037:

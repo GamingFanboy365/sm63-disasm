@@ -1,0 +1,203 @@
+ConstantPool "HitTest", "coursescale", "_y", "Course", "_x", "hitTest", "", "BPlatforms", "yspeed", "maxY", "onEnterFrame", "Water", "count", "i", "Math", "min", "BackGFX", "cannon2", "Platforms", "cannon"
+Push "HitTest"
+DefineFunction2 "", 3, 6, true, true, true, false, true, false, true, false, false, 5, "ground", 4, "X", 3, "Y" {
+Push true, register3, register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_y"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register4, register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_x"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "Course"
+GetMember
+Push register5
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc01f4
+Pop
+Push true, "", 1
+GetProperty
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_y"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "_x"
+GetMember
+Push register1, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+Push register1, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "hitTest"
+CallMethod
+loc01f4:Not
+If loc0200
+Push true
+Return
+loc0200:Push false
+Return
+}
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "maxY", "", 1
+GetProperty
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.7
+Multiply
+SetVariable
+Push "", 1
+GetProperty
+Push "", 0.0
+GetProperty
+Push "Water", 3, "HitTest"
+CallFunction
+Not
+If loc031e
+Push "count", 0.0
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0295:Push "i"
+GetVariable
+Push 7
+Less2
+Not
+If loc0300
+Push "", 1
+GetProperty
+Push "i"
+GetVariable
+Push 2
+Multiply
+Subtract
+Push "", 0.0
+GetProperty
+Push "Water", 3, "HitTest"
+CallFunction
+Not
+If loc02f1
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc02f1:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0295
+loc0300:Push "yspeed", "yspeed"
+GetVariable
+Push "count"
+GetVariable
+Push 10
+Divide
+Subtract
+SetVariable
+Jump loc0330
+loc031e:Push "yspeed", "yspeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+loc0330:Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "maxY"
+GetVariable
+Push "", 1
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "cannon2"
+GetMember
+Push "_y", "", 1
+GetProperty
+SetMember
+Push register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "cannon"
+GetMember
+Push "_y", "", 1
+GetProperty
+SetMember
+}
+SetVariable

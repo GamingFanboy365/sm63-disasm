@@ -1,0 +1,74 @@
+ConstantPool "_root", "lastcoinsound", "bgsoundFX", "this", "Sound", "CoinJingle", "attachSound", "start", "BgVolume", "setVolume", "bounce", "coindata", "playingcourse", "coinnum"
+Push "_root"
+GetVariable
+Push "lastcoinsound"
+GetMember
+Push 0.0
+Greater
+Not
+PushDuplicate
+If loc00b6
+Pop
+Push "_root"
+GetVariable
+Push "lastcoinsound"
+GetMember
+Push undefined
+Equals2
+loc00b6:Not
+If loc014b
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "CoinJingle", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "lastcoinsound", 4
+SetMember
+loc014b:Push "bounce"
+GetVariable
+Push false
+Equals2
+Not
+If loc0182
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+loc0182:

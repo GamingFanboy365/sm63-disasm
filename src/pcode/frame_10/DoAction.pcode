@@ -1,0 +1,89 @@
+ConstantPool "_root", "PlayingLevelDesigner", "bgsong", "stop", "TotalStars", "CurrentPlayer", "Mario", "CheatCastleRestore", "Star", "BowserKey1", "StarIn", "", "8-E3-1", "StartChar", "onEnterFrame", "CharCode", "CharXscale", "Castle"
+Push "_root"
+GetVariable
+Push "PlayingLevelDesigner", false
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+GoToLabel "Courseframe"
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc0131
+Push "_root"
+GetVariable
+Push "CurrentPlayer", "Mario"
+SetMember
+Push "_root"
+GetVariable
+Push "CheatCastleRestore", true
+SetMember
+GoToLabel "Intro"
+Jump loc024c
+loc0131:Push "_root"
+GetVariable
+Push "CheatCastleRestore", false
+SetMember
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 41
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0174
+Pop
+Push "_root"
+GetVariable
+Push "BowserKey1"
+GetMember
+Push true
+Equals2
+loc0174:Not
+If loc01e6
+Push true, "StarIn", "", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "8-E3-1", 10, "StartChar"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "CharCode"
+CallFunction
+Pop
+}
+SetVariable
+Jump loc024c
+loc01e6:Push "_root"
+GetVariable
+Push "CharXscale", -100
+SetMember
+Push "StarIn", "", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 100, -1100, 100, -1100, "Castle", 9, "StartChar"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "CharCode"
+CallFunction
+Pop
+}
+SetVariable
+loc024c:

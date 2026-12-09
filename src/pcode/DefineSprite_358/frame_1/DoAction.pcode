@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc002b
+NextFrame
+Jump loc002c
+loc002b:Stop
+loc002c:

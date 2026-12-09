@@ -1,0 +1,33 @@
+ConstantPool "_root", "BowserKey1", "CheatCastleUnlock", "PlayingLevelDesigner", ""
+Push "_root"
+GetVariable
+Push "BowserKey1"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0069
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc0069:PushDuplicate
+If loc0082
+Pop
+Push "_root"
+GetVariable
+Push "PlayingLevelDesigner"
+GetMember
+Push true
+Equals2
+loc0082:Not
+If loc008e
+Stop
+Jump loc00a6
+loc008e:Push "", 6, 50
+SetProperty
+GoToLabel "gone"
+loc00a6:

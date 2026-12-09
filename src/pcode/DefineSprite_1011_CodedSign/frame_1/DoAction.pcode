@@ -1,0 +1,13 @@
+ConstantPool "picture", "aa", "_alpha"
+Push "picture"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0030
+Push "picture", false
+SetVariable
+loc0030:Push "aa"
+GetVariable
+Push "_alpha", 0.0
+SetMember

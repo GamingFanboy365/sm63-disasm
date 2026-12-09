@@ -1,0 +1,73 @@
+ConstantPool "trans", "", "onEnterFrame", "_alpha", "Refresh", "gotoAndStop", "file2", "file1", "CopyFile", "Story", "removeMovieClip", "this", "swapDepths"
+Push "trans"
+GetVariable
+Push true
+Equals2
+Not
+If loc0192
+Push "", 6, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 10
+Add2
+SetMember
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+Not
+If loc018c
+Push "", 6, 100
+SetProperty
+Push "Refresh", 1, register3, "gotoAndStop"
+CallMethod
+Pop
+Push "file2"
+GetVariable
+Push "file1"
+GetVariable
+Push 2, register2, "CopyFile"
+CallMethod
+Pop
+Push "Story", 1, register3, "gotoAndStop"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push 10
+Subtract
+SetMember
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc018b
+Push "", 6, 0.0
+SetProperty
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc018b:SetVariable
+}
+loc018c:SetVariable
+Jump loc01c3
+loc0192:Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc01c3:

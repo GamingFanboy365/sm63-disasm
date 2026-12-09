@@ -1,0 +1,15 @@
+ConstantPool "", "_root", "M2-1WaterLevel", "Math", "min"
+Push "", 1, "_root"
+GetVariable
+Push "M2-1WaterLevel"
+GetMember
+Push 420
+Add2
+SetProperty
+Push "", 1, 420, "", 1
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty

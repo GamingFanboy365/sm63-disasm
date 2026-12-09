@@ -1,0 +1,11 @@
+Push "_root"
+GetVariable
+Push "block1"
+GetMember
+Push true
+Equals2
+Not
+If loc0030
+Push "block", true
+SetVariable
+loc0030:

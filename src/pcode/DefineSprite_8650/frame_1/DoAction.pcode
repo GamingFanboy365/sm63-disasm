@@ -1,0 +1,205 @@
+ConstantPool "FN", "onEnterFrame", "saveto", "_alpha", "", "yes", "no", "No", "Yes", "filenum", "FSave"
+Push "FN"
+DefineFunction "", 0 {
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "saveto"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc009c
+Push "saveto"
+GetVariable
+Push "_alpha", "saveto"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc0160
+loc009c:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 4
+GetProperty
+Push 10
+Less2
+Not
+If loc00c4
+NextFrame
+loc00c4:Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100
+Less2
+Not
+PushDuplicate
+Not
+If loc0130
+Pop
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0130:Not
+If loc015f
+Push "yes"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc015f:SetVariable
+}
+loc0160:SetVariable
+}
+SetVariable
+Push "No"
+DefineFunction "", 0 {
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01dc
+Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc023d
+loc01dc:Push "onEnterFrame"
+DefineFunction "", 0 {
+PrevFrame
+Push "saveto"
+GetVariable
+Push "_alpha", "saveto"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "saveto"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100
+Less2
+Not
+Not
+If loc023c
+Push "saveto"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc023c:SetVariable
+}
+loc023d:SetVariable
+}
+SetVariable
+Push "Yes"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "filenum"
+GetVariable
+Push 1, register1, "FSave"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc02d0
+Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc0301
+loc02d0:Push "onEnterFrame"
+DefineFunction "", 0 {
+NextFrame
+Push "", 4
+GetProperty
+Push 20
+Less2
+Not
+Not
+If loc0300
+Push "onEnterFrame", null
+SetVariable
+}
+loc0300:SetVariable
+}
+loc0301:SetVariable
+}
+SetVariable
+Stop

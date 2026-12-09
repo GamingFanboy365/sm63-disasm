@@ -1,0 +1,5 @@
+Push 1, "Wet-Dry World\r<i>(Mini Course #2)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

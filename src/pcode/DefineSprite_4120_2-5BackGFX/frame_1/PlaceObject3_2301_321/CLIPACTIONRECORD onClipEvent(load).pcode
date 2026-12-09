@@ -1,0 +1,11 @@
+Push "starfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "MetalCap - Repeat", "MetalCap - Intro", 2, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+Push register1, "PowerTimer", 9600000000000.0
+SetMember
+Push register1, "Metal", true
+SetMember
+}
+SetVariable

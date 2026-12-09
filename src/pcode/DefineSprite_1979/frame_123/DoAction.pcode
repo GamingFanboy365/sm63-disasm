@@ -1,0 +1,50 @@
+ConstantPool "_root", "Course", "FrontGFX", "s", "_alpha", "TotalStars", "st", "BackGFX", "Char", "_xscale"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 75
+Multiply
+Push 64
+Divide
+Push 25
+Add2
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "st"
+GetMember
+Push "_alpha", 100
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha", 100
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+GotoFrame 0
+Play

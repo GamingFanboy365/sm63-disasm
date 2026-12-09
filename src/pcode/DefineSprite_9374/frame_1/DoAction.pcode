@@ -1,0 +1,63 @@
+ConstantPool "maxframe", "lastnum", "num", "RMP", "last2num", "i"
+Push "maxframe", 20
+SetVariable
+Push "lastnum", 1
+SetVariable
+Push "num", 1
+SetVariable
+Push "RMP"
+DefineFunction "", 0 {
+Push "last2num", "lastnum"
+GetVariable
+SetVariable
+Push "lastnum", "num"
+GetVariable
+SetVariable
+Push "num", "maxframe"
+GetVariable
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "i", 0.0
+SetVariable
+loc008b:Push "i"
+GetVariable
+Push 5
+Less2
+Not
+If loc00f9
+Push "num"
+GetVariable
+Push "lastnum"
+GetVariable
+Equals2
+PushDuplicate
+If loc00c1
+Pop
+Push "num"
+GetVariable
+Push "last2num"
+GetVariable
+Equals2
+loc00c1:Not
+If loc00df
+Push "num", "maxframe"
+GetVariable
+RandomNumber
+Push 1
+Add2
+SetVariable
+Jump loc00ea
+loc00df:Push "i", 5
+SetVariable
+loc00ea:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc008b
+loc00f9:Push "num"
+GetVariable
+Return
+}
+SetVariable

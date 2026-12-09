@@ -1,0 +1,23 @@
+ConstantPool "count", "onEnterFrame"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 64
+Greater
+Not
+If loc0063
+Play
+Push "count", undefined
+SetVariable
+Push "onEnterFrame", undefined
+SetVariable
+}
+loc0063:SetVariable

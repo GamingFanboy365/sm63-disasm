@@ -1,0 +1,13 @@
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "TotalStars"
+GetMember
+Push 63
+Less2
+Not
+Not
+If loc0044
+GotoFrame 2
+}
+loc0044:SetVariable

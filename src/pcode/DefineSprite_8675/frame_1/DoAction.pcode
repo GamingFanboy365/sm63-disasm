@@ -1,0 +1,205 @@
+ConstantPool "FN", "onEnterFrame", "loadfrom", "_alpha", "", "yes", "no", "No", "Yes", "filenum", "FLoad"
+Push "FN"
+DefineFunction "", 0 {
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "loadfrom"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc009e
+Push "loadfrom"
+GetVariable
+Push "_alpha", "loadfrom"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc0162
+loc009e:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 4
+GetProperty
+Push 10
+Less2
+Not
+If loc00c6
+NextFrame
+loc00c6:Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100
+Less2
+Not
+PushDuplicate
+Not
+If loc0132
+Pop
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0132:Not
+If loc0161
+Push "yes"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc0161:SetVariable
+}
+loc0162:SetVariable
+}
+SetVariable
+Push "No"
+DefineFunction "", 0 {
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc01de
+Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc023f
+loc01de:Push "onEnterFrame"
+DefineFunction "", 0 {
+PrevFrame
+Push "loadfrom"
+GetVariable
+Push "_alpha", "loadfrom"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Add2
+SetMember
+Push "loadfrom"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100
+Less2
+Not
+Not
+If loc023e
+Push "loadfrom"
+GetVariable
+Push "_alpha", 100
+SetMember
+Push "onEnterFrame", null
+SetVariable
+}
+loc023e:SetVariable
+}
+loc023f:SetVariable
+}
+SetVariable
+Push "Yes"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "filenum"
+GetVariable
+Push 1, register1, "FLoad"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0
+Greater
+Not
+If loc02d2
+Push "yes"
+GetVariable
+Push "_alpha", "yes"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Push "no"
+GetVariable
+Push "_alpha", "no"
+GetVariable
+Push "_alpha"
+GetMember
+Push 4
+Subtract
+SetMember
+Jump loc0303
+loc02d2:Push "onEnterFrame"
+DefineFunction "", 0 {
+NextFrame
+Push "", 4
+GetProperty
+Push 20
+Less2
+Not
+Not
+If loc0302
+Push "onEnterFrame", null
+SetVariable
+}
+loc0302:SetVariable
+}
+loc0303:SetVariable
+}
+SetVariable
+Stop

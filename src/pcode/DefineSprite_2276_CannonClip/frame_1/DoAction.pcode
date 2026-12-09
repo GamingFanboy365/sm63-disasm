@@ -1,0 +1,35 @@
+ConstantPool "side", "Right", "Xpower", "Ypower", "cannonsetup"
+Push "side"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0043
+Push "side", "Right"
+SetVariable
+loc0043:Push "Xpower"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc005f
+Push "Xpower", 35
+SetVariable
+loc005f:Push "Ypower"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc007b
+Push "Ypower", 25
+SetVariable
+loc007b:Push "cannonsetup"
+GetVariable
+Push false
+Equals2
+Not
+If loc0097
+GotoFrame 1
+Jump loc0098
+loc0097:Play
+loc0098:

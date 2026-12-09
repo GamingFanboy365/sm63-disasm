@@ -1,0 +1,62 @@
+ConstantPool "angle", "_root", "Course", "Platforms", "Wheel", "_rotation", "angleToRadians", "rotation", "saverot", "", "radiansToAngle", "newx", "Math", "sin", "distance", "newy", "cos"
+Push "angle", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "Wheel"
+GetMember
+Push "_rotation"
+GetMember
+Push 90
+Add2
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+SetVariable
+Push "rotation", "angle"
+GetVariable
+Push "saverot"
+GetVariable
+Add2
+SetVariable
+Push "", 10, "rotation"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "radiansToAngle"
+CallMethod
+SetProperty
+Push "newx", "rotation"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+SetVariable
+Push "newy", 0.0, "rotation"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Subtract
+Push "distance"
+GetVariable
+Multiply
+SetVariable
+Push "", 0.0, "newx"
+GetVariable
+Push 1350
+Add2
+SetProperty
+Push "", 1, "newy"
+GetVariable
+Push 30
+Add2
+SetProperty

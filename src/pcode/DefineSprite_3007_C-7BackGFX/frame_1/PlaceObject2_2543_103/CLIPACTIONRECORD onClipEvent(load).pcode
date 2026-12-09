@@ -1,0 +1,84 @@
+ConstantPool "staramount", "this", "_y", "Mood", "Confused", "M1Moo", "Talk", "M1Txt", "You know....", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "I wonder why Princess Peach even ordered this slide to be built in the first place.", "M2Sta", "M2End", "M3Moo", "M3Txt", "It serves no realistic purpose, since it\'s 1-way.", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "If it was a Doorway, or just even a Hallway, it would at least make sense.", "M4Sta", "M4End"
+Push "staramount", 3
+SetVariable
+Push 3
+RandomNumber
+Push 1
+Less2
+Not
+If loc01a4
+Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc01a4:Push "Mood", "Confused"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "You know...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "I wonder why Princess Peach even ordered this slide to be built in the first place."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "It serves no realistic purpose, since it\'s 1-way."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "If it was a Doorway, or just even a Hallway, it would at least make sense."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

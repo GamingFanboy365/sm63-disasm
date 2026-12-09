@@ -1,0 +1,58 @@
+ConstantPool "_x", "_parent", "_y", "xspeed", "_xscale", "yspeed", "tumble", "tumblerot", "exploding", "explodetimer", "_root", "Course", "BackGFX", "getNextHighestDepth", "BombombCode", "attachMovie"
+Push "_x", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_x"
+GetMember
+Push "_y", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_y"
+GetMember
+Push 27
+Subtract
+Push "xspeed", 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+Push "yspeed", 1, "tumble", true, "tumblerot", 45, "exploding", true, "explodetimer", 0.0, "_xscale", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 9
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "BombombCode", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "BombombCode", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop

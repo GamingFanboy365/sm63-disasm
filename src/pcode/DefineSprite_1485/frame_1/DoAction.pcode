@@ -1,0 +1,593 @@
+ConstantPool "_root", "Mariosound", "this", "Sound", "mario-fire", "attachSound", "start", "MarioVolume", "setVolume", "count", "groundcount", "onEnterFrame", "PauseGame", "Course", "Char", "hurtfallcount", "_xscale", "xspeed", "airtapspeed", "airmaxtapWalkspeed", "Math", "min", "max", "KeyRIGHT", "Controll", "airwalkspeed", "airmaxWalkspeed", "KeyLEFT", "KeyTapRIGHT", "KeyTapLEFT", "yspeed", "gravity", "air", "Water", "attack"
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "mario-fire", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "groundcount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc09bc
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hurtfallcount", 0.0
+SetMember
+Play
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Less2
+Not
+If loc02c2
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airtapspeed"
+GetMember
+Subtract
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Push 2
+Divide
+Divide
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 2
+Divide
+Subtract
+SetMember
+Jump loc033a
+loc02c2:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airtapspeed"
+GetMember
+Add2
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Push 2
+Divide
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 2
+Divide
+Subtract
+SetMember
+loc033a:Push 0.0, register1, "KeyRIGHT"
+CallMethod
+PushDuplicate
+Not
+If loc0361
+Pop
+Push register1, "Controll"
+GetMember
+Push true
+Equals2
+loc0361:Not
+If loc03e6
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airwalkspeed"
+GetMember
+Subtract
+Push register1, "airmaxWalkspeed"
+GetMember
+Divide
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+loc03e6:Push 0.0, register1, "KeyLEFT"
+CallMethod
+PushDuplicate
+Not
+If loc040d
+Pop
+Push register1, "Controll"
+GetMember
+Push true
+Equals2
+loc040d:Not
+If loc0492
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airwalkspeed"
+GetMember
+Add2
+Push register1, "airmaxWalkspeed"
+GetMember
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+loc0492:Push 0.0, register1, "KeyTapRIGHT"
+CallMethod
+PushDuplicate
+Not
+If loc04bd
+Pop
+Push 0.0, register1, "KeyRIGHT"
+CallMethod
+Not
+loc04bd:PushDuplicate
+Not
+If loc04d3
+Pop
+Push register1, "Controll"
+GetMember
+Push true
+Equals2
+loc04d3:Not
+If loc0561
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airtapspeed"
+GetMember
+Subtract
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Divide
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 2
+Divide
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+loc0561:Push 0.0, register1, "KeyTapLEFT"
+CallMethod
+PushDuplicate
+Not
+If loc058c
+Pop
+Push 0.0, register1, "KeyLEFT"
+CallMethod
+Not
+loc058c:PushDuplicate
+Not
+If loc05a2
+Pop
+Push register1, "Controll"
+GetMember
+Push true
+Equals2
+loc05a2:Not
+If loc0630
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airtapspeed"
+GetMember
+Add2
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 2
+Divide
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+loc0630:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+PushDuplicate
+Not
+If loc066d
+Pop
+Push "groundcount"
+GetVariable
+Push 0.0
+Greater
+Not
+loc066d:PushDuplicate
+Not
+If loc0696
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+loc0696:Not
+If loc06d8
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "gravity"
+GetMember
+Push 2
+Divide
+Subtract
+SetMember
+Jump loc074d
+loc06d8:Push "groundcount"
+GetVariable
+Push 2
+Less2
+PushDuplicate
+Not
+If loc0710
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0
+Less2
+loc0710:Not
+If loc074d
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "gravity"
+GetMember
+Push 3
+Divide
+Subtract
+SetMember
+loc074d:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc078c
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc078c:Not
+If loc0925
+Push "groundcount", "groundcount"
+GetVariable
+Increment
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Less2
+Not
+If loc0840
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airwalkspeed"
+GetMember
+Subtract
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Push 3
+Multiply
+Divide
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 4
+Multiply
+Subtract
+SetMember
+Jump loc08b8
+loc0840:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "airwalkspeed"
+GetMember
+Add2
+Push register1, "airmaxtapWalkspeed"
+GetMember
+Push 3
+Multiply
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 4
+Multiply
+Subtract
+SetMember
+loc08b8:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Divide
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 7, "groundcount"
+GetVariable
+Push 1.5
+Multiply
+Subtract
+Subtract
+SetMember
+loc0925:Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 300
+Greater
+PushDuplicate
+If loc097a
+Pop
+Push "groundcount"
+GetVariable
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc097a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc097a:PushDuplicate
+If loc099b
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Water"
+GetMember
+Push true
+Equals2
+loc099b:Not
+If loc09b7
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+loc09b7:Jump loc09bd
+loc09bc:Stop
+}
+loc09bd:SetVariable

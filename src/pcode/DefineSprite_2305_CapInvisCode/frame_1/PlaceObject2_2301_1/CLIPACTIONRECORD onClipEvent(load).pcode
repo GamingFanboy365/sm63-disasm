@@ -1,0 +1,23 @@
+ConstantPool "starfunction", "WingCap - Repeat", "WingCap - Intro", "StartNewMusicAndIntroNoVar", "Time", "isNaN", "PowerTimer", "Invisible"
+Push "starfunction"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "WingCap - Repeat", "WingCap - Intro", 2, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+Push register2, "Time"
+GetMember
+Push 1, "isNaN"
+CallFunction
+Not
+If loc00b6
+Push register2, "Time", 30
+SetMember
+loc00b6:Push register1, "PowerTimer", register2, "Time"
+GetMember
+Push 32
+Multiply
+SetMember
+Push register1, "Invisible", true
+SetMember
+}
+SetVariable

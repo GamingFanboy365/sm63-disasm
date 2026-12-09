@@ -1,0 +1,317 @@
+ConstantPool "waittime", "addrandomly", "limit", "chase", "none", "onlyright", "onlyleft", "lockedside", "enemyhurt", "firstrun", "total", "offset", "count", "onEnterFrame", "PauseGame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "random", "rot", "boolean", "LD", "right", "left"
+Stop
+Push "waittime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00ec
+Push "waittime", 828
+SetVariable
+loc00ec:Push "addrandomly"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0105
+Push "addrandomly", false
+SetVariable
+loc0105:Push "limit"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0140
+Push "chase"
+GetVariable
+Push true
+Equals2
+Not
+If loc0138
+Push "limit", 3
+SetVariable
+Jump loc0140
+loc0138:Push "limit", "none"
+SetVariable
+loc0140:Push "onlyright"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0159
+Push "onlyright", false
+SetVariable
+loc0159:Push "onlyleft"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0172
+Push "onlyleft", false
+SetVariable
+loc0172:Push "lockedside"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018b
+Push "lockedside", false
+SetVariable
+loc018b:Push "enemyhurt"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc019c
+loc019c:Push "firstrun"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01f8
+Push "total", 0.0
+SetVariable
+Push "offset"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc01dc
+Push "count", "offset"
+GetVariable
+SetVariable
+Jump loc01eb
+loc01dc:Push "count", 0.0
+SetVariable
+loc01eb:Push "firstrun", true
+SetVariable
+Jump loc0207
+loc01f8:Push "count", 0.0
+SetVariable
+loc0207:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc050b
+Push register1, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1000
+Less2
+PushDuplicate
+Not
+If loc02a5
+Pop
+Push register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1000
+Less2
+loc02a5:Not
+If loc050b
+Push "addrandomly"
+GetVariable
+Push true
+Equals2
+Not
+If loc02fc
+Push "count", "count"
+GetVariable
+Push 2
+Add2
+SetVariable
+Push "count", "count"
+GetVariable
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 1
+Multiply
+Add2
+SetVariable
+Jump loc0306
+loc02fc:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+loc0306:Push "count"
+GetVariable
+Push "waittime"
+GetVariable
+Greater
+Not
+If loc050b
+Push "count", 0.0
+SetVariable
+Push "rot"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0370
+Push "boolean", register1, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 0.0
+Less2
+Not
+SetVariable
+Jump loc0432
+loc0370:Push "rot"
+GetVariable
+Push 180
+Equals2
+Not
+If loc03bc
+Push "boolean", register1, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 0.0
+Greater
+Not
+SetVariable
+Jump loc0432
+loc03bc:Push "rot"
+GetVariable
+Push 90
+Equals2
+Not
+If loc0404
+Push "boolean", register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 0.0
+Less2
+Not
+SetVariable
+Jump loc0432
+loc0404:Push "boolean", register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 0.0
+Greater
+Not
+SetVariable
+loc0432:Push "boolean"
+GetVariable
+Not
+If loc044b
+Push "LD", "right"
+SetVariable
+Jump loc0453
+loc044b:Push "LD", "left"
+SetVariable
+loc0453:Push "onlyright"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0473
+Pop
+Push "LD"
+GetVariable
+Push "left"
+Equals2
+loc0473:Not
+PushDuplicate
+Not
+If loc049d
+Pop
+Push "onlyleft"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc049c
+Pop
+Push "LD"
+GetVariable
+Push "right"
+Equals2
+loc049c:Not
+loc049d:PushDuplicate
+If loc04b0
+Pop
+Push "lockedside"
+GetVariable
+Push true
+Equals2
+loc04b0:PushDuplicate
+Not
+If loc04d8
+Pop
+Push "total"
+GetVariable
+Push "limit"
+GetVariable
+Less2
+PushDuplicate
+If loc04d8
+Pop
+Push "limit"
+GetVariable
+Push "none"
+Equals2
+loc04d8:Not
+If loc050b
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0509
+Play
+Jump loc050a
+loc0509:Stop
+}
+loc050a:SetVariable
+}
+loc050b:SetVariable

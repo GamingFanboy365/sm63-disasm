@@ -1,0 +1,13 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 1, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "lava"
+GetMember
+Push "_y"
+GetMember
+SetProperty
+}
+SetVariable

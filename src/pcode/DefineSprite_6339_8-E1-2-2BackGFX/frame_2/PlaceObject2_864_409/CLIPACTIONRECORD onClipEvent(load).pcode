@@ -1,0 +1,25 @@
+ConstantPool "", "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "Mushroom Kingdom (Tutorial)", "AreaTextClipF"
+Push "", 7, false
+SetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc00b8
+Push 45, "Mushroom Kingdom (Tutorial)", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+loc00b8:

@@ -1,0 +1,9 @@
+Push "", 10, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 20
+Multiply
+Push 10
+Subtract
+SetProperty

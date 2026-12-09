@@ -1,0 +1,34 @@
+ConstantPool "onEnterFrame", "frame", "hpcoincount", "CharHP", "hpcoinplay", "animation", "play"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frame", register1, "hpcoincount"
+GetMember
+Push 1
+Add2
+SetVariable
+Push register1, "CharHP"
+GetMember
+Push 8
+Equals2
+Not
+If loc008b
+Push "frame", 6
+SetVariable
+loc008b:Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push register1, "hpcoinplay"
+GetMember
+Push true
+Equals2
+Not
+If loc00c9
+Push 0.0, "animation"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Push register1, "hpcoinplay", false
+SetMember
+}
+loc00c9:SetVariable

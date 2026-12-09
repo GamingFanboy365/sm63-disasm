@@ -1,0 +1,7 @@
+ConstantPool "_parent", "yspeed"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "yspeed", -6
+SetMember

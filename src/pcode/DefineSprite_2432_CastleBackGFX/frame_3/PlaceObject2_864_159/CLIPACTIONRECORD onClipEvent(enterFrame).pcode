@@ -1,0 +1,44 @@
+ConstantPool "_root", "PauseGame", "playpause", "Course", "Char", "charClip", "body", "this", "hitTest", "changestep", "StepSound", "step-wetwood"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0094
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0094:Not
+If loc00ee
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc00ee
+Push "_root"
+GetVariable
+Push "changestep", 3
+SetMember
+Push "_root"
+GetVariable
+Push "StepSound", "step-wetwood"
+SetMember
+loc00ee:

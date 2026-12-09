@@ -1,0 +1,50 @@
+ConstantPool "_root", "CameraZoom", "GetKeyMusic", "count", "othertime", "onEnterFrame", "PauseGame", "timeinsong", "bgsong", "position", "nullCam", "Camspeed"
+Stop
+Push "_root"
+GetVariable
+Push "CameraZoom", 100
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "GetKeyMusic"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "othertime", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push "timeinsong", register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push "othertime", "othertime"
+GetVariable
+Increment
+SetVariable
+Push "timeinsong"
+GetVariable
+Push 1.3
+Greater
+PushDuplicate
+If loc0122
+Pop
+Push "othertime"
+GetVariable
+Push 92
+Greater
+loc0122:Not
+If loc0140
+Push register1, "nullCam", false
+SetMember
+Push register1, "Camspeed", 1
+SetMember
+Play
+}
+loc0140:SetVariable

@@ -1,0 +1,10 @@
+ConstantPool "onEnterFrame", ""
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 1, "", 1
+GetProperty
+Push 3
+Subtract
+SetProperty
+}
+SetVariable

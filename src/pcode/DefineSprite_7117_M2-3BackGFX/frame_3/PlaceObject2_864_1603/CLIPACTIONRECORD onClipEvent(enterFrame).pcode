@@ -1,0 +1,55 @@
+ConstantPool "_root", "Course", "BackGFX", "blok", "count", "Char", "charClip", "body", "this", "hitTest", "Math", "max"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "blok"
+GetMember
+Push "count"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0103
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc0103
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "blok"
+GetMember
+Push "count", 999, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "blok"
+GetMember
+Push "count"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+loc0103:

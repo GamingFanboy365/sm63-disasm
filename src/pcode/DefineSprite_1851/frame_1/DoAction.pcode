@@ -1,0 +1,218 @@
+ConstantPool "frame", "onEnterFrame", "PauseGame", "oldframe", "Course", "Char", "xspeed", "Sound", "StepSound", "attachSound", "start", "MarioVolume", "setVolume", "panX", "_x", "Math", "min", "max", "setPan", "Ice", "Key", "isDown", "round"
+Push "frame", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc03b5
+Push "oldframe", "frame"
+GetVariable
+SetVariable
+Push "frame", "frame"
+GetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1.5
+Multiply
+Add2
+SetVariable
+Push "frame"
+GetVariable
+Push 10
+Greater
+PushDuplicate
+Not
+If loc0131
+Pop
+Push "frame"
+GetVariable
+Push 20
+Greater
+Not
+loc0131:PushDuplicate
+Not
+If loc0161
+Pop
+Push "oldframe"
+GetVariable
+Push 10
+Greater
+PushDuplicate
+Not
+If loc0160
+Pop
+Push "oldframe"
+GetVariable
+Push 20
+Greater
+Not
+loc0160:Not
+loc0161:PushDuplicate
+If loc01bf
+Pop
+Push "frame"
+GetVariable
+Push 50
+Greater
+PushDuplicate
+Not
+If loc018f
+Pop
+Push "frame"
+GetVariable
+Push 60
+Greater
+Not
+loc018f:PushDuplicate
+Not
+If loc01bf
+Pop
+Push "oldframe"
+GetVariable
+Push 50
+Greater
+PushDuplicate
+Not
+If loc01be
+Pop
+Push "oldframe"
+GetVariable
+Push 60
+Greater
+Not
+loc01be:Not
+loc01bf:Not
+If loc029a
+Push register1, 1, "Sound"
+NewObject
+StoreRegister 3
+Pop
+Push register2, "StepSound"
+GetMember
+Push 1, register3, "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register3, "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register3, "setVolume"
+CallMethod
+Pop
+Push "panX", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 1
+Multiply
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push 100, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "panX", "panX"
+GetVariable
+Push -100, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "panX"
+GetVariable
+Push 1, register3, "setPan"
+CallMethod
+Pop
+loc029a:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Ice"
+GetMember
+Push true
+Equals2
+Not
+If loc033d
+Push "frame", "frame"
+GetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 2
+Divide
+Subtract
+SetVariable
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc030f
+Push "frame", "frame"
+GetVariable
+Push 3
+Add2
+SetVariable
+loc030f:Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc033d
+Push "frame", "frame"
+GetVariable
+Push 3
+Subtract
+SetVariable
+loc033d:Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Multiply
+Push 1
+Divide
+GotoFrame2 false, false
+Push "frame"
+GetVariable
+Push 80
+Less2
+Not
+Not
+If loc038b
+Push "frame", 1
+SetVariable
+loc038b:Push "frame"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc03b0
+Push "frame", 80
+SetVariable
+loc03b0:Jump loc03b6
+loc03b5:Stop
+}
+loc03b6:SetVariable

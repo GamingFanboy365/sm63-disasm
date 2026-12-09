@@ -1,0 +1,72 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "air", "playpause", "yspeed", "xspeed", "attack", "attackFrame", "bosscinema", "Camcenter", "BackGFX", "Target1"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00bd
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc00bd:PushDuplicate
+Not
+If loc00d3
+Pop
+Push register1, "playpause"
+GetMember
+Push false
+Equals2
+loc00d3:Not
+If loc017e
+Play
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push register1, "playpause", true
+SetMember
+}
+SetVariable
+}
+loc017e:SetVariable

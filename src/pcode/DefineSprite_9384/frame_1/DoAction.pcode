@@ -1,0 +1,83 @@
+ConstantPool "step", "code", "cheat", "Complete", "Cheat menu activated!", "clicked", "Cheat", "TransitionF", "keyListener", "Object", "onKeyDown", "charAt", "toLowerCase", "Key", "getAscii", "length", "onKeyUp", "addListener"
+Push "step", 0.0
+SetVariable
+Push "code", "cheat"
+SetVariable
+Push "Complete"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "Cheat menu activated!"
+Trace
+Push register1, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc00f8
+Push "Cheat", 1, register1, "TransitionF"
+CallMethod
+Pop
+}
+loc00f8:SetVariable
+Push "keyListener", 0.0, "Object"
+NewObject
+DefineLocal
+Push "keyListener"
+GetVariable
+Push "onKeyDown"
+DefineFunction "", 0 {
+Push 0.0, "step"
+GetVariable
+Push 1, "code"
+GetVariable
+Push "charAt"
+CallMethod
+Push "toLowerCase"
+CallMethod
+Push 0.0, 0.0, "Key"
+GetVariable
+Push "getAscii"
+CallMethod
+AsciiToChar
+Push "toLowerCase"
+CallMethod
+Equals2
+Not
+If loc01b8
+Push "step", "step"
+GetVariable
+Increment
+SetVariable
+Push "step"
+GetVariable
+Push "code"
+GetVariable
+Push "length"
+GetMember
+Less2
+Not
+Not
+If loc01b3
+Push 0.0, "Complete"
+CallFunction
+Pop
+Push "step", 0.0
+SetVariable
+loc01b3:Jump loc01c7
+loc01b8:Push "step", 0.0
+SetVariable
+}
+loc01c7:SetMember
+Push "keyListener"
+GetVariable
+Push "onKeyUp"
+DefineFunction "", 0 {
+}
+SetMember
+Push "keyListener"
+GetVariable
+Push 1, "Key"
+GetVariable
+Push "addListener"
+CallMethod
+Pop

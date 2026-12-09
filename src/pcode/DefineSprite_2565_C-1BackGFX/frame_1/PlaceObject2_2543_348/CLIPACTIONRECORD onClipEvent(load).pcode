@@ -1,0 +1,164 @@
+ConstantPool "_parent", "toaddisp8", "bottom", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "......Yesterday, I was bored, so I decided to buy that new Final Fantasy game", "M1Sta", "BP", "M1End", "M2Moo", "Shocked", "M2Txt", "...FFMMDCCCLXXXVIII.... That is the two-thousand eight-hundred and ninety-eighth game in the series!?!?!", "M2Sta", "M2End", "M3Moo", "M3Txt", ".... I thought it was the <b>FINAL</b> Fantasy, meaning the LAST...... <i>EVER</i> .......", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "....It should really be Final-but-not-really-final-because-we-will-undoubtably-release-more-and-more-sequels-despite-half-the-", "M4Sta", "M4End", "M5Moo", "M5Txt", "-games-released-are-spin-offs-of-other-previous-f-f-titles-so-that-the-number-that-represents-this-new-game-is-so-large-that-it-", "M5Sta", "M5End", "M6Moo", "M6Txt", "-it-even-overtakes-the-normal-letter-name-of-final-fantasy-in-terms-of-length-and-number-of-characters Fantasy...", "M6Sta", "M6End", "M7Moo", "M7Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints...", "M7Sta", "M7End", "top", "this", "_y"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0426
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp8"
+GetMember
+Push "bottom"
+Equals2
+PushDuplicate
+If loc0426
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp8"
+GetMember
+Push undefined
+Equals2
+loc0426:Not
+If loc062a
+Push "_parent"
+GetVariable
+Push "toaddisp8", "bottom"
+SetMember
+Push "staramount", 12
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "......Yesterday, I was bored, so I decided to buy that new Final Fantasy game"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Shocked"
+SetVariable
+Push "M2Txt", "...FFMMDCCCLXXXVIII.... That is the two-thousand eight-hundred and ninety-eighth game in the series!?!?!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", ".... I thought it was the <b>FINAL</b> Fantasy, meaning the LAST...... <i>EVER</i> ......."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "....It should really be Final-but-not-really-final-because-we-will-undoubtably-release-more-and-more-sequels-despite-half-the-"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Mad"
+SetVariable
+Push "M5Txt", "-games-released-are-spin-offs-of-other-previous-f-f-titles-so-that-the-number-that-represents-this-new-game-is-so-large-that-it-"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Mad"
+SetVariable
+Push "M6Txt", "-it-even-overtakes-the-normal-letter-name-of-final-fantasy-in-terms-of-length-and-number-of-characters Fantasy..."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "But none the less, I am still enjoying that game thoroughly, so I have no other complaints..."
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0649
+loc062a:Push "_parent"
+GetVariable
+Push "toaddisp8", "top"
+SetMember
+Push "this"
+GetVariable
+Push "_y", 400
+SetMember
+loc0649:

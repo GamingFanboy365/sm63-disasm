@@ -1,0 +1,559 @@
+ConstantPool "", "distance", "angle", "thickness", "bellsize", "basesize", "speed", "offstart", "graphic", "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "_y", "PendelumGround", "Pendelum Ground", "attachMovie", "rotspeed", "count", "base", "_yscale", "_xscale", "arm", "_rotation", "bell", "angleToRadians", "Math", "cos", "sin", "newx", "oldx", "newy", "oldy", "onEnterFrame", "PauseGame", "playpause", "diffy", "diffx", "Char", "coursescale", "hitTest", "diffY", "xspeed", "groundFriction", "landedon", "yspeed"
+Push "", 2, 100
+SetProperty
+Push "", 3, 100
+SetProperty
+Push "distance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01bf
+Push "distance", 150
+SetVariable
+loc01bf:Push "angle"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01db
+Push "angle", 70
+SetVariable
+loc01db:Push "thickness"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01f7
+Push "thickness", 20
+SetVariable
+loc01f7:Push "bellsize"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0213
+Push "bellsize", 50
+SetVariable
+loc0213:Push "basesize"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc022f
+Push "basesize", 30
+SetVariable
+loc022f:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc024b
+Push "speed", 800
+SetVariable
+loc024b:Push "offstart"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc026b
+Push "offstart", 0.0
+SetVariable
+loc026b:Push "graphic"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0284
+Push "graphic", false
+SetVariable
+loc0284:Push "graphic"
+GetVariable
+Push false
+Equals2
+Not
+If loc0310
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push 2
+InitObject
+Push "depth"
+GetVariable
+Push "PendelumGround", "depth"
+GetVariable
+Add2
+Push "Pendelum Ground", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+loc0310:Push "rotspeed", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+loc032e:Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "offstart"
+GetVariable
+Less2
+Not
+If loc0381
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 0.0, "angle"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Add2
+SetVariable
+Push "angle", "angle"
+GetVariable
+Push "rotspeed"
+GetVariable
+Add2
+SetVariable
+Jump loc032e
+loc0381:Push "base"
+GetVariable
+Push "_yscale", "basesize"
+GetVariable
+SetMember
+Push "base"
+GetVariable
+Push "_xscale", "basesize"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_xscale", "thickness"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_yscale", "distance"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_rotation", "angle"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_yscale", "bellsize"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_xscale", "bellsize"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_y", "angle"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "bell"
+GetVariable
+Push "_x", 0.0, "angle"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "newx", "bell"
+GetVariable
+Push "_x"
+GetMember
+SetVariable
+Push "oldx", "bell"
+GetVariable
+Push "_x"
+GetMember
+SetVariable
+Push "newy", "bell"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "oldy", "bell"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc04d4
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc04d4:Not
+If loc0932
+Push "newx", "bell"
+GetVariable
+Push "_x"
+GetMember
+SetVariable
+Push "newy", "bell"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "diffy", "newy"
+GetVariable
+Push "oldy"
+GetVariable
+Subtract
+SetVariable
+Push "diffx", "newx"
+GetVariable
+Push "oldx"
+GetVariable
+Subtract
+SetVariable
+Push "oldx", "newx"
+GetVariable
+SetVariable
+Push "oldy", "newy"
+GetVariable
+SetVariable
+Push "base"
+GetVariable
+Push "_yscale", "basesize"
+GetVariable
+SetMember
+Push "base"
+GetVariable
+Push "_xscale", "basesize"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_xscale", "thickness"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_yscale", "distance"
+GetVariable
+SetMember
+Push "arm"
+GetVariable
+Push "_rotation", "angle"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_yscale", "bellsize"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_xscale", "bellsize"
+GetVariable
+SetMember
+Push "bell"
+GetVariable
+Push "_y", "angle"
+GetVariable
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "bell"
+GetVariable
+Push "_x", 0.0, "angle"
+GetVariable
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "graphic"
+GetVariable
+Push false
+Equals2
+Not
+If loc0901
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "PendelumGround", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "", 1, register1, "_y"
+GetMember
+Push register1, "angle"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push register1, "distance"
+GetMember
+Multiply
+Add2
+SetProperty
+Push "", 0.0, register1, "_x"
+GetMember
+Push register1, "angle"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push register1, "distance"
+GetMember
+Multiply
+Subtract
+SetProperty
+Push "", 3, register1, "bellsize"
+GetMember
+SetProperty
+Push "", 2, register1, "bellsize"
+GetMember
+SetProperty
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 3
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc0887
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "diffx"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "diffY"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "rotspeed"
+GetMember
+Push register1, "bellsize"
+GetMember
+Multiply
+Push 100
+Divide
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 1.1, 0.3, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 3, register2, "groundFriction"
+CallMethod
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc087a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "diffx"
+GetMember
+Subtract
+SetMember
+loc087a:Push "landedon", true
+SetVariable
+Jump loc08fd
+loc0887:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc08f5
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "diffx"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "diffy"
+GetMember
+Add2
+SetMember
+loc08f5:Push "landedon", false
+SetVariable
+loc08fd:SetTarget ""
+loc0901:Push "rotspeed", "rotspeed"
+GetVariable
+Push 0.0, "angle"
+GetVariable
+Subtract
+Push "speed"
+GetVariable
+Divide
+Add2
+SetVariable
+Push "angle", "angle"
+GetVariable
+Push "rotspeed"
+GetVariable
+Add2
+SetVariable
+}
+loc0932:SetVariable

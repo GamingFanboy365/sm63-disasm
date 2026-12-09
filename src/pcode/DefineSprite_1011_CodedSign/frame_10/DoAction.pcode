@@ -1,0 +1,106 @@
+ConstantPool "picture", "signmessage", "_root", "PlayMessage", "PlayPicture", "readingfunction", "onEnterFrame", "PauseGame", "playpause", "X", "", "_x", "Course", "Char", "othercamcenter", "Camcenter", "KeyZ", "SPACE", "StopMessage", "StopPicture"
+Stop
+Push "picture"
+GetVariable
+Push false
+Equals2
+Not
+If loc00e6
+Push "signmessage"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "PlayMessage"
+CallMethod
+Pop
+Jump loc00fe
+loc00e6:Push "signmessage"
+GetVariable
+Push 1, "_root"
+GetVariable
+Push "PlayPicture"
+CallMethod
+Pop
+loc00fe:Push 0.0, "readingfunction"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "playpause", true
+SetMember
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "othercamcenter"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01ad
+Jump loc01b8
+loc01ad:Push register1, "Camcenter", "othercamcenter"
+GetVariable
+SetMember
+loc01b8:Push 0.0, register1, "KeyZ"
+CallMethod
+Not
+Not
+If loc01d8
+Push "SPACE", false
+SetVariable
+loc01d8:Push 0.0, register1, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc01fd
+Pop
+Push "SPACE"
+GetVariable
+Push false
+Equals2
+loc01fd:Not
+If loc023f
+Push "picture"
+GetVariable
+Push false
+Equals2
+Not
+If loc022c
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Jump loc023e
+loc022c:Push 0.0, register1, "StopPicture"
+CallMethod
+Pop
+loc023e:Play
+}
+loc023f:SetVariable

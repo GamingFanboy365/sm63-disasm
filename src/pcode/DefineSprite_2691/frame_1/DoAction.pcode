@@ -1,0 +1,71 @@
+ConstantPool "alfa", "", "rot", "speed", "count", "onEnterFrame", "PauseGame", "_xscale", "_yscale"
+Push "alfa", "", 6
+GetProperty
+SetVariable
+Push "rot", 5
+RandomNumber
+Push 2
+Subtract
+SetVariable
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0081
+Push "speed", 2
+SetVariable
+loc0081:Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0159
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push "alfa"
+GetVariable
+Push 10
+Divide
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rot"
+GetVariable
+Add2
+SetProperty
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 0.98
+Multiply
+SetMember
+Push register1, "_yscale", register1, "_yscale"
+GetMember
+Push 0.98
+Multiply
+SetMember
+Push "count"
+GetVariable
+Push "speed"
+GetVariable
+Less2
+Not
+Not
+If loc0154
+NextFrame
+Push "count", 0.0
+SetVariable
+loc0154:Jump loc015a
+loc0159:Stop
+}
+loc015a:SetVariable

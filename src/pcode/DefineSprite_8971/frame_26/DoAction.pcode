@@ -1,0 +1,289 @@
+ConstantPool "widt", "heigh", "xnum", "_root", "LDItemArray", "itemnum", "Math", "round", "ynum", "speed", "plcount", "radius", "offset", "sizevar", "DeleteF", "DeleteItem", "frame", "", "Deleted", "PlayF", "clip", "num", "distance", "angle", "scale", "_xscale", "_yscale", "Start", "OEF", "ApplyF", "RestartItems", "CancelF"
+Push "widt", 250
+SetVariable
+Push "heigh", 220
+SetVariable
+Push "xnum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "speed", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+SetVariable
+Push "plcount", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetVariable
+Push "radius", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5
+GetMember
+SetVariable
+Push "offset", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6
+GetMember
+SetVariable
+Push "sizevar", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7
+GetMember
+SetVariable
+Push "DeleteF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "itemnum"
+GetVariable
+Push 1, register1, "DeleteItem"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "PlayF"
+DefineFunction "", 0 {
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "speed", "speed"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "num", "plcount"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "distance", "radius"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "angle", "offset"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "scale", "sizevar"
+GetVariable
+ToNumber
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "_xscale", 100, "radius"
+GetVariable
+ToNumber
+Push 50
+Divide
+Divide
+SetMember
+Push "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "_yscale", 100, "radius"
+GetVariable
+ToNumber
+Push 50
+Divide
+Divide
+SetMember
+Push 0.0, "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "Start"
+CallMethod
+Pop
+}
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+}
+SetVariable
+Push "ApplyF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1, "xnum"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2, "ynum"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "speed"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "plcount"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 5, "radius"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 6, "offset"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 7, "sizevar"
+GetVariable
+SetMember
+Push 0.0, register1, "RestartItems"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable
+Push "CancelF"
+DefineFunction "", 0 {
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable

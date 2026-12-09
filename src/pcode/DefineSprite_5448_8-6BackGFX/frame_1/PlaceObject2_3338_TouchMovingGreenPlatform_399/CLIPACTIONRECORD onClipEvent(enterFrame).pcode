@@ -1,0 +1,20 @@
+ConstantPool "", "this", "_alpha"
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+If loc004f
+Push "this"
+GetVariable
+Push "_alpha", "this"
+GetVariable
+Push "_alpha"
+GetMember
+Push 1
+Add2
+SetMember
+Jump loc005f
+loc004f:Push "", 6, 100
+SetProperty
+loc005f:

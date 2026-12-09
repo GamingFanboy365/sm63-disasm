@@ -1,0 +1,22 @@
+ConstantPool "onEnterFrame", "distancevolume", "MarioVolume", "soundclip", "setVolume"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 5
+Subtract
+SetVariable
+Push register1, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+}
+SetVariable

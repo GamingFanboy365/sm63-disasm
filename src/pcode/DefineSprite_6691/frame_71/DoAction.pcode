@@ -1,0 +1,9 @@
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop

@@ -1,0 +1,352 @@
+ConstantPool "", "_root", "TotalCoins", "block1", "_parent", "gotoAndPlay", "block2", "play", "block3", "percentloaded", "block3count"
+Push "", 0.0
+GetProperty
+Push 330
+Greater
+PushDuplicate
+Not
+If loc0097
+Pop
+Push "", 0.0
+GetProperty
+Push 370
+Less2
+loc0097:PushDuplicate
+Not
+If loc00b5
+Pop
+Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 90
+Less2
+Not
+loc00b5:Not
+If loc00fa
+Push "", 0.0, "", 0.0
+GetProperty
+Push 350, "", 0.0
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Jump loc0150
+loc00fa:Push "", 0.0, "", 0.0
+GetProperty
+Push 4
+Add2
+SetProperty
+Push "", 0.0
+GetProperty
+Push 500
+Greater
+Not
+If loc0150
+Push "", 0.0, -50
+SetProperty
+loc0150:Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 25
+Less2
+Not
+PushDuplicate
+Not
+If loc0183
+Pop
+Push "", 4
+GetProperty
+Push 15
+Greater
+Not
+loc0183:PushDuplicate
+Not
+If loc019d
+Pop
+Push "_root"
+GetVariable
+Push "block1"
+GetMember
+Push false
+Equals2
+loc019d:PushDuplicate
+Not
+If loc01bd
+Pop
+Push "", 0.0
+GetProperty
+Push 80
+Greater
+loc01bd:PushDuplicate
+Not
+If loc01dd
+Pop
+Push "", 0.0
+GetProperty
+Push 100
+Less2
+loc01dd:Not
+If loc0217
+Push "_root"
+GetVariable
+Push "block1", true
+SetMember
+Push 2, 1, "_parent"
+GetVariable
+Push "block1"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+GoToLabel "jump"
+Play
+loc0217:Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 50
+Less2
+Not
+PushDuplicate
+Not
+If loc024a
+Pop
+Push "", 4
+GetProperty
+Push 15
+Greater
+Not
+loc024a:PushDuplicate
+Not
+If loc0264
+Pop
+Push "_root"
+GetVariable
+Push "block2"
+GetMember
+Push false
+Equals2
+loc0264:PushDuplicate
+Not
+If loc0284
+Pop
+Push "", 0.0
+GetProperty
+Push 205
+Greater
+loc0284:PushDuplicate
+Not
+If loc02a4
+Pop
+Push "", 0.0
+GetProperty
+Push 225
+Less2
+loc02a4:Not
+If loc02dd
+Push "_root"
+GetVariable
+Push "block2", true
+SetMember
+Push 0.0, "_parent"
+GetVariable
+Push "block2"
+GetMember
+Push "play"
+CallMethod
+Pop
+GoToLabel "jump"
+Play
+loc02dd:Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 75
+Less2
+Not
+PushDuplicate
+Not
+If loc0310
+Pop
+Push "", 4
+GetProperty
+Push 15
+Greater
+Not
+loc0310:PushDuplicate
+Not
+If loc032a
+Pop
+Push "_root"
+GetVariable
+Push "block3"
+GetMember
+Push false
+Equals2
+loc032a:PushDuplicate
+Not
+If loc034a
+Pop
+Push "", 0.0
+GetProperty
+Push 330
+Greater
+loc034a:PushDuplicate
+Not
+If loc036a
+Pop
+Push "", 0.0
+GetProperty
+Push 350
+Less2
+loc036a:Not
+If loc03a4
+Push "_root"
+GetVariable
+Push "block3", true
+SetMember
+Push 2, 1, "_parent"
+GetVariable
+Push "block3"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+GoToLabel "jump"
+Play
+loc03a4:Push "_root"
+GetVariable
+Push "block3"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc03d4
+Pop
+Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 90
+Less2
+Not
+loc03d4:PushDuplicate
+Not
+If loc03f4
+Pop
+Push "", 0.0
+GetProperty
+Push 330
+Greater
+loc03f4:PushDuplicate
+Not
+If loc0414
+Pop
+Push "", 0.0
+GetProperty
+Push 370
+Less2
+loc0414:PushDuplicate
+Not
+If loc0431
+Pop
+Push "", 4
+GetProperty
+Push 17
+Greater
+Not
+loc0431:Not
+If loc043e
+GoToLabel "end"
+loc043e:Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 90
+Less2
+Not
+PushDuplicate
+Not
+If loc0483
+Pop
+Push "_root"
+GetVariable
+Push "percentloaded"
+GetMember
+Push "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Subtract
+Push 0.0
+Less2
+Not
+loc0483:PushDuplicate
+Not
+If loc04a0
+Pop
+Push "_root"
+GetVariable
+Push "block3count"
+GetMember
+Push 10
+Less2
+loc04a0:PushDuplicate
+Not
+If loc04c0
+Pop
+Push "", 0.0
+GetProperty
+Push 330
+Greater
+loc04c0:PushDuplicate
+Not
+If loc04e0
+Pop
+Push "", 0.0
+GetProperty
+Push 370
+Less2
+loc04e0:PushDuplicate
+Not
+If loc0519
+Pop
+Push "", 4
+GetProperty
+Push 17
+Greater
+Not
+PushDuplicate
+If loc0519
+Pop
+Push "", 4
+GetProperty
+Push 32
+Less2
+Not
+loc0519:Not
+If loc0563
+Push "_root"
+GetVariable
+Push "block3count", "_root"
+GetVariable
+Push "block3count"
+GetMember
+Push 1
+Add2
+SetMember
+Push 2, 1, "_parent"
+GetVariable
+Push "block3"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+GoToLabel "jump"
+Play
+loc0563:

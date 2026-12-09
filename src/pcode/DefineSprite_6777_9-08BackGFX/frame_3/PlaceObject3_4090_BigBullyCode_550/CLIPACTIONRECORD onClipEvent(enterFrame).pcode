@@ -1,0 +1,80 @@
+ConstantPool "HP", "scale", "Math", "max", "", "min"
+Push "HP"
+GetVariable
+Push 3
+Equals2
+Not
+If loc003c
+Push "scale", 2
+SetVariable
+loc003c:Push "HP"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0060
+Push "scale", 2.5
+SetVariable
+loc0060:Push "HP"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0080
+Push "scale", 3
+SetVariable
+loc0080:Push "HP"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc00d2
+Push "scale", "scale"
+GetVariable
+Push 0.025
+Subtract
+SetVariable
+Push "scale", 0.5, "scale"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc00d2:Push "", 3, "scale"
+GetVariable
+Push 50
+Multiply
+SetProperty
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+Not
+If loc0123
+Push "", 2, "scale"
+GetVariable
+Push 50
+Multiply
+SetProperty
+Jump loc0144
+loc0123:Push "", 2, 0.0, "scale"
+GetVariable
+Subtract
+Push 50
+Multiply
+SetProperty
+loc0144:Push "", 0.0, 520, "", 0.0
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 0.0, 1100, "", 0.0
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty

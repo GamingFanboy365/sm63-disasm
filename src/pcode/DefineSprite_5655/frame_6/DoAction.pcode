@@ -1,0 +1,44 @@
+ConstantPool "onEnterFrame", "PauseGame", "_rotation", "rspeed", "", "_xscale", "_yscale", "_alpha", "alf"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc00ee
+Push register1, "_rotation", register1, "_rotation"
+GetMember
+Push "rspeed"
+GetVariable
+Push "", 6
+GetProperty
+Push 80
+Divide
+Multiply
+Add2
+SetMember
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 1.02
+Multiply
+SetMember
+Push register1, "_yscale", register1, "_yscale"
+GetMember
+Push 1.02
+Multiply
+SetMember
+Push register1, "_alpha", register1, "_alpha"
+GetMember
+Push "alf"
+GetVariable
+Push 18
+Divide
+Subtract
+SetMember
+Play
+Jump loc00ef
+loc00ee:Stop
+}
+loc00ef:SetVariable

@@ -1,0 +1,169 @@
+ConstantPool "clicked", "Trans", "fr", "trans", "play", "_root", "Starnamenum", "level", "Castle Grounds", "Secret Course", "Playinglevel", "Bob-omb Battle Field", "Snowmans Land", "Hazy Maze Cave", "Boo\'s Mansion", "Lethal Lava Land", "Tall Tall Mountain", "Raindbow Ride", "Bowsers Castle", "Sinking Sand Land", "Wet Dry World", "Tick Tock Clock", "star", "<b>", "StarNameArray", "desc", "StarDescArray"
+Push "clicked", false
+SetVariable
+Push "Trans"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push "fr", register1
+SetVariable
+Push 0.0, "trans"
+GetVariable
+Push "play"
+CallMethod
+Pop
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnamenum"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc01a4
+Push "level", "Castle Grounds"
+SetVariable
+Jump loc01ac
+loc01a4:Push "level", "Secret Course"
+SetVariable
+loc01ac:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 1
+Equals2
+Not
+If loc01d4
+Push "level", "Bob-omb Battle Field"
+SetVariable
+Jump loc035f
+loc01d4:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 2
+Equals2
+Not
+If loc01fc
+Push "level", "Snowmans Land"
+SetVariable
+Jump loc035f
+loc01fc:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 3
+Equals2
+Not
+If loc0224
+Push "level", "Hazy Maze Cave"
+SetVariable
+Jump loc035f
+loc0224:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 4
+Equals2
+Not
+If loc024c
+Push "level", "Boo\'s Mansion"
+SetVariable
+Jump loc035f
+loc024c:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 5
+Equals2
+Not
+If loc0274
+Push "level", "Lethal Lava Land"
+SetVariable
+Jump loc035f
+loc0274:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 6
+Equals2
+Not
+If loc029c
+Push "level", "Tall Tall Mountain"
+SetVariable
+Jump loc035f
+loc029c:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 7
+Equals2
+Not
+If loc02c4
+Push "level", "Raindbow Ride"
+SetVariable
+Jump loc035f
+loc02c4:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 8
+Equals2
+Not
+If loc02ec
+Push "level", "Bowsers Castle"
+SetVariable
+Jump loc035f
+loc02ec:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 9
+Equals2
+Not
+If loc0314
+Push "level", "Sinking Sand Land"
+SetVariable
+Jump loc035f
+loc0314:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 10
+Equals2
+Not
+If loc033c
+Push "level", "Wet Dry World"
+SetVariable
+Jump loc035f
+loc033c:Push "_root"
+GetVariable
+Push "Playinglevel"
+GetMember
+Push 11
+Equals2
+Not
+If loc035f
+Push "level", "Tick Tock Clock"
+SetVariable
+loc035f:Push "star", "<b>", "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push "_root"
+GetVariable
+Push "Starnamenum"
+GetMember
+GetMember
+Add2
+SetVariable
+Push "desc", "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push "_root"
+GetVariable
+Push "Starnamenum"
+GetMember
+GetMember
+SetVariable
+GoToLabel "default"

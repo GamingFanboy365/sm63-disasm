@@ -1,0 +1,21 @@
+ConstantPool "Switchfunction", "M2-3WaterLevel", "_y", "onEnterFrame"
+Push "Switchfunction"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "M2-3WaterLevel", register1, "_y"
+GetMember
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "M2-3WaterLevel"
+GetMember
+Push register1, "_y"
+GetMember
+StrictEquals
+Not
+Not
+If loc0079
+Play
+}
+loc0079:SetVariable
+}
+SetVariable

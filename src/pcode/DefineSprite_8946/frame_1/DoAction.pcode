@@ -1,0 +1,9 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "helpfra"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+}
+SetVariable

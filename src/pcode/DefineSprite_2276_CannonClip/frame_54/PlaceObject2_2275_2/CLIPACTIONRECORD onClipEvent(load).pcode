@@ -1,0 +1,8 @@
+ConstantPool "", "_parent", "rotdirection"
+Push "", 10, "_parent"
+GetVariable
+Push "rotdirection"
+GetMember
+SetProperty
+Push "", 3, 90
+SetProperty

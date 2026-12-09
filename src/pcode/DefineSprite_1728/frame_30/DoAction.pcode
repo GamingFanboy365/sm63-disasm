@@ -1,0 +1,9 @@
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Respawn"
+SetMember
+Stop

@@ -1,0 +1,37 @@
+ConstantPool "", "_root", "getNextHighestDepth", "soundclip", "this", "createEmptyMovieClip", "sound", "waterfall", "range", "maxvolume"
+Push "", 7, false
+SetProperty
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "soundclip", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "sound"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00b3
+Push "sound", "waterfall"
+SetVariable
+loc00b3:Push "range"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00d3
+Push "range", 0.15
+SetVariable
+loc00d3:Push "maxvolume"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00ef
+Push "maxvolume", 100
+SetVariable
+loc00ef:

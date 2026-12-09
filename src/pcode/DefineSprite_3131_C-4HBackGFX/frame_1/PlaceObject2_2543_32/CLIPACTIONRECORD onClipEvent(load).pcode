@@ -1,0 +1,131 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "Hello, ", "_root", "CurrentPlayer", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "The old elevator here was expanded about a month ago...", "M2Sta", "M2End", "M3Moo", "M3Txt", "You see....", "M3Sta", "M3End", "M4Moo", "Mad", "M4Txt", "Before Bowser came and stole all the Shine Sprites.......", "M4Sta", "M4End", "M5Moo", "M5Txt", "This elevator was getting way too crowded, so we....", "M5Sta", "M5End", "M6Moo", "Happy", "M6Txt", "Made a different way up there!  Via SLINGSTAR!!!", "M6Sta", "M6End", "M7Fra", "walk", "M7Moo", "M7Txt", "You just jump into it and press X to Spin around and blast up!!", "M7Sta", "M7End"
+Push "staramount", 2
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "Hello, ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "The old elevator here was expanded about a month ago..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "You see...."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "Before Bowser came and stole all the Shine Sprites......."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "This elevator was getting way too crowded, so we...."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "Made a different way up there!  Via SLINGSTAR!!!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Fra", "walk"
+SetVariable
+Push "M7Moo", "Happy"
+SetVariable
+Push "M7Txt", "You just jump into it and press X to Spin around and blast up!!"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

@@ -1,0 +1,12 @@
+Stop
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 1
+Less2
+Not
+Not
+If loc002d
+NextFrame
+loc002d:

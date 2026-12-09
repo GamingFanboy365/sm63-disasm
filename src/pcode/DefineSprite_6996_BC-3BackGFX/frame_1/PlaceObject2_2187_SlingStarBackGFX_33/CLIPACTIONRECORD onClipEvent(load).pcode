@@ -1,0 +1,21 @@
+ConstantPool "trackclip", "sst1", "otherstar", "ss1", "_root", "Course", "FrontGFX", "_xscale", "", "yblast", "xblast"
+Push "trackclip", "sst1"
+SetVariable
+Push "otherstar", "ss1"
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_xscale", "", 2
+GetProperty
+SetMember
+Push "yblast", 0.0
+SetVariable
+Push "xblast", 0.0
+SetVariable

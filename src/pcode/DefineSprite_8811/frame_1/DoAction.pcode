@@ -1,0 +1,22 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "xdirection"
+GetMember
+Push "none"
+Equals2
+Not
+If loc00af
+GotoFrame 1
+Push register1, "xspeednum", 0.0
+SetMember
+Push register1, "xlengthnum", 0.0
+SetMember
+Push register1, "xoffsetnum", 0.0
+SetMember
+Push register1, "xaccel", 0.0
+SetMember
+Jump loc00b4
+loc00af:GotoFrame 0
+}
+loc00b4:SetVariable
+Stop

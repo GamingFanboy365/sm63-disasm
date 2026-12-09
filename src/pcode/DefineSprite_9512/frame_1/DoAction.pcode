@@ -1,0 +1,118 @@
+ConstantPool "scaly", "qual", "HIGH", "onEnterFrame", "hl", "_ymouse", "_xmouse", "hitTest", "", "realqual", "onMouseDown"
+Push "scaly", 100
+SetVariable
+Push "qual", "HIGH"
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0098
+Push register3, "qual", "qual"
+GetVariable
+SetMember
+Jump loc00b6
+loc0098:Push register3, "qual"
+GetMember
+Push "qual"
+GetVariable
+Equals2
+Not
+If loc00b6
+Push register3, "qual", undefined
+SetMember
+loc00b6:Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00e8
+Push "hl", true
+SetVariable
+Jump loc00f0
+loc00e8:Push "hl", false
+SetVariable
+loc00f0:Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc013f
+Push "", 2, "", 2
+GetProperty
+Push "scaly"
+GetVariable
+Push 25
+Add2
+Push "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Jump loc016e
+loc013f:Push "", 2, "", 2
+GetProperty
+Push "scaly"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+loc016e:Push register3, "realqual"
+GetMember
+Push "qual"
+GetVariable
+Equals2
+Not
+If loc01ac
+Push "scaly", "scaly"
+GetVariable
+Push 125, "scaly"
+GetVariable
+Subtract
+Push 5
+Divide
+Add2
+SetVariable
+GotoFrame 1
+Jump loc01d0
+loc01ac:GotoFrame 0
+Push "scaly", "scaly"
+GetVariable
+Push 100, "scaly"
+GetVariable
+Subtract
+Push 5
+Divide
+Add2
+SetVariable
+loc01d0:Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc0224
+Push "scaly", 175
+SetVariable
+}
+loc0224:SetVariable
+Stop

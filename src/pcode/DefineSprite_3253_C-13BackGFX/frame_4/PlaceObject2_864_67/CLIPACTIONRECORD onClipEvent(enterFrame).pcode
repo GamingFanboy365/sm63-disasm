@@ -1,0 +1,46 @@
+ConstantPool "count", "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "frame", "changemusic", "_parent", "inroom"
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 3
+Less2
+PushDuplicate
+Not
+If loc00a9
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+loc00a9:Not
+If loc00e3
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "changemusic", false
+SetMember
+Push "_parent"
+GetVariable
+Push "inroom", true
+SetMember
+loc00e3:

@@ -1,0 +1,70 @@
+ConstantPool "count", "waittime", "lastnum", "randomnum", "_parent", "CheckNextMode", "NextMode"
+PrevFrame
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "waittime"
+GetVariable
+Greater
+Not
+If loc013a
+Push "lastnum", "randomnum"
+GetVariable
+SetVariable
+Push "randomnum", 4
+RandomNumber
+SetVariable
+Push "lastnum"
+GetVariable
+Push "randomnum"
+GetVariable
+Equals2
+Not
+If loc0097
+Push "randomnum", 3
+RandomNumber
+SetVariable
+loc0097:Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc00bd
+GoToLabel "RS1"
+Play
+Jump loc0109
+loc00bd:Push "randomnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc00df
+GoToLabel "RS2"
+Play
+Jump loc0109
+loc00df:Push "randomnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0101
+GoToLabel "RS3"
+Play
+Jump loc0109
+loc0101:GoToLabel "RA1"
+Play
+loc0109:Push 0.0, "_parent"
+GetVariable
+Push "CheckNextMode"
+CallMethod
+Not
+If loc013a
+Push 0.0, "_parent"
+GetVariable
+Push "NextMode"
+CallMethod
+Pop
+loc013a:

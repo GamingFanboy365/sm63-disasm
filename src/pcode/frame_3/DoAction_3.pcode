@@ -1,0 +1,3751 @@
+ConstantPool "_root", "ZoomoutCam", "nullCam", "coursescale2", "MoveAllPlats", "MarioHit", "Course", "Char", "blink", "Invincible", "Invisible", "CharHP", "attack", "attackFrame", "Fall", "Respawn", "Faint", "Drown", "playpause", "hurt", "hpcoincount", "yspeed", "xspeed", "divewaitcount", "CurrentPlayer", "Mario", "Mariosound", "Sound", "Mario - Ohhhhh", "attachSound", "start", "MarioVolume", "setVolume", "Luigi", "Luigi - Faint", "_xscale", "hurt3", "hurt2", "setYspeed", "setXspeed", "hurt1", "StunTime", "none", "", "randomnum", "Mario - Doh", "Mario - Uh", "Lugi - Owowow!", "Luigi - Wah!", "Blackout", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "Transition", "attachMovie", "Blackin", "StarIn", "Whiteout", "GetStarMusic1", "StopBGsong", "bgsong", "stop", "Star Swish", "BgVolume", "GetStarMusic2", "GetStar", "GetKeyMusic", "mario-gotkey", "PaintingSound", "enter-painting", "PaintingSound2", "exit-painting", "StartBossMusic", "Boss Music", "MuteBGMusic", "StartBoss64Music", "Boss Music 64 - Intro", "onSoundComplete", "Boss Music 64 - Repeat", "PlayMusicAndIntro", "SongIntro", "None", "SongRepeat", "StartNewMusicAndIntroNoVar", "b", "a", "HazymazeCaveSongChange", "Metal", "WingCap", "PowerTimer", "timeinsong", "position", "HazyMazeCave-Haze", "HazyMazeCave-Rock", "BuoyBaseSongChange", "PlayingIntro", "BuoyBaseGalaxy(Wet)-Repeat", "BuoyBaseGalaxy(Dry)-Repeat", "BuoyBaseGalaxy(Wet)-Intro", "BuoyBaseGalaxy(Dry)-Intro", "RemoveCourse", "pointer", "removeMovieClip", "Stats", "BGCourse", "MidBackground", "BGCloseCourse", "FarBackground", "onEnterFrame", "ReturnToTitle", "PlayingLevelDesigner", "Fluddpow", "Starnamenum", "CalculateStars", "WaterHP", "WaterAmount", "TotalWater", "Power", "TotalPower", "Restartcoins", "newstar", "LastItemGot", "Title", "gotoAndStop", "ReturnToCastle", "TotalCoins", "Coins", "Courseframe", "Castle", "StartChar", "InsidetheCastleWalls", "BowserKey1", "BowserKey2", "PaintingPosition", "Playinglevel", "C-5", "C-7", "CharCode", "CreateLevelDesigner", "StartInsideofCastle", "C-1", "StartBombombBattlefield", "Fromwhite", "1-1", "StartHazyMazeCave", "3-1", "StartNewCourse", "changecourse", "gotoCourseSelect", "CourseSelect", "gotoMiniCourseSelect", "Playinglevelnum", "MiniCourseSelect", "DoorTrasition", "XY", "WarpPipeX", "BackGFX", "WarpPipeY", "inCastle", "outCastle", "C-MR", "C-4-SC1", "C-MR-back", "C-4", "C-1-1", "Castle-02", "C-1-2", "C-1-3", "C-1-4", "C-1-5", "C-1-6", "C-1-7", "C-1-8", "C-1-9", "C-1-10", "C-2-1", "C-2", "C-2-2", "C-3-1", "C-3", "C-3-2", "C-4-1", "C-4-2", "C-4-L", "C-4H-1", "C-4H", "C-4H-2", "C-4H-sd", "C-4H-3", "C-5-1", "C-6-1", "C-6", "C-6-2", "C-6-3", "C-6-4", "C-7-1", "C-7-2", "C-7-3", "C-8-1", "C-8", "C-8-2", "C-8-3", "C-9-1", "C-9", "C-9-2", "C-10-1", "C-10", "C-10-2", "C-10-3", "C-10-sd", "C-10-D3", "C-10-D2", "C-10-D1", "C-11-1", "C-11", "C-12-1", "C-12", "C-12-2", "C-13-1", "C-13", "C-O-1", "C-O", "C-O-2", "C-Opening", "Star", "righttransition2", "Intro2", "4-1-1", "4-1", "4-1-2", "4-1-3", "4-1-4", "4-1-5", "4-2-1", "4-2", "4-2-2", "4-2-3", "4-2-4", "4-2-5", "4-2-6", "4-2-7", "4-2-8", "4-2-9", "4-2-10", "4-3-1", "4-3", "4-3-2", "4-3-3", "4-3-4", "4-4-1", "4-4", "4-4-2", "4-4-3", "4-4-4", "4-5-1", "4-5", "4-5-2", "4-6-1", "4-6", "4-6-2", "4-7-1", "4-7", "4-7-2", "4-8-1", "4-8", "4-8-2", "4-8-3", "4-8-4", "4-8-5", "4-9-1", "4-9", "4-9-2", "4-9-3", "4-10-1", "4-10", "4-11-1", "4-11", "5-1-1", "5-1", "5-1-2", "5-5", "5-7-1", "5-7", "5-8-1", "5-8", "6-5", "7-6", "8-1-2", "8-1", "8-2-1", "8-2", "8-2-bleft", "8-2-bright", "8-2-uleft", "8-2-uright", "8-2-top", "8-3", "8-4", "8-5", "8-6", "8-7", "8-7bleft", "8-7bright", "8-7uleft", "8-7uright", "8-7utop", "8-8", "8-8u", "8-9", "8-9u", "8-10", "8-10-b", "8-10u", "8-11", "8-11u", "8-12", "8-12-Warp", "lvl8keyA", "lvl8keyB", "lvl8keyC", "lvl8keyD", "lvl8keyE", "BowserTrapIntro", "BowserTrapRepeat", "C-13-Warp", "BowserPlan-Repeat", "BowserPlan-Intro", "8-E2-2", "8-13", "8-E3-1", "8-E5-1", "8-E5-1-1", "9-02", "9-04", "9-06", "M1-2", "M2-1-1", "M2-1", "M2-2-1", "M2-2", "BC-0", "BowserBattle3", "BC-1", "C-4-SC2", "C-4-SC1-back", "C-4-SC1-back2", "level1", "StartLevel1", "Level1", "PlayBGSong", "PlayMessage", "Message", "gotoAndPlay", "mtext", "PlayPicture", "Picture", "picturenum", "StopMessage", "StopPicture", "HitWall", "hitwall", "Mario-Squish", "LifeLost", "TotalStars", "CharLives", "GameOver", "ReviveMario", "AreaTextClipF", "txt", "frame", "AreaTextClip", "StartLevelDesigner", "LDMenu"
+Push "_root"
+GetVariable
+Push "ZoomoutCam"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "nullCam", true
+SetMember
+Push register1, "coursescale2", register1, "coursescale2"
+GetMember
+Push 7
+Subtract
+SetMember
+Push register1, "coursescale2", register1, "coursescale2"
+GetMember
+Push 0.9
+Multiply
+SetMember
+Push 0.0, 3, 2, register1, "MoveAllPlats"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "MarioHit"
+DefineFunction2 "", 7, 10, false, true, true, false, true, false, false, true, false, 6, "a", 8, "b", 5, "c", 4, "d", 7, "e", 3, "f", 9, "g" {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink"
+GetMember
+Push 0.0
+Greater
+Not
+PushDuplicate
+Not
+If loc0de1
+Pop
+Push register2, "Invincible"
+GetMember
+Push true
+StrictEquals
+Not
+loc0de1:PushDuplicate
+Not
+If loc0df8
+Pop
+Push register2, "Invisible"
+GetMember
+Push true
+StrictEquals
+Not
+loc0df8:PushDuplicate
+Not
+If loc0e12
+Pop
+Push register2, "CharHP"
+GetMember
+Push 1
+Less2
+Not
+loc0e12:PushDuplicate
+Not
+If loc0e77
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0e3a
+Pop
+Push "attackFrame"
+GetVariable
+Push "Fall"
+Equals2
+loc0e3a:PushDuplicate
+Not
+If loc0e4e
+Pop
+Push "attackFrame"
+GetVariable
+Push "Respawn"
+Equals2
+loc0e4e:PushDuplicate
+Not
+If loc0e62
+Pop
+Push "attackFrame"
+GetVariable
+Push "Faint"
+Equals2
+loc0e62:PushDuplicate
+Not
+If loc0e76
+Pop
+Push "attackFrame"
+GetVariable
+Push "Drown"
+Equals2
+loc0e76:Not
+loc0e77:PushDuplicate
+Not
+If loc0e8d
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0e8d:Not
+If loc14b9
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "hurt", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink", register8
+SetMember
+Push register2, "CharHP", register2, "CharHP"
+GetMember
+Push register6
+Subtract
+SetMember
+Push register2, "hpcoincount", 0.0
+SetMember
+Push register6, 0.0
+Greater
+Not
+If loc0f90
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.5
+Multiply
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.5
+Multiply
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "divewaitcount", 7
+SetMember
+Jump loc0fe6
+loc0f90:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register5
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register4
+Add2
+SetMember
+loc0fe6:Push register6, 0.0
+Greater
+Not
+If loc1247
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "CharHP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc1126
+Push register2, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc10ac
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Mario - Ohhhhh", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Jump loc1126
+loc10ac:Push register2, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc1126
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Luigi - Faint", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc1126:Push register9, true
+Equals2
+Not
+If loc1205
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register5
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register4
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale"
+GetMember
+Multiply
+Push 100
+Divide
+Push 0.0
+Less2
+Not
+If loc11ea
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "hurt3"
+SetMember
+Jump loc1200
+loc11ea:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "hurt2"
+SetMember
+loc1200:Jump loc1247
+loc1205:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "setYspeed", register5
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "setXspeed", register4
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "hurt1"
+SetMember
+loc1247:Push register7, 0.0
+Greater
+Not
+If loc1272
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "StunTime", register7
+SetMember
+loc1272:Push register3, "none"
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc1298
+Pop
+Push register2, "CharHP"
+GetMember
+Push 0.0
+Greater
+loc1298:Not
+If loc14b9
+Push register3, undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc12b7
+Pop
+Push register3, ""
+StrictEquals
+Not
+loc12b7:Not
+If loc1328
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push register3, 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Jump loc14b9
+loc1328:Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc13dd
+Push "randomnum", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "randomnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc1393
+Push "Mario - Doh", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Jump loc13d8
+loc1393:Push "randomnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc13c3
+Push "Mario - Uh", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Jump loc13d8
+loc13c3:Push "randomnum"
+GetVariable
+Push 3
+Equals2
+Not
+If loc13d8
+loc13d8:Jump loc147b
+loc13dd:Push register2, "CurrentPlayer"
+GetMember
+Push "Luigi"
+Equals2
+Not
+If loc147b
+Push "randomnum", 2
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "randomnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc1436
+Push "Lugi - Owowow!", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Jump loc147b
+loc1436:Push "randomnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc1466
+Push "Luigi - Wah!", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Jump loc147b
+loc1466:Push "randomnum"
+GetVariable
+Push 3
+Equals2
+Not
+If loc147b
+loc147b:Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+loc14b9:SetMember
+Push "_root"
+GetVariable
+Push "Blackout"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Transition", "Blackout", 4, register1, "attachMovie"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "Blackin"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Transition", "StarIn", 4, register1, "attachMovie"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "Whiteout"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Transition", "Whiteout", 4, register1, "attachMovie"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "GetStarMusic1"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Star Swish", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "GetStarMusic2"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "GetStar", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "GetKeyMusic"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "mario-gotkey", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PaintingSound"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "enter-painting", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PaintingSound2"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "exit-painting", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StopBGsong"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartBossMusic"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "bgsong", 0.0, "Sound"
+NewObject
+SetMember
+Push "Boss Music", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc19df
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc19df:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartBoss64Music"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "bgsong", 0.0, "Sound"
+NewObject
+SetMember
+Push "Boss Music 64 - Intro", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1a72
+Push 1, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1a72:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register1, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Boss Music 64 - Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1af2
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1af2:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PlayMusicAndIntro"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "SongIntro"
+GetMember
+Push undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc1b4b
+Pop
+Push register2, "SongIntro"
+GetMember
+Push "None"
+StrictEquals
+Not
+loc1b4b:Not
+If loc1c87
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "SongIntro"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1bdf
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1bdf:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "SongRepeat"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1c65
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1c65:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc1db8
+loc1c87:Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "SongRepeat"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1d15
+Push 999, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1d15:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "SongRepeat"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1d9b
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1d9b:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+}
+loc1db8:SetMember
+Push "_root"
+GetVariable
+Push "StartNewMusicAndIntroNoVar"
+DefineFunction2 "", 2, 3, false, true, true, false, true, false, false, true, false, 0, "a", 0, "b" {
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push "b"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc1f19
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "a"
+GetVariable
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1e73
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1e73:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "b"
+GetVariable
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1ef7
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1ef7:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc2034
+loc1f19:Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "a"
+GetVariable
+Push 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc1f93
+Push 999, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc1f93:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "a"
+GetVariable
+Push 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc2017
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc2017:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+}
+loc2034:SetMember
+Push "_root"
+GetVariable
+Push "HazymazeCaveSongChange"
+DefineFunction2 "", 1, 4, false, true, true, false, true, false, false, true, false, 3, "a" {
+Push register2, "Invincible", false
+SetMember
+Push register2, "Metal", false
+SetMember
+Push register2, "Invisible", false
+SetMember
+Push register2, "WingCap", false
+SetMember
+Push register2, "PowerTimer", 0.0
+SetMember
+Push "timeinsong", register2, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "SongIntro", "None"
+SetMember
+Push register3, 1
+Equals2
+Not
+If loc2182
+Push "HazyMazeCave-Haze", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "HazyMazeCave-Haze", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc2160
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc2160:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc2219
+loc2182:Push "HazyMazeCave-Rock", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "HazyMazeCave-Rock", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc21fc
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc21fc:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+loc2219:Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc224c
+Push 1, "timeinsong"
+GetVariable
+Push 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc224c:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "BuoyBaseSongChange"
+DefineFunction2 "", 1, 4, false, true, true, false, true, false, false, true, false, 3, "a" {
+Push register2, "Invincible", false
+SetMember
+Push register2, "Metal", false
+SetMember
+Push register2, "Invisible", false
+SetMember
+Push register2, "WingCap", false
+SetMember
+Push register2, "PowerTimer", 0.0
+SetMember
+Push "timeinsong", register2, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "PlayingIntro"
+GetMember
+Push false
+Equals2
+Not
+If loc2466
+Push register2, "SongIntro", "None"
+SetMember
+Push register3, 1
+Equals2
+Not
+If loc23ca
+Push "BuoyBaseGalaxy(Wet)-Repeat", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "BuoyBaseGalaxy(Wet)-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc23a8
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc23a8:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc2461
+loc23ca:Push "BuoyBaseGalaxy(Dry)-Repeat", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "BuoyBaseGalaxy(Dry)-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc2444
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc2444:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+loc2461:Jump loc25be
+loc2466:Push register3, 1
+Equals2
+Not
+If loc251d
+Push "BuoyBaseGalaxy(Wet)-Intro", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingIntro", false
+SetMember
+Push "BuoyBaseGalaxy(Wet)-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc24fb
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc24fb:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Jump loc25be
+loc251d:Push "BuoyBaseGalaxy(Dry)-Intro", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register2, "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingIntro", false
+SetMember
+Push "BuoyBaseGalaxy(Dry)-Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push register1, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc25a1
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc25a1:Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+loc25be:Push register2, "MuteBGMusic"
+GetMember
+Push false
+Equals2
+Not
+If loc25f1
+Push 1, "timeinsong"
+GetVariable
+Push 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+loc25f1:Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "RemoveCourse"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "pointer"
+GetMember
+Push 1, register1, "pointer"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "Stats"
+GetMember
+Push 1, register1, "Stats"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push 1, register1, "Course"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "BGCourse"
+GetMember
+Push 1, register1, "BGCourse"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "MidBackground"
+GetMember
+Push 1, register1, "MidBackground"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "BGCloseCourse"
+GetMember
+Push 1, register1, "BGCloseCourse"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "FarBackground"
+GetMember
+Push 1, register1, "FarBackground"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "Blackout"
+GetMember
+Push 1, register1, "Blackout"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push register1, "onEnterFrame", null
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "ReturnToTitle"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingLevelDesigner", false
+SetMember
+Push register1, "Fluddpow", ""
+SetMember
+Push register1, "Starnamenum", 0.0
+SetMember
+Push 0.0, register1, "CalculateStars"
+CallMethod
+Pop
+Push register1, "CharHP", 8
+SetMember
+Push register1, "WaterHP", 8
+SetMember
+Push register1, "WaterAmount", register1, "TotalWater"
+GetMember
+SetMember
+Push register1, "Power", register1, "TotalPower"
+GetMember
+SetMember
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push register1, "newstar", false
+SetMember
+Push register1, "LastItemGot", ""
+SetMember
+Push "Title", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "ReturnToCastle"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PlayingLevelDesigner"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc2ad2
+Push register1, "Fluddpow", ""
+SetMember
+Push register1, "Starnamenum", 0.0
+SetMember
+Push register1, "CharHP", 8
+SetMember
+Push register1, "WaterHP", 8
+SetMember
+Push register1, "WaterAmount", register1, "TotalWater"
+GetMember
+SetMember
+Push register1, "Power", register1, "TotalPower"
+GetMember
+SetMember
+Push register1, "TotalCoins", register1, "Coins"
+GetMember
+SetMember
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push register1, "newstar"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc2902
+Push true, "StarIn", "", register1, "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, -100, 0.0, "Castle", 10, register1, "StartChar"
+CallMethod
+Pop
+Jump loc2a97
+loc2902:Push register1, "SongIntro", "None"
+SetMember
+Push register1, "SongRepeat", "InsidetheCastleWalls"
+SetMember
+Push register1, "LastItemGot"
+GetMember
+Push "BowserKey1"
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc293c
+Pop
+Push register1, "LastItemGot"
+GetMember
+Push "BowserKey2"
+StrictEquals
+Not
+loc293c:Not
+If loc29ec
+Push "StarIn", "", register1, "CurrentPlayer"
+GetMember
+Push 200, register1, "PaintingPosition"
+GetMember
+Push register1, "Playinglevel"
+GetMember
+GetMember
+Push 2
+GetMember
+Push register1, "PaintingPosition"
+GetMember
+Push register1, "Playinglevel"
+GetMember
+GetMember
+Push 1
+GetMember
+Push register1, "PaintingPosition"
+GetMember
+Push register1, "Playinglevel"
+GetMember
+GetMember
+Push 2
+GetMember
+Push register1, "PaintingPosition"
+GetMember
+Push register1, "Playinglevel"
+GetMember
+GetMember
+Push 1
+GetMember
+Push register1, "PaintingPosition"
+GetMember
+Push register1, "Playinglevel"
+GetMember
+GetMember
+Push 0.0
+GetMember
+Push 9, register1, "StartChar"
+CallMethod
+Pop
+Jump loc2a97
+loc29ec:Push register1, "LastItemGot"
+GetMember
+Push "BowserKey1"
+Equals2
+Not
+If loc2a3a
+Push "StarIn", "", register1, "CurrentPlayer"
+GetMember
+Push 200, 50, -450, 50, -450, "C-5", 9, register1, "StartChar"
+CallMethod
+Pop
+Jump loc2a97
+loc2a3a:Push register1, "LastItemGot"
+GetMember
+Push "BowserKey2"
+Equals2
+Not
+If loc2a97
+Push "StarIn", "", register1, "CurrentPlayer"
+GetMember
+Push 0.0, 0.0, 0.0, 0.0, 0.0, "C-7", 9, register1, "StartChar"
+CallMethod
+Pop
+loc2a97:Push register1, "Playinglevel", 0.0
+SetMember
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+Jump loc2b0f
+loc2ad2:Push register1, "newstar", false
+SetMember
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push 0.0, register1, "CreateLevelDesigner"
+CallMethod
+Pop
+Push register1, "Mariosound"
+GetMember
+Push "onSoundComplete", null
+SetMember
+}
+loc2b0f:SetMember
+Push "_root"
+GetVariable
+Push "StartInsideofCastle"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push true, "StarIn", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "C-1", 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartBombombBattlefield"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push true, "Fromwhite", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "1-1", 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartHazyMazeCave"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push true, "Fromwhite", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "3-1", 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartNewCourse"
+DefineFunction2 "", 3, 5, false, true, true, false, true, false, true, false, false, 4, "level", 3, "a", 2, "b" {
+Push register3, true
+Equals2
+Not
+If loc2d54
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+loc2d54:Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push true, register2, register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, register4, 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "changecourse"
+DefineFunction2 "", 7, 9, false, true, true, false, true, false, true, false, false, 8, "transition", 7, "level", 6, "a", 5, "b", 4, "c", 3, "d", 2, "e" {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push register2, undefined
+Equals2
+Not
+If loc2e48
+Push false
+StoreRegister 2
+Pop
+loc2e48:Push register2, register8, register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, register3, register4, register5, register6, register7, 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+Push false
+StoreRegister 2
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "gotoCourseSelect"
+DefineFunction2 "", 1, 6, false, true, true, false, true, false, false, true, false, 5, "level" {
+Push register2, "Playinglevel", register5
+SetMember
+Push 0.0, register2, "RemoveCourse"
+CallMethod
+Pop
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push "CourseSelect", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push register2, "Transition"
+GetMember
+Push 1, register2, "Transition"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Transition", "Fromwhite", 4, register2, "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Star Swish", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "gotoMiniCourseSelect"
+DefineFunction2 "", 1, 6, false, true, true, false, true, false, false, true, false, 3, "level" {
+Push register2, "Playinglevelnum", register3
+SetMember
+Push register2, "Playinglevel", register3, 8
+Add2
+SetMember
+Push 0.0, register2, "RemoveCourse"
+CallMethod
+Pop
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push "MiniCourseSelect", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push register2, "Transition"
+GetMember
+Push 1, register2, "Transition"
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "Transition", "Fromwhite", 4, register2, "attachMovie"
+CallMethod
+Pop
+Push 0.0, register2, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, "bgsong", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Star Swish", 1, register2, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "DoorTrasition"
+DefineFunction2 "", 1, 5, false, true, true, false, true, false, true, false, false, 2, "doorplace" {
+Push register2, "XY"
+Equals2
+Not
+If loc3241
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "WarpPipeX"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "WarpPipeY"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Transition", "StarIn", 4, register1, "attachMovie"
+CallMethod
+Pop
+Jump loc59e7
+loc3241:Push register2, "inCastle"
+Equals2
+Not
+If loc3266
+Push 0.0, register1, "StartInsideofCastle"
+CallMethod
+Pop
+Jump loc59e7
+loc3266:Push register2, "outCastle"
+Equals2
+Not
+If loc3305
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push true, "StarIn", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 150, 50, 0.0, 50, 0.0, "Castle", 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+Jump loc59e7
+loc3305:Push register2, "C-MR"
+Equals2
+Not
+If loc333e
+Push -60, -674, -60, -674, "C-4-SC1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc333e:Push register2, "C-MR-back"
+Equals2
+Not
+If loc337f
+Push 0.0, 1260, 0.0, 1260, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc337f:Push register2, "C-1-1"
+Equals2
+Not
+If loc33c8
+Push 0.0, 0.0, 0.0, 0.0, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc33c8:Push register2, "Castle-02"
+Equals2
+Not
+If loc3403
+Push true, 390, 1400, 390, 1400, "Castle", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3403:Push register2, "C-1-2"
+Equals2
+Not
+If loc343c
+Push -60, -550, -60, -550, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc343c:Push register2, "C-1-3"
+Equals2
+Not
+If loc3475
+Push -60, 550, -60, 550, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3475:Push register2, "C-1-4"
+Equals2
+Not
+If loc34b6
+Push -195, 0.0, -195, 0.0, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc34b6:Push register2, "C-1-5"
+Equals2
+Not
+If loc34f7
+Push 0.0, 160, 0.0, 160, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc34f7:Push register2, "C-1-6"
+Equals2
+Not
+If loc3538
+Push 0.0, -160, 0.0, -160, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3538:Push register2, "C-1-7"
+Equals2
+Not
+If loc3571
+Push -200, 460, -200, 460, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3571:Push register2, "C-1-8"
+Equals2
+Not
+If loc35aa
+Push -200, -460, -200, -460, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc35aa:Push register2, "C-1-9"
+Equals2
+Not
+If loc35e3
+Push -16, -390, -16, -390, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc35e3:Push register2, "C-1-10"
+Equals2
+Not
+If loc361c
+Push -16, 390, -16, 390, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc361c:Push register2, "C-2-1"
+Equals2
+Not
+If loc3665
+Push 0.0, 0.0, 0.0, 0.0, "C-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3665:Push register2, "C-2-2"
+Equals2
+Not
+If loc36ae
+Push 0.0, 0.0, 0.0, 0.0, "C-2-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc36ae:Push register2, "C-3-1"
+Equals2
+Not
+If loc36f7
+Push 0.0, 0.0, 0.0, 0.0, "C-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc36f7:Push register2, "C-3-2"
+Equals2
+Not
+If loc3740
+Push 0.0, 0.0, 0.0, 0.0, "C-3-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3740:Push register2, "C-4-1"
+Equals2
+Not
+If loc3789
+Push 0.0, 0.0, 0.0, 0.0, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3789:Push register2, "C-4-2"
+Equals2
+Not
+If loc37c2
+Push -400, -846, -406, -846, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc37c2:Push register2, "C-4-L"
+Equals2
+Not
+If loc3831
+Push register1, "CurrentPlayer"
+GetMember
+Push "Luigi"
+StrictEquals
+Not
+Not
+If loc37f4
+Push register1, "CurrentPlayer", "Luigi"
+SetMember
+Jump loc37fe
+loc37f4:Push register1, "CurrentPlayer", "Mario"
+SetMember
+loc37fe:Push 0.0, 1100, 0.0, 1100, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3831:Push register2, "C-4H-1"
+Equals2
+Not
+If loc387a
+Push 0.0, 0.0, 0.0, 0.0, "C-4H", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc387a:Push register2, "C-4H-2"
+Equals2
+Not
+If loc38bb
+Push -85, 382, 0.0, 0.0, "C-4H", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc38bb:Push register2, "C-4H-sd"
+Equals2
+Not
+If loc38f4
+Push -365, 400, -365, 400, "C-4H", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc38f4:Push register2, "C-4H-3"
+Equals2
+Not
+If loc3931
+Push -575, 20, -300, 0.0, "C-4H", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3931:Push register2, "C-5-1"
+Equals2
+Not
+If loc397a
+Push 0.0, 0.0, 0.0, 0.0, "C-5", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc397a:Push register2, "C-6-1"
+Equals2
+Not
+If loc39bb
+Push 0.0, 250, 0.0, 250, "C-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc39bb:Push register2, "C-6-2"
+Equals2
+Not
+If loc39fc
+Push 0.0, -250, 0.0, -250, "C-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc39fc:Push register2, "C-6-3"
+Equals2
+Not
+If loc3a3f
+Push true, -95, 0.0, -95, 0.0, "C-6", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3a3f:Push register2, "C-6-4"
+Equals2
+Not
+If loc3a80
+Push 80, 0.0, 80, 0.0, "C-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3a80:Push register2, "C-7-1"
+Equals2
+Not
+If loc3ac9
+Push 0.0, 0.0, 0.0, 0.0, "C-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3ac9:Push register2, "C-7-2"
+Equals2
+Not
+If loc3b02
+Push 12, -820, 12, -820, "C-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3b02:Push register2, "C-7-3"
+Equals2
+Not
+If loc3b3b
+Push 40, 610, 40, 610, "C-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3b3b:Push register2, "C-8-1"
+Equals2
+Not
+If loc3b84
+Push 0.0, 0.0, 0.0, 0.0, "C-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3b84:Push register2, "C-8-2"
+Equals2
+Not
+If loc3bbd
+Push -16, 784, -16, 784, "C-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3bbd:Push register2, "C-8-3"
+Equals2
+Not
+If loc3bf8
+Push true, 45, 1201, 45, 1201, "C-8", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3bf8:Push register2, "C-9-1"
+Equals2
+Not
+If loc3c41
+Push 0.0, 0.0, 0.0, 0.0, "C-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3c41:Push register2, "C-9-2"
+Equals2
+Not
+If loc3c7a
+Push -185, 300, -185, 300, "C-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3c7a:Push register2, "C-10-1"
+Equals2
+Not
+If loc3cc3
+Push 0.0, 0.0, 0.0, 0.0, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3cc3:Push register2, "C-10-2"
+Equals2
+Not
+If loc3d04
+Push 0.0, -223, 0.0, -223, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3d04:Push register2, "C-10-3"
+Equals2
+Not
+If loc3d3d
+Push -185, 720, -185, 720, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3d3d:Push register2, "C-10-sd"
+Equals2
+Not
+If loc3d76
+Push -575, -235, -575, -235, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3d76:Push register2, "C-10-D3"
+Equals2
+Not
+If loc3db1
+Push true, -512, -170, -512, -170, "C-10", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3db1:Push register2, "C-10-D2"
+Equals2
+Not
+If loc3dee
+Push 0.0, -235, -512, -235, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3dee:Push register2, "C-10-D1"
+Equals2
+Not
+If loc3e2b
+Push 0.0, -297, -512, -297, "C-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3e2b:Push register2, "C-11-1"
+Equals2
+Not
+If loc3e74
+Push 0.0, 0.0, 0.0, 0.0, "C-11", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3e74:Push register2, "C-12-1"
+Equals2
+Not
+If loc3ebd
+Push 0.0, 0.0, 0.0, 0.0, "C-12", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3ebd:Push register2, "C-12-2"
+Equals2
+Not
+If loc3ef6
+Push -250, 80, -250, 80, "C-12", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3ef6:Push register2, "C-13-1"
+Equals2
+Not
+If loc3f3f
+Push 0.0, 0.0, 0.0, 0.0, "C-13", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3f3f:Push register2, "C-O-1"
+Equals2
+Not
+If loc3f8a
+Push true, 0.0, 0.0, 0.0, 0.0, "C-O", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3f8a:Push register2, "C-O-2"
+Equals2
+Not
+If loc3fc9
+Push true, -363, -950, 0.0, 300, "C-O", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc3fc9:Push register2, "C-Opening"
+Equals2
+Not
+If loc405e
+Push register1, "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+Not
+If loc401f
+Push 100, -1300, 100, -1300, "Castle", "righttransition2", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc4059
+loc401f:Push 0.0, register1, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "Intro2", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+loc4059:Jump loc59e7
+loc405e:Push register2, "4-1-1"
+Equals2
+Not
+If loc4097
+Push 150, 610, 150, 610, "4-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4097:Push register2, "4-1-2"
+Equals2
+Not
+If loc40d0
+Push 200, -315, 200, -315, "4-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc40d0:Push register2, "4-1-3"
+Equals2
+Not
+If loc4109
+Push -810, 610, -810, 610, "4-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4109:Push register2, "4-1-4"
+Equals2
+Not
+If loc4142
+Push -1010, 245, -1010, 245, "4-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4142:Push register2, "4-1-5"
+Equals2
+Not
+If loc417b
+Push -1305, 610, -1305, 610, "4-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc417b:Push register2, "4-2-1"
+Equals2
+Not
+If loc41c4
+Push 0.0, 0.0, 0.0, 0.0, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc41c4:Push register2, "4-2-2"
+Equals2
+Not
+If loc4205
+Push 0.0, -400, 0.0, -400, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4205:Push register2, "4-2-3"
+Equals2
+Not
+If loc4246
+Push 0.0, -250, 0.0, -250, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4246:Push register2, "4-2-4"
+Equals2
+Not
+If loc4287
+Push 0.0, 250, 0.0, 250, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4287:Push register2, "4-2-5"
+Equals2
+Not
+If loc42c8
+Push 0.0, 400, 0.0, 400, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc42c8:Push register2, "4-2-6"
+Equals2
+Not
+If loc4301
+Push -375, -400, -375, -400, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4301:Push register2, "4-2-7"
+Equals2
+Not
+If loc433a
+Push -375, -250, -375, -250, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc433a:Push register2, "4-2-8"
+Equals2
+Not
+If loc4373
+Push -375, 250, -375, 250, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4373:Push register2, "4-2-9"
+Equals2
+Not
+If loc43ac
+Push -375, 400, -375, 400, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc43ac:Push register2, "4-2-10"
+Equals2
+Not
+If loc43ed
+Push -610, 0.0, -610, 0.0, "4-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc43ed:Push register2, "4-3-1"
+Equals2
+Not
+If loc442e
+Push 20, 0.0, 20, 0.0, "4-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc442e:Push register2, "4-3-2"
+Equals2
+Not
+If loc4467
+Push 20, 1300, 20, 1300, "4-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4467:Push register2, "4-3-3"
+Equals2
+Not
+If loc44a8
+Push -780, 0.0, -780, 0.0, "4-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc44a8:Push register2, "4-3-4"
+Equals2
+Not
+If loc44e1
+Push -1776, 100, -1776, 100, "4-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc44e1:Push register2, "4-4-1"
+Equals2
+Not
+If loc4522
+Push 20, 0.0, 20, 0.0, "4-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4522:Push register2, "4-4-2"
+Equals2
+Not
+If loc455b
+Push 20, -1300, 20, -1300, "4-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc455b:Push register2, "4-4-3"
+Equals2
+Not
+If loc459c
+Push -780, 0.0, -780, 0.0, "4-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc459c:Push register2, "4-4-4"
+Equals2
+Not
+If loc45d5
+Push -1776, 200, -1776, 200, "4-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc45d5:Push register2, "4-5-1"
+Equals2
+Not
+If loc4610
+Push 20, -1300, 20, -1300, "4-5", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4610:Push register2, "4-5-2"
+Equals2
+Not
+If loc464b
+Push 20, 1300, 20, 1300, "4-5", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc464b:Push register2, "4-6-1"
+Equals2
+Not
+If loc4696
+Push 0.0, 0.0, 0.0, 0.0, "4-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4696:Push register2, "4-6-2"
+Equals2
+Not
+If loc46d9
+Push -480, 0.0, -480, 0.0, "4-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc46d9:Push register2, "4-7-1"
+Equals2
+Not
+If loc4724
+Push 0.0, 0.0, 0.0, 0.0, "4-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4724:Push register2, "4-7-2"
+Equals2
+Not
+If loc475f
+Push -400, -150, -400, -150, "4-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc475f:Push register2, "4-8-1"
+Equals2
+Not
+If loc479a
+Push 100, -1350, 100, -1350, "4-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc479a:Push register2, "4-8-2"
+Equals2
+Not
+If loc47d5
+Push 100, -800, 100, -800, "4-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc47d5:Push register2, "4-8-3"
+Equals2
+Not
+If loc4820
+Push 0.0, 0.0, 0.0, 0.0, "4-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4820:Push register2, "4-8-4"
+Equals2
+Not
+If loc485b
+Push 100, 1200, 100, 1200, "4-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc485b:Push register2, "4-8-5"
+Equals2
+Not
+If loc4896
+Push 100, 800, 100, 800, "4-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4896:Push register2, "4-9-1"
+Equals2
+Not
+If loc48e1
+Push 0.0, 0.0, 0.0, 0.0, "4-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc48e1:Push register2, "4-9-2"
+Equals2
+Not
+If loc4924
+Push 0.0, -1450, 0.0, -1450, "4-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4924:Push register2, "4-9-3"
+Equals2
+Not
+If loc4967
+Push -1055, 0.0, -1055, 0.0, "4-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4967:Push register2, "4-10-1"
+Equals2
+Not
+If loc49a2
+Push -630, -3090, -630, -3090, "4-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc49a2:Push register2, "4-11-1"
+Equals2
+Not
+If loc49ef
+Push true, 0.0, 0.0, 0.0, 0.0, "4-11", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc49ef:Push register2, "5-1-1"
+Equals2
+Not
+If loc4a2a
+Push 150, 620, 150, 620, "5-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4a2a:Push register2, "5-1-2"
+Equals2
+Not
+If loc4a65
+Push -50, 2980, -50, 2980, "5-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4a65:Push register2, "5-5"
+Equals2
+Not
+If loc4ab0
+Push 0.0, 0.0, 0.0, 0.0, "5-5", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4ab0:Push register2, "5-7-1"
+Equals2
+Not
+If loc4afb
+Push 0.0, 0.0, 0.0, 0.0, "5-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4afb:Push register2, "5-8-1"
+Equals2
+Not
+If loc4b46
+Push 0.0, 0.0, 0.0, 0.0, "5-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4b46:Push register2, "6-5"
+Equals2
+Not
+If loc4b83
+Push true, 666, -600, 500, 500, "6-5", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4b83:Push register2, "7-6"
+Equals2
+Not
+If loc4bd0
+Push true, 0.0, 0.0, 0.0, 0.0, "7-6", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4bd0:Push register2, "8-1-2"
+Equals2
+Not
+If loc4c0b
+Push -10, 4128, -10, 4128, "8-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4c0b:Push register2, "8-2-1"
+Equals2
+Not
+If loc4c56
+Push 0.0, 0.0, 0.0, 0.0, "8-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4c56:Push register2, "8-2-bleft"
+Equals2
+Not
+If loc4c91
+Push -114, -812, -114, -812, "8-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4c91:Push register2, "8-2-bright"
+Equals2
+Not
+If loc4ccc
+Push -114, 760, -114, 760, "8-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4ccc:Push register2, "8-2-uleft"
+Equals2
+Not
+If loc4d09
+Push true, -420, -1350, -420, -1350, "8-2", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4d09:Push register2, "8-2-uright"
+Equals2
+Not
+If loc4d44
+Push -420, 830, -420, 830, "8-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4d44:Push register2, "8-2-top"
+Equals2
+Not
+If loc4d87
+Push -1090, 0.0, -1090, 0.0, "8-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4d87:Push register2, "8-3"
+Equals2
+Not
+If loc4dca
+Push 95, 0.0, 95, 0.0, "8-3", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4dca:Push register2, "8-4"
+Equals2
+Not
+If loc4e0d
+Push 95, 0.0, 95, 0.0, "8-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4e0d:Push register2, "8-5"
+Equals2
+Not
+If loc4e5a
+Push true, 0.0, 0.0, 0.0, 0.0, "8-5", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4e5a:Push register2, "8-6"
+Equals2
+Not
+If loc4ea5
+Push 0.0, 0.0, 0.0, 0.0, "8-6", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4ea5:Push register2, "8-7"
+Equals2
+Not
+If loc4ef0
+Push 0.0, 0.0, 0.0, 0.0, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4ef0:Push register2, "8-7bleft"
+Equals2
+Not
+If loc4f2b
+Push 20, -468, 20, -468, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4f2b:Push register2, "8-7bright"
+Equals2
+Not
+If loc4f66
+Push 20, 468, 20, 468, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4f66:Push register2, "8-7uleft"
+Equals2
+Not
+If loc4fa1
+Push -577, -556, -577, -556, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4fa1:Push register2, "8-7uright"
+Equals2
+Not
+If loc4fdc
+Push -577, 556, -577, 556, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc4fdc:Push register2, "8-7utop"
+Equals2
+Not
+If loc501f
+Push -582, 0.0, -582, 0.0, "8-7", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc501f:Push register2, "8-8"
+Equals2
+Not
+If loc506a
+Push 0.0, 0.0, 0.0, 0.0, "8-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc506a:Push register2, "8-8u"
+Equals2
+Not
+If loc50a5
+Push -2620, -656, -2620, -656, "8-8", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc50a5:Push register2, "8-9"
+Equals2
+Not
+If loc50f0
+Push 0.0, 0.0, 0.0, 0.0, "8-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc50f0:Push register2, "8-9u"
+Equals2
+Not
+If loc513b
+Push 0.0, 0.0, 0.0, 0.0, "8-9", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc513b:Push register2, "8-10"
+Equals2
+Not
+If loc517e
+Push 0.0, -290, 0.0, -290, "8-10", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc517e:Push register2, "8-10-b"
+Equals2
+Not
+If loc51bb
+Push true, -1470, -547, -1470, -547, "8-10-b", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc51bb:Push register2, "8-10u"
+Equals2
+Not
+If loc51f8
+Push true, -1470, -575, -1470, -575, "8-10-b", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc51f8:Push register2, "8-11"
+Equals2
+Not
+If loc5235
+Push true, 30, -170, 30, -170, "8-11", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5235:Push register2, "8-11u"
+Equals2
+Not
+If loc527a
+Push true, -820, 0.0, -820, 0.0, "8-11", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc527a:Push register2, "8-12"
+Equals2
+Not
+If loc52c5
+Push 0.0, 0.0, 0.0, 0.0, "8-12", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc52c5:Push register2, "8-12-Warp"
+Equals2
+Not
+If loc5388
+Push register1, "Fluddpow", ""
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push register1, "lvl8keyA", false
+SetMember
+Push register1, "lvl8keyB", false
+SetMember
+Push register1, "lvl8keyC", false
+SetMember
+Push register1, "lvl8keyD", false
+SetMember
+Push register1, "lvl8keyE", true
+SetMember
+Push register1, "Playinglevel", 8
+SetMember
+Push register1, "SongIntro", "BowserTrapIntro"
+SetMember
+Push register1, "SongRepeat", "BowserTrapRepeat"
+SetMember
+Push 0.0, register1, "PlayMusicAndIntro"
+CallMethod
+Pop
+Push -52, -192, -52, -192, "8-12", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5388:Push register2, "C-13-Warp"
+Equals2
+Not
+If loc544e
+Push register1, "Fluddpow", ""
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push register1, "lvl8keyA", false
+SetMember
+Push register1, "lvl8keyB", false
+SetMember
+Push register1, "lvl8keyC", false
+SetMember
+Push register1, "lvl8keyD", false
+SetMember
+Push register1, "lvl8keyE", true
+SetMember
+Push register1, "Playinglevel", 0.0
+SetMember
+Push register1, "SongIntro", "None"
+SetMember
+Push register1, "SongRepeat", "InsidetheCastleWalls"
+SetMember
+Push "BowserPlan-Repeat", "BowserPlan-Intro", 2, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+Push -215, 1066, -215, 1066, "C-13", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc544e:Push register2, "8-E2-2"
+Equals2
+Not
+If loc549d
+Push register1, "Fluddpow", ""
+SetMember
+Push true, -200, 0.0, -200, 0.0, "8-E2-2", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc549d:Push register2, "8-13"
+Equals2
+Not
+If loc54ea
+Push true, 0.0, 0.0, 0.0, 0.0, "8-13", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc54ea:Push register2, "8-E3-1"
+Equals2
+Not
+If loc5537
+Push true, 0.0, 0.0, 0.0, 0.0, "8-E3-1", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5537:Push register2, "8-E5-1"
+Equals2
+Not
+If loc5590
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push register1, "Fluddpow", ""
+SetMember
+Push true, -60, -1693, -60, -1693, "8-E5-1", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5590:Push register2, "8-E5-1-1"
+Equals2
+Not
+If loc55d7
+Push register1, "Fluddpow", ""
+SetMember
+Push true, -25, -212, -25, -212, "8-E5-1", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc55d7:Push register2, "9-02"
+Equals2
+Not
+If loc5640
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push register1, "Fluddpow", ""
+SetMember
+Push true, 0.0, 0.0, 0.0, 0.0, "9-02", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5640:Push register2, "9-04"
+Equals2
+Not
+If loc56a9
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push register1, "Fluddpow", ""
+SetMember
+Push true, 0.0, 0.0, 0.0, 0.0, "9-04", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc56a9:Push register2, "9-06"
+Equals2
+Not
+If loc5712
+Push 0.0, register1, "Restartcoins"
+CallMethod
+Pop
+Push register1, "Fluddpow", ""
+SetMember
+Push true, 0.0, 0.0, 0.0, 0.0, "9-06", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5712:Push register2, "M1-2"
+Equals2
+Not
+If loc574f
+Push true, -320, -1465, -320, -1465, "M1-2", "StarIn", 7, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc574f:Push register2, "M2-1-1"
+Equals2
+Not
+If loc578a
+Push 125, 795, 125, 795, "M2-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc578a:Push register2, "M2-2-1"
+Equals2
+Not
+If loc57d5
+Push 0.0, 0.0, 0.0, 0.0, "M2-2", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc57d5:Push register2, "BC-0"
+Equals2
+Not
+If loc580c
+Push "BowserBattle3", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Jump loc59e7
+loc580c:Push register2, "BC-1"
+Equals2
+Not
+If loc5857
+Push 0.0, 0.0, 0.0, 0.0, "BC-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5857:Push register2, "C-4-SC1"
+Equals2
+Not
+If loc58a0
+Push 0.0, 0.0, 0.0, 0.0, "C-4-SC1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc58a0:Push register2, "C-4-SC2"
+Equals2
+Not
+If loc58e2
+Push -260, 0.0, -260, 0.0, "C-4-SC1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc58e2:Push register2, "C-4-SC1-back"
+Equals2
+Not
+If loc5924
+Push 0.0, 1164, 0.0, 1164, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5924:Push register2, "C-4-SC1-back2"
+Equals2
+Not
+If loc5966
+Push 0.0, 1036, 0.0, 1036, "C-4", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc5966:Push register2, "level1"
+Equals2
+Not
+If loc59b1
+Push 0.0, 0.0, 0.0, 0.0, "level1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+Jump loc59e7
+loc59b1:Push 0.0, 0.0, 0.0, 0.0, "C-1", "StarIn", 6, register1, "changecourse"
+CallMethod
+Pop
+}
+loc59e7:SetMember
+Push "_root"
+GetVariable
+Push "StartLevel1"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push "Fromwhite", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 40, 0.0, 1200, -500, 1200, "Level1", 9, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PlayBGSong"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "song" {
+Push 0.0, register1, "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push register2, 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register1, "BgVolume"
+GetMember
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PlayMessage"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "a" {
+Push 1, 1, register1, "Stats"
+GetMember
+Push "Message"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "Stats"
+GetMember
+Push "Message"
+GetMember
+Push "mtext", register2
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "PlayPicture"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "a" {
+Push 1, 1, register1, "Stats"
+GetMember
+Push "Picture"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "Stats"
+GetMember
+Push "Picture"
+GetMember
+Push "picturenum", register2
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StopMessage"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 7, 1, register1, "Stats"
+GetMember
+Push "Message"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StopPicture"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 7, 1, register1, "Stats"
+GetMember
+Push "Picture"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "HitWall"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push "attack"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+If loc5c71
+Pop
+Push "attackFrame"
+GetVariable
+Push "hurt2"
+StrictEquals
+Not
+loc5c71:Not
+If loc5da3
+Push "hitwall", true
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "hurt2"
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.0
+Greater
+Not
+If loc5cf1
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Jump loc5d0a
+loc5cf1:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", 100
+SetMember
+loc5d0a:Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push register2, "CurrentPlayer"
+GetMember
+Push "Mario"
+Equals2
+Not
+If loc5d65
+Push "Mario-Squish", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+loc5d65:Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc5da3:SetTarget ""
+}
+SetMember
+Push "_root"
+GetVariable
+Push "LifeLost"
+DefineFunction2 "", 0, 4, false, true, true, false, true, false, true, false, false {
+Push register1, "Invincible", false
+SetMember
+Push register1, "Metal", false
+SetMember
+Push register1, "Invisible", false
+SetMember
+Push register1, "WingCap", false
+SetMember
+Push register1, "PowerTimer", 0.0
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push register1, "PlayingLevelDesigner"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc5f2e
+Push register1, "TotalStars"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc5e4b
+Push register1, "CharLives", register1, "CharLives"
+GetMember
+Increment
+SetMember
+loc5e4b:Push register1, "CharLives", register1, "CharLives"
+GetMember
+Decrement
+SetMember
+Push register1, "CharLives"
+GetMember
+Push 0.0
+Less2
+Not
+If loc5ec3
+Push register1, "CharLives", 4
+SetMember
+Push register1, "newstar", true
+SetMember
+Push register1, "LastItemGot", "GameOver"
+SetMember
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push 0.0, register1, "ReturnToCastle"
+CallMethod
+Pop
+Jump loc5f29
+loc5ec3:Push "_x", register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register1, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "LifeLost", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "LifeLost", 4, register1, "attachMovie"
+CallMethod
+Pop
+loc5f29:Jump loc5f95
+loc5f2e:Push register1, "Invincible", false
+SetMember
+Push register1, "Metal", false
+SetMember
+Push register1, "Invisible", false
+SetMember
+Push register1, "WingCap", false
+SetMember
+Push register1, "PowerTimer", 0.0
+SetMember
+Push register1, "newstar", false
+SetMember
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push 0.0, register1, "CreateLevelDesigner"
+CallMethod
+Pop
+}
+loc5f95:SetMember
+Push "_root"
+GetVariable
+Push "ReviveMario"
+DefineFunction2 "", 3, 5, false, true, true, false, true, false, true, false, false, 4, "level", 3, "a", 2, "b" {
+Push "Courseframe", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push false, "StarIn", register1, "Fluddpow"
+GetMember
+Push register1, "CurrentPlayer"
+GetMember
+Push 100, register2, register3, register2, register3, register4, 10, register1, "StartChar"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Respawn"
+SetMember
+Push 0.0, register1, "PlayMusicAndIntro"
+CallMethod
+Pop
+Push register1, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "AreaTextClipF"
+DefineFunction2 "", 2, 6, false, true, true, false, true, false, true, false, false, 5, "txt", 2, "frame" {
+Push "_x", 225, "_y", 75, "txt", register5, "frame", register2, 4
+InitObject
+Push 0.0, register1, "Stats"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "AreaTextClip", "AreaTextClip", 4, register1, "Stats"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "StartLevelDesigner"
+DefineFunction2 "", 1, 2, false, true, true, false, true, false, true, false, false, 0, "num" {
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+Push "LDMenu", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+}
+SetMember

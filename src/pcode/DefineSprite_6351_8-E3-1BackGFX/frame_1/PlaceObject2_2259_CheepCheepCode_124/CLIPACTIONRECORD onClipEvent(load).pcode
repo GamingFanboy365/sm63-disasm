@@ -1,0 +1,8 @@
+Push "scale", 1
+SetVariable
+Push "hungry", false
+SetVariable
+Push "chasespeed", 0.3
+SetVariable
+Push "idlespeed", 2
+SetVariable

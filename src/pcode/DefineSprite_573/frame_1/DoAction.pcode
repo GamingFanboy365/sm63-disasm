@@ -1,0 +1,48 @@
+ConstantPool "wave", "Y", "this", "_y", "startscale", "", "flux", "Math", "round", "onEnterFrame", "_yscale", "sin"
+Push "wave", 0.0
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "startscale", "", 3
+GetProperty
+Push 50
+Add2
+SetVariable
+Push "flux", "startscale"
+GetVariable
+Push 0.02
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 50
+Multiply
+Push 0.3
+Multiply
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "wave", "wave"
+GetVariable
+Push 0.05
+Add2
+SetVariable
+Push register1, "_yscale", "startscale"
+GetVariable
+Push "wave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "flux"
+GetVariable
+Multiply
+Add2
+SetMember
+}
+SetVariable

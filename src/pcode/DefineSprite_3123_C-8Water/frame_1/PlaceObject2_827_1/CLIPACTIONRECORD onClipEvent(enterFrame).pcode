@@ -1,0 +1,58 @@
+ConstantPool "_root", "PauseGame", "playpause", "C8Switch", "Y", "Math", "max", "min", ""
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0064
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0064:Not
+If loc010c
+Push "_root"
+GetVariable
+Push "C8Switch"
+GetMember
+Push true
+Equals2
+Not
+If loc009d
+Push "Y", "Y"
+GetVariable
+Push 0.5
+Subtract
+SetVariable
+Jump loc00b3
+loc009d:Push "Y", "Y"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+loc00b3:Push "Y", -150, "Y"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "Y", 0.0, "Y"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "", 1, "Y"
+GetVariable
+Push 20
+Add2
+SetProperty
+loc010c:

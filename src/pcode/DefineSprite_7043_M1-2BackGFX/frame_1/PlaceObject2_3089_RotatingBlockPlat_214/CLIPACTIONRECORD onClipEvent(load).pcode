@@ -1,0 +1,29 @@
+ConstantPool "rotwait", "none", "rotdirection", "Right", "DirectionX", "DirectionY", "Up", "distanceX", "distanceY", "accelX", "accelY", "speedX", "speedY", "Xoffstart", "Yoffstart", "blocktype", "scale"
+Push "rotwait", "none"
+SetVariable
+Push "rotdirection", "Right"
+SetVariable
+Push "DirectionX", "Right"
+SetVariable
+Push "DirectionY", "Up"
+SetVariable
+Push "distanceX", 50
+SetVariable
+Push "distanceY", 0.0
+SetVariable
+Push "accelX", 1
+SetVariable
+Push "accelY", 0.0
+SetVariable
+Push "speedX", 2
+SetVariable
+Push "speedY", 0.0
+SetVariable
+Push "Xoffstart", 0.0
+SetVariable
+Push "Yoffstart", 0.0
+SetVariable
+Push "blocktype", 26
+SetVariable
+Push "scale", 50
+SetVariable

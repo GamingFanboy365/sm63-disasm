@@ -1,0 +1,19 @@
+ConstantPool "_root", "Starnamenum", "Fluddpow", "", "Restartcoins", "Fromwhite", "9-02", "StartNewCourse"
+Push "_root"
+GetVariable
+Push "Starnamenum", 45
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "Fromwhite", true, "9-02", 3, "_root"
+GetVariable
+Push "StartNewCourse"
+CallMethod
+Pop

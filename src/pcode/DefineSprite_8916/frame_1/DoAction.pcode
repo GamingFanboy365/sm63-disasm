@@ -1,0 +1,192 @@
+ConstantPool "th", "stop", "scrollspeed", "_root", "ScrollSpeed", "ss", "Scroll Speed: ", "_x", "onEnterFrame", "greyness", "_alpha", "_ymouse", "_xmouse", "hitTest", "_xscale", "_yscale", "drag", "_currentframe", "nextFrame", "Math", "max", "min", "prevFrame", "round", "onMouseDown", "onMouseUp"
+Push 0.0, "th"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+Push "scrollspeed", "_root"
+GetVariable
+Push "ScrollSpeed"
+GetMember
+SetVariable
+Push "ss", "Scroll Speed: ", "scrollspeed"
+GetVariable
+Add2
+SetVariable
+Push "th"
+GetVariable
+Push "_x", "scrollspeed"
+GetVariable
+Push 1
+Subtract
+Push 0.61875
+Divide
+Push 80
+Subtract
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 50
+Less2
+Not
+If loc0318
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "th"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc01c0
+Push "th"
+GetVariable
+Push "_xscale", "th"
+GetVariable
+Push "_xscale"
+GetMember
+Push 110, "th"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc01f1
+loc01c0:Push "th"
+GetVariable
+Push "_xscale", "th"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "th"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc01f1:Push "th"
+GetVariable
+Push "_yscale", "th"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "th"
+GetVariable
+Push "drag"
+GetMember
+Push true
+Equals2
+Not
+If loc0291
+Push "th"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 5
+Less2
+Not
+If loc024f
+Push 0.0, "th"
+GetVariable
+Push "nextFrame"
+CallMethod
+Pop
+loc024f:Push "th"
+GetVariable
+Push "_x", 80, -80, register1, "_xmouse"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Jump loc02c2
+loc0291:Push "th"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 1
+Greater
+Not
+If loc02c2
+Push 0.0, "th"
+GetVariable
+Push "prevFrame"
+CallMethod
+Pop
+loc02c2:Push "scrollspeed", "th"
+GetVariable
+Push "_x"
+GetMember
+Push 80
+Add2
+Push 0.61875
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 1
+Add2
+SetVariable
+Push register2, "ScrollSpeed", "scrollspeed"
+GetVariable
+SetMember
+Push "ss", "Scroll Speed: ", "scrollspeed"
+GetVariable
+Add2
+SetVariable
+}
+loc0318:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push false, register1, "_ymouse"
+GetMember
+Push register1, "_xmouse"
+GetMember
+Push 3, "th"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc036b
+Pop
+Push register2, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 50
+Less2
+loc036b:Not
+If loc037f
+Push "th"
+GetVariable
+Push "drag", true
+SetMember
+}
+loc037f:SetVariable
+Push "onMouseUp"
+DefineFunction "", 0 {
+Push "th"
+GetVariable
+Push "drag", false
+SetMember
+}
+SetVariable

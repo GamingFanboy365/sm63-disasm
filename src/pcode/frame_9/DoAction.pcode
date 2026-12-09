@@ -1,0 +1,10 @@
+ConstantPool "_root", "LoadFile", "CurrentPlayer", "Mario"
+Push 0.0, "_root"
+GetVariable
+Push "LoadFile"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CurrentPlayer", "Mario"
+SetMember

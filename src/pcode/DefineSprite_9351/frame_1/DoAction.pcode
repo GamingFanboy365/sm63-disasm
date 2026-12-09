@@ -1,0 +1,22 @@
+ConstantPool "onEnterFrame", "_x", ""
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_x", register1, "_x"
+GetMember
+Push 0.75
+Subtract
+SetMember
+Push register1, "_x"
+GetMember
+Push -1000
+Greater
+Not
+Not
+If loc007c
+Push "", 0.0, "", 0.0
+GetProperty
+Push 1000
+Add2
+SetProperty
+}
+loc007c:SetVariable

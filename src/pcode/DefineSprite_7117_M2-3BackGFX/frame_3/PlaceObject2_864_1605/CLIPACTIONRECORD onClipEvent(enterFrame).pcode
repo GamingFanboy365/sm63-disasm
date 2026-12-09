@@ -1,0 +1,52 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "Invisible", "PowerTimer"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0090
+Pop
+Push "_root"
+GetVariable
+Push "Invisible"
+GetMember
+Push true
+Equals2
+loc0090:PushDuplicate
+Not
+If loc00b2
+Pop
+Push "_root"
+GetVariable
+Push "PowerTimer"
+GetMember
+Push 0.0
+Less2
+Not
+loc00b2:Not
+If loc00e5
+Push "_root"
+GetVariable
+Push "PowerTimer"
+GetMember
+Push 2
+Greater
+Not
+Not
+If loc00e5
+Push "_root"
+GetVariable
+Push "PowerTimer", 6
+SetMember
+loc00e5:

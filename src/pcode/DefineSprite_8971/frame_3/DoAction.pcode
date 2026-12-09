@@ -1,0 +1,48 @@
+ConstantPool "cl", "widt", "heigh", "_root", "LDCourseName", "length", "na", "untitled", "OEF"
+Push "cl", undefined
+SetVariable
+Push "widt", 250
+SetVariable
+Push "heigh", 185
+SetVariable
+Push "_root"
+GetVariable
+Push "LDCourseName"
+GetMember
+Push undefined
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0093
+Pop
+Push "_root"
+GetVariable
+Push "LDCourseName"
+GetMember
+Push "length"
+GetMember
+Push 0.0
+Greater
+loc0093:Not
+If loc00ad
+Push "na", "_root"
+GetVariable
+Push "LDCourseName"
+GetMember
+SetVariable
+Jump loc00c4
+loc00ad:Push "na", "untitled"
+SetVariable
+Push "_root"
+GetVariable
+Push "LDCourseName", "na"
+GetVariable
+SetMember
+loc00c4:Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDCourseName", "na"
+GetVariable
+SetMember
+}
+SetVariable

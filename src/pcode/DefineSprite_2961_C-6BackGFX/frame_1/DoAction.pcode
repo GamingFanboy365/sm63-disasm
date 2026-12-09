@@ -1,0 +1,5 @@
+Push 1, "Inside the Castle:\r<i>Hall Staircase</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

@@ -1,0 +1,268 @@
+ConstantPool "speed", "onEnterFrame", "PauseGame", "playpause", "", "ydistance", "_y", "Course", "Char", "xdistance", "_x", "distance", "Math", "pow", "sqrt", "rot", "atan2", "xdiff", "cos", "angleToRadians", "ydiff", "sin", "coursescale", "hitTest", "air", "landedon", "xspeed", "yspeed"
+Stop
+Push "speed", 0.25
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc010a
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc010a:Not
+If loc045c
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "ydistance", "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetVariable
+Push "xdistance", "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetVariable
+Push "distance", 2, "xdistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "rot", "xdistance"
+GetVariable
+Push "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "xdiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push register1, "speed"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push "ydiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push register1, "speed"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 3
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+PushDuplicate
+Not
+If loc0341
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0341:Not
+If loc03ea
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "xdiff"
+GetVariable
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "ydiff"
+GetVariable
+Add2
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc03dd
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Subtract
+SetMember
+loc03dd:Push "landedon", true
+SetVariable
+Jump loc045c
+loc03ea:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc0454
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push "ydiff"
+GetVariable
+Add2
+SetMember
+loc0454:Push "landedon", false
+SetVariable
+}
+loc045c:SetVariable

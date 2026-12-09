@@ -1,0 +1,27 @@
+ConstantPool "_root", "MuteBGMusic", "SongRepeat", "PlayBGSong", "onEnterFrame", "playpause", "PauseGame"
+Push "_root"
+GetVariable
+Push "MuteBGMusic"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0085
+Push "_root"
+GetVariable
+Push "SongRepeat"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "PlayBGSong"
+CallMethod
+Pop
+loc0085:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

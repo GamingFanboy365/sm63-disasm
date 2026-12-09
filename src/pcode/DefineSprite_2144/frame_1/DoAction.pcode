@@ -1,0 +1,356 @@
+ConstantPool "yspeed", "xspeed", "onEnterFrame", "_ymouse", "_xmouse", "bg", "hitTest", "clicked", "hl", "cl", "_xscale", "_yscale", "i", "dist", "_x", "Math", "pow", "_y", "sqrt", "rot", "atan2", "no", "max", "cos", "sin", "", "min", "onMouseDown", "_currentframe", "YesF"
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0119
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0119:Not
+If loc012c
+Push "hl", true
+SetVariable
+Jump loc0134
+loc012c:Push "hl", false
+SetVariable
+loc0134:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0155
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0155:Not
+If loc0185
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Jump loc01bd
+loc0185:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc01bd
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc01bd:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "i", 0.0
+SetVariable
+loc01f7:Push "i"
+GetVariable
+Push 2
+Less2
+Not
+If loc05c6
+Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc02c3
+Push "dist", 2, register1, "_x"
+GetMember
+Push register3, "_xmouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register1, "_y"
+GetMember
+Push register3, "_ymouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "rot", register1, "_x"
+GetMember
+Push register3, "_xmouse"
+GetMember
+Subtract
+Push register1, "_y"
+GetMember
+Push register3, "_ymouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Jump loc037d
+loc02c3:Push "rot", register1, "_x"
+GetMember
+Push register3, "no"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push register1, "_y"
+GetMember
+Push register3, "no"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "dist", 2, register1, "_x"
+GetMember
+Push register3, "no"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register1, "_y"
+GetMember
+Push register3, "no"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+Push 2
+Divide
+SetVariable
+loc037d:Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc03ba
+Push "dist", 15, "dist"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Jump loc03d9
+loc03ba:Push "dist", 3, "dist"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+loc03d9:Push "xspeed", "xspeed"
+GetVariable
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 200, "dist"
+GetVariable
+Divide
+Multiply
+Add2
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 200, "dist"
+GetVariable
+Divide
+Multiply
+Add2
+SetVariable
+Push "hl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0475
+Push register1, "_x", register1, "_x"
+GetMember
+Push "xspeed"
+GetVariable
+Add2
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push "yspeed"
+GetVariable
+Add2
+SetMember
+Jump loc04af
+loc0475:Push register1, "_x", register1, "_x"
+GetMember
+Push "xspeed"
+GetVariable
+Push 2
+Divide
+Add2
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push "yspeed"
+GetVariable
+Push 2
+Divide
+Add2
+SetMember
+loc04af:Push register1, "_x", "", 0.0
+GetProperty
+Push 225, "", 8
+GetProperty
+Push 2
+Divide
+Subtract
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "_x", "", 0.0
+GetProperty
+Push 0.0, 225, "", 8
+GetProperty
+Push 2
+Divide
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "_y", "", 1
+GetProperty
+Push 150, "", 9
+GetProperty
+Push 2
+Divide
+Subtract
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "_y", "", 1
+GetProperty
+Push 0.0, 150, "", 9
+GetProperty
+Push 2
+Divide
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01f7
+}
+loc05c6:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc05f8
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc05f8:PushDuplicate
+Not
+If loc0611
+Pop
+Push register1, "_currentframe"
+GetMember
+Push 10
+Equals2
+loc0611:Not
+If loc0631
+Push 0.0, register1, "YesF"
+CallMethod
+Pop
+Push "cl", true
+SetVariable
+}
+loc0631:SetVariable

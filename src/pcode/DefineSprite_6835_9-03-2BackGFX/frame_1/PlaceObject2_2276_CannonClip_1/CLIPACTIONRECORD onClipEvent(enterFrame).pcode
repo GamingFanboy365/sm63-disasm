@@ -1,0 +1,53 @@
+ConstantPool "count", "_root", "Course", "BackGFX", "Cannonvar", "Char", "attack", "cannonsetup", "Platforms", "cannon", "gotoAndStop"
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Cannonvar"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00ad
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc00ad:PushDuplicate
+Not
+If loc00c4
+Pop
+Push "count"
+GetVariable
+Push 12
+Greater
+loc00c4:Not
+If loc00fb
+Push "cannonsetup", true
+SetVariable
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "cannon"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc00fb:

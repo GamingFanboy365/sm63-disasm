@@ -1,0 +1,39 @@
+ConstantPool "timecount", "_parent", "bully", "deadcount", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "_parent"
+GetVariable
+Push "bully"
+GetMember
+Push "deadcount"
+GetMember
+Push 32
+Greater
+PushDuplicate
+Not
+If loc0072
+Pop
+Push "_parent"
+GetVariable
+Push "bully"
+GetMember
+Push "deadcount"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0072:PushDuplicate
+Not
+If loc0089
+Pop
+Push "timecount"
+GetVariable
+Push 12
+Greater
+loc0089:Not
+If loc0097
+Push "invis", false
+SetVariable
+loc0097:

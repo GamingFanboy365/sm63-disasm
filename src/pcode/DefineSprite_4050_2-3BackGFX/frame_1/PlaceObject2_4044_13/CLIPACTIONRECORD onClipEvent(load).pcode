@@ -1,0 +1,8 @@
+ConstantPool ""
+GotoFrame 80
+Play
+Push "", 0.0, "", 0.0
+GetProperty
+Push 150
+Add2
+SetProperty

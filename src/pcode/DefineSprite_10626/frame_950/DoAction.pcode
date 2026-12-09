@@ -1,0 +1,42 @@
+ConstantPool "_root", "bgsong", "onSoundComplete", "stop", "Sound", "Super Mario 64 Ending Theme", "attachSound", "start", "setVolume"
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "_root"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Super Mario 64 Ending Theme", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop

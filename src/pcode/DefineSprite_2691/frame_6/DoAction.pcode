@@ -1,0 +1,13 @@
+ConstantPool "this", "_alpha", "onEnterFrame", "removeMovieClip"
+Push "this"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Stop

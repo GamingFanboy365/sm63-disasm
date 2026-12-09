@@ -1,0 +1,115 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "Selected", "", "xs", "onMouseDown", "LDSelectedLevel", "box", "Row", "num", "Lev", "N"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00ab
+Pop
+Push register3, "Selected"
+GetMember
+Push ""
+StrictEquals
+Not
+loc00ab:PushDuplicate
+Not
+If loc00c1
+Pop
+Push register3, "Selected"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc00c1:Not
+If loc00d7
+Push "xs", 120
+SetVariable
+Jump loc00e2
+loc00d7:Push "xs", 100
+SetVariable
+loc00e2:Push register3, "Selected"
+GetMember
+Push ""
+Equals2
+PushDuplicate
+If loc0104
+Pop
+Push register3, "Selected"
+GetMember
+Push undefined
+Equals2
+loc0104:Not
+If loc0141
+Push "", 6, "", 6
+GetProperty
+Push 0.0, "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Jump loc016f
+loc0141:Push "", 6, "", 6
+GetProperty
+Push 100, "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+loc016f:Push "", 2, "", 2
+GetProperty
+Push "xs"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "xs"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0221
+Push register1, "LDSelectedLevel", register2, "box"
+GetMember
+Push "Row", register2, "Selected"
+GetMember
+Add2
+GetMember
+Push "num"
+GetMember
+SetMember
+Push register2, "box"
+GetMember
+Push "Row", register2, "Selected"
+GetMember
+Add2
+GetMember
+Push "num"
+GetMember
+Trace
+Push "Lev", 1, register2, "N"
+CallMethod
+Pop
+}
+loc0221:SetVariable
+Push "", 6, 0.0
+SetProperty

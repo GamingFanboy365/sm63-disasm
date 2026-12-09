@@ -1,0 +1,33 @@
+ConstantPool "_root", "Course", "FrontGFX", "defeated", "CanSwitchFludd", "SaveFluddH", "SaveFluddR", "SaveFluddT", "Fluddpow", "", "Playinglevel"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "defeated", false
+SetMember
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", false
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddH", false
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddR", false
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFluddT", false
+SetMember
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push "_root"
+GetVariable
+Push "Playinglevel", 0.0
+SetMember

@@ -1,0 +1,66 @@
+ConstantPool "widt", "heigh", "speed", "FunctionContinue", "FunctionExit", "OEF", "_y", "", "frame", "FunctionQuit", "LDMenu", "gotoAndStop", "RemoveLevelDesigner"
+Push "widt", 170
+SetVariable
+Push "heigh", 140
+SetVariable
+Push "speed", undefined
+SetVariable
+Push "FunctionContinue", null
+SetVariable
+Push "FunctionExit", null
+SetVariable
+Push "OEF", null
+SetVariable
+Push "FunctionContinue"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "speed", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "speed", "speed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push register1, "_y", register1, "_y"
+GetMember
+Push "speed"
+GetVariable
+Subtract
+SetMember
+Push "speed", "speed"
+GetVariable
+Push 0.95
+Multiply
+SetVariable
+Push "", 1
+GetProperty
+Push -1000
+Less2
+Not
+If loc014b
+Push "speed", undefined
+SetVariable
+Push "frame", undefined
+SetVariable
+GoToLabel "blank"
+Push "OEF", null
+SetVariable
+}
+loc014b:SetVariable
+}
+SetVariable
+Push "FunctionQuit"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register1, "_y", 1000
+SetMember
+Push "frame", undefined
+SetVariable
+Push "LDMenu", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register2, "RemoveLevelDesigner"
+CallMethod
+Pop
+}
+SetVariable

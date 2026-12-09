@@ -1,0 +1,37 @@
+ConstantPool "timecount", "_root", "RedCoins", "coindata", "playingcourse", "coinnum", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "_root"
+GetVariable
+Push "RedCoins"
+GetMember
+Push 8
+Less2
+Not
+PushDuplicate
+Not
+If loc007a
+Pop
+Push "timecount"
+GetVariable
+Push 12
+Greater
+loc007a:Not
+If loc00ad
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Push "invis", false
+SetVariable
+loc00ad:

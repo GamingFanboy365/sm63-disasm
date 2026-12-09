@@ -1,0 +1,139 @@
+ConstantPool "_parent", "HP", "randomnum", "Math", "min", "onEnterFrame", "PauseGame"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 3
+Equals2
+Not
+If loc00f8
+Push "randomnum", 1
+SetVariable
+Push 2
+RandomNumber
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc0092
+Pop
+Push 2
+RandomNumber
+Push 1
+Equals2
+loc0092:Not
+If loc00f8
+Push "randomnum", "randomnum"
+GetVariable
+Increment
+SetVariable
+Push 2
+RandomNumber
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc00ce
+Pop
+Push 2
+RandomNumber
+Push 1
+Equals2
+loc00ce:PushDuplicate
+Not
+If loc00e8
+Pop
+Push 2
+RandomNumber
+Push 1
+Equals2
+loc00e8:Not
+If loc00f8
+Push "randomnum", "randomnum"
+GetVariable
+Increment
+SetVariable
+loc00f8:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc0167
+Push "randomnum", 1, 3
+RandomNumber
+Add2
+SetVariable
+Push 2
+RandomNumber
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc0157
+Pop
+Push 2
+RandomNumber
+Push 1
+Equals2
+loc0157:Not
+If loc0167
+Push "randomnum", "randomnum"
+GetVariable
+Increment
+SetVariable
+loc0167:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc01d7
+Push "randomnum", 2, 2
+RandomNumber
+Add2
+SetVariable
+Push 2
+RandomNumber
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc01c6
+Pop
+Push 2
+RandomNumber
+Push 1
+Equals2
+loc01c6:Not
+If loc01d7
+Push "randomnum", 1
+SetVariable
+loc01d7:Push "randomnum", 3, "randomnum"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0220
+Play
+Jump loc0221
+loc0220:Stop
+}
+loc0221:SetVariable

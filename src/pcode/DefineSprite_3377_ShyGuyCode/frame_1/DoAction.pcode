@@ -1,0 +1,247 @@
+ConstantPool "scale", "State", "Walk", "savestate", "walkspeed", "airspeed", "frame", "movedirection", "randomnum", "right", "left", "WalkDistance", "IdleTime", "randomWalkDistance", "randomIdleTime", "restartvars", "deadcount", "bounce", "Idle", "xspeed", "yspeed", "wide", "tall", "air", "idle", "", "rot", "rotspeed", "powerhit", "saveY", "saveX", "_root", "Course", "coincountnum", "coindata", "playingcourse", "coinnum"
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc014f
+Push "scale", 1
+SetVariable
+loc014f:Push "State"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0168
+Push "State", "Walk"
+SetVariable
+loc0168:Push "savestate", "State"
+GetVariable
+SetVariable
+Push "walkspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018d
+Push "walkspeed", 2
+SetVariable
+loc018d:Push "airspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01a9
+Push "airspeed", 1
+SetVariable
+loc01a9:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01c2
+Push "frame", "Walk"
+SetVariable
+loc01c2:Push "movedirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0212
+Push "randomnum", 2
+RandomNumber
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc0205
+Push "movedirection", "right"
+SetVariable
+Jump loc020d
+loc0205:Push "movedirection", "left"
+SetVariable
+loc020d:Jump loc0221
+loc0212:Push "randomnum", 0.0
+SetVariable
+loc0221:Push "WalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc023d
+Push "WalkDistance", 75
+SetVariable
+loc023d:Push "IdleTime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0259
+Push "IdleTime", 50
+SetVariable
+loc0259:Push "randomWalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0275
+Push "randomWalkDistance", 3
+SetVariable
+loc0275:Push "randomIdleTime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0291
+Push "randomIdleTime", 2
+SetVariable
+loc0291:Push "restartvars"
+DefineFunction "", 0 {
+Push "deadcount", 0.0
+SetVariable
+Push "State", "savestate"
+GetVariable
+SetVariable
+Push "bounce", false
+SetVariable
+Push "frame", "Idle"
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "wide", 7, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "air", false
+SetVariable
+Push "idle", true
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "rot", 0.0
+SetVariable
+Push "rotspeed", 0.0
+SetVariable
+Push "powerhit", false
+SetVariable
+}
+SetVariable
+Push 0.0, "restartvars"
+CallFunction
+Pop
+Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc03d4
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", 0.0
+SetMember
+Jump loc03f6
+loc03d4:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc03f6:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc0445
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc0445:Push "coinnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc04ab
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+loc04ab:Not
+If loc04b1
+loc04b1:

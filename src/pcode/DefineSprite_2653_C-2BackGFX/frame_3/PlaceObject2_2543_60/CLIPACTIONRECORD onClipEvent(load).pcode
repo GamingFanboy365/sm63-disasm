@@ -1,0 +1,130 @@
+ConstantPool "staramount", "_root", "Star", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "Wow!!", "M1Sta", "BP", "M1End", "M2Moo", "Happy", "M2Txt", "I can\'t believe you beat King Bob-Omb in a Battle!!", "M2Sta", "M2End", "M3Moo", "Talking", "M3Txt", "It looks so hard even REACHING him!", "M3Sta", "M3End", "M4Moo", "M4Txt", "Let alone pwning him, like you did!", "M4Sta", "M4End", "M5Moo", "M5Txt", "......", "M5Sta", "M5End", "M6Moo", "M6Txt", "...You\'re my Hero!", "M6Sta", "M6End", "this", "swapDepths", "removeMovieClip"
+Push "staramount", 4
+SetVariable
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 1
+GetMember
+Push true
+Equals2
+Not
+If loc0357
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "Wow!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "I can\'t believe you beat King Bob-Omb in a Battle!!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talking"
+SetVariable
+Push "M3Txt", "It looks so hard even REACHING him!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "Let alone pwning him, like you did!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Smile"
+SetVariable
+Push "M5Txt", "......"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "...You\'re my Hero!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0388
+loc0357:Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0388:

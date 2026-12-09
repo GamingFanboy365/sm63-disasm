@@ -1,0 +1,83 @@
+ConstantPool "count", "bomb", "Explode", "soundclip", "this", "Sound", "Explosion", "attachSound", "start", "_root", "MarioVolume", "setVolume", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "body", "clip", "hitTest", "scale", "Mario-Squish", "MarioHit"
+Stop
+Push "count", 0.0
+SetVariable
+Push 0.0, "bomb"
+GetVariable
+Push "Explode"
+CallMethod
+Pop
+Push "soundclip", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetVariable
+Push "Explosion", 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0240
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "clip"
+GetMember
+Push "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc021c
+Push "scale"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc01f1
+Push true, "Mario-Squish", 7, 9, -9, 90, 2, 7, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc021c
+loc01f1:Push true, "Mario-Squish", 7, -9, -9, 90, 2, 7, register2, "MarioHit"
+CallMethod
+Pop
+loc021c:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 30
+Greater
+Not
+If loc0240
+GotoFrame 0
+}
+loc0240:SetVariable

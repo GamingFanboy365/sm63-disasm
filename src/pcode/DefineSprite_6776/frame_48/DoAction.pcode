@@ -1,0 +1,28 @@
+ConstantPool "counter", "onEnterFrame", "Math", "min", "Camspeed", "Camcenter", "Target2", "PauseGame"
+Push "counter", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "counter", "counter"
+GetVariable
+Push 0.3
+Add2
+SetVariable
+Push "counter", 5, "counter"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register1, "Camspeed", 7, "counter"
+GetVariable
+Subtract
+SetMember
+Push register1, "Camcenter", register2, "Target2"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

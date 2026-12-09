@@ -1,0 +1,24 @@
+Push "graphic", true
+SetVariable
+Push "distance", 60
+SetVariable
+Push "angle", 35
+SetVariable
+Push "thickness", 10
+SetVariable
+Push "bellsize", 20
+SetVariable
+Push "basesize", 16
+SetVariable
+Push "speed", 900, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "clockspeed"
+GetMember
+Multiply
+SetVariable
+Push "offstart", 0.0
+SetVariable

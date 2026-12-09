@@ -1,0 +1,18 @@
+ConstantPool "onEnterFrame", "playpause", "KeyZ", "StopMessage"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push 0.0, register1, "KeyZ"
+CallMethod
+Not
+If loc0079
+Play
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable
+}
+loc0079:SetVariable

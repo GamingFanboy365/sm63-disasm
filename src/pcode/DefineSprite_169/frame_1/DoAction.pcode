@@ -1,0 +1,45 @@
+ConstantPool "onEnterFrame", "_quality", "LOW", "qnum", "MEDIUM", "HIGH", "BEST"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "_quality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc006f
+Push register2, "qnum", 0.0
+SetMember
+Jump loc00dc
+loc006f:Push register1, "_quality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc0095
+Push register2, "qnum", 1
+SetMember
+Jump loc00dc
+loc0095:Push register1, "_quality"
+GetMember
+Push "HIGH"
+Equals2
+Not
+If loc00bb
+Push register2, "qnum", 2
+SetMember
+Jump loc00dc
+loc00bb:Push register1, "_quality"
+GetMember
+Push "BEST"
+Equals2
+Not
+If loc00dc
+Push register2, "qnum", 3
+SetMember
+loc00dc:Push register2, "qnum"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+}
+SetVariable

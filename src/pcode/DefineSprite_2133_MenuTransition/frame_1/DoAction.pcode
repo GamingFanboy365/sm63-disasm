@@ -1,0 +1,57 @@
+ConstantPool "trans", "this", "swapDepths", "removeMovieClip", "onEnterFrame", "_y", "", "uy", "GSF", "defined"
+Push "trans"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc008f
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc008f:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_y", register1, "_y"
+GetMember
+Push 70
+Subtract
+SetMember
+Push "", 1
+GetProperty
+Push -150
+Greater
+Not
+PushDuplicate
+Not
+If loc00dd
+Pop
+Push "uy"
+GetVariable
+Push undefined
+Equals2
+loc00dd:Not
+If loc00fd
+Push 0.0, register2, "GSF"
+CallMethod
+Pop
+Push "uy", "defined"
+SetVariable
+loc00fd:Push "", 1
+GetProperty
+Push -500
+Less2
+Not
+If loc0129
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0129:SetVariable
+GotoFrame 0

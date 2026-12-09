@@ -1,0 +1,73 @@
+ConstantPool "_root", "StarMessage", "TotalStars", "Mariosound", "this", "Sound", "mario-goodnews", "attachSound", "start", "MarioVolume", "setVolume", "PlayMessage", "SaveFile", "onEnterFrame", "playpause"
+Push "_root"
+GetVariable
+Push "StarMessage", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc0168
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "mario-goodnews", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "StarMessage", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Add2
+GetMember
+Push 1, "_root"
+GetVariable
+Push "PlayMessage"
+CallMethod
+Pop
+Jump loc0170
+loc0168:GoToLabel "end"
+Play
+loc0170:Push 0.0, "_root"
+GetVariable
+Push "SaveFile"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+}
+SetVariable

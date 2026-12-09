@@ -1,0 +1,125 @@
+ConstantPool "scale", "State", "Walk", "savestate", "walkspeed", "frame", "movedirection", "randomnum", "right", "left", "WalkDistance", "shellspeed", "underwater", "restartvars", "Idle", "xspeed", "yspeed", "wide", "tall", "air", "", "saveY", "saveX"
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00cc
+Push "scale", 1
+SetVariable
+loc00cc:Push "State"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00e5
+Push "State", "Walk"
+SetVariable
+loc00e5:Push "savestate", "State"
+GetVariable
+SetVariable
+Push "walkspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc010a
+Push "walkspeed", 3
+SetVariable
+loc010a:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0123
+Push "frame", "Walk"
+SetVariable
+loc0123:Push "movedirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0173
+Push "randomnum", 2
+RandomNumber
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc0166
+Push "movedirection", "right"
+SetVariable
+Jump loc016e
+loc0166:Push "movedirection", "left"
+SetVariable
+loc016e:Jump loc0182
+loc0173:Push "randomnum", 0.0
+SetVariable
+loc0182:Push "WalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc019e
+Push "WalkDistance", 100
+SetVariable
+loc019e:Push "shellspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01ba
+Push "shellspeed", 10
+SetVariable
+loc01ba:Push "underwater"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01d3
+Push "underwater", false
+SetVariable
+loc01d3:Push "restartvars"
+DefineFunction "", 0 {
+Push "State", "savestate"
+GetVariable
+SetVariable
+Push "frame", "Idle"
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "wide", 7, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "air", false
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+}
+SetVariable
+Push 0.0, "restartvars"
+CallFunction
+Pop
+Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable

@@ -1,0 +1,243 @@
+ConstantPool "Re", "", "rex", "rey", "rot", "rotspeed", "speed", "xspeed", "Math", "sin", "yspeed", "cos", "count", "Break", "breakcount", "onEnterFrame", "_x", "_y", "getNextHighestDepth", "MiniMiniMeteor", "attachMovie", "i"
+Push "Re"
+DefineFunction2 "", 0, 4, true, false, true, false, true, false, true, false, false {
+Push "", 6, 100
+SetProperty
+Push "", 2, 40
+RandomNumber
+Push 80
+Add2
+SetProperty
+Push "", 3, 40
+RandomNumber
+Push 80
+Add2
+SetProperty
+Push "", 0.0, register1, "rex"
+GetMember
+SetProperty
+Push "", 1, register1, "rey"
+GetMember
+SetProperty
+Push "rot", -45, 90
+RandomNumber
+Add2
+SetVariable
+Push "rotspeed", 15
+RandomNumber
+Push 2
+Divide
+SetVariable
+Push "speed", 5
+RandomNumber
+Push 5
+Add2
+Push 2
+Divide
+SetVariable
+Push "xspeed", "rot"
+GetVariable
+Push 0.017453292519943295
+Multiply
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "yspeed", "rot"
+GetVariable
+Push 0.017453292519943295
+Multiply
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "Break", 3
+RandomNumber
+SetVariable
+Push "Break"
+GetVariable
+Push true
+Equals2
+Not
+If loc01f7
+Push "breakcount", 160, 40
+RandomNumber
+Add2
+SetVariable
+Jump loc0206
+loc01f7:Push "breakcount", 0.0
+SetVariable
+loc0206:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, false, true, false, true, false, true, false, false {
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "Break"
+GetVariable
+Push true
+Equals2
+Not
+If loc043b
+Push "count"
+GetVariable
+Push "breakcount"
+GetVariable
+Greater
+Not
+If loc043b
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "count", 300, 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "MiniMiniMeteor", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "MiniMiniMeteor", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 6, "", 6
+GetProperty
+Push 15
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc043a
+Push 0.0, "Re"
+CallFunction
+Pop
+}
+loc043a:SetVariable
+loc043b:Push "count"
+GetVariable
+Push 470
+Greater
+Not
+If loc04a9
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 6, "", 6
+GetProperty
+Push 15
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc04a8
+Push 0.0, "Re"
+CallFunction
+Pop
+}
+loc04a8:SetVariable
+}
+loc04a9:SetVariable
+}
+SetVariable
+Push 0.0, "Re"
+CallFunction
+Pop
+Push "count", 470
+RandomNumber
+SetVariable
+Push "i", 0.0
+SetVariable
+loc04d6:Push "i"
+GetVariable
+Push "count"
+GetVariable
+Less2
+Not
+If loc0534
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc04d6
+loc0534:

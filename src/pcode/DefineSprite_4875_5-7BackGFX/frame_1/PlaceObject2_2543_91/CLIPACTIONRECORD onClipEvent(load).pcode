@@ -1,0 +1,191 @@
+ConstantPool "_root", "Starnum", "this", "_y", "staramount", "count2", "frame", "walk", "Y", "sin", "OEF", "Math", "", "Mood", "Happy", "M1Moo", "Talk", "M1Txt", "......Nope, the secret\'s not on this wall!", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "M2Sta", "M2End", "M3Moo", "Shocked", "M3Txt", "....................<b>Wait a minute</b>!!!  If I\'m underwater, then <i>how</i> can I talk?!?", "M3Sta", "M3End", "M4Moo", "M4Txt", "M4Sta", "M4End", "M5Moo", "M5Txt", "I\'m not really drowning;  You see...", "M5Sta", "M5End", "M6Fra", "idle", "M6Moo", "Sad", "M6Txt", "I\'m not even a Toad!!! .......I\'m just disguised as one....... I\'m really a.......", "M6Sta", "M6End", "M7Fra", "M7Moo", "M7Txt", ".......a Platypus!!!!!.........Yeah..... I\'m a Platypus in a Toad Costume!!!", "M7Sta", "M7End"
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 5
+StrictEquals
+Not
+Not
+If loc029b
+Push "this"
+GetVariable
+Push "_y", 2000
+SetMember
+loc029b:Push "staramount", 0.0
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "sin", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "sin", "sin"
+GetVariable
+Push 0.05
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 5
+Multiply
+Add2
+SetMember
+Push "count2"
+GetVariable
+Push 32
+Greater
+Not
+If loc037b
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+}
+loc037b:SetVariable
+Push "Mood", "Happy"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "......Nope, the secret\'s not on this wall!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Shocked"
+SetVariable
+Push "M3Txt", "....................<b>Wait a minute</b>!!!  If I\'m underwater, then <i>how</i> can I talk?!?"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", undefined
+SetVariable
+Push "M4Txt", undefined
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "I\'m not really drowning;  You see..."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Fra", "idle"
+SetVariable
+Push "M6Moo", "Sad"
+SetVariable
+Push "M6Txt", "I\'m not even a Toad!!! .......I\'m just disguised as one....... I\'m really a......."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Fra", "walk"
+SetVariable
+Push "M7Moo", "Happy"
+SetVariable
+Push "M7Txt", ".......a Platypus!!!!!.........Yeah..... I\'m a Platypus in a Toad Costume!!!"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

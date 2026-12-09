@@ -1,0 +1,210 @@
+ConstantPool "ptnum", "num", "_parent", "Tab", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "", "_y", "tabchange", "tabbing", "Selected", "grey", "_alpha", "hl", "onMouseDown", "PlacingTile", "PlaceMode", "Tile"
+Push "ptnum", "num"
+GetVariable
+Push "_parent"
+GetVariable
+Push "Tab"
+GetMember
+Push 50
+Multiply
+Add2
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 2, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0100
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc0100:PushDuplicate
+Not
+If loc0125
+Pop
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push -95
+Greater
+loc0125:PushDuplicate
+Not
+If loc014a
+Pop
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push 35
+Less2
+loc014a:PushDuplicate
+Not
+If loc0167
+Pop
+Push register3, "_parent"
+GetMember
+Push "tabchange"
+GetMember
+Push true
+StrictEquals
+Not
+loc0167:PushDuplicate
+Not
+If loc017e
+Pop
+Push register3, "tabbing"
+GetMember
+Push true
+StrictEquals
+Not
+loc017e:PushDuplicate
+If loc0194
+Pop
+Push "num"
+GetVariable
+Push register3, "Selected"
+GetMember
+Equals2
+loc0194:Not
+If loc0202
+Push "", 2, "", 2
+GetProperty
+Push 110, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "grey"
+GetVariable
+Push "_alpha", "grey"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "grey"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc0261
+loc0202:Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "grey"
+GetVariable
+Push "_alpha", "grey"
+GetVariable
+Push "_alpha"
+GetMember
+Push 50, "grey"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc0261:Push "num"
+GetVariable
+Push register3, "Selected"
+GetMember
+Equals2
+Not
+If loc02ac
+Push "hl"
+GetVariable
+Push "_alpha", "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc02e1
+loc02ac:Push "hl"
+GetVariable
+Push "_alpha", "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "hl"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc02e1:Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 2, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc033e
+Pop
+Push "", 2
+GetProperty
+Push 102
+Greater
+loc033e:PushDuplicate
+Not
+If loc0355
+Pop
+Push register3, "tabbing"
+GetMember
+Push true
+StrictEquals
+Not
+loc0355:Not
+If loc0384
+Push register2, "PlacingTile", "ptnum"
+GetVariable
+Push 100
+Add2
+SetMember
+Push register2, "PlaceMode", "Tile"
+SetMember
+Push register3, "Selected", "num"
+GetVariable
+SetMember
+}
+loc0384:SetVariable

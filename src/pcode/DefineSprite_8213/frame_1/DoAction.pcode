@@ -1,0 +1,24 @@
+ConstantPool "g", ""
+Push "g"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0066
+Push "g", true
+SetVariable
+Push 24
+RandomNumber
+GotoFrame2 false, true
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0066
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+loc0066:

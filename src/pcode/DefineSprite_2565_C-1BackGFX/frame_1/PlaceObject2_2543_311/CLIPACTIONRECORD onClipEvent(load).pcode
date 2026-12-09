@@ -1,0 +1,110 @@
+ConstantPool "_parent", "toaddisp3", "staramount", "count2", "speed", "OEF2", "", "frame", "walk", "Mood", "Smile", "M1Moo", "Sad", "M1Txt", "........*pant....*pant*....", "M1Sta", "BP", "M1End", "M2Moo", "Talking", "M2Txt", ".......You know, Running up and down stairs is great exercise......", "M2Sta", "M2End", "this", "_y"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0121
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp3"
+GetMember
+Push undefined
+Equals2
+loc0121:Not
+If loc0290
+Push "staramount", 18
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "speed", 2
+SetVariable
+Push "OEF2"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "speed"
+GetVariable
+Subtract
+SetProperty
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 32
+Greater
+Not
+If loc01d5
+Push "count2", 0.0
+SetVariable
+Push "speed", "speed"
+GetVariable
+Push -1
+Multiply
+SetVariable
+loc01d5:Push "", 2, "speed"
+GetVariable
+Push 50
+Multiply
+SetProperty
+}
+SetVariable
+Push "frame", "walk"
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Sad"
+SetVariable
+Push "M1Txt", "........*pant....*pant*...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talking"
+SetVariable
+Push "M2Txt", ".......You know, Running up and down stairs is great exercise......"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc02af
+loc0290:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+Push "_parent"
+GetVariable
+Push "toaddisp3", true
+SetMember
+loc02af:

@@ -1,0 +1,122 @@
+ConstantPool "ItemCountArray", "Tab", "_parent", "movedoffset", "Reload", "i", "w", "h", "Selected", "q", "LDSBItem", "_x", "removeMovieClip", "_y", "num", "getNextHighestDepth", "attachMovie", "gotoAndStop"
+Push "ItemCountArray", 45, 34, 45, 3
+InitArray
+SetVariable
+Push "Tab", 0.0
+SetVariable
+Push "_parent"
+GetVariable
+Push "movedoffset", 0.0
+SetMember
+Push "Reload"
+DefineFunction2 "", 0, 5, false, false, true, false, true, false, false, true, false {
+Push "i", 1
+SetVariable
+Push "w", -18.5
+SetVariable
+Push "h", 18.5
+SetVariable
+Push "Selected", undefined
+SetVariable
+Push "q", 0.0
+SetVariable
+loc0121:Push "q"
+GetVariable
+Push 50
+Less2
+Not
+If loc026e
+Push register1, "LDSBItem", "i"
+GetVariable
+Add2
+GetMember
+Push "_x"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc0170
+Push 0.0, register1, "LDSBItem", "i"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+loc0170:Push "i"
+GetVariable
+Push "ItemCountArray"
+GetVariable
+Push "Tab"
+GetVariable
+GetMember
+Greater
+Not
+Not
+If loc0255
+Push "_y", "h"
+GetVariable
+Push "_x", "w"
+GetVariable
+Push "num", "i"
+GetVariable
+Push "Tab"
+GetVariable
+Push 50
+Multiply
+Add2
+Push 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "LDSBItem", "i"
+GetVariable
+Add2
+Push "LDSBItem", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "i"
+GetVariable
+Push "Tab"
+GetVariable
+Push 50
+Multiply
+Add2
+Push 1, register1, "LDSBItem", "i"
+GetVariable
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "w", "w"
+GetVariable
+Push -1
+Multiply
+SetVariable
+Push "w"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc0255
+Push "h", "h"
+GetVariable
+Push 37.5
+Add2
+SetVariable
+loc0255:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Push "q", "q"
+GetVariable
+Increment
+SetVariable
+Jump loc0121
+}
+loc026e:SetVariable
+Push 0.0, "Reload"
+CallFunction
+Pop

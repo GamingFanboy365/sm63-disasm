@@ -1,0 +1,36 @@
+ConstantPool "saveX", "", "saveY", "saverot", "Math", "atan2", "distance", "sqrt"
+Push "saveX", "", 0.0
+GetProperty
+Push 1350
+Subtract
+SetVariable
+Push "saveY", "", 1
+GetProperty
+Push 30
+Subtract
+SetVariable
+Push "saverot", "saveX"
+GetVariable
+Push "saveY"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "distance", "saveX"
+GetVariable
+Push "saveX"
+GetVariable
+Multiply
+Push "saveY"
+GetVariable
+Push "saveY"
+GetVariable
+Multiply
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable

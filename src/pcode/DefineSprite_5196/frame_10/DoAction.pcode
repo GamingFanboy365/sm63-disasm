@@ -1,0 +1,172 @@
+ConstantPool "count", "wait", "duration", "sound", "_root", "Mariosound", "this", "Sound", "Tick", "attachSound", "start", "MarioVolume", "setVolume", "onEnterFrame", "Math", "round", ""
+Push "count", 0.0
+SetVariable
+Push "wait", 32
+SetVariable
+Push "duration", 800
+SetVariable
+Push "sound"
+GetVariable
+Push true
+Equals2
+Not
+If loc0136
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Tick", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc0136:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "wait"
+GetVariable
+Divide
+Push "count"
+GetVariable
+Push "wait"
+GetVariable
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Equals2
+PushDuplicate
+Not
+If loc0192
+Pop
+Push "count"
+GetVariable
+Push "duration"
+GetVariable
+Greater
+Not
+loc0192:PushDuplicate
+Not
+If loc01a6
+Pop
+Push "sound"
+GetVariable
+Push true
+Equals2
+loc01a6:Not
+If loc0291
+Push "count"
+GetVariable
+Push 0.5, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc0226
+Push "wait", 16
+SetVariable
+Push "count"
+GetVariable
+Push 0.75, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc01fd
+Push "wait", 8
+SetVariable
+Play
+loc01fd:Push "count"
+GetVariable
+Push 0.9, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc0226
+Push "wait", 4
+SetVariable
+Play
+loc0226:Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Tick", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Jump loc0300
+loc0291:Push "count"
+GetVariable
+Push "duration"
+GetVariable
+Greater
+Not
+If loc0300
+Push "wait", "duration"
+GetVariable
+SetVariable
+Push "", 4
+GetProperty
+Push 10
+Less2
+Not
+Not
+If loc02cd
+GotoFrame 8
+loc02cd:PrevFrame
+Push "", 4
+GetProperty
+Push 1
+Greater
+Not
+Not
+If loc0300
+Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame", null
+SetVariable
+}
+loc0300:SetVariable

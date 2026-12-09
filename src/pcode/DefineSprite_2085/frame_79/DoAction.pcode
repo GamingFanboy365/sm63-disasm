@@ -1,0 +1,74 @@
+ConstantPool "_root", "StopBGsong", "Mariosound", "this", "Sound", "Mario-Fall", "attachSound", "start", "MarioVolume", "setVolume", "onSoundComplete", "onEnterFrame", "LifeLost", "count", "PauseGame"
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Mario-Fall", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, register1, "LifeLost"
+CallMethod
+Pop
+}
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 160
+Greater
+Not
+If loc01c0
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, register1, "LifeLost"
+CallMethod
+Pop
+}
+loc01c0:SetVariable

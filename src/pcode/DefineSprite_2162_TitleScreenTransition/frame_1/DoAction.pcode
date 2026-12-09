@@ -1,0 +1,33 @@
+ConstantPool "trans", "", "this", "swapDepths", "removeMovieClip"
+Push "trans"
+GetVariable
+Push true
+Equals2
+Not
+If loc0091
+Push "", 2, 2
+RandomNumber
+Push 0.5
+Subtract
+Push 200
+Multiply
+SetProperty
+Push "", 3, 2
+RandomNumber
+Push 0.5
+Subtract
+Push 200
+Multiply
+SetProperty
+Jump loc00c2
+loc0091:Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc00c2:

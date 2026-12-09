@@ -1,0 +1,11 @@
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "defeated", true
+SetMember

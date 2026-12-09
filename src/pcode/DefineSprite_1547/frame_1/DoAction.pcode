@@ -1,0 +1,37 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "yspeed", "Math", "max", "_parent", "Skipturn"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+}
+SetVariable
+Push "_parent"
+GetVariable
+Push "Skipturn"
+GetMember
+Push true
+Equals2
+Not
+If loc00cf
+GotoFrame 4
+Play
+Push "_parent"
+GetVariable
+Push "Skipturn", false
+SetMember
+loc00cf:

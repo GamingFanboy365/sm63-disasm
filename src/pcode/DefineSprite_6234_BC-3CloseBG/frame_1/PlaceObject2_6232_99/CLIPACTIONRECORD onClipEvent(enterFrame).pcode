@@ -1,0 +1,48 @@
+ConstantPool "_root", "Course", "Char", "_x", "BackGFX", "g", "onEnterFrame", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push -1600
+Less2
+PushDuplicate
+Not
+If loc008a
+Pop
+Push "g"
+GetVariable
+Push true
+StrictEquals
+Not
+loc008a:Not
+If loc00c5
+Play
+Push "g", true
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c3
+Play
+Jump loc00c4
+loc00c3:Stop
+}
+loc00c4:SetVariable
+loc00c5:

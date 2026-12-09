@@ -1,0 +1,301 @@
+ConstantPool "sinwave", "yspeed", "xspeed", "frame", "Idle", "aiwait", "aicount", "targety", "", "targetx", "attack", "diffcounter", "diffcounter2", "hp", "OEF", "Camcenter", "Course", "FrontGFX", "Bowser", "PauseGame", "BackGFX", "box3", "Message1", "Talk", "clip", "gotoAndStop", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i></b> Hahaha!! Mario, You think that you can actually stop my Master Plan!!", "Message2", "<b><i>Bowser:</i></b> The Meteor is almost ready to launch.", "messcount", "loopcode", "Message", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "end", "_root", "lvl8keyE", "Controll", "Char", "air", "attackFrame", "bosscinema", "_xscale", "playpause", "count", "nextFrame", "Platforms", "None", "none", "StopBGsong", "StartBossMusic"
+Stop
+Push "sinwave", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "frame", "Idle"
+SetVariable
+Push "aiwait", 0.0
+SetVariable
+Push "aicount", 0.0
+SetVariable
+Push "targety", "", 1
+GetProperty
+SetVariable
+Push "targetx", "", 0.0
+GetProperty
+SetVariable
+Push "attack", false
+SetVariable
+Push "diffcounter", 0.0
+SetVariable
+Push "diffcounter2", true
+SetVariable
+Push "hp", 3
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "box3"
+GetMember
+SetMember
+}
+SetVariable
+Push "Message1"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Talk", 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register1, "CinemaMessageFrame", 3
+SetMember
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> Hahaha!! Mario, You think that you can actually stop my Master Plan!!"
+SetMember
+}
+SetVariable
+Push "Message2"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> The Meteor is almost ready to launch."
+SetMember
+}
+SetVariable
+Push "messcount", 0.0
+SetVariable
+Push "loopcode"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "messcount", "messcount"
+GetVariable
+Increment
+SetVariable
+Push register1, "Message", "messcount"
+GetVariable
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc04a9
+Push 0.0, register1, "Message", "messcount"
+GetVariable
+Add2
+CallMethod
+Pop
+Push "lastframeZ", 0.0, register2, "KeyZ"
+CallMethod
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0459
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0459:PushDuplicate
+Not
+If loc046f
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc046f:Not
+If loc048f
+Push register1, "CinemaMessage", ""
+SetMember
+Push 0.0, "loopcode"
+CallFunction
+Pop
+loc048f:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable
+Jump loc04c0
+loc04a9:Push "loopcode", null
+SetVariable
+Push 0.0, "end"
+CallFunction
+Pop
+}
+loc04c0:SetVariable
+Push "_root"
+GetVariable
+Push "lvl8keyE"
+GetMember
+Push false
+Equals2
+Not
+If loc05bd
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc05b7
+Push register1, "Controll", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc05b7
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc05b6
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push register1, "playpause", true
+SetMember
+Push 0.0, "loopcode"
+CallFunction
+Pop
+}
+loc05b6:SetVariable
+}
+loc05b7:SetVariable
+Jump loc0690
+loc05bd:Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 3
+Equals2
+Not
+If loc068f
+Push "", 1, "", 1
+GetProperty
+Push 1500
+Add2
+SetProperty
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+Push 0.0, register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "nextFrame"
+CallMethod
+Pop
+}
+loc068f:SetVariable
+loc0690:Push "end"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", "None"
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 10
+Greater
+Not
+If loc0756
+Push "Idle", 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register1, "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push register1, "Camcenter", "none"
+SetMember
+Push 0.0, register1, "StopBGsong"
+CallMethod
+Pop
+Push 0.0, register1, "StartBossMusic"
+CallMethod
+Pop
+GotoFrame 2
+}
+loc0756:SetVariable
+}
+SetVariable

@@ -1,0 +1,93 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Happy", "M1Txt", "...........Look!!!", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", ".......You can see the Iceblock Maze from here!", "M2Sta", "M2End", "M4Moo", "Shocked", "M4Txt", "...<b>Oh!!</b>..... You scared me for a second...", "M4Sta", "M4End", "M5Moo", "Talk", "M5Txt", ".....You can take that Sling Star over to the left to get up into the mountains <i>or</i>....", "M5Sta", "M5End", "M6Moo", "M6Txt", "......You can continue right towards the gaint Snowman.......", "M6Sta", "M6End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "...........Look!!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", ".......You can see the Iceblock Maze from here!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Shocked"
+SetVariable
+Push "M4Txt", "...<b>Oh!!</b>..... You scared me for a second..."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", ".....You can take that Sling Star over to the left to get up into the mountains <i>or</i>...."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "......You can continue right towards the gaint Snowman......."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

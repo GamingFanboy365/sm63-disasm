@@ -1,0 +1,76 @@
+ConstantPool "_root", "bgsoundFX", "this", "Sound", "VolcanoErupting", "attachSound", "start", "BgVolume", "setVolume", "onEnterFrame", "Camcenter", "_parent", "PauseGame", "Course", "Char", "air", "attack", "playpause", "yspeed"
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "VolcanoErupting", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc01c1
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc0195
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register1, "playpause", true
+SetMember
+loc0195:Push register2, "_parent"
+GetMember
+Push "yspeed", register2, "_parent"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.7
+Multiply
+SetMember
+Play
+Jump loc01c2
+loc01c1:Stop
+}
+loc01c2:SetVariable

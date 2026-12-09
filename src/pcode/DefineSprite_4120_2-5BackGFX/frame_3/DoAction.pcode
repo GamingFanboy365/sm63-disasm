@@ -1,0 +1,6 @@
+Stop
+Push 1, "Snowman\'s Land:\r<i>Inside the Igloo</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop

@@ -1,0 +1,69 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "Platforms", "_currentframe", "PauseGame", "playpause", "TextHint", "mess", ""
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00c5
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_currentframe"
+GetMember
+Push 1
+Equals2
+loc00c5:Not
+If loc0111
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00f7
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc00f7:Not
+If loc010c
+Push "_root"
+GetVariable
+Push "TextHint", "mess"
+GetVariable
+SetMember
+loc010c:Jump loc0138
+loc0111:Push "mess"
+GetVariable
+Push "_root"
+GetVariable
+Push "TextHint"
+GetMember
+Equals2
+Not
+If loc0138
+Push "_root"
+GetVariable
+Push "TextHint", ""
+SetMember
+loc0138:

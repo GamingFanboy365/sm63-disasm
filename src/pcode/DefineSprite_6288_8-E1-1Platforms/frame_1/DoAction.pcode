@@ -1,0 +1,68 @@
+ConstantPool "_root", "TotalStars", "Course", "Char", "attack", "attackFrame", "Respawn", "_x", "", "BackGFX"
+Stop
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc00b0
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00af
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Respawn"
+Equals2
+loc00af:Not
+loc00b0:PushDuplicate
+Not
+If loc0102
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 5
+Add2
+Less2
+loc0102:Not
+If loc010d
+Jump loc010e
+loc010d:NextFrame
+loc010e:

@@ -1,0 +1,15 @@
+ConstantPool "", "Math", "max", "min"
+Push "", 0.0, -1980, "", 0.0
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 0.0, -1415, "", 0.0
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty

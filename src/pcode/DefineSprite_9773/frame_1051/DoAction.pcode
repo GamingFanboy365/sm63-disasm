@@ -1,0 +1,36 @@
+ConstantPool "_root", "TotalStars", "Cinema", "CheatCastleRestore", "StarIn", "", "CurrentPlayer", "8-E1-1", "StartChar", "onEnterFrame", "CharCode", "Courseframe", "gotoAndStop"
+Push "_root"
+GetVariable
+Push "TotalStars", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Cinema", false
+SetMember
+Push "_root"
+GetVariable
+Push "CheatCastleRestore", true
+SetMember
+Push true, "StarIn", "", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Push 100, 0.0, 0.0, 0.0, 0.0, "8-E1-1", 10, "_root"
+GetVariable
+Push "StartChar"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "CharCode"
+CallMethod
+Pop
+}
+SetMember
+Push "Courseframe", 1, "_root"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop

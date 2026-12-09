@@ -1,0 +1,48 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "xs", "", "onMouseDown", "LDMenu", "gotoAndStop", "RemoveLevelDesigner"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00a6
+Push "xs", 120
+SetVariable
+Jump loc00b1
+loc00a6:Push "xs", 100
+SetVariable
+loc00b1:Push "", 2, "", 2
+GetProperty
+Push "xs"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "xs"
+GetVariable
+Push 120
+Equals2
+Not
+If loc013b
+Push "LDMenu", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveLevelDesigner"
+CallMethod
+Pop
+}
+loc013b:SetVariable

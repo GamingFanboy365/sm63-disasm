@@ -1,0 +1,197 @@
+ConstantPool "_root", "Course", "Char", "_y", "", "soundcrank", "this", "Sound", "crank", "attachSound", "start", "BgVolume", "setVolume", "onSoundComplete", "warpframe", "onEnterFrame", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "screensizeY", "getNextHighestDepth", "downtransition", "attachMovie", "4-10", "downtransition2", "changecourse"
+Stop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -500
+Less2
+Not
+If loc01fd
+Push "_root"
+GetVariable
+Push "soundcrank", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "crank", 1, "_root"
+GetVariable
+Push "soundcrank"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "soundcrank"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 0.3
+Multiply
+Push 1, "_root"
+GetVariable
+Push "soundcrank"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc01fd:Push "_root"
+GetVariable
+Push "soundcrank"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push -500
+Less2
+Not
+If loc02a9
+Push "crank", 1, register1, "soundcrank"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register1, "soundcrank"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register1, "BgVolume"
+GetMember
+Push 0.3
+Multiply
+Push 1, register1, "soundcrank"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+}
+loc02a9:SetMember
+Stop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0375
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc0375:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0397
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0397:Not
+If loc041e
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0416
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0416:Push "warp", false
+SetVariable
+loc041e:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc046d
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc046d
+Push -600, -1350, -600, -1350, "4-10", "downtransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+}
+loc046d:SetVariable

@@ -1,0 +1,18 @@
+Push "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Push "2-3"
+Equals2
+Not
+If loc0072
+Push 2, 1, "snowman"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "_xscale", -50
+SetMember
+loc0072:

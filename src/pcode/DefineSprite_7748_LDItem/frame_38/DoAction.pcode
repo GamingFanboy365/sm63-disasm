@@ -1,0 +1,51 @@
+ConstantPool "restartvar", "onEnterFrame", "restart", "", "LDItemArray", "num"
+Push "restartvar", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "restartvar"
+GetVariable
+Push true
+Equals2
+Not
+If loc00a2
+Push 0.0, "restart"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 10, register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+SetProperty
+}
+SetVariable
+loc00a2:Push "restartvar", true
+SetVariable
+}
+SetVariable
+Push "restart"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "num"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc00ee
+Push "", 10, register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+SetProperty
+}
+loc00ee:SetVariable

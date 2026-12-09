@@ -1,0 +1,53 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "A Sling-Star has appeared.", "onEnterFrame", "OEF", "KeyZ", "lastframeZ", "CinemaMessageFinished", ""
+Stop
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 1
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "A Sling-Star has appeared."
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00eb
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc00eb:PushDuplicate
+Not
+If loc0101
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0101:Not
+If loc0130
+Push register1, "CinemaMessage", ""
+SetMember
+Play
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+}
+SetVariable
+loc0130:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

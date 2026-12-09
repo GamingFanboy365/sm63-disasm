@@ -1,0 +1,149 @@
+ConstantPool "_parent", "toaddisp8", "top", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "So you say you\'ve collected ", "_root", "TotalStars", " Shine Sprites already....", "M1Sta", "BP", "M1End", "M2Moo", "Confused", "M2Txt", "O RLY?", "M2Sta", "M2End", "M3Moo", "Shocked", "M3Txt", ".....................NO WAI!!!", "M3Sta", "M3End", "M3F", "yes", "Course", "Char", "charClip", "frame", "gotoAndPlay", "M4Moo", "Happy", "M4Txt", "....Wow!!!...............", "M4Sta", "M4End", "M4F", "bottom", "this", "_y"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc01c3
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp8"
+GetMember
+Push "top"
+Equals2
+PushDuplicate
+If loc01c3
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp8"
+GetMember
+Push undefined
+Equals2
+loc01c3:Not
+If loc0386
+Push "_parent"
+GetVariable
+Push "toaddisp8", "top"
+SetMember
+Push "staramount", 12
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "So you say you\'ve collected ", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Add2
+Push " Shine Sprites already...."
+Add2
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Confused"
+SetVariable
+Push "M2Txt", "O RLY?"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Shocked"
+SetVariable
+Push "M3Txt", ".....................NO WAI!!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "yes", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "....Wow!!!..............."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Jump loc03a5
+loc0386:Push "_parent"
+GetVariable
+Push "toaddisp8", "bottom"
+SetMember
+Push "this"
+GetVariable
+Push "_y", 400
+SetMember
+loc03a5:

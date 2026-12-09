@@ -1,0 +1,82 @@
+ConstantPool "staramount", "this", "_xscale", "Mood", "Sad", "M1Fra", "walk", "M1Moo", "Happy", "M1Txt", "YES!! Finally I see someone else in the Castle other than me!!", "M1Sta", "BP", "M1End", "M2Fra", "idle", "M2Moo", "Crazy", "M2Txt", "Ever since Bowser attacked the Castle, he scared away all the Toads.......", "M2Sta", "M2End", "M3Moo", "Mad", "M3Txt", "...All, but me and a few Toads, ran away.", "M3Sta", "M3End", "M4Moo", "Talk", "M4Txt", "...Hopefully now that your starting to restore the Shine Sprites to the Castle, some of the Toads will come back.", "M4Sta", "M4End"
+Push "staramount", 0.0
+SetVariable
+Push "this"
+GetVariable
+Push "_xscale", -100
+SetMember
+Push "Mood", "Sad"
+SetVariable
+Push "M1Fra", "walk"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "YES!! Finally I see someone else in the Castle other than me!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Fra", "idle"
+SetVariable
+Push "M2Moo", "Crazy"
+SetVariable
+Push "M2Txt", "Ever since Bowser attacked the Castle, he scared away all the Toads......."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "...All, but me and a few Toads, ran away."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Talk"
+SetVariable
+Push "M4Txt", "...Hopefully now that your starting to restore the Shine Sprites to the Castle, some of the Toads will come back."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

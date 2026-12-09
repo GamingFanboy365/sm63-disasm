@@ -1,0 +1,19 @@
+ConstantPool "doorplace", "XY", "_root", "Camspeed", "MaxCamspeed"
+Stop
+Push "doorplace"
+GetVariable
+Push "XY"
+Equals2
+Not
+If loc0068
+Push "_root"
+GetVariable
+Push "Camspeed", 1
+SetMember
+Push "_root"
+GetVariable
+Push "MaxCamspeed", 99999
+SetMember
+GotoFrame 0
+Play
+loc0068:

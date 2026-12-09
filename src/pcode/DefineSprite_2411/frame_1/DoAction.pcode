@@ -1,0 +1,16 @@
+ConstantPool "", "onEnterFrame", "seeing"
+Push "", 7, false
+SetProperty
+Push "", 10, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "seeing"
+GetMember
+Push true
+Equals2
+Not
+If loc0064
+GotoFrame 19
+}
+loc0064:SetVariable

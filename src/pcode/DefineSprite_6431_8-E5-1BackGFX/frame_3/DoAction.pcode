@@ -1,0 +1,116 @@
+ConstantPool "_root", "Starnamenum", "Bowser\'s Second Trap\r<i>(The Ancient Fortress)</i>", "AreaTextClipF", "warpframe", "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "uptransition", "attachMovie", "8-E5-2", "uptransition2", "changecourse"
+Stop
+Push "_root"
+GetVariable
+Push "Starnamenum", 42
+SetMember
+Push 1, "Bowser\'s Second Trap\r<i>(The Ancient Fortress)</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc022c
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc022c:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc024e
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc024e:Not
+If loc02d5
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02cd
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "uptransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "uptransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc02cd:Push "warp", false
+SetVariable
+loc02d5:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc0324
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0324
+Push 127, 1115, 127, 1115, "8-E5-2", "uptransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+}
+loc0324:SetVariable

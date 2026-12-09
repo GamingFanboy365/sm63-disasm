@@ -1,0 +1,24 @@
+ConstantPool "Castle Secret Star:\r<i>Secret of the Sky</i>", "_root", "AreaTextClipF", "onEnterFrame", "Course", "Char", "attackFrame", "Star"
+Stop
+Push 45, "Castle Secret Star:\r<i>Secret of the Sky</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Star"
+Equals2
+Not
+If loc00c2
+NextFrame
+Push "onEnterFrame", null
+SetVariable
+}
+loc00c2:SetVariable

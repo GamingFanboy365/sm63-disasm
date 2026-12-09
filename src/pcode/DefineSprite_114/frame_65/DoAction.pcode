@@ -1,0 +1,36 @@
+ConstantPool "currenthp", "_root", "CharHP", "onEnterFrame", "WaterHP"
+Stop
+Push "currenthp", "_root"
+GetVariable
+Push "CharHP"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CharHP"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc007b
+GoToLabel "hpaway"
+Play
+Push "onEnterFrame", null
+SetVariable
+loc007b:Push register1, "WaterHP"
+GetMember
+Push 8
+Less2
+Not
+Not
+If loc00a8
+GoToLabel "wateraway"
+Play
+Push "onEnterFrame", null
+SetVariable
+loc00a8:Push "currenthp", register1, "CharHP"
+GetMember
+SetVariable
+}
+SetVariable

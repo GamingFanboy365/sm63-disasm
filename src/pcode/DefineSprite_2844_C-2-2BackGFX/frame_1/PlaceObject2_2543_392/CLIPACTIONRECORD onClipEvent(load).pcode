@@ -1,0 +1,273 @@
+ConstantPool "_root", "StarCoin", "staramount", "Mood", "Sleep", "M1Moo", "M1Txt", ".....Zzzz...Zzzzz..Zzzz", "M1Sta", "BP", "M1End", "M2Moo", "Wake-up", "M2Txt", "....Huh?......", "M2Sta", "M2End", "M2F", "_xscale", "M3Moo", "Shocked", "M3Txt", "The Blocks!!!", "M3Sta", "M3End", "M4Moo", "M4Txt", "They are broken!!!!!", "M4Sta", "M4End", "M5Moo", "Crazy", "M5Txt", "I\'ve been trapped in here for over 9,000 years!!!!!!", "M5Sta", "M5End", "M5F", "count2", "", "M6Moo", "Happy", "M6Txt", "And you just saved me!!!", "M6Sta", "M6End", "M7Fra", "walk", "M7Moo", "M7Txt", "YES!!!!", "M7Sta", "M7End", "M7F", "M8Moo", "M8Txt", "*runs off laughing*", "M8Sta", "M8End", "_x", "M8F", "OEF", "CameraZoom", "playpause", "Course", "Char", "attack", "ToadMessage", "swapDepths", "removeMovieClip", "onEnterFrame", "bz", "_y"
+Push "_root"
+GetVariable
+Push "StarCoin"
+GetMember
+Push 61
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0627
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Sleep"
+SetVariable
+Push "M1Moo", "Sleep"
+SetVariable
+Push "M1Txt", ".....Zzzz...Zzzzz..Zzzz"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Wake-up"
+SetVariable
+Push "M2Txt", "....Huh?......"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+}
+SetVariable
+Push "M3Moo", "Shocked"
+SetVariable
+Push "M3Txt", "The Blocks!!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Shocked"
+SetVariable
+Push "M4Txt", "They are broken!!!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Crazy"
+SetVariable
+Push "M5Txt", "I\'ve been trapped in here for over 9,000 years!!!!!!"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5F"
+DefineFunction "", 0 {
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+}
+SetVariable
+Push "M6Moo", "Happy"
+SetVariable
+Push "M6Txt", "And you just saved me!!!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Fra", "walk"
+SetVariable
+Push "M7Moo", "Happy"
+SetVariable
+Push "M7Txt", "YES!!!!"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", -100
+SetMember
+}
+SetVariable
+Push "M8Moo", "Happy"
+SetVariable
+Push "M8Txt", "*runs off laughing*"
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_x"
+GetMember
+Push 100
+Less2
+Not
+If loc0539
+Push true
+Return
+}
+loc0539:SetVariable
+Push "M8F"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "OEF"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register1, "_x", register1, "_x"
+GetMember
+Push 4
+Subtract
+SetMember
+Push register2, "CameraZoom"
+GetMember
+Push 100
+Greater
+Not
+If loc0595
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Decrement
+SetMember
+loc0595:Push register1, "_x"
+GetMember
+Push 100
+Less2
+Not
+If loc0620
+Push register2, "CameraZoom", 100
+SetMember
+Push register2, "playpause", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register2, "ToadMessage", ""
+SetMember
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+Push "", 7, false
+SetProperty
+Push "onEnterFrame", null
+SetVariable
+}
+loc0620:SetVariable
+}
+SetVariable
+Jump loc06cb
+loc0627:Push "Mood", "Happy"
+SetVariable
+Push "BP", null
+SetVariable
+Push "", 2, 100
+SetProperty
+Push "onEnterFrame", null
+SetVariable
+Push "M1Moo", undefined
+SetVariable
+Push "M1Txt", undefined
+SetVariable
+Push "M1Sta", null
+SetVariable
+Push "M1End", null
+SetVariable
+Push 1, 1, "bz"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "bz"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "bz"
+GetVariable
+Push "_y", 1000
+SetMember
+Push "", 0.0, -376
+SetProperty
+Push "", 1, 42
+SetProperty
+loc06cb:

@@ -1,0 +1,21 @@
+ConstantPool "onEnterFrame", "_quality", "HIGH", "BEST"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "_quality"
+GetMember
+Push "HIGH"
+Equals2
+PushDuplicate
+If loc0058
+Pop
+Push register1, "_quality"
+GetMember
+Push "BEST"
+Equals2
+loc0058:Not
+If loc0068
+GotoFrame 0
+Jump loc006d
+loc0068:GotoFrame 1
+}
+loc006d:SetVariable

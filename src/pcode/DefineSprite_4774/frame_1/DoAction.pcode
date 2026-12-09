@@ -1,0 +1,11 @@
+ConstantPool "firstplay"
+Push "firstplay"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc002f
+GoToLabel "end"
+Push "firstplay", true
+SetVariable
+loc002f:

@@ -1,0 +1,111 @@
+ConstantPool "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "warpframe", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "uptransition", "attachMovie", "Fluddpow", "", "StopBGsong", "BossCheckpoint", "KamekBattle2", "gotoAndStop", "RemoveCourse"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc01c9
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc01c9:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01eb
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc01eb:Not
+If loc026a
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc026a
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "uptransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "uptransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc026a:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc02db
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02db
+Push register2, "Fluddpow", ""
+SetMember
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push register2, "BossCheckpoint", false
+SetMember
+Push "KamekBattle2", 1, register2, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register2, "RemoveCourse"
+CallMethod
+Pop
+}
+loc02db:SetVariable

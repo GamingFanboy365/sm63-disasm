@@ -1,0 +1,80 @@
+ConstantPool "_parent", "toaddisp1", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "Hello, ", "_root", "CurrentPlayer", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", "Did you know that there is a secret passage near the Snowman\'s Land painting?", "M2Sta", "M2End", "this", "swapDepths", "removeMovieClip", "_y"
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0121
+Pop
+Push "_parent"
+GetVariable
+Push "toaddisp1"
+GetMember
+Push undefined
+Equals2
+loc0121:Not
+If loc01d7
+Push "staramount", 8
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "Hello, ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "Did you know that there is a secret passage near the Snowman\'s Land painting?"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0227
+loc01d7:Push "_parent"
+GetVariable
+Push "toaddisp1", true
+SetMember
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push "_y", 400
+SetMember
+loc0227:

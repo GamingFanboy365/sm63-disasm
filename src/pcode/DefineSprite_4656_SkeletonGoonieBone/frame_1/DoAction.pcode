@@ -1,0 +1,128 @@
+ConstantPool "xspeed", "Math", "random", "yspeed", "rotspeed", "abs", "count", "", "onEnterFrame", "PauseGame", "swapDepths", "removeMovieClip"
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 2
+Subtract
+SetVariable
+Push "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 3
+Multiply
+Push 3.5
+Subtract
+SetVariable
+Push "rotspeed", 2
+RandomNumber
+Push 0.5
+Subtract
+Push "xspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push "yspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Add2
+Multiply
+Push 10
+Multiply
+SetVariable
+Push "count", 9
+RandomNumber
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 100
+RandomNumber
+Push 50
+Subtract
+Push 10
+Divide
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push 100
+RandomNumber
+Push 50
+Subtract
+Push 10
+Divide
+Add2
+SetProperty
+Push "", 10, 360
+RandomNumber
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02a5
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.15
+Add2
+SetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 18
+Greater
+Not
+If loc02a0
+Push "", 6, "", 6
+GetProperty
+Push 20
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 10
+Less2
+Not
+If loc02a0
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+loc02a0:Jump loc02a6
+loc02a5:Stop
+}
+loc02a6:SetVariable

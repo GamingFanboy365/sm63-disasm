@@ -1,0 +1,17 @@
+ConstantPool "firstloadthisframe", "clip", "gotoAndPlay"
+Push "firstloadthisframe"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc005d
+Push 18
+RandomNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "firstloadthisframe", true
+SetVariable
+loc005d:

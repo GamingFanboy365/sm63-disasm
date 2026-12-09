@@ -1,0 +1,23 @@
+ConstantPool "onEnterFrame", "QuakeX", "Math", "random", "QuakeY"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "QuakeX", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+SetMember
+Push register1, "QuakeY", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 2
+Subtract
+SetMember
+}
+SetVariable

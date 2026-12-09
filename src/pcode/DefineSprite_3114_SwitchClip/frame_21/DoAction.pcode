@@ -1,0 +1,5 @@
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, "Switchfunction"
+CallFunction
+Pop

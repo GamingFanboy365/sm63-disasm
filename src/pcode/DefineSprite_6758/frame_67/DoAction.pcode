@@ -1,0 +1,53 @@
+ConstantPool "onEnterFrame", "Controll", "Course", "Char", "air", "yspeed", "xspeed", "attack", "attackFrame", "bosscinema", "playpause", "Camcenter", "PauseGame"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Controll", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc0146
+Play
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register2, "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable
+}
+loc0146:SetVariable

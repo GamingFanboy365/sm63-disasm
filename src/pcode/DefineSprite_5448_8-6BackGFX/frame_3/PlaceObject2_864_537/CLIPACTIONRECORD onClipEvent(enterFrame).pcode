@@ -1,0 +1,46 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "_parent", "musicswitch", "SongIntro", "HazyMazeCave-Haze", "SongRepeat", "PlayMusicAndIntro"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00c9
+Pop
+Push "_parent"
+GetVariable
+Push "musicswitch"
+GetMember
+Push true
+StrictEquals
+Not
+loc00c9:Not
+If loc010f
+Push "_parent"
+GetVariable
+Push "musicswitch", true
+SetMember
+Push "_root"
+GetVariable
+Push "SongIntro", "HazyMazeCave-Haze"
+SetMember
+Push "_root"
+GetVariable
+Push "SongRepeat", "HazyMazeCave-Haze"
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "PlayMusicAndIntro"
+CallMethod
+Pop
+loc010f:

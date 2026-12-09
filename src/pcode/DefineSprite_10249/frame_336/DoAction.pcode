@@ -1,0 +1,95 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i>  ...those loyal Koopa\'s of which were protected within my Castle...", "lastframeZ", "KeyZ", "onEnterFrame", "cam", "_x", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 3
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Bowser:</i>  ...those loyal Koopa\'s of which were protected within my Castle..."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "cam"
+GetVariable
+Push "_x"
+GetMember
+Push -50
+Greater
+Not
+If loc0147
+Push "cam"
+GetVariable
+Push "_x", "cam"
+GetVariable
+Push "_x"
+GetMember
+Push 0.3
+Subtract
+SetMember
+Jump loc01a6
+loc0147:Push "cam"
+GetVariable
+Push "_x"
+GetMember
+Push -80
+Greater
+Not
+If loc01a6
+Push "cam"
+GetVariable
+Push "_x", "cam"
+GetVariable
+Push "_x"
+GetMember
+Push 0.3
+Subtract
+SetMember
+Push "cam"
+GetVariable
+Push "_x", "cam"
+GetVariable
+Push "_x"
+GetMember
+Push 0.998
+Multiply
+SetMember
+loc01a6:Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01d2
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc01d2:PushDuplicate
+Not
+If loc01e8
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc01e8:Not
+If loc020a
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc020a:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

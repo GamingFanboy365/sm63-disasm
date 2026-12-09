@@ -1,0 +1,8 @@
+Push "frame", 27
+SetVariable
+Push "deepness", 800
+SetVariable
+Push "fallspeed1", 0.3
+SetVariable
+Push "fallspeed2", 0.8
+SetVariable

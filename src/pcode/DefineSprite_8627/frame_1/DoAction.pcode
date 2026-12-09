@@ -1,0 +1,170 @@
+ConstantPool "sin", "sin2", "rotplus", "Y", "", "onEnterFrame", "greyness", "_alpha", "Math", "_rotation", "_ymouse", "_xmouse", "hitTest", "txt", "_xscale", "_yscale", "onMouseDown", "System", "showSettings"
+Push "sin", 12
+SetVariable
+Push "sin2", 45
+SetVariable
+Push "rotplus", 0.0
+SetVariable
+Push "Y", "", 1
+GetProperty
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 50
+Less2
+Not
+If loc02c4
+Push "sin", "sin"
+GetVariable
+Push 0.041
+Add2
+SetVariable
+Push "sin2", "sin2"
+GetVariable
+Push 0.023
+Add2
+SetVariable
+Push "", 1, 2, "sin2"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Multiply
+Push "Y"
+GetVariable
+Add2
+SetProperty
+Push register1, "_rotation", "rotplus"
+GetVariable
+Push 2, "sin"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Multiply
+Add2
+SetMember
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc021a
+Push "rotplus", "rotplus"
+GetVariable
+Push 5, "rotplus"
+GetVariable
+Subtract
+Push 3
+Divide
+Add2
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push 120, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 120, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc029c
+loc021a:Push "rotplus", "rotplus"
+GetVariable
+Push 0.0, "rotplus"
+GetVariable
+Subtract
+Push 3
+Divide
+Add2
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc029c:Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+}
+loc02c4:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0313
+Pop
+Push register3, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 20
+Less2
+loc0313:Not
+If loc0350
+Push 1, 1, "System"
+GetVariable
+Push "showSettings"
+CallMethod
+Pop
+Push "", 2, 150
+SetProperty
+Push "", 3, 150
+SetProperty
+}
+loc0350:SetVariable

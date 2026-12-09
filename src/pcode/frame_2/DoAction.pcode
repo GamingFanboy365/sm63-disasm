@@ -1,0 +1,3766 @@
+ConstantPool "_root", "File", "A", "SaveFile", "File ", " Saved!", "savedfiles", "SuperMarioSunshine128SavedFile", "SharedObject", "getLocal", "i", "file", "B", "C", "D", "Star", "deepObjectCopy", "Fludd", "FluddArray", "StarCoin", "BowserKey1", "BowserKey2", "BowserKey3", "DoorOpenedArray", "data", "FileExists", "flush", "CalculateFilesInfo", "LoadFile", "push", "CalculateStars", "CalculateStarCoins", "RecordCoin", "DeleteFile", "", "FileAStar", "FileBStar", "FileCStar", "FileDStar", "FileAFludd", "FileBFludd", "FileCFludd", "FileDFludd", "FileAStarCoin", "FileBStarCoin", "FileCStarCoin", "FileDStarCoin", "FileABowserKey1", "FileBBowserKey1", "FileCBowserKey1", "FileDBowserKey1", "FileABowserKey2", "FileBBowserKey2", "FileCBowserKey2", "FileDBowserKey2", "FileABowserKey3", "FileBBowserKey3", "FileCBowserKey3", "FileDBowserKey3", "FileADoorOpenedArray", "FileBDoorOpenedArray", "FileCDoorOpenedArray", "FileDDoorOpenedArray", " was Succesfully Deleted.", "m", "Message", "DeleteHighScores", "RecordCoin1", "RecordCoin2", "RecordCoin3", "RecordCoin4", "RecordCoin5", "RecordCoin6", "RecordCoin7", "RecordCoin8", "RecordCoin9", "RecordCoin10", "RecordCoin11", "SaveHighScores", "CopyFile", "green", " is now a duplicate of File ", ".", "LoadLDCourse", "count", "TotalStars", "CheatAllShines", "TotalStarCoins", "MaxStarCoins", "SaveLDCourse", "LDsavedfiles", "SuperMario63LDSavedFile", "level", "Tiles", "TileArray", "GridX", "GridXSize", "GridY", "GridYSize", "Items", "LDItemArray", "BG", "LDCourseBG", "Music", "LDMusic", "Name", "LDCourseName", "isNaN", "EraseLevel", "Untitled ", "StarNameArray", "StarDescArray", "No Star Selected", "You are within the Castle Grounds", "Battle with King Bob-omb", "In this land, Goomba\'s and Bob-Ombs have always been rivals.  Ontop of Mount Bob-Omb, the King awaits any challenger, however, Goomba\'s have never proved strong enough.  Are you willing enough to risk a Battle with King Bob-Omb?", "Island in the Sky", "Theres an island in the sky; journey upwards, past turbulent winds, past flying koopas, past even a butterfly(!!!), to reach the Floating Island in the Sky", "The Five Silver Stars", "Sometimes, a Shine Sprite can break down into 5 Silver Stars and get scattered throughout the land.  You\'ll have to collect all 5 fragments, to recover it...", "Collect the 8 Red Coins", "For some unknown reason, when 8 different Red Coins come together, a Shine Sprite is formed...  Nobody understands why, but it works, so take advantage of it.", "The Secret of the Mountain", "Do I know where the Secret of the Mountain is?  Well, that\'s a Secret, in fact, it\'s so much a secret, that wheterh or not I know it is also a secret!  By the way, this discussion is also to be kept secret... Understand?", "The Snowmans Head", "Snowman\'s Land, as you can tell by the name, is named after the giant Snowman here.  On such an important landmark must lie a Shine Sprite.", "The Iceblock Maze", "To the East of Snowman\'s Land sits a majestic scuplture of ice..  But wait!!  There\'s a Shine Sprite in it!!", "Chief Chilly", "Near the Iceblock Maze, Chief Chilly awaits anyone who darse challenge him..  Who knows, maybe the reward for beating him is a Shine Sprite.", "Red-Coins of the Summit and Skies", "Somehwere above us floats those 8 maroonish coins.  If you collect all of them, then a Shine Sprite appears.", "The Secret of the Igloo", "Buried deep in the upper mountains of Snowman\'s Land lies an Igloo;  it may be small on the outside, but inside, ... well, that\'s a secret.", "The Underground Lake", "Find the pool hidden in Hazy Maze Cave and recover the Shine Sprite.", "The Deadly Toxic Maze", "Located under the Side Room, there exists a Maze so Toxic, no non-metallic creature could survive.  ", "The Caged Shine Sprite", "Maybe there\'s a way into that cage (perhaps from above).", "Excavating the 8 Red Coins", "Search high and low for these hidden red coins.", "The Secret of the Lake", "There must be a way to <i>Stomp</i> underwater, but how?", "Big Boo\'s Balcony", "I heard that Big Boo always keeps a Shine Sprite up on his balcony...  If only all those doors weren\'t locked, then you\'d be able to reach the top easily!  Oh wait, even with the doors unlocked, it\'ll still be a challenge...", "\'Switch\' to the Secret Room", "Get a Grip!  This ghostly Shine Sprite has been gobbled up by the Ghost\'s secret room.  By getting to the Ghostly Golden and Ghostly Green switches, by golly, you might get the garment, but be on the guard from the gruesome ghosts.", "Basement Shine Sprite", "Travel to the empty Basement and collect the lonely Shine Sprite there...  Don\'t worry about finding that poor thing, it\'s just sitting out there in the open... It\'s not as if it\'s a trap or anything...", "Hunting for Red-Coins", "Find the Hidden 8 Red-Coins in the Mansion", "The Secret of the Library", "The Library floats above your head in the Main Room... Just imagine what awaits inside it.", "The Bully\'s Tower", "The Bully-Toad War (abbreviated as: B.T.W.) is reaching it\'s climax!  The Blue Toad\'s now have the key to victory, but can you help them achieve it?", "Into the Volcano", "The Volcano has been rather volatile recently, perhaps due to a Shine Sprite?", "The Lava Wheel", "The Toad\'s Lava-Wheel, which power\'s their Lava Castle, appears to have Silver Stars in it!", "Red-Hot Red-Coins", "Around <i>the Steps</i> lie 8 Red Coins,  but can you even touch them without burning yourself?", "The Secret of the Fortress", "A Secret passage lies hidden inside the Blue Toad\'s Fortress... if only you could find it..", "Scale the Mountain", "Here in Tall Tall Mountain, anyone who can climb all the way to the top deserves a reward.  Your reward... is a Shine Sprite...", "Silver Stars in the Skies", "It\'s Silver, it\'s in a Star shape, and it\'s in the Sky!  Yay!", "Blast off to the Lonely Mushroom", "Utilize the prowess of thus Cannon to facilitate one\'s approach upon the golden disk awaiting atop mycelium.", "The Red Coins of the Mountain", "Go to the right and explore that sliver of mountainistic mountainside!", "The Secret of the Mountainside", "The Secret to Tall Tall Mountain... remains hidden near a Waterfall.  search around there and maybe you\'ll find it.", "Cruiser Crossin\' the Rainbow", "Ride the magic rainbow carpets all the way to beautiful blue sky and across fluffy clouds of cotton candy and golden concoctions of sweet riches to the magical floating ship in the sky!", "Tricky Triangles", "Whoever said math can\'t hurt is dead wrong;  these Triangles will flip, murder, squish, rotate, bite and scratch you until you\'re dead!  Well, maybe not all of those, but you get the idea...", "The Floating Mansion in the Sky", "For some reason, an old, cranky rich geezer decided to buy a giant floating house,  and he\'s left a Shine Sprite in there.", "The Maze of Red Coins", "OMG!  To the left is a Huge Maze!!  This gonna be so impossible!!  There are enemies, moving platforms, and -- Oh No -- Dead Ends!!!   AHHH!!!", "The Secret of the Triangle Tower", "That Blue-Brick tower t0 the right has a small ledge full of secrets, but it\'s too high to reach without Rocket Fludd...", "The Final Battle", "................It\'s Bowser\'s Castle.......   And it\'s freakin\' huge!", "Bowser\'s Castle Red-Coins", "The 16 Star Coin Prize", "Mushroom Kingdom", "This is Super Mario 63\'s Tutorial", "Bowser\'s Trap", "This is it!  Go and save the Princess from Bowser!", "Mushroom Kingdom 2", "The outskirts of the Mushroom Kingdom (also known here as Tutorial #2)", "Bowser\'s Second Trap", ".......... Bowser definitely didn\'t construct all of this just to stall you...  In fact, this Fortress looks hundreds of years old.........  But if Bowser didn\'t make this..........  then <i>who</i> made it?.......  And <i>why</i>?.......", "The 48 Star Coin Prize", "The Secret of the Mushroom", "Gotta Catch \'em all! 1-Up Mushroom!", "The Tidal Isles", "These tropical islands in the middle of the ocean are constantly battered with waves... be careful not to be swept away.", "Jolly Roger Bay", "Collect all of those 8 red coins!", "Frosty Fludd", "Even though Turbo Fludd is cold, it still runs at Turbo Speed.", "Secret of the Sky", "Welcome to the windswept, grassy hills of the Secret of the Sky!  Eight Red Coins can be found along here, and in the sky above.  Be sure to find them all.", "Thwomp\'s Castle", "\"Hey you Goomba!  Can you move under me? Good; just a little more to the right; little more, perfect...... SMASH!!  Mwahaha!\"", "Peach\'s Garden", "Isn\'t just so lovely here in Peach\'s Garden?", "Kamek\'s Castle", "So this is where Kamek lives;  It seems kind of small compared to how important Kamek is to Bowser...", "The Cave of Empuzzlement", "Be careful, this labryinth of Locked Cannons, Metal Blocks, Invisible Walls, Floating Platforms, Rocket Fludd, and Turbo Fludd will twist and mutilate your mind beyond sanity.", "The Magma Maze", "Somewhere in these molten caverns, ther lies an oasis of Water (and a Shine Sprite).", "A Galaxy of Stars", "Collect the five Silver Stars around this Galaxy;  from sunken in floating seas, spinning within planet\'s cores, to locked inside castles. ", "Inside the Pyramid", "The Ancent Pyramid of Shifting Sand Land is the burial site of the Koopa Pharoah, Yuuzgonadai.", "Trekking for 8 Red-Coins", "Some of the Red Coins are cursed, so that you\'ll need some Ancient Magic to reach some of them...", "Shining Atop the Ancient Pyramid", "The Shine Sprite glows brightly from on top of the Pyramid, but how to get there?", "The Top of the Town", "Wet-Dry World is called Wet-Dry World for a reason, use that to reach the top.", "Red Coins in the Underwater City", "A Long time ago, Wet-Dry World suffered from Global Warming, and the lower City sunk from rising water-levels.  Using the Cannon, find the lost city and the Red-Coins inside it.", "The 5 Secrets of the Shallows and Sky", "Five Silver Stars are hidden around this place... Now to find them....", "The Top of the Clock", "Make your way across this wacky world of Chronoic Chaos.", "The Flippin\' Red Coins", "Red Coins can be tricky, but did you know that they can actually flip you off (the platform)?", "The Pit of the Pendelums", "Swing across along the Giant Pendelums to reach this Shine Sprite.", "The Secret of the Shine Sprites", "Restartcoins", "coindata1-1", "coindata1-2", "coindata1-3", "coindata1-4", "coindata1-5", "coindata2-1", "coindata2-2", "coindata2-3", "coindata2-4", "coindata3-1", "coindata3-2", "coindata3-3", "coindata3-4", "coindata3-5", "coindata3-6", "coindata3-7", "coindata3-8", "coindata4-1", "coindata4-2", "coindata4-3", "coindata4-4", "coindata4-5", "coindata4-6", "coindata4-7", "coindata4-8", "coindata4-9", "coindata4-10", "coindata4-11", "coindata5-1", "coindata5-2", "coindata5-3", "coindata5-4", "coindata5-5", "coindata5-6", "coindata5-7", "coindata5-8", "coindata5-9", "coindata6-1", "coindata6-2", "coindata6-3", "coindata6-4", "coindata6-5", "coindata6-6", "coindata7-1", "coindata7-2", "coindata7-3", "coindata7-4", "coindata7-5", "coindata8-1", "coindata8-2", "coindata8-3", "coindata8-4", "coindata8-5", "coindata8-6", "coindata8-7", "coindata8-8", "coindata8-9", "coindata8-10", "coindata8-11", "coindata8-12", "coindata8-13", "coindata8-14", "coindata8-15", "coindata8-16", "coindataBC-1", "coindataBC-2", "coindataBC-3", "coindata8-E1-1", "coindata8-E1-1-2", "coindata8-E1-2", "coindata8-E1-2-2", "coindata8-E2-1", "coindata8-E2-2", "coindata8-E5-1", "coindata8-E5-2", "coindata8-E5-3", "coindata9-01", "coindata9-02", "coindata9-03", "coindata9-03-D", "coindata9-03-2", "coindata9-04", "coindata9-05", "coindata9-06", "coindata9-07", "coindata9-08", "coindata9-09", "coindata9-10", "coindata9-11", "coindataM1-1", "coindataM1-2", "coindataM2-1", "coindataM2-2", "coindataM2-3", "coindataM3-1", "coindataM3-2", "coindataM3-3", "coindataC-1", "coindataC-2-2", "coindataC-4-SC1", "coindataLevelDesigner", "LDhighestcoinrestart", "coindataLevel1", "hpcoincount", "coincount", "Coins", "RedCoins", "SilverStars", "Invincible", "Metal", "Invisible", "WingCap", "PowerTimer", "SaveFluddH", "SaveFluddR", "SaveFluddT", "CharHP", "WaterHP", "RestartFludd", "Fluddpow"
+Push "_root"
+GetVariable
+Push "File", "A"
+SetMember
+Push "_root"
+GetVariable
+Push "SaveFile"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "File ", register1, "File"
+GetMember
+Add2
+Push " Saved!"
+Add2
+Trace
+Push register1, "savedfiles", "SuperMarioSunshine128SavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push "i", 0.0
+SetVariable
+loc2bbf:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc2f15
+Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc2bf5
+Push "file", "A"
+SetVariable
+loc2bf5:Push "i"
+GetVariable
+Push 1
+Equals2
+Not
+If loc2c12
+Push "file", "B"
+SetVariable
+loc2c12:Push "i"
+GetVariable
+Push 2
+Equals2
+Not
+If loc2c2f
+Push "file", "C"
+SetVariable
+loc2c2f:Push "i"
+GetVariable
+Push 3
+Equals2
+Not
+If loc2c4c
+Push "file", "D"
+SetVariable
+loc2c4c:Push register1, "File"
+GetMember
+Push "file"
+GetVariable
+Equals2
+Not
+If loc2d69
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+Push register1, "Star"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+Push register1, "FluddArray"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+Push register1, "StarCoin"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+Push register1, "BowserKey1"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+Push register1, "BowserKey2"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+Push register1, "BowserKey3"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+Push register1, "DoorOpenedArray"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Jump loc2f06
+loc2d69:Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+loc2f06:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc2bbf
+loc2f15:Push "i", 0.0
+SetVariable
+loc2f24:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc315d
+Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc2f5a
+Push "file", "A"
+SetVariable
+loc2f5a:Push "i"
+GetVariable
+Push 1
+Equals2
+Not
+If loc2f77
+Push "file", "B"
+SetVariable
+loc2f77:Push "i"
+GetVariable
+Push 2
+Equals2
+Not
+If loc2f94
+Push "file", "C"
+SetVariable
+loc2f94:Push "i"
+GetVariable
+Push 3
+Equals2
+Not
+If loc2fb1
+Push "file", "D"
+SetVariable
+loc2fb1:Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc2f24
+loc315d:Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileExists", true
+SetMember
+Push 0.0, register1, "savedfiles"
+GetMember
+Push "flush"
+CallMethod
+Pop
+Push 0.0, register1, "CalculateFilesInfo"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "LoadFile"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "savedfiles", "SuperMarioSunshine128SavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push "i", 0.0
+SetVariable
+loc31db:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc3414
+Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc3211
+Push "file", "A"
+SetVariable
+loc3211:Push "i"
+GetVariable
+Push 1
+Equals2
+Not
+If loc322e
+Push "file", "B"
+SetVariable
+loc322e:Push "i"
+GetVariable
+Push 2
+Equals2
+Not
+If loc324b
+Push "file", "C"
+SetVariable
+loc324b:Push "i"
+GetVariable
+Push 3
+Equals2
+Not
+If loc3268
+Push "file", "D"
+SetVariable
+loc3268:Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "Fludd"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey1"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey2"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "BowserKey3"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", "file"
+GetVariable
+Add2
+Push "DoorOpenedArray"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc31db
+loc3414:Push register1, "Star", register1, "File", register1, "File"
+GetMember
+Add2
+Push "Star"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "FluddArray", register1, "File", register1, "File"
+GetMember
+Add2
+Push "Fludd"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "StarCoin", register1, "File", register1, "File"
+GetMember
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "BowserKey1", register1, "File", register1, "File"
+GetMember
+Add2
+Push "BowserKey1"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "BowserKey2", register1, "File", register1, "File"
+GetMember
+Add2
+Push "BowserKey2"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "BowserKey3", register1, "File", register1, "File"
+GetMember
+Add2
+Push "BowserKey3"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "DoorOpenedArray", register1, "File", register1, "File"
+GetMember
+Add2
+Push "DoorOpenedArray"
+Add2
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push register1, "DoorOpenedArray"
+GetMember
+Push undefined
+Equals2
+Not
+If loc357e
+Push register1, "DoorOpenedArray", 0.0
+InitArray
+SetMember
+Push "i", 0.0
+SetVariable
+loc3544:Push "i"
+GetVariable
+Push 14
+Less2
+Not
+If loc357e
+Push false, 1, register1, "DoorOpenedArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc3544
+loc357e:Push 0.0, register1, "CalculateStars"
+CallMethod
+Pop
+Push 0.0, register1, "CalculateStarCoins"
+CallMethod
+Pop
+Push 0.0, register1, "CalculateFilesInfo"
+CallMethod
+Pop
+Push "i", 1
+SetVariable
+loc35bf:Push "i"
+GetVariable
+Push 12
+Less2
+Not
+If loc3607
+Push register1, "RecordCoin", "i"
+GetVariable
+Add2
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin", "i"
+GetVariable
+Add2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc35bf
+loc3607:Push 0.0, register1, "savedfiles"
+GetMember
+Push "flush"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "DeleteFile"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "file" {
+Push 0.0, register1, "LoadFile"
+CallMethod
+Pop
+Push register2, undefined
+Equals2
+Not
+If loc4748
+Push register1, "Star", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "FluddArray", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "FileAStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "FileBStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "FileCStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "FileDStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "FileAFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "FileBFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "FileCFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "FileDFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileAStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDStar", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileAFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDFludd", false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileAStarCoin", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBStarCoin", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCStarCoin", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDStarCoin", false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "BowserKey1", false
+SetMember
+Push register1, "BowserKey2", false
+SetMember
+Push register1, "BowserKey3", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey1", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey1", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey1", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey1", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey2", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey2", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey2", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey2", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey3", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey3", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey3", false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey3", false
+SetMember
+Push register1, "DoorOpenedArray", 0.0
+InitArray
+SetMember
+Push "i", 0.0
+SetVariable
+loc46a5:Push "i"
+GetVariable
+Push 14
+Less2
+Not
+If loc46df
+Push false, 1, register1, "DoorOpenedArray"
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc46a5
+loc46df:Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileADoorOpenedArray", register1, "DoorOpenedArray"
+GetMember
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBDoorOpenedArray", register1, "DoorOpenedArray"
+GetMember
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCDoorOpenedArray", register1, "DoorOpenedArray"
+GetMember
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDDoorOpenedArray", register1, "DoorOpenedArray"
+GetMember
+SetMember
+Jump loc4a69
+loc4748:Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "Star"
+Add2
+Push false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "Fludd"
+Add2
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push false, false, false, "", 4
+InitArray
+Push "", 12
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "StarCoin"
+Add2
+Push false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, false, "", 65
+InitArray
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "BowserKey1"
+Add2
+Push false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "BowserKey2"
+Add2
+Push false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "BowserKey3"
+Add2
+Push false
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "DoorOpenedArray"
+Add2
+Push 0.0
+InitArray
+SetMember
+Push "i", 0.0
+SetVariable
+loc4a1a:Push "i"
+GetVariable
+Push 14
+Less2
+Not
+If loc4a69
+Push false, 1, register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "File", register2
+Add2
+Push "DoorOpenedArray"
+Add2
+GetMember
+Push "push"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc4a1a
+loc4a69:Push "File ", register2
+Add2
+Push " was Succesfully Deleted."
+Add2
+Push 1, register1, "m"
+GetMember
+Push "Message"
+CallMethod
+Pop
+Push 0.0, register1, "LoadFile"
+CallMethod
+Pop
+Push 0.0, register1, "CalculateFilesInfo"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "DeleteHighScores"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "savedfiles", "SuperMarioSunshine128SavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin1", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin2", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin3", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin4", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin5", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin6", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin7", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin8", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin9", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin10", 0.0
+SetMember
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin11", 0.0
+SetMember
+Push register1, "RecordCoin1", 0.0
+SetMember
+Push register1, "RecordCoin2", 0.0
+SetMember
+Push register1, "RecordCoin3", 0.0
+SetMember
+Push register1, "RecordCoin4", 0.0
+SetMember
+Push register1, "RecordCoin5", 0.0
+SetMember
+Push register1, "RecordCoin6", 0.0
+SetMember
+Push register1, "RecordCoin7", 0.0
+SetMember
+Push register1, "RecordCoin8", 0.0
+SetMember
+Push register1, "RecordCoin9", 0.0
+SetMember
+Push register1, "RecordCoin10", 0.0
+SetMember
+Push register1, "RecordCoin11", 0.0
+SetMember
+}
+SetMember
+Push "_root"
+GetVariable
+Push "SaveHighScores"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "savedfiles", "SuperMarioSunshine128SavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push "i", 1
+SetVariable
+loc4d12:Push "i"
+GetVariable
+Push 12
+Less2
+Not
+If loc4d5a
+Push register1, "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin", "i"
+GetVariable
+Add2
+Push register1, "RecordCoin", "i"
+GetVariable
+Add2
+GetMember
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc4d12
+}
+loc4d5a:SetMember
+Push "_root"
+GetVariable
+Push "CopyFile"
+DefineFunction2 "", 2, 4, false, true, true, false, true, false, true, false, false, 3, "file1", 2, "file2" {
+Push register1, "File", register2
+SetMember
+Push 0.0, register1, "LoadFile"
+CallMethod
+Pop
+Push register1, "File", register3
+SetMember
+Push 0.0, register1, "SaveFile"
+CallMethod
+Pop
+Push "green", "File ", register3
+Add2
+Push " is now a duplicate of File "
+Add2
+Push register2
+Add2
+Push "."
+Add2
+Push 2, register1, "m"
+GetMember
+Push "Message"
+CallMethod
+Pop
+Push 0.0, register1, "CalculateFilesInfo"
+CallMethod
+Pop
+Push 0.0, register1, "LoadFile"
+CallMethod
+Pop
+}
+SetMember
+Push "_root"
+GetVariable
+Push "savedfiles", "SuperMarioSunshine128SavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileExists"
+GetMember
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc4e6c
+Pop
+Push "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileExists"
+GetMember
+Push true
+StrictEquals
+Not
+loc4e6c:Not
+If loc4ea3
+Push 0.0, "_root"
+GetVariable
+Push "DeleteFile"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "DeleteHighScores"
+CallMethod
+Pop
+Jump loc519c
+loc4ea3:Push "_root"
+GetVariable
+Push "FileAStar", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileAStar"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileBStar", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBStar"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileCStar", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCStar"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileDStar", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDStar"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileABowserKey1", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey1"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileBBowserKey1", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey1"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileCBowserKey1", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey1"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileDBowserKey1", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey1"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileABowserKey2", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey2"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileBBowserKey2", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey2"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileCBowserKey2", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey2"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileDBowserKey2", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey2"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileABowserKey3", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileABowserKey3"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileBBowserKey3", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileBBowserKey3"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileCBowserKey3", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileCBowserKey3"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "FileDBowserKey3", "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "FileDBowserKey3"
+GetMember
+Push 1, "deepObjectCopy"
+CallFunction
+SetMember
+Push "_root"
+GetVariable
+Push "savedfiles"
+GetMember
+Push "data"
+GetMember
+Push "RecordCoin1"
+GetMember
+Push undefined
+Equals2
+Not
+If loc519c
+Push 0.0, "_root"
+GetVariable
+Push "DeleteHighScores"
+CallMethod
+Pop
+loc519c:Push 0.0, 1, "_root"
+GetVariable
+Push "LoadLDCourse"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CalculateStars"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", 1
+SetVariable
+Push register1, "TotalStars", 0.0
+SetMember
+loc51e9:Push register1, "Star"
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc523c
+Push register1, "Star"
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc522d
+Push register1, "TotalStars", register1, "TotalStars"
+GetMember
+Increment
+SetMember
+loc522d:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc51e9
+loc523c:Push register1, "CheatAllShines"
+GetMember
+Push true
+Equals2
+Not
+If loc525d
+Push register1, "TotalStars", 64
+SetMember
+}
+loc525d:SetMember
+Push "_root"
+GetVariable
+Push "CalculateStarCoins"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", 1
+SetVariable
+Push register1, "TotalStarCoins", 0.0
+SetMember
+loc5290:Push register1, "StarCoin"
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc52e3
+Push register1, "StarCoin"
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc52d4
+Push register1, "TotalStarCoins", register1, "TotalStarCoins"
+GetMember
+Increment
+SetMember
+loc52d4:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc5290
+loc52e3:Push register1, "CheatAllShines"
+GetMember
+Push true
+Equals2
+Not
+If loc5304
+Push register1, "TotalStarCoins", 64
+SetMember
+}
+loc5304:SetMember
+Push "_root"
+GetVariable
+Push "CalculateFilesInfo"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "MaxStarCoins", 0.0
+SetMember
+Push "i", 0.0
+SetVariable
+loc533b:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc555d
+Push "i"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc5371
+Push "file", "A"
+SetVariable
+loc5371:Push "i"
+GetVariable
+Push 1
+Equals2
+Not
+If loc538e
+Push "file", "B"
+SetVariable
+loc538e:Push "i"
+GetVariable
+Push 2
+Equals2
+Not
+If loc53ab
+Push "file", "C"
+SetVariable
+loc53ab:Push "i"
+GetVariable
+Push 3
+Equals2
+Not
+If loc53c8
+Push "file", "D"
+SetVariable
+loc53c8:Push "count", 1
+SetVariable
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStars"
+Add2
+Push 0.0
+SetMember
+loc53f1:Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc546f
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "Star"
+Add2
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc5460
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStars"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Increment
+SetMember
+loc5460:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc53f1
+loc546f:Push "count", 1
+SetVariable
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStarCoins"
+Add2
+Push 0.0
+SetMember
+loc5498:Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc5516
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "StarCoin"
+Add2
+GetMember
+Push "count"
+GetVariable
+GetMember
+Push true
+Equals2
+Not
+If loc5507
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStarCoins"
+Add2
+Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStarCoins"
+Add2
+GetMember
+Increment
+SetMember
+loc5507:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Jump loc5498
+loc5516:Push register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStarCoins"
+Add2
+GetMember
+Push register1, "MaxStarCoins"
+GetMember
+Greater
+Not
+If loc554e
+Push register1, "MaxStarCoins", register1, "File", "file"
+GetVariable
+Add2
+Push "TotalStarCoins"
+Add2
+GetMember
+SetMember
+loc554e:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc533b
+loc555d:Push register1, "MaxStarCoins"
+GetMember
+Trace
+}
+SetMember
+Push "_root"
+GetVariable
+Push "SaveLDCourse"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "num" {
+Push register1, "LDsavedfiles", "SuperMario63LDSavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "Tiles"
+Add2
+Push register1, "TileArray"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "GridX"
+Add2
+Push register1, "GridXSize"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "GridY"
+Add2
+Push register1, "GridYSize"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "Items"
+Add2
+Push register1, "LDItemArray"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "BG"
+Add2
+Push register1, "LDCourseBG"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "Music"
+Add2
+Push register1, "LDMusic"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", register2
+Add2
+Push "Name"
+Add2
+Push register1, "LDCourseName"
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push "i", 1
+SetVariable
+loc56af:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc587e
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Tiles"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Tiles"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "GridY"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridY"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Items"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Items"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "BG"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "BG"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Music"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Music"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Name"
+Add2
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Name"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc56af
+}
+loc587e:SetMember
+Push "_root"
+GetVariable
+Push "LoadLDCourse"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "num" {
+Push register1, "LDsavedfiles", "SuperMario63LDSavedFile", 1, "SharedObject"
+GetVariable
+Push "getLocal"
+CallMethod
+SetMember
+Push "i", 1
+SetVariable
+loc58bd:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc5a8c
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Tiles"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Tiles"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridY"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "GridY"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Items"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Items"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "BG"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "BG"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Music"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Music"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Name"
+Add2
+Push register1, "LDsavedfiles"
+GetMember
+Push "data"
+GetMember
+Push "level", "i"
+GetVariable
+Add2
+Push "Name"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc58bd
+loc5a8c:Push register2, 0.0
+StrictEquals
+Not
+Not
+If loc5bdc
+Push register1, "TileArray", register1, "level", register2
+Add2
+Push "Tiles"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "GridXSize", register1, "level", register2
+Add2
+Push "GridX"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "GridYSize", register1, "level", register2
+Add2
+Push "GridY"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDItemArray", register1, "level", register2
+Add2
+Push "Items"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDCourseBG", register1, "level", register2
+Add2
+Push "BG"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDMusic", register1, "level", register2
+Add2
+Push "Music"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "LDCourseName", register1, "level", register2
+Add2
+Push "Name"
+Add2
+GetMember
+Push 1, register1, "deepObjectCopy"
+CallMethod
+SetMember
+Push register1, "TileArray"
+GetMember
+Push undefined
+Equals2
+PushDuplicate
+If loc5bbf
+Pop
+Push register1, "GridXSize"
+GetMember
+ToNumber
+Push 1, "isNaN"
+CallFunction
+loc5bbf:Not
+If loc5bd7
+Push 0.0, register1, "EraseLevel"
+CallMethod
+Pop
+loc5bd7:Jump loc5cbe
+loc5bdc:Push "i", 1
+SetVariable
+loc5be7:Push "i"
+GetVariable
+Push 4
+Less2
+Not
+If loc5cbe
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Tiles"
+Add2
+GetMember
+Push undefined
+Equals2
+PushDuplicate
+If loc5c38
+Pop
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+GetMember
+ToNumber
+Push 1, "isNaN"
+CallFunction
+loc5c38:Not
+If loc5caf
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "Name"
+Add2
+Push "Untitled ", "i"
+GetVariable
+Add2
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridX"
+Add2
+Push 0.0
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "GridY"
+Add2
+Push 0.0
+SetMember
+Push register1, "level", "i"
+GetVariable
+Add2
+Push "BG"
+Add2
+Push 1
+SetMember
+loc5caf:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc5be7
+}
+loc5cbe:SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray", 0.0
+InitArray
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray", 0.0
+InitArray
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 0.0, "No Star Selected"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 0.0, "You are within the Castle Grounds"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 1, "Battle with King Bob-omb"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 1, "In this land, Goomba\'s and Bob-Ombs have always been rivals.  Ontop of Mount Bob-Omb, the King awaits any challenger, however, Goomba\'s have never proved strong enough.  Are you willing enough to risk a Battle with King Bob-Omb?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 2, "Island in the Sky"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 2, "Theres an island in the sky; journey upwards, past turbulent winds, past flying koopas, past even a butterfly(!!!), to reach the Floating Island in the Sky"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 3, "The Five Silver Stars"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 3, "Sometimes, a Shine Sprite can break down into 5 Silver Stars and get scattered throughout the land.  You\'ll have to collect all 5 fragments, to recover it..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 4, "Collect the 8 Red Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 4, "For some unknown reason, when 8 different Red Coins come together, a Shine Sprite is formed...  Nobody understands why, but it works, so take advantage of it."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 5, "The Secret of the Mountain"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 5, "Do I know where the Secret of the Mountain is?  Well, that\'s a Secret, in fact, it\'s so much a secret, that wheterh or not I know it is also a secret!  By the way, this discussion is also to be kept secret... Understand?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 6, "The Snowmans Head"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 6, "Snowman\'s Land, as you can tell by the name, is named after the giant Snowman here.  On such an important landmark must lie a Shine Sprite."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 7, "The Iceblock Maze"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 7, "To the East of Snowman\'s Land sits a majestic scuplture of ice..  But wait!!  There\'s a Shine Sprite in it!!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 8, "Chief Chilly"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 8, "Near the Iceblock Maze, Chief Chilly awaits anyone who darse challenge him..  Who knows, maybe the reward for beating him is a Shine Sprite."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 9, "Red-Coins of the Summit and Skies"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 9, "Somehwere above us floats those 8 maroonish coins.  If you collect all of them, then a Shine Sprite appears."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 10, "The Secret of the Igloo"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 10, "Buried deep in the upper mountains of Snowman\'s Land lies an Igloo;  it may be small on the outside, but inside, ... well, that\'s a secret."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 11, "The Underground Lake"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 11, "Find the pool hidden in Hazy Maze Cave and recover the Shine Sprite."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 12, "The Deadly Toxic Maze"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 12, "Located under the Side Room, there exists a Maze so Toxic, no non-metallic creature could survive.  "
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 13, "The Caged Shine Sprite"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 13, "Maybe there\'s a way into that cage (perhaps from above)."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 14, "Excavating the 8 Red Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 14, "Search high and low for these hidden red coins."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 15, "The Secret of the Lake"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 15, "There must be a way to <i>Stomp</i> underwater, but how?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 16, "Big Boo\'s Balcony"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 16, "I heard that Big Boo always keeps a Shine Sprite up on his balcony...  If only all those doors weren\'t locked, then you\'d be able to reach the top easily!  Oh wait, even with the doors unlocked, it\'ll still be a challenge..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 17, "\'Switch\' to the Secret Room"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 17, "Get a Grip!  This ghostly Shine Sprite has been gobbled up by the Ghost\'s secret room.  By getting to the Ghostly Golden and Ghostly Green switches, by golly, you might get the garment, but be on the guard from the gruesome ghosts."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 18, "Basement Shine Sprite"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 18, "Travel to the empty Basement and collect the lonely Shine Sprite there...  Don\'t worry about finding that poor thing, it\'s just sitting out there in the open... It\'s not as if it\'s a trap or anything..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 19, "Hunting for Red-Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 19, "Find the Hidden 8 Red-Coins in the Mansion"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 20, "The Secret of the Library"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 20, "The Library floats above your head in the Main Room... Just imagine what awaits inside it."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 21, "The Bully\'s Tower"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 21, "The Bully-Toad War (abbreviated as: B.T.W.) is reaching it\'s climax!  The Blue Toad\'s now have the key to victory, but can you help them achieve it?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 22, "Into the Volcano"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 22, "The Volcano has been rather volatile recently, perhaps due to a Shine Sprite?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 23, "The Lava Wheel"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 23, "The Toad\'s Lava-Wheel, which power\'s their Lava Castle, appears to have Silver Stars in it!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 24, "Red-Hot Red-Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 24, "Around <i>the Steps</i> lie 8 Red Coins,  but can you even touch them without burning yourself?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 25, "The Secret of the Fortress"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 25, "A Secret passage lies hidden inside the Blue Toad\'s Fortress... if only you could find it.."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 26, "Scale the Mountain"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 26, "Here in Tall Tall Mountain, anyone who can climb all the way to the top deserves a reward.  Your reward... is a Shine Sprite..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 27, "Silver Stars in the Skies"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 27, "It\'s Silver, it\'s in a Star shape, and it\'s in the Sky!  Yay!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 28, "Blast off to the Lonely Mushroom"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 28, "Utilize the prowess of thus Cannon to facilitate one\'s approach upon the golden disk awaiting atop mycelium."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 29, "The Red Coins of the Mountain"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 29, "Go to the right and explore that sliver of mountainistic mountainside!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 30, "The Secret of the Mountainside"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 30, "The Secret to Tall Tall Mountain... remains hidden near a Waterfall.  search around there and maybe you\'ll find it."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 31, "Cruiser Crossin\' the Rainbow"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 31, "Ride the magic rainbow carpets all the way to beautiful blue sky and across fluffy clouds of cotton candy and golden concoctions of sweet riches to the magical floating ship in the sky!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 32, "Tricky Triangles"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 32, "Whoever said math can\'t hurt is dead wrong;  these Triangles will flip, murder, squish, rotate, bite and scratch you until you\'re dead!  Well, maybe not all of those, but you get the idea..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 33, "The Floating Mansion in the Sky"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 33, "For some reason, an old, cranky rich geezer decided to buy a giant floating house,  and he\'s left a Shine Sprite in there."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 34, "The Maze of Red Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 34, "OMG!  To the left is a Huge Maze!!  This gonna be so impossible!!  There are enemies, moving platforms, and -- Oh No -- Dead Ends!!!   AHHH!!!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 35, "The Secret of the Triangle Tower"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 35, "That Blue-Brick tower t0 the right has a small ledge full of secrets, but it\'s too high to reach without Rocket Fludd..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 36, "The Final Battle"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 36, "................It\'s Bowser\'s Castle.......   And it\'s freakin\' huge!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 37, "Bowser\'s Castle Red-Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 37, ""
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 38, "The 16 Star Coin Prize"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 38, ""
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 39, "Mushroom Kingdom"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 39, "This is Super Mario 63\'s Tutorial"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 40, "Bowser\'s Trap"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 40, "This is it!  Go and save the Princess from Bowser!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 41, "Mushroom Kingdom 2"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 41, "The outskirts of the Mushroom Kingdom (also known here as Tutorial #2)"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 42, "Bowser\'s Second Trap"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 42, ".......... Bowser definitely didn\'t construct all of this just to stall you...  In fact, this Fortress looks hundreds of years old.........  But if Bowser didn\'t make this..........  then <i>who</i> made it?.......  And <i>why</i>?......."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 43, "The 48 Star Coin Prize"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 43, ""
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 44, "The Secret of the Mushroom"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 44, "Gotta Catch \'em all! 1-Up Mushroom!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 45, "The Tidal Isles"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 45, "These tropical islands in the middle of the ocean are constantly battered with waves... be careful not to be swept away."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 46, "Jolly Roger Bay"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 46, "Collect all of those 8 red coins!"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 47, "Frosty Fludd"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 47, "Even though Turbo Fludd is cold, it still runs at Turbo Speed."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 48, "Secret of the Sky"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 48, "Welcome to the windswept, grassy hills of the Secret of the Sky!  Eight Red Coins can be found along here, and in the sky above.  Be sure to find them all."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 49, "Thwomp\'s Castle"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 49, "\"Hey you Goomba!  Can you move under me? Good; just a little more to the right; little more, perfect...... SMASH!!  Mwahaha!\""
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 50, "Peach\'s Garden"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 50, "Isn\'t just so lovely here in Peach\'s Garden?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 51, "Kamek\'s Castle"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 51, "So this is where Kamek lives;  It seems kind of small compared to how important Kamek is to Bowser..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 52, "The Cave of Empuzzlement"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 52, "Be careful, this labryinth of Locked Cannons, Metal Blocks, Invisible Walls, Floating Platforms, Rocket Fludd, and Turbo Fludd will twist and mutilate your mind beyond sanity."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 53, "The Magma Maze"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 53, "Somewhere in these molten caverns, ther lies an oasis of Water (and a Shine Sprite)."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 54, "A Galaxy of Stars"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 54, "Collect the five Silver Stars around this Galaxy;  from sunken in floating seas, spinning within planet\'s cores, to locked inside castles. "
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 55, "Inside the Pyramid"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 55, "The Ancent Pyramid of Shifting Sand Land is the burial site of the Koopa Pharoah, Yuuzgonadai."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 56, "Trekking for 8 Red-Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 56, "Some of the Red Coins are cursed, so that you\'ll need some Ancient Magic to reach some of them..."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 57, "Shining Atop the Ancient Pyramid"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 57, "The Shine Sprite glows brightly from on top of the Pyramid, but how to get there?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 58, "The Top of the Town"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 58, "Wet-Dry World is called Wet-Dry World for a reason, use that to reach the top."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 59, "Red Coins in the Underwater City"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 59, "A Long time ago, Wet-Dry World suffered from Global Warming, and the lower City sunk from rising water-levels.  Using the Cannon, find the lost city and the Red-Coins inside it."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 60, "The 5 Secrets of the Shallows and Sky"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 60, "Five Silver Stars are hidden around this place... Now to find them...."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 61, "The Top of the Clock"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 61, "Make your way across this wacky world of Chronoic Chaos."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 62, "The Flippin\' Red Coins"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 62, "Red Coins can be tricky, but did you know that they can actually flip you off (the platform)?"
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 63, "The Pit of the Pendelums"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 63, "Swing across along the Giant Pendelums to reach this Shine Sprite."
+SetMember
+Push "_root"
+GetVariable
+Push "StarNameArray"
+GetMember
+Push 64, "The Secret of the Shine Sprites"
+SetMember
+Push "_root"
+GetVariable
+Push "StarDescArray"
+GetMember
+Push 64, ""
+SetMember
+Push "_root"
+GetVariable
+Push "Restartcoins"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "coindata1-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata1-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata1-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata1-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata1-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata2-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata2-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata2-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata2-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-6", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-7", "", 1
+InitArray
+SetMember
+Push register1, "coindata3-8", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-6", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-7", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-8", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-9", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-10", "", 1
+InitArray
+SetMember
+Push register1, "coindata4-11", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-6", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-7", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-8", "", 1
+InitArray
+SetMember
+Push register1, "coindata5-9", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata6-6", "", 1
+InitArray
+SetMember
+Push register1, "coindata7-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata7-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata7-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata7-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata7-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-4", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-5", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-6", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-7", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-8", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-9", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-10", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-11", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-12", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-13", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-14", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-15", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-16", "", 1
+InitArray
+SetMember
+Push register1, "coindataBC-1", "", 1
+InitArray
+SetMember
+Push register1, "coindataBC-2", "", 1
+InitArray
+SetMember
+Push register1, "coindataBC-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E1-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E1-1-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E1-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E1-2-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E2-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E2-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E5-1", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E5-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata8-E5-3", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-01", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-02", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-03", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-03-D", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-03-2", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-04", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-05", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-06", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-07", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-08", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-09", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-10", "", 1
+InitArray
+SetMember
+Push register1, "coindata9-11", "", 1
+InitArray
+SetMember
+Push register1, "coindataM1-1", "", 1
+InitArray
+SetMember
+Push register1, "coindataM1-2", "", 1
+InitArray
+SetMember
+Push register1, "coindataM2-1", "", 1
+InitArray
+SetMember
+Push register1, "coindataM2-2", "", 1
+InitArray
+SetMember
+Push register1, "coindataM2-3", "", 1
+InitArray
+SetMember
+Push register1, "coindataM3-1", "", 1
+InitArray
+SetMember
+Push register1, "coindataM3-2", "", 1
+InitArray
+SetMember
+Push register1, "coindataM3-3", "", 1
+InitArray
+SetMember
+Push register1, "coindataC-1", "", 1
+InitArray
+SetMember
+Push register1, "coindataC-2-2", "", 1
+InitArray
+SetMember
+Push register1, "coindataC-4-SC1", "", 1
+InitArray
+SetMember
+Push register1, "coindataLevelDesigner", "", 1
+InitArray
+SetMember
+Push register1, "LDhighestcoinrestart"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc6fd5
+Push "i", 0.0, register1, "LDhighestcoinrestart"
+GetMember
+Subtract
+Push 1
+Subtract
+SetVariable
+loc6f8f:Push "i"
+GetVariable
+Push register1, "LDhighestcoinrestart"
+GetMember
+Push 1
+Add2
+Less2
+Not
+If loc6fd5
+Push register1, "coindataLevelDesigner", "i"
+GetVariable
+Add2
+Push "", 1
+InitArray
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc6f8f
+loc6fd5:Push register1, "coindataLevel1", "", 1
+InitArray
+SetMember
+Push register1, "hpcoincount", 0.0
+SetMember
+Push register1, "coincount", 0.0
+SetMember
+Push register1, "Coins", 0.0
+SetMember
+Push register1, "RedCoins", 0.0
+SetMember
+Push register1, "SilverStars", 0.0
+SetMember
+Push register1, "Invincible", false
+SetMember
+Push register1, "Metal", false
+SetMember
+Push register1, "Invisible", false
+SetMember
+Push register1, "WingCap", false
+SetMember
+Push register1, "PowerTimer", 0.0
+SetMember
+Push register1, "SaveFluddH", false
+SetMember
+Push register1, "SaveFluddR", false
+SetMember
+Push register1, "SaveFluddT", false
+SetMember
+Push register1, "CharHP", 8
+SetMember
+Push register1, "WaterHP", 8
+SetMember
+}
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "Restartcoins"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "RestartFludd"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "SaveFluddH", false
+SetMember
+Push register1, "SaveFluddR", false
+SetMember
+Push register1, "SaveFluddT", false
+SetMember
+Push register1, "Fluddpow", ""
+SetMember
+}
+SetMember

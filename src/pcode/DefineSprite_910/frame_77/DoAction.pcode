@@ -1,0 +1,22 @@
+ConstantPool "_root", "StopBGsong", "4-1Music", "PlayBGSong", "SongRepeat"
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "4-1Music"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "PlayBGSong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "SongRepeat", "_root"
+GetVariable
+Push "4-1Music"
+GetMember
+SetMember

@@ -1,0 +1,22 @@
+ConstantPool "saveY", "saveX", "_root", "playingcourse", "ReviveMario", "this", "removeMovieClip"
+Push "saveY"
+GetVariable
+Push "saveX"
+GetVariable
+Push "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Push 3, "_root"
+GetVariable
+Push "ReviveMario"
+CallMethod
+Pop
+Push "this"
+GetVariable
+Push 1, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Stop

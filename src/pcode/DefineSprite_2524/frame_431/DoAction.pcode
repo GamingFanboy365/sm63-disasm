@@ -1,0 +1,20 @@
+ConstantPool "_parent", "Mood", "WakeUp", "Sad", "ChangeFrame"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "Mood"
+GetMember
+Push "WakeUp"
+Equals2
+Not
+If loc005b
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "Mood", "Sad"
+SetMember
+loc005b:Push 0.0, "ChangeFrame"
+CallFunction
+Pop

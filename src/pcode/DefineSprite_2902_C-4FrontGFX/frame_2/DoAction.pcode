@@ -1,0 +1,79 @@
+ConstantPool "s", "_xscale", "_root", "TotalStars", "_yscale", "_alpha", "st", "Star", "Course", "BackGFX"
+Push "s"
+GetVariable
+Push "_xscale", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 100
+Multiply
+Push 64
+Divide
+SetMember
+Push "s"
+GetVariable
+Push "_yscale", "s"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "s"
+GetVariable
+Push "_alpha", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 75
+Multiply
+Push 64
+Divide
+Push 25
+Add2
+SetMember
+Push "st"
+GetVariable
+Push "_xscale", "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 2
+Divide
+Push 68
+Add2
+SetMember
+Push "st"
+GetVariable
+Push "_yscale", "st"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push false
+Equals2
+Not
+If loc0160
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "s"
+GetMember
+Push "_alpha", 0.0
+SetMember
+Push "s"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "st"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+loc0160:Stop

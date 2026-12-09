@@ -1,0 +1,4 @@
+Push "", 2, 100
+SetProperty
+Push "scale", 1.5
+SetVariable

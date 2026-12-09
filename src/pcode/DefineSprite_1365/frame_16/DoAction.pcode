@@ -1,0 +1,174 @@
+ConstantPool "_root", "WaterAmount", "Power", "Course", "Char", "yspeed", "RocketBlast", "Math", "max", "min", "onEnterFrame", "Water", "lockon", "Key", "isDown", "xspeed", "_rotation", "chargeframe"
+Play
+Push "_root"
+GetVariable
+Push "WaterAmount", "_root"
+GetVariable
+Push "WaterAmount"
+GetMember
+Push 500
+Subtract
+SetMember
+Push "_root"
+GetVariable
+Push "Power", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.0, "_root"
+GetVariable
+Push "RocketBlast"
+GetMember
+Subtract
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Power", 0.0
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "RocketBlast"
+GetMember
+Push 50
+Divide
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "Water"
+GetMember
+Push true
+Equals2
+Not
+If loc01fe
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "RocketBlast"
+GetMember
+Push 45
+Divide
+Subtract
+SetMember
+loc01fe:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "lockon", false
+SetMember
+Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc0290
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.7
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation"
+GetMember
+Push 5
+Add2
+SetMember
+loc0290:Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc030c
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.7
+Subtract
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation"
+GetMember
+Push 5
+Subtract
+SetMember
+loc030c:Push register2, "chargeframe", 0.0
+SetMember
+}
+SetVariable

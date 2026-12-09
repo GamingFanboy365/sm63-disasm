@@ -1,0 +1,9 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push 0.0, register1, "ZoomoutCam"
+CallMethod
+Pop
+}
+SetVariable

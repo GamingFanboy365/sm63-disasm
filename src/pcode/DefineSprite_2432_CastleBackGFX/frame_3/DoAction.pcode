@@ -1,0 +1,392 @@
+ConstantPool "_root", "warpframe", "bnum", "bcount", "btype", "getNextHighestDepth", "birdsound", "this", "createEmptyMovieClip", "onEnterFrame", "color", "TotalStars", "Math", "round", "CheatCastleRestore", "oldcolor", "abs", "color2", "colorTrans", "ra", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "myColor", "setTransform", "birdvolume", "Sound", "Birdy", "attachSound", "start", "MarioVolume", "setVolume", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "Star", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "warp2", "_x", "screensizeX", "_y", "screensizeY", "lefttransition", "attachMovie", "righttransition", "8-E1-2-2", "lefttransition2", "changecourse", "Fluddpow", "", "Restartcoins", "K-1", "righttransition2"
+Stop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "bnum", 30
+RandomNumber
+Push 30
+Add2
+SetVariable
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "birdsound", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 13, false, true, true, false, true, false, false, true, false {
+Push "color", "color"
+GetVariable
+Push register2, "TotalStars"
+GetMember
+Push 1.5
+Multiply
+Push 25
+Add2
+Push "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 7
+Divide
+Add2
+SetVariable
+Push register2, "CheatCastleRestore"
+GetMember
+Push true
+Equals2
+Not
+If loc0310
+Push "color", 100
+SetVariable
+loc0310:Push "color"
+GetVariable
+Push 100
+Greater
+Not
+If loc0362
+Push "oldcolor", "color"
+GetVariable
+SetVariable
+Push "color", "color"
+GetVariable
+Push 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 2.5
+Multiply
+Add2
+SetVariable
+loc0362:Push "color2", 100, "color"
+GetVariable
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "colorTrans", "ra", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "rb", 0.0, "ga", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "gb", 0.0, "ba", "color"
+GetVariable
+Push 0.5
+Multiply
+Push 50
+Add2
+Push "color2"
+GetVariable
+Push 3
+Divide
+Subtract
+Push "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "color"
+GetVariable
+Push 100
+Greater
+Not
+If loc0481
+Push "color", "oldcolor"
+GetVariable
+SetVariable
+loc0481:Push register2, "TotalStars"
+GetMember
+Push 20
+Greater
+Not
+If loc0585
+Push "birdvolume", 1
+SetVariable
+Push "bcount", "bcount"
+GetVariable
+Increment
+SetVariable
+Push "bcount"
+GetVariable
+Push "bnum"
+GetVariable
+Greater
+Not
+If loc0585
+Push "birdsound", register1, 1, "Sound"
+NewObject
+SetVariable
+Push "Birdy", "btype"
+GetVariable
+Add2
+Push 1, "birdsound"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "birdsound"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push "birdvolume"
+GetVariable
+Multiply
+Push 1, "birdsound"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "bcount", 0.0
+SetVariable
+Push "btype", 6
+RandomNumber
+Push 1
+Add2
+SetVariable
+Push "bnum", 50
+RandomNumber
+Push 73, register2, "TotalStars"
+GetMember
+Subtract
+Add2
+SetVariable
+loc0585:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc05d1
+Pop
+Push register2, "Star"
+GetMember
+Push 39
+GetMember
+Push true
+Equals2
+loc05d1:Not
+If loc0650
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc0650:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp2"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc06fc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 2
+SetVariable
+loc06fc:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc071e
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc071e:Not
+If loc081e
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc079d
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc079d:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0816
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "righttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "righttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0816:Push "warp", false
+SetVariable
+loc081e:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc08d8
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc086f
+Push true, -783, 964, -783, 964, "8-E1-2-2", "lefttransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+loc086f:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc08d8
+Push register2, "Fluddpow", ""
+SetMember
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push true, 0.0, 0.0, 0.0, 0.0, "K-1", "righttransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+}
+loc08d8:SetVariable

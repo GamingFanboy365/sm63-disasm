@@ -1,0 +1,8 @@
+Push "side", "Right"
+SetVariable
+Push "Xpower", 20
+SetVariable
+Push "Ypower", 30
+SetVariable
+Push "cannonsetup", true
+SetVariable

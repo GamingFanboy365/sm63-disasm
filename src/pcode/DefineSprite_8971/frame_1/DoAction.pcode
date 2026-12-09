@@ -1,0 +1,162 @@
+ConstantPool "widt", "heigh", "greyness", "aa", "_alpha", "onEnterFrame", "oldframe", "frame", "M", "frontwindow", "swapDepths", "bg", "_width", "_height", "OEF", "_ymouse", "_xmouse", "hitTest", "MenuAccess", "ma", "onMouseDown", "getDepth"
+Push "widt", 250
+SetVariable
+Push "heigh", 210
+SetVariable
+Push "greyness"
+GetVariable
+Push "aa", 0.0
+SetMember
+Push "greyness"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "oldframe"
+GetVariable
+Push "frame"
+GetVariable
+StrictEquals
+Not
+Not
+If loc0166
+Push "frame"
+GetVariable
+GotoFrame2 false, false
+Push "oldframe", "frame"
+GetVariable
+SetVariable
+Push register2, "M"
+GetMember
+Push "frontwindow"
+GetMember
+Push 1, register1, "swapDepths"
+CallMethod
+Pop
+Push "greyness"
+GetVariable
+Push "aa", 0.0
+SetMember
+Push "greyness"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+loc0166:Push "bg"
+GetVariable
+Push "_width", "widt"
+GetVariable
+SetMember
+Push "bg"
+GetVariable
+Push "_height", "heigh"
+GetVariable
+SetMember
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push "greyness"
+GetVariable
+Push "_alpha", "greyness"
+GetVariable
+Push "_alpha"
+GetMember
+Push "greyness"
+GetVariable
+Push "aa"
+GetMember
+Push "greyness"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0202
+Pop
+Push register2, "MenuAccess"
+GetMember
+Push true
+StrictEquals
+Not
+loc0202:Not
+If loc021f
+Push register2, "MenuAccess", true
+SetMember
+Push "ma", true
+SetVariable
+Jump loc026b
+loc021f:Push "ma"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0253
+Pop
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+loc0253:Not
+If loc026b
+Push "ma", false
+SetVariable
+Push register2, "MenuAccess", false
+SetMember
+}
+loc026b:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc02fe
+Push "greyness"
+GetVariable
+Push "aa", 0.0
+SetMember
+Push 0.0, register1, "getDepth"
+CallMethod
+Push register2, "M"
+GetMember
+Push "frontwindow"
+GetMember
+StrictEquals
+Not
+Not
+If loc02f9
+Push register2, "M"
+GetMember
+Push "frontwindow"
+GetMember
+Push 1, register1, "swapDepths"
+CallMethod
+Pop
+loc02f9:Jump loc030f
+loc02fe:Push "greyness"
+GetVariable
+Push "aa", 100
+SetMember
+}
+loc030f:SetVariable
+Push "frame", undefined
+SetVariable
+Stop

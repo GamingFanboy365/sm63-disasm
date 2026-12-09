@@ -1,0 +1,65 @@
+ConstantPool "restartvar", "onEnterFrame", "restart", "rot", "", "LDItemArray", "num", "Spinning PL Animate"
+Push "restartvar", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "restartvar"
+GetVariable
+Push true
+Equals2
+Not
+If loc00ed
+Push 0.0, "restart"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "rot", "rot"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "", 10, register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+Push "rot"
+GetVariable
+Push register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Multiply
+Add2
+SetProperty
+}
+SetVariable
+loc00ed:Push "restartvar", true
+SetVariable
+}
+SetVariable
+Push "restart"
+DefineFunction "", 0 {
+Push "num"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc013e
+Push "Spinning PL Animate"
+Trace
+Push "rot", 0.0
+SetVariable
+Push "", 10, 0.0
+SetProperty
+}
+loc013e:SetVariable

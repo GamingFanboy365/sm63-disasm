@@ -1,0 +1,252 @@
+ConstantPool "min", "max", "onEnterFrame", "greyness", "aa", "blocktype", "tri1", "_alpha", "tri2", "_ymouse", "_xmouse", "hitTest", "sc", "_xscale", "_yscale", "onMouseDown", "fra"
+Push "min", 1
+SetVariable
+Push "max", 9
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register2, "greyness"
+GetMember
+Push "aa"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc0339
+Push register2, "blocktype"
+GetMember
+Push "min"
+GetVariable
+Equals2
+Not
+If loc0112
+Push "tri1"
+GetVariable
+Push "_alpha", "tri1"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "tri1"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc0143
+loc0112:Push "tri1"
+GetVariable
+Push "_alpha", "tri1"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "tri1"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc0143:Push register2, "blocktype"
+GetMember
+Push "max"
+GetVariable
+Equals2
+Not
+If loc0192
+Push "tri2"
+GetVariable
+Push "_alpha", "tri2"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "tri2"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc01c3
+loc0192:Push "tri2"
+GetVariable
+Push "_alpha", "tri2"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "tri2"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc01c3:Push false, register1, "_ymouse"
+GetMember
+Push register1, "_xmouse"
+GetMember
+Push 3, "tri1"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0204
+Pop
+Push "tri1"
+GetVariable
+Push "_alpha"
+GetMember
+Push 99
+Less2
+Not
+loc0204:Not
+If loc0220
+Push "tri1"
+GetVariable
+Push "sc", 130
+SetMember
+Jump loc0231
+loc0220:Push "tri1"
+GetVariable
+Push "sc", 100
+SetMember
+loc0231:Push "tri1"
+GetVariable
+Push "_xscale", "tri1"
+GetVariable
+Push "_xscale"
+GetMember
+Push "tri1"
+GetVariable
+Push "sc"
+GetMember
+Push "tri1"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push "tri1"
+GetVariable
+Push "_yscale", "tri1"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push false, register1, "_ymouse"
+GetMember
+Push register1, "_xmouse"
+GetMember
+Push 3, "tri2"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc02bf
+Pop
+Push "tri2"
+GetVariable
+Push "_alpha"
+GetMember
+Push 99
+Less2
+Not
+loc02bf:Not
+If loc02db
+Push "tri2"
+GetVariable
+Push "sc", 130
+SetMember
+Jump loc02ec
+loc02db:Push "tri2"
+GetVariable
+Push "sc", 100
+SetMember
+loc02ec:Push "tri2"
+GetVariable
+Push "_xscale", "tri2"
+GetVariable
+Push "_xscale"
+GetMember
+Push "tri2"
+GetVariable
+Push "sc"
+GetMember
+Push "tri2"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push "tri2"
+GetVariable
+Push "_yscale", "tri2"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+}
+loc0339:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "tri2"
+GetVariable
+Push "sc"
+GetMember
+Push 130
+Equals2
+PushDuplicate
+Not
+If loc0376
+Pop
+Push register1, "fra"
+GetMember
+Push "max"
+GetVariable
+Less2
+loc0376:Not
+If loc038f
+Push register1, "fra", register1, "fra"
+GetMember
+Increment
+SetMember
+Jump loc03cf
+loc038f:Push "tri1"
+GetVariable
+Push "sc"
+GetMember
+Push 130
+Equals2
+PushDuplicate
+Not
+If loc03bb
+Pop
+Push register1, "fra"
+GetMember
+Push "min"
+GetVariable
+Greater
+loc03bb:Not
+If loc03cf
+Push register1, "fra", register1, "fra"
+GetMember
+Decrement
+SetMember
+}
+loc03cf:SetVariable

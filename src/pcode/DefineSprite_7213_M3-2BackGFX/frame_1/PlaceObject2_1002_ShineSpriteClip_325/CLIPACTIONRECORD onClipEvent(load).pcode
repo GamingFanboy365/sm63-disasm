@@ -1,0 +1,75 @@
+ConstantPool "invis", "starnum", "timecount", "_parent", "coincountnum", "_root", "coindata", "playingcourse", "", "coinnum"
+Push "invis", true
+SetVariable
+Push "starnum", 62
+SetVariable
+Push "timecount", 0.0
+SetVariable
+Push "_parent"
+GetVariable
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc00ab
+Push "_parent"
+GetVariable
+Push "coincountnum", 0.0
+SetMember
+Jump loc00c1
+loc00ab:Push "_parent"
+GetVariable
+Push "coincountnum", "_parent"
+GetVariable
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc00c1:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc0110
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc0110:Push "coinnum", "_parent"
+GetVariable
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+Not
+If loc0153
+Push "invis", false
+SetVariable
+loc0153:

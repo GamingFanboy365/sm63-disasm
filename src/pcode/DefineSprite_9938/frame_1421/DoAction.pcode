@@ -1,0 +1,79 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i></b> Your Castle mine, Princess!", "lastframeZ", "KeyZ", "randomnum", "onEnterFrame", "QuakeX", "QuakeY", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 3
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Bowser:</i></b> Your Castle mine, Princess!"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "randomnum", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "randomnum", "randomnum"
+GetVariable
+Push 10
+RandomNumber
+Push 3
+Add2
+Push 160
+Greater
+Add2
+StoreRegister 0
+SetVariable
+Push register0
+Not
+If loc0172
+Push "randomnum", 0.0
+SetVariable
+Push register1, "QuakeX", 10
+RandomNumber
+Push 5
+Subtract
+SetMember
+Push register1, "QuakeY", 10
+RandomNumber
+Push 5
+Subtract
+SetMember
+loc0172:Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc019e
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc019e:PushDuplicate
+Not
+If loc01b4
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc01b4:Not
+If loc01d6
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", 0.0, null
+CallFunction
+SetVariable
+Play
+loc01d6:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

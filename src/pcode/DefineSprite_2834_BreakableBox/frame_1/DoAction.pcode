@@ -1,0 +1,218 @@
+ConstantPool "blocknum", "stuffinside", "3coins", "reappear", "stuff", "gotoAndStop", "none", "_root", "Course", "coincountnum", "coindata", "playingcourse", "", "coinnum", "coincreatecount", "createCoins", "onEnterFrame", "PauseGame", "i", "b", "createCoin", "a"
+Push "blocknum"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00db
+Push "blocknum", 1
+SetVariable
+loc00db:Push "stuffinside"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00f4
+Push "stuffinside", "3coins"
+SetVariable
+loc00f4:Push "reappear"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc010d
+Push "reappear", true
+SetVariable
+loc010d:Push "stuffinside"
+GetVariable
+Push 1, "stuff"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "blocknum"
+GetVariable
+Push 1
+Equals2
+PushDuplicate
+If loc014a
+Pop
+Push "blocknum"
+GetVariable
+Push 4
+Equals2
+loc014a:Not
+If loc0164
+Push "none", 1, "stuff"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0164:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc01a1
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", 0.0
+SetMember
+Jump loc01c3
+loc01a1:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc01c3:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc0212
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc0212:Push "coinnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc0278
+Pop
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0278:Not
+If loc0292
+Push "none", 1, "stuff"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0292:Push "coincreatecount", 0.0
+SetVariable
+Push "createCoins"
+DefineFunction2 "", 2, 2, false, true, true, false, true, false, true, false, false, 0, "a", 0, "b" {
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0385
+Push "i", 0.0
+SetVariable
+loc02ea:Push "i"
+GetVariable
+Push "b"
+GetVariable
+Less2
+Not
+If loc033f
+Push 0.0, "createCoin"
+CallFunction
+Pop
+Push "coincreatecount", "coincreatecount"
+GetVariable
+Increment
+SetVariable
+Push "coincreatecount"
+GetVariable
+Push "a"
+GetVariable
+Less2
+Not
+Not
+If loc0330
+Jump loc033f
+loc0330:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc02ea
+loc033f:Push "coincreatecount"
+GetVariable
+Push "a"
+GetVariable
+Less2
+Not
+Not
+If loc037f
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc037d
+Play
+Jump loc037e
+loc037d:Stop
+}
+loc037e:SetVariable
+loc037f:Play
+Jump loc0386
+loc0385:Stop
+}
+loc0386:SetVariable
+}
+SetVariable

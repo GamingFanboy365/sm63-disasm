@@ -1,0 +1,58 @@
+ConstantPool "_root", "PauseGame", "playpause", "Start", "Course", "BackGFX", "fall0", "", "speed", "fallspeed"
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0077
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc0077:Not
+If loc0121
+Push "Start"
+GetVariable
+Push true
+Equals2
+Not
+If loc0121
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "fall0"
+GetMember
+Push "Start", true
+SetMember
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "fallspeed"
+GetVariable
+Add2
+SetProperty
+Push "fallspeed", "fallspeed"
+GetVariable
+Push 0.005
+Add2
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 0.4
+Subtract
+SetProperty
+loc0121:

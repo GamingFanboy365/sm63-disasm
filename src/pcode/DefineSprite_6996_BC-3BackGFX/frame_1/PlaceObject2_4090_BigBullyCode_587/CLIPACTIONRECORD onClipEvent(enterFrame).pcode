@@ -1,0 +1,19 @@
+ConstantPool "bounceto", "_root", "Course", "Char", "_x", "BackGFX"
+Push "bounceto", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetVariable

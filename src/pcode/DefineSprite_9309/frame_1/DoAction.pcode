@@ -1,0 +1,236 @@
+ConstantPool "camColor", "getTransform", "parentColor1", "setTransform", "parentColor2", "parentColor3", "parentColor4", "parentColor5", "sX", "Width", "", "sY", "Height", "CreditsCamFirstFrame", "CreditsCourseX", "_x", "CreditsCourseY", "_y", "CreditsCourseScaleX", "CreditsCourseScaleY", "CreditsCourseRot", "_rotation", "this", "_visible", "oldMode", "Stage", "scaleMode", "cX", "width", "cY", "height", "Color", "_root", "FarBackground", "Course", "BGCourse", "MidBackground", "BGCloseCourse", "onEnterFrame", "camControl"
+DefineFunction2 "camControl", 0, 5, false, true, true, false, true, false, false, true, false {
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor1"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor2"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor3"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor4"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push 0.0, "camColor"
+GetVariable
+Push "getTransform"
+CallMethod
+Push 1, "parentColor5"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "sX"
+GetVariable
+Push "Width"
+GetVariable
+Push 100
+Divide
+Push "", 2
+GetProperty
+Multiply
+Divide
+StoreRegister 4
+Pop
+Push "sY"
+GetVariable
+Push "Height"
+GetVariable
+Push 100
+Divide
+Push "", 3
+GetProperty
+Multiply
+Divide
+StoreRegister 3
+Pop
+Push register2, "CreditsCamFirstFrame"
+GetMember
+Push 2
+Less2
+Not
+If loc0320
+Push register2, "CreditsCourseX", 0.0, register1, "_x"
+GetMember
+Subtract
+SetMember
+Push register2, "CreditsCourseY", 0.0, register1, "_y"
+GetMember
+Subtract
+SetMember
+Push register2, "CreditsCourseScaleX", 100, register4
+Multiply
+SetMember
+Push register2, "CreditsCourseScaleY", 100, register3
+Multiply
+SetMember
+Jump loc03da
+loc0320:Push register2, "CreditsCourseX", register2, "CreditsCourseX"
+GetMember
+Push 0.0, register1, "_x"
+GetMember
+Subtract
+Push register2, "CreditsCourseX"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register2, "CreditsCourseY", register2, "CreditsCourseY"
+GetMember
+Push 0.0, register1, "_y"
+GetMember
+Subtract
+Push register2, "CreditsCourseY"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register2, "CreditsCourseScaleX", register2, "CreditsCourseScaleX"
+GetMember
+Push 100, register4
+Multiply
+Push register2, "CreditsCourseScaleX"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register2, "CreditsCourseScaleY", register2, "CreditsCourseScaleY"
+GetMember
+Push 100, register3
+Multiply
+Push register2, "CreditsCourseScaleY"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+loc03da:Push register2, "CreditsCamFirstFrame", register2, "CreditsCamFirstFrame"
+GetMember
+Increment
+SetMember
+Push register2, "CreditsCourseRot", 0.0, register1, "_rotation"
+GetMember
+Subtract
+SetMember
+}
+Push "this"
+GetVariable
+Push "_visible", false
+SetMember
+Push "oldMode", "Stage"
+GetVariable
+Push "scaleMode"
+GetMember
+DefineLocal
+Push "cX", "Stage"
+GetVariable
+Push "width"
+GetMember
+Push 2
+Divide
+DefineLocal
+Push "cY", "Stage"
+GetVariable
+Push "height"
+GetMember
+Push 2
+Divide
+DefineLocal
+Push "sX", "Stage"
+GetVariable
+Push "width"
+GetMember
+DefineLocal
+Push "sY", "Stage"
+GetVariable
+Push "height"
+GetMember
+DefineLocal
+Push "Width", 720
+DefineLocal
+Push "Height", 480
+DefineLocal
+Push "camColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor1", "_root"
+GetVariable
+Push "FarBackground"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor2", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor3", "_root"
+GetVariable
+Push "BGCourse"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor4", "_root"
+GetVariable
+Push "MidBackground"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "parentColor5", "_root"
+GetVariable
+Push "BGCloseCourse"
+GetMember
+Push 1, "Color"
+NewObject
+DefineLocal
+Push "_root"
+GetVariable
+Push "CreditsCamFirstFrame", 0.0
+SetMember
+Push "this"
+GetVariable
+Push "onEnterFrame", "camControl"
+GetVariable
+SetMember
+Push 0.0, "camControl"
+CallFunction
+Pop

@@ -1,0 +1,6 @@
+Push "array", "Eraser", "Select Items", "Place Items", 3
+InitArray
+SetVariable
+Push "arrayf", "WEraseItemsF", "WSelectItemsF", "WPlaceItemsF", 3
+InitArray
+SetVariable

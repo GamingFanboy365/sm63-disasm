@@ -1,0 +1,46 @@
+ConstantPool "Stats", ",", "LDResults", "SelectedLevel", "split", "iD", "text", "Name", "Author", "Score", "Score: ", "Diff", "Difficulty: "
+Push "Stats", ",", 1, "LDResults"
+GetVariable
+Push "SelectedLevel"
+GetVariable
+GetMember
+Push "split"
+CallMethod
+SetVariable
+Push "iD"
+GetVariable
+Push "text", "Stats"
+GetVariable
+Push 0.0
+GetMember
+SetMember
+Push "Name"
+GetVariable
+Push "text", "Stats"
+GetVariable
+Push 1
+GetMember
+SetMember
+Push "Author"
+GetVariable
+Push "text", "Stats"
+GetVariable
+Push 2
+GetMember
+SetMember
+Push "Score"
+GetVariable
+Push "text", "Score: ", "Stats"
+GetVariable
+Push 3
+GetMember
+Add2
+SetMember
+Push "Diff"
+GetVariable
+Push "text", "Difficulty: ", "Stats"
+GetVariable
+Push 4
+GetMember
+Add2
+SetMember

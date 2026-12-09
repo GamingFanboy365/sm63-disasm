@@ -1,0 +1,64 @@
+ConstantPool "_root", "CharHP", "onEnterFrame", "PauseGame", "KeyUP", "KeyRIGHT", "KeyLEFT", "KeyDOWN", "KeySPACE"
+Stop
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 0.0
+Greater
+Not
+If loc0145
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Stop
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc013f
+Push 0.0, register1, "KeyUP"
+CallMethod
+PushDuplicate
+If loc00bf
+Pop
+Push 0.0, register1, "KeyRIGHT"
+CallMethod
+loc00bf:PushDuplicate
+If loc00d7
+Pop
+Push 0.0, register1, "KeyLEFT"
+CallMethod
+loc00d7:PushDuplicate
+If loc00ef
+Pop
+Push 0.0, register1, "KeyDOWN"
+CallMethod
+loc00ef:PushDuplicate
+If loc0107
+Pop
+Push 0.0, register1, "KeySPACE"
+CallMethod
+loc0107:Not
+If loc013a
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0138
+Play
+Jump loc0139
+loc0138:Stop
+}
+loc0139:SetVariable
+loc013a:Jump loc013f
+}
+loc013f:SetVariable
+Jump loc014d
+loc0145:GoToLabel "end"
+Play
+loc014d:

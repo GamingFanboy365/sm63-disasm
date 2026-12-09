@@ -1,0 +1,101 @@
+ConstantPool "al", "", "onEnterFrame", "greyness", "aa", "_ymouse", "_xmouse", "hitTest", "sc", "disabled", "onMouseDown", "_parent"
+Push "al", 50
+SetVariable
+Push "", 6, 50
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "aa"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc01a0
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00e6
+Push "sc", 120
+SetVariable
+Push "al", 100
+SetVariable
+Jump loc00fc
+loc00e6:Push "sc", 100
+SetVariable
+Push "al", 50
+SetVariable
+loc00fc:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push register3, "disabled"
+GetMember
+Push true
+Equals2
+Not
+If loc019b
+GotoFrame 3
+Push "", 6, 100
+SetProperty
+Jump loc01a0
+loc019b:GotoFrame 2
+}
+loc01a0:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc01f4
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register1, "disabled", register1, "disabled"
+GetMember
+Not
+SetMember
+}
+loc01f4:SetVariable
+Push "_parent"
+GetVariable
+Push "disabled"
+GetMember
+Push undefined
+Equals2
+Not
+If loc021a
+Push "_parent"
+GetVariable
+Push "disabled", false
+SetMember
+loc021a:

@@ -1,0 +1,94 @@
+ConstantPool "lastcoin", "percent", "onEnterFrame", "percentloaded", "depth", "_x", "_y", "getNextHighestDepth", "Coin", "PreloaderCoin", "attachMovie", "TotalCoins", "Skip", "play"
+Stop
+Push "lastcoin", 0.0
+SetVariable
+Push "percent", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push "lastcoin", "lastcoin"
+GetVariable
+Increment
+SetVariable
+Push "percent"
+GetVariable
+Push register2, "percentloaded"
+GetMember
+Less2
+PushDuplicate
+Not
+If loc00e4
+Pop
+Push "percent"
+GetVariable
+Push 87
+Less2
+loc00e4:PushDuplicate
+Not
+If loc00fc
+Pop
+Push "lastcoin"
+GetVariable
+Push 2
+Less2
+Not
+loc00fc:Not
+If loc0167
+Push "lastcoin", 0.0
+SetVariable
+Push "percent", "percent"
+GetVariable
+Increment
+SetVariable
+Push "depth", register2, "percentloaded"
+GetMember
+SetVariable
+Push "_x", 500, "_y", 210, 2
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "Coin", register2, "percentloaded"
+GetMember
+Add2
+Push "PreloaderCoin", 4, "attachMovie"
+CallFunction
+Pop
+loc0167:Push register2, "percentloaded"
+GetMember
+Push 100
+Less2
+Not
+PushDuplicate
+Not
+If loc0193
+Pop
+Push register2, "TotalCoins"
+GetMember
+Push 100
+Less2
+Not
+loc0193:Not
+If loc01a1
+Push "onEnterFrame", null
+SetVariable
+Play
+}
+loc01a1:SetVariable
+Push "Skip"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "percentloaded"
+GetMember
+Push 100
+Less2
+Not
+Not
+If loc01ea
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, register1, "play"
+CallMethod
+Pop
+Push "Skip", null
+SetVariable
+}
+loc01ea:SetVariable

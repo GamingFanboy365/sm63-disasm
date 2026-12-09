@@ -1,0 +1,9 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register2, "powernum"
+GetMember
+Push 1, register1, "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable

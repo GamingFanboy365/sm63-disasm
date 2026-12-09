@@ -1,0 +1,15 @@
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc003e
+Push "", 4
+GetProperty
+Push 30
+Add2
+Push 40
+RandomNumber
+Add2
+GotoFrame2 false, true
+loc003e:

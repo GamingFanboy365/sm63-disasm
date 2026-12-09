@@ -1,0 +1,47 @@
+ConstantPool "frame", "_root", "WaterHP", "onEnterFrame", "", "Math", "round"
+Push "frame", "_root"
+GetVariable
+Push "WaterHP"
+GetMember
+Push 1
+Add2
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "", 4
+GetProperty
+Push 1
+Subtract
+Push register1, "WaterHP"
+GetMember
+Less2
+Not
+If loc0093
+Push "frame", "frame"
+GetVariable
+Push 0.3
+Add2
+SetVariable
+loc0093:Push "", 4
+GetProperty
+Push 1
+Subtract
+Push register1, "WaterHP"
+GetMember
+Greater
+Not
+If loc00cc
+Push "frame", "frame"
+GetVariable
+Push 0.3
+Subtract
+SetVariable
+loc00cc:Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+GotoFrame2 false, false
+}
+SetVariable

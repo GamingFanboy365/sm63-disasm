@@ -1,0 +1,18 @@
+ConstantPool "invis", "starnum", "timecount", "_root", "kingBoodefeated"
+Push "invis", true
+SetVariable
+Push "starnum", 18
+SetVariable
+Push "timecount", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "kingBoodefeated"
+GetMember
+Push true
+Equals2
+Not
+If loc0075
+Push "invis", false
+SetVariable
+loc0075:

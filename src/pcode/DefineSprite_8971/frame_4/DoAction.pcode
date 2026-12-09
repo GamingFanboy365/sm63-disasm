@@ -1,0 +1,130 @@
+ConstantPool "widt", "heigh", "speed", "FunctionKeep", "FunctionDelete", "OEF", "red", "swapDepths", "removeMovieClip", "aa", "_alpha", "this", "getDepth", "LDWResetScreenFilter", "_root", "M", "attachMovie", "_y", "", "frame", "LDMenuFrame"
+Push "widt", 170
+SetVariable
+Push "heigh", 140
+SetVariable
+Push "speed", undefined
+SetVariable
+Push "FunctionKeep", null
+SetVariable
+Push "FunctionDelete", null
+SetVariable
+Push "OEF", null
+SetVariable
+Push 0.0, 1, "red"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "red"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "aa", 25, "_alpha", 0.0, 2
+InitObject
+Push 0.0, "this"
+GetVariable
+Push "getDepth"
+CallMethod
+Push 1
+Add2
+Push "LDWResetScreenFilter", "LDWResetScreenFilter", 4, "_root"
+GetVariable
+Push "M"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "FunctionKeep"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "speed", 0.0
+SetVariable
+Push register2, "M"
+GetMember
+Push "LDWResetScreenFilter"
+GetMember
+Push "aa", 0.0
+SetMember
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "speed", "speed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push register1, "_y", register1, "_y"
+GetMember
+Push "speed"
+GetVariable
+Subtract
+SetMember
+Push "speed", "speed"
+GetVariable
+Push 0.95
+Multiply
+SetVariable
+Push "", 1
+GetProperty
+Push -1000
+Less2
+Not
+If loc0224
+Push "speed", undefined
+SetVariable
+Push "frame", undefined
+SetVariable
+GoToLabel "blank"
+Push "OEF", null
+SetVariable
+}
+loc0224:SetVariable
+}
+SetVariable
+Push "FunctionDelete"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "LDMenuFrame", 1
+SetMember
+Push "speed", 0.0
+SetVariable
+Push register2, "M"
+GetMember
+Push "LDWResetScreenFilter"
+GetMember
+Push "aa", 100
+SetMember
+Push "OEF"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "speed", "speed"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push register1, "_y", register1, "_y"
+GetMember
+Push "speed"
+GetVariable
+Add2
+SetMember
+Push "speed", "speed"
+GetVariable
+Push 0.95
+Multiply
+SetVariable
+Push "", 1
+GetProperty
+Push 1000
+Greater
+Not
+If loc02ef
+Push "speed", undefined
+SetVariable
+Push "frame", undefined
+SetVariable
+GoToLabel "blank"
+Push "OEF", null
+SetVariable
+}
+loc02ef:SetVariable
+}
+SetVariable

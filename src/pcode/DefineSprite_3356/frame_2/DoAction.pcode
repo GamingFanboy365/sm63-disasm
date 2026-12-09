@@ -1,0 +1,14 @@
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "_parent"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Greater
+Not
+If loc0048
+NextFrame
+}
+loc0048:SetVariable

@@ -1,0 +1,28 @@
+ConstantPool "count", "waittime", "_root", "Course", "BackGFX", "_currentframe"
+Push "count", 0.0
+SetVariable
+Push "waittime", 30
+RandomNumber
+Push 45
+Add2
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_currentframe"
+GetMember
+Push 5
+Equals2
+Not
+If loc009b
+Push "waittime", "waittime"
+GetVariable
+Push 90, 20
+RandomNumber
+Add2
+Add2
+SetVariable
+loc009b:

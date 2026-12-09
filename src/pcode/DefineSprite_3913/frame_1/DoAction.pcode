@@ -1,0 +1,9 @@
+ConstantPool "HP", "startX", "", "startY"
+Push "HP", 3
+SetVariable
+Push "startX", "", 0.0
+GetProperty
+SetVariable
+Push "startY", "", 1
+GetProperty
+SetVariable

@@ -1,0 +1,23 @@
+ConstantPool "_parent", "targety", "frame", "atk2", "_x", "targetx"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+With {
+Push "targety", -50
+SetVariable
+Push "frame", "atk2"
+SetVariable
+Push "_x"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0078
+Push "targetx", -200
+SetVariable
+Jump loc0083
+loc0078:Push "targetx", 200
+SetVariable
+}
+loc0083:

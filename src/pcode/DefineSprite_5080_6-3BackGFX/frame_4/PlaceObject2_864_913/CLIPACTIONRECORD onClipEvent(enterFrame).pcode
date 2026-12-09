@@ -1,0 +1,80 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "PauseGame", "playpause", "Power", "savegrav", "gravity"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+Not
+If loc0129
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00be
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc00be:Not
+If loc0124
+Push "_root"
+GetVariable
+Push "Power", "_root"
+GetVariable
+Push "Power"
+GetMember
+Push 3
+Add2
+SetMember
+Push "savegrav"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0124
+Push "savegrav", "_root"
+GetVariable
+Push "gravity"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "gravity", "_root"
+GetVariable
+Push "gravity"
+GetMember
+Push 0.75
+Multiply
+SetMember
+loc0124:Jump loc0151
+loc0129:Push "savegrav"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc0151
+Push "_root"
+GetVariable
+Push "gravity", "savegrav"
+GetVariable
+SetMember
+Push "savegrav", undefined
+SetVariable
+loc0151:

@@ -1,0 +1,9 @@
+Push 2
+RandomNumber
+Push 0.0
+Equals2
+Not
+If loc0022
+GotoFrame 5
+Play
+loc0022:

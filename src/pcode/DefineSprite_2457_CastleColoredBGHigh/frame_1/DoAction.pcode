@@ -1,0 +1,13 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc0046
+GotoFrame 1
+Jump loc004b
+loc0046:GotoFrame 0
+}
+loc004b:SetVariable

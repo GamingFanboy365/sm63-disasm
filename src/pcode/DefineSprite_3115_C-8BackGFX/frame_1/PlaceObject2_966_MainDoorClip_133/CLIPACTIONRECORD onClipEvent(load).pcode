@@ -1,0 +1,4 @@
+Push "doorplace", "Castle-02"
+SetVariable
+Push "doortype", 4
+SetVariable

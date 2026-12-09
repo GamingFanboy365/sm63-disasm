@@ -1,0 +1,200 @@
+ConstantPool "widt", "heigh", "rot", "xs", "_root", "LDItemArray", "itemnum", "clip", "gotoAndStop", "itemname", "ItemNameArray", "OEF", "xnum", "Math", "round", "ynum", "Boolean", "Scene2", "Item", "_xscale", "_rotation", "DeleteF", "DeleteItem", "frame", "", "Deleted"
+Push "widt", 150
+SetVariable
+Push "heigh", 140
+SetVariable
+Push "rot", 0.0
+SetVariable
+Push "xs", 100
+SetVariable
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+ToNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "itemname", "_root"
+GetVariable
+Push "ItemNameArray"
+GetMember
+Push "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+GetMember
+SetVariable
+Push "xs", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+SetVariable
+Push "rot", "_root"
+GetVariable
+Push "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "rot"
+GetVariable
+Push 360
+Less2
+Not
+Not
+If loc01c3
+Push "rot", "rot"
+GetVariable
+Push 360
+Subtract
+SetVariable
+loc01c3:Push "rot"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc01ee
+Push "rot", "rot"
+GetVariable
+Push 360
+Add2
+SetVariable
+loc01ee:Push "xnum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 1
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "ynum", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 2
+GetMember
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3, "xs"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4, "rot"
+GetVariable
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Push 1, "Boolean"
+CallFunction
+Push true
+Equals2
+Not
+If loc02ce
+Push register1, "Scene2"
+GetMember
+Push "Item", "itemnum"
+GetVariable
+Add2
+GetMember
+Push "_xscale", 100
+SetMember
+Jump loc02eb
+loc02ce:Push register1, "Scene2"
+GetMember
+Push "Item", "itemnum"
+GetVariable
+Add2
+GetMember
+Push "_xscale", -100
+SetMember
+loc02eb:Push register1, "Scene2"
+GetMember
+Push "Item", "itemnum"
+GetVariable
+Add2
+GetMember
+Push "_rotation", register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 4
+GetMember
+SetMember
+Push register1, "LDItemArray"
+GetMember
+Push "itemnum"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+ToNumber
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable
+Push "DeleteF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "itemnum"
+GetVariable
+Push 1, register1, "DeleteItem"
+CallMethod
+Pop
+Push "frame", undefined
+SetVariable
+Push "", 1, 1000
+SetProperty
+Push "Deleted"
+Trace
+GoToLabel "blank"
+}
+SetVariable

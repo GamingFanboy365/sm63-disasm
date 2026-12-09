@@ -1,0 +1,46 @@
+ConstantPool "onEnterFrame", "frame", "RedCoins", "SilverStars"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frame", 1
+SetVariable
+Push register1, "RedCoins"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc006f
+Push "frame", 2
+SetVariable
+loc006f:Push register1, "SilverStars"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc0096
+Push "frame", 3
+SetVariable
+loc0096:Push register1, "RedCoins"
+GetMember
+Push 0.0
+Greater
+Not
+PushDuplicate
+Not
+If loc00ca
+Pop
+Push register1, "SilverStars"
+GetMember
+Push 0.0
+Greater
+Not
+loc00ca:Not
+If loc00db
+Push "frame", 4
+SetVariable
+loc00db:Push "frame"
+GetVariable
+GotoFrame2 false, false
+}
+SetVariable

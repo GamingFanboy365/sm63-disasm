@@ -1,0 +1,52 @@
+ConstantPool "fail", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "body", "box", "hitTest", "attack", "attackFrame", "grabbed"
+Push "fail", true
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc010f
+Play
+Push "fail"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc00d0
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+loc00d0:Not
+If loc010a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "grabbed"
+SetMember
+Push "fail", false
+SetVariable
+loc010a:Jump loc0110
+loc010f:Stop
+}
+loc0110:SetVariable

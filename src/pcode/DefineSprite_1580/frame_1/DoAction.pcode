@@ -1,0 +1,48 @@
+ConstantPool "_root", "Mariosound", "this", "Sound", "Mario-Squish", "attachSound", "start", "MarioVolume", "setVolume", "onEnterFrame", "PauseGame", "count"
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Mario-Squish", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc011b
+Play
+Jump loc011c
+loc011b:Stop
+}
+loc011c:SetVariable
+Push "count", 0.0
+SetVariable

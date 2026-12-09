@@ -1,0 +1,19 @@
+ConstantPool "picturenum", "picture", "gotoAndStop", "onEnterFrame"
+Push "picturenum"
+GetVariable
+Push 1, "picture"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "picturenum"
+GetVariable
+Push 1, "picture"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable

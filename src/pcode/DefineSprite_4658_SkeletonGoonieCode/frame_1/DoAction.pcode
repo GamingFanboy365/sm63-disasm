@@ -1,0 +1,124 @@
+ConstantPool "frame", "flying", "run", "blink", "xspeed", "yspeed", "flyxspeed", "Math", "random", "flyyspeed", "runspeed", "air", "clip", "gotoAndPlay", "wide", "tall", "saveX", "", "saveY", "saveframe", "restartvars"
+Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00ae
+Push "frame", "flying"
+SetVariable
+loc00ae:Push "frame"
+GetVariable
+Push "run"
+Equals2
+Not
+If loc010f
+Push "blink", 0.0
+SetVariable
+Push "xspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00ef
+Push "xspeed", 0.0
+SetVariable
+loc00ef:Push "yspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc010f
+Push "yspeed", 0.0
+SetVariable
+loc010f:Push "flyxspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc014f
+Push "flyxspeed", 1.5, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 0.5
+Multiply
+Add2
+SetVariable
+loc014f:Push "flyyspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018f
+Push "flyyspeed", -0.1, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 0.2
+Multiply
+Subtract
+SetVariable
+loc018f:Push "runspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01cb
+Push "runspeed", 2, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 1.5
+Multiply
+Add2
+SetVariable
+loc01cb:Push "air", true
+SetVariable
+Push "frame"
+GetVariable
+Push "flying"
+Equals2
+Not
+If loc020f
+Push 18
+RandomNumber
+Push 1
+Add2
+Push 1, "clip"
+GetVariable
+Push "clip"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+loc020f:Push "wide", 10
+SetVariable
+Push "tall", 7
+SetVariable
+Push "saveX", "", 0.0
+GetProperty
+SetVariable
+Push "saveY", "", 1
+GetProperty
+SetVariable
+Push "saveframe", "frame"
+GetVariable
+SetVariable
+Push "restartvars"
+DefineFunction "", 0 {
+Push "", 0.0, "saveX"
+GetVariable
+SetProperty
+Push "", 1, "saveY"
+GetVariable
+SetProperty
+Push "frame", "saveframe"
+GetVariable
+SetVariable
+Push "air", true
+SetVariable
+Push "blink", 0.0
+SetVariable
+}
+SetVariable

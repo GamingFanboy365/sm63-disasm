@@ -1,0 +1,14 @@
+Push "key", "lvl4keyA"
+SetVariable
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 1
+Equals2
+Not
+If loc0044
+GotoFrame 1
+Jump loc0049
+loc0044:GotoFrame 3
+loc0049:

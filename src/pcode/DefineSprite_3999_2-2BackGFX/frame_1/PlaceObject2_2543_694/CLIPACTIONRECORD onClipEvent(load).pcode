@@ -1,0 +1,132 @@
+ConstantPool "staramount", "Mood", "Mad", "M1Moo", "Crazy", "M1Txt", "..................Not Again!!!!", "M1Sta", "BP", "M1End", "M1F", "", "M2Moo", "M2Txt", ".....My House has been buried in snow!!", "M2Sta", "M2End", "M2F", "M3Moo", "Sad", "M3Txt", ".......Ah Well.......", "M3Sta", "M3End", "M3F", "M4Moo", "Shocked", "M4Txt", "...<b>Oh!!</b>..... You scared me for a second...", "M4Sta", "M4End", "M4F", "M5Moo", "Talk", "M5Txt", ".....You can take that Sling Star to get up into the mountains or....", "M5Sta", "M5End", "M6Moo", "M6Txt", "......You can continue right towards the gaint Snowman.......", "M6Sta", "M6End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "..................Not Again!!!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M2Moo", "Mad"
+SetVariable
+Push "M2Txt", ".....My House has been buried in snow!!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M3Moo", "Sad"
+SetVariable
+Push "M3Txt", ".......Ah Well......."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M4Moo", "Shocked"
+SetVariable
+Push "M4Txt", "...<b>Oh!!</b>..... You scared me for a second..."
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4F"
+DefineFunction "", 0 {
+Push "", 2, -100
+SetProperty
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", ".....You can take that Sling Star to get up into the mountains or...."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "......You can continue right towards the gaint Snowman......."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

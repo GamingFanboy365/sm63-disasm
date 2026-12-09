@@ -1,0 +1,377 @@
+ConstantPool "ywave", "Y", "this", "_y", "r", "_parent", "_currentframe", "cl", "rewinding", "", "_xscale", "_yscale", "onEnterFrame", "_ymouse", "_xmouse", "bg", "hitTest", "m", "clicked", "hl", "txt", "StopCoding", "Math", "sin", "onMouseDown", "Mode", "Quality", "HL", "defined"
+Push "ywave", 90
+RandomNumber
+SetVariable
+Push "Y", "this"
+GetVariable
+Push "_y"
+GetMember
+SetVariable
+Push "r", 0.0
+SetVariable
+Push "_parent"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 20
+Greater
+Not
+If loc0147
+Push "cl", true
+SetVariable
+Push "rewinding", true
+SetVariable
+Push "", 6, 0.0
+SetProperty
+Push "this"
+GetVariable
+Push "_xscale", 300
+SetMember
+Push "this"
+GetVariable
+Push "_yscale", 300
+SetMember
+loc0147:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0197
+Pop
+Push register2, "m"
+GetMember
+Push "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0197:Not
+If loc01aa
+Push "hl", true
+SetVariable
+Jump loc01b2
+loc01aa:Push "hl", false
+SetVariable
+loc01b2:Push "cl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01d3
+Pop
+Push "rewinding"
+GetVariable
+Push true
+StrictEquals
+Not
+loc01d3:Not
+If loc02ab
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 300, register1, "_xscale"
+GetMember
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 125, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 125, "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "", 6, "", 6
+GetProperty
+Push 5
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc02ab
+Push 0.0, "StopCoding"
+CallFunction
+Pop
+loc02ab:Push "cl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc02cb
+Pop
+Push "rewinding"
+GetVariable
+Push true
+Equals2
+loc02cb:Not
+If loc039f
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 10
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "", 6, "", 6
+GetProperty
+Push 5
+Add2
+SetProperty
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+Not
+If loc039f
+Push "rewinding", false
+SetVariable
+Push "cl", false
+SetVariable
+loc039f:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc03c0
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc03c0:Not
+If loc0468
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 125, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 125, "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Subtract
+SetVariable
+Jump loc0502
+loc0468:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0502
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_yscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc0502:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "ywave", "ywave"
+GetVariable
+Push 0.035
+Add2
+SetVariable
+Push register1, "_y", "Y"
+GetVariable
+Push "ywave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 4
+Multiply
+Add2
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0583
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0583:PushDuplicate
+Not
+If loc05a0
+Pop
+Push register1, "m"
+GetMember
+Push "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc05a0:Not
+If loc05cf
+Push register1, "m"
+GetMember
+Push "Mode", "Quality"
+SetMember
+Push "cl", true
+SetVariable
+Push register2, "HL", "defined"
+SetMember
+Push "onMouseDown", null
+SetVariable
+}
+loc05cf:SetVariable
+Push "StopCoding"
+DefineFunction "", 0 {
+Push "onEnterFrame", null
+SetVariable
+Push "onMouseDown", null
+SetVariable
+GotoFrame 1
+}
+SetVariable
+Stop

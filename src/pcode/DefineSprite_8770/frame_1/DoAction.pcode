@@ -1,0 +1,133 @@
+ConstantPool "al", "", "onEnterFrame", "greyness", "aa", "_ymouse", "_xmouse", "hitTest", "sc", "dir", "2", "onMouseDown", "_parent", "Both"
+Push "al", 50
+SetVariable
+Push "", 6, 50
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "aa"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc01c8
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00e8
+Push "sc", 120
+SetVariable
+Push "al", 100
+SetVariable
+Jump loc00fe
+loc00e8:Push "sc", 100
+SetVariable
+Push "al", 50
+SetVariable
+loc00fe:Push register3, "dir"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+Not
+If loc0148
+Push "", 13
+GetProperty
+Push "2"
+Add2
+GotoFrame2 false, false
+Push "sc", 125
+SetVariable
+Push "al", 100
+SetVariable
+Jump loc0157
+loc0148:Push "", 13
+GetProperty
+GotoFrame2 false, false
+loc0157:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+}
+loc01c8:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc021e
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register1, "dir", "", 13
+GetProperty
+SetMember
+}
+loc021e:SetVariable
+Push "_parent"
+GetVariable
+Push "dir"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0244
+Push "_parent"
+GetVariable
+Push "dir", "Both"
+SetMember
+loc0244:Push "_parent"
+GetVariable
+Push "dir"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+Not
+If loc02ac
+Push "", 13
+GetProperty
+Push "2"
+Add2
+GotoFrame2 false, false
+Push "", 6, 100
+SetProperty
+Push "", 2, 120
+SetProperty
+Push "", 3, 120
+SetProperty
+Jump loc02bb
+loc02ac:Push "", 13
+GetProperty
+GotoFrame2 false, false
+loc02bb:

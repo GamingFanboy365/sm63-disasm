@@ -1,0 +1,32 @@
+ConstantPool "_root", "M2-3WaterLevel", "", "this", "swapDepths", "removeMovieClip"
+Push "_root"
+GetVariable
+Push "M2-3WaterLevel"
+GetMember
+Push 1000
+Greater
+Not
+If loc00c2
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc00c2
+Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc00c2:

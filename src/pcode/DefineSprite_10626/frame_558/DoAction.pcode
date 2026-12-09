@@ -1,0 +1,8 @@
+Push "_root"
+GetVariable
+Push "RumbleNum", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction "", 0 {
+}
+SetVariable

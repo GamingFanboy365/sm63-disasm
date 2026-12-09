@@ -1,0 +1,245 @@
+ConstantPool "oldpage", "_root", "Page", "_parent", "TotalPages", "Math", "min", "isNaN", "pagebox", "text", "/", "highlighted", "", "Selected", "onEnterFrame", "i", "Results", "length", "Row", "gotoAndStop", "round", "onMouseDown", "select", "Refresh", "max", "removeMovieClip"
+Stop
+Push "oldpage", "_root"
+GetVariable
+Push "Page"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "Page", "_root"
+GetVariable
+Push "Page"
+GetMember
+Push "_parent"
+GetVariable
+Push "TotalPages"
+GetMember
+Push 1
+Subtract
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push "oldpage"
+GetVariable
+Push "_root"
+GetVariable
+Push "Page"
+GetMember
+Equals2
+Not
+Not
+If loc0156
+Push "_root"
+GetVariable
+Push "Page"
+GetMember
+Push 1, "isNaN"
+CallFunction
+Not
+If loc0155
+Push "_root"
+GetVariable
+Push "Page", 1
+SetMember
+loc0155:PrevFrame
+loc0156:Push "pagebox"
+GetVariable
+Push "text", "_root"
+GetVariable
+Push "Page"
+GetMember
+Push 1
+Add2
+Push "/"
+Add2
+Push "_parent"
+GetVariable
+Push "TotalPages"
+GetMember
+Add2
+SetMember
+Push "highlighted", ""
+SetVariable
+Push "_parent"
+GetVariable
+Push "Selected", ""
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push "i", 0.0
+SetVariable
+loc01bc:Push "i"
+GetVariable
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Less2
+Not
+If loc020a
+Push 1, 1, register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc01bc
+loc020a:Push "highlighted", "", 21
+GetProperty
+Push 20
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "highlighted"
+GetVariable
+Push 0.0
+Less2
+Not
+PushDuplicate
+Not
+If loc026b
+Pop
+Push "highlighted"
+GetVariable
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Greater
+Not
+loc026b:Not
+If loc028e
+Push 2, 1, register1, "Row", "highlighted"
+GetVariable
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc028e:Push register2, "Selected"
+GetMember
+Push 0.0
+Less2
+Not
+PushDuplicate
+Not
+If loc02cb
+Pop
+Push register2, "Selected"
+GetMember
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Greater
+Not
+loc02cb:Not
+If loc02f0
+Push 3, 1, register1, "Row", register2, "Selected"
+GetMember
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+}
+loc02f0:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "Selected", ""
+SetMember
+Push "select", "", 21
+GetProperty
+Push 20
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "select"
+GetVariable
+Push 0.0
+Less2
+Not
+PushDuplicate
+Not
+If loc036c
+Pop
+Push "select"
+GetVariable
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 2
+Subtract
+Greater
+Not
+loc036c:Not
+If loc039c
+Push register1, "Selected", "", 21
+GetProperty
+Push 20
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetMember
+}
+loc039c:SetVariable
+Push "Refresh"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Page", 0.0, register2, "Page"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push "i", 0.0
+SetVariable
+loc03e3:Push "i"
+GetVariable
+Push "Results"
+GetVariable
+Push "length"
+GetMember
+Push 1
+Subtract
+Less2
+Not
+If loc0430
+Push 0.0, register1, "Row", "i"
+GetVariable
+Add2
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc03e3
+loc0430:PrevFrame
+}
+SetVariable

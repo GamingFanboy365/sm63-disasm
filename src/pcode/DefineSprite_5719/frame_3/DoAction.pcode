@@ -1,0 +1,265 @@
+ConstantPool "", "rotspeed", "speed", "Math", "random", "_root", "Course", "BackGFX", "_y", "_x", "mariox", "Char", "marioy", "dy", "dx", "rot", "atan2", "yspeed", "sin", "xspeed", "cos", "bcount", "count", "onEnterFrame", "PauseGame", "charClip", "body", "hitTest", "attackFrame", "SlingStar", "JumpSpin", "attack", "MarioHit", "Explode"
+Stop
+Push "", 10, 360
+RandomNumber
+SetProperty
+Push "rotspeed", 10
+RandomNumber
+Push 5
+Subtract
+Push 2
+Divide
+SetVariable
+Push "speed", 3, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 2
+Multiply
+Add2
+SetVariable
+Push "", 1, 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 500
+Subtract
+Push 500
+RandomNumber
+Subtract
+SetProperty
+Push "", 0.0, 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 1000
+Multiply
+Add2
+Push 500
+Subtract
+SetProperty
+Push "mariox", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetVariable
+Push "marioy", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetVariable
+Push "dy", "", 1
+GetProperty
+Push "marioy"
+GetVariable
+Subtract
+SetVariable
+Push "dx", "", 0.0
+GetProperty
+Push "mariox"
+GetVariable
+Subtract
+SetVariable
+Push "rot", "dx"
+GetVariable
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 1000
+Multiply
+Add2
+Push 500
+Subtract
+Push "dy"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "yspeed", 0.0, "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "xspeed", 0.0, "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Subtract
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "", 6, 100
+SetProperty
+Push "bcount", 100, 1000
+RandomNumber
+Add2
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc050e
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc04e1
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0420
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "JumpSpin"
+StrictEquals
+Not
+loc0420:PushDuplicate
+If loc0441
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0441:Not
+If loc04d1
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc04a8
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc04d1
+loc04a8:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc04d1:Push 0.0, "Explode"
+CallFunction
+Pop
+loc04e1:Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "bcount"
+GetVariable
+Greater
+Not
+If loc050e
+Push 0.0, "Explode"
+CallFunction
+Pop
+}
+loc050e:SetVariable

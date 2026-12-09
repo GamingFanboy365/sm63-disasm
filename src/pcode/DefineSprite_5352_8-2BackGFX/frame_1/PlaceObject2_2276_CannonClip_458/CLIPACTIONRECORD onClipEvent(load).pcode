@@ -1,0 +1,139 @@
+ConstantPool "side", "Both", "Xpower", "Ypower", "keycount", "_root", "lvl8keyA", "lvl8keyB", "lvl8keyC", "lvl8keyD", "Course", "coincountnum", "coindata", "playingcourse", "", "coinnum", "cannonsetup", "count"
+Push "side", "Both"
+SetVariable
+Push "Xpower", 40
+SetVariable
+Push "Ypower", 50
+SetVariable
+Push "keycount", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "lvl8keyA"
+GetMember
+Push true
+Equals2
+Not
+If loc00e5
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc00e5:Push "_root"
+GetVariable
+Push "lvl8keyB"
+GetMember
+Push true
+Equals2
+Not
+If loc0107
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc0107:Push "_root"
+GetVariable
+Push "lvl8keyC"
+GetMember
+Push true
+Equals2
+Not
+If loc0129
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc0129:Push "_root"
+GetVariable
+Push "lvl8keyD"
+GetMember
+Push true
+Equals2
+Not
+If loc014b
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc014b:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Push undefined
+Equals2
+Not
+If loc0188
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", 0.0
+SetMember
+Jump loc01aa
+loc0188:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+Increment
+SetMember
+loc01aa:Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push 0.0
+GetMember
+Push undefined
+Equals2
+Not
+If loc01f9
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+Push "", 1
+InitArray
+SetMember
+loc01f9:Push "coinnum", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "coincountnum"
+GetMember
+SetVariable
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+Equals2
+Not
+If loc0247
+Push "cannonsetup", true
+SetVariable
+Jump loc024f
+loc0247:Push "cannonsetup", false
+SetVariable
+loc024f:Push "count", 0.0
+SetVariable

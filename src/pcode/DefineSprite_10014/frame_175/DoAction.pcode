@@ -1,0 +1,52 @@
+ConstantPool "count", "onEnterFrame", "QuakeX", "QuakeY", "bgsong", "getVolume", "Math", "min", "setVolume"
+Push "count", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "QuakeX", 16
+RandomNumber
+Push 8
+Subtract
+Push "count"
+GetVariable
+Multiply
+SetMember
+Push register1, "QuakeY", 20
+RandomNumber
+Push 10
+Subtract
+Push "count"
+GetVariable
+Multiply
+SetMember
+Push 100, 0.0, register1, "bgsong"
+GetMember
+Push "getVolume"
+CallMethod
+Push 3
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Push 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "count", "count"
+GetVariable
+Push 0.01
+Subtract
+SetVariable
+Push "count"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc0122
+Push "onEnterFrame", null
+SetVariable
+}
+loc0122:SetVariable

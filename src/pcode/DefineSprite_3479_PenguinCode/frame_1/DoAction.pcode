@@ -1,0 +1,145 @@
+ConstantPool "scale", "State", "Walk", "walkspeed", "frame", "movecount", "sliding", "movedirection", "randomnum", "right", "left", "WalkDistance", "shellspeed", "flyingcoswave", "randomturncount", "turncount", "randomIdleTime", "randomWalkDistance", "IdleTime", "Idle", "xspeed", "yspeed", "wide", "tall", "idle", "air", "rotspeed", "tumble", "startY", "", "rot"
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0124
+Push "scale", 1
+SetVariable
+loc0124:Push "State"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc013d
+Push "State", "Walk"
+SetVariable
+loc013d:Push "walkspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc015d
+Push "walkspeed", 1.5
+SetVariable
+loc015d:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0176
+Push "frame", "Walk"
+SetVariable
+loc0176:Push "movecount", 0.0
+SetVariable
+Push "sliding", false
+SetVariable
+Push "movedirection"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01dd
+Push "randomnum", 2
+RandomNumber
+SetVariable
+Push "randomnum"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc01d0
+Push "movedirection", "right"
+SetVariable
+Jump loc01d8
+loc01d0:Push "movedirection", "left"
+SetVariable
+loc01d8:Jump loc01ec
+loc01dd:Push "randomnum", 0.0
+SetVariable
+loc01ec:Push "WalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0208
+Push "WalkDistance", 50
+SetVariable
+loc0208:Push "shellspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0224
+Push "shellspeed", 10
+SetVariable
+loc0224:Push "flyingcoswave", 0.0
+SetVariable
+Push "randomturncount", 50
+SetVariable
+Push "turncount", 0.0
+SetVariable
+Push "randomnum", 0.0
+SetVariable
+Push "randomIdleTime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0278
+Push "randomIdleTime", 3
+SetVariable
+loc0278:Push "randomWalkDistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0294
+Push "randomWalkDistance", 5
+SetVariable
+loc0294:Push "IdleTime"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02b0
+Push "IdleTime", 50
+SetVariable
+loc02b0:Push "frame", "Idle"
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "wide", 12, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "tall", 25, "scale"
+GetVariable
+Multiply
+SetVariable
+Push "idle", false
+SetVariable
+Push "air", false
+SetVariable
+Push "rotspeed", 0.0
+SetVariable
+Push "tumble", false
+SetVariable
+Push "startY", "", 1
+GetProperty
+SetVariable
+Push "rot", 0.0
+SetVariable
+Push "", 2, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty
+Push "", 3, "scale"
+GetVariable
+Push 100
+Multiply
+SetProperty

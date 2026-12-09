@@ -1,0 +1,12 @@
+Push "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Push "M3-2"
+Equals2
+Not
+If loc0038
+GotoFrame 1
+Jump loc003d
+loc0038:GotoFrame 2
+loc003d:

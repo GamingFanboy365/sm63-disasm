@@ -1,0 +1,106 @@
+ConstantPool "color", "red", "txt", "", "count", "speed", "onEnterFrame", "m", "messageonscreen", "_y", "removeMovieClip", "this", "swapDepths"
+Push "color"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc007b
+Push "color", "red"
+SetVariable
+loc007b:Push "txt"
+GetVariable
+Push ""
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc009c
+Pop
+Push "txt"
+GetVariable
+Push undefined
+StrictEquals
+Not
+loc009c:Not
+If loc01cb
+Push "count", 0.0
+SetVariable
+Push "speed", 0.0, 3
+RandomNumber
+Push 18
+Add2
+Subtract
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 60
+Greater
+Not
+If loc0138
+Push "count", -500
+SetVariable
+Push "speed", 0.3
+SetVariable
+Push register2, "m"
+GetMember
+Push "messageonscreen", register2, "m"
+GetMember
+Push "messageonscreen"
+GetMember
+Decrement
+SetMember
+Jump loc0182
+loc0138:Push "speed"
+GetVariable
+Push 0.0
+Less2
+Not
+If loc016c
+Push "speed", "speed"
+GetVariable
+Push 0.9
+Multiply
+SetVariable
+Jump loc0182
+loc016c:Push "speed", "speed"
+GetVariable
+Push 1.1
+Multiply
+SetVariable
+loc0182:Push "", 1, "", 1
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push register1, "_y"
+GetMember
+Push 800
+Greater
+Not
+If loc01c5
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc01c5:SetVariable
+Jump loc01fc
+loc01cb:Push 0.0, 1, "this"
+GetVariable
+Push "swapDepths"
+CallMethod
+Pop
+Push 0.0, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+loc01fc:Push "color"
+GetVariable
+GotoFrame2 false, false

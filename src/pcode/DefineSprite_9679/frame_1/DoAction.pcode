@@ -1,0 +1,59 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "xs", "", "onMouseDown", "Order", "newest", "oldest", "Refresh"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00a0
+Push "xs", 120
+SetVariable
+GotoFrame 2
+Jump loc00b0
+loc00a0:Push "xs", 100
+SetVariable
+GotoFrame 1
+loc00b0:Push "", 2, "", 2
+GetProperty
+Push "xs"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "xs"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0157
+Push register1, "Order"
+GetMember
+Push "newest"
+Equals2
+Not
+If loc013b
+Push register1, "Order", "oldest"
+SetMember
+Jump loc0145
+loc013b:Push register1, "Order", "newest"
+SetMember
+loc0145:Push 0.0, register2, "Refresh"
+CallMethod
+Pop
+}
+loc0157:SetVariable
+Stop

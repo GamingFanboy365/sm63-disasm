@@ -1,0 +1,115 @@
+ConstantPool "onEnterFrame", "Course", "Char", "_y", "tall", "coursescale", "_x", "wide", "hitTest", "KeySPACE", "Power", "WaterAmount", "Fluddpow", "T", "xspeed", "Platforms", "turbodoor", "gotoAndStop"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "tall"
+GetMember
+Push 2
+Divide
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "wide"
+GetMember
+Push 1.5
+Multiply
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0172
+Pop
+Push 0.0, register2, "KeySPACE"
+CallMethod
+loc0172:PushDuplicate
+Not
+If loc0190
+Pop
+Push register2, "Power"
+GetMember
+Push 0.0
+Less2
+Not
+loc0190:PushDuplicate
+Not
+If loc01ad
+Pop
+Push register2, "WaterAmount"
+GetMember
+Push 0.0
+Greater
+loc01ad:PushDuplicate
+Not
+If loc01c3
+Pop
+Push register2, "Fluddpow"
+GetMember
+Push "T"
+Equals2
+loc01c3:PushDuplicate
+Not
+If loc01e8
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push -7
+Less2
+loc01e8:Not
+If loc021b
+Push 2, 1, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "turbodoor"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc021b:SetVariable

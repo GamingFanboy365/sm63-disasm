@@ -1,0 +1,15 @@
+ConstantPool "firstloaded"
+Push "firstloaded"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0040
+Push "firstloaded", true
+SetVariable
+Push 101
+RandomNumber
+Push 1
+Add2
+GotoFrame2 false, true
+loc0040:

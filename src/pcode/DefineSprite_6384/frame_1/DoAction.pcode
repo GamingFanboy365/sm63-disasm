@@ -1,0 +1,131 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "playpause", "Course", "Char", "charClip", "feet2", "box", "hitTest", "air", "yspeed", "attack", "Bwahahahahaha!! Mario, you may have made it this far in my trap, but you\'ll never get past my Evil Elevator!!", "PlayMessage", "xspeed", "attackFrame", "bosscinema", "Math", "min"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc014a
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc014a:PushDuplicate
+Not
+If loc016b
+Pop
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 3
+Greater
+loc016b:Not
+If loc02b3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01c0
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc01c0:PushDuplicate
+Not
+If loc01e5
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -3
+Greater
+loc01e5:PushDuplicate
+Not
+If loc0207
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0207:Not
+If loc02b3
+Push "Bwahahahahaha!! Mario, you may have made it this far in my trap, but you\'ll never get past my Evil Elevator!!", 1, register2, "PlayMessage"
+CallMethod
+Pop
+Play
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02b2
+Push register1, "playpause", true
+SetMember
+}
+loc02b2:SetVariable
+loc02b3:Push "count", 5, "count"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+}
+SetVariable

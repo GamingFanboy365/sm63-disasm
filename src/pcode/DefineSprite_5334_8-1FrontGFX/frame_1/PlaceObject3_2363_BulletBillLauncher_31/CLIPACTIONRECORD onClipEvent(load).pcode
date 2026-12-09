@@ -1,0 +1,19 @@
+Push "frame", "Red"
+SetVariable
+Push "eat", true
+SetVariable
+Push "chase", true
+SetVariable
+Push "limit", 1
+SetVariable
+Push "onlyleft", true
+SetVariable
+Push "lockedside", true
+SetVariable
+Push "offset", 200
+RandomNumber
+SetVariable
+Push "waittime", 220
+SetVariable
+Push "addrandomly", true
+SetVariable

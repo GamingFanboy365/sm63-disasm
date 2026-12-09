@@ -1,0 +1,279 @@
+ConstantPool "_root", "Starnum", "Mariosound", "this", "Sound", "Boo", "attachSound", "start", "MarioVolume", "setVolume", "lvl4BooMessage", "count", "onEnterFrame", "Course", "Char", "air", "attack", "Big Boo: Mwahaha! Welcome to my Mansion, Mario.  Come on up to my Balcony, IF YOU CAN GET THERE!!  I\'ve locked all the doors that you \'humans\' need to get up to my balcony. MWAHHAAHA!", "PlayMessage", "playpause", "KeyZ", "StopMessage", "The Mansion is empty...\n The Shine Sprite you are looking for must be in the Basement!  You can get there from the Shack outside"
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 1
+Add2
+GotoFrame2 false, false
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Boo", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc02b4
+Pop
+Push "_root"
+GetVariable
+Push "lvl4BooMessage"
+GetMember
+Push false
+Equals2
+loc02b4:Not
+If loc043a
+Push "_root"
+GetVariable
+Push "lvl4BooMessage", true
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+PushDuplicate
+Not
+If loc0322
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0322:PushDuplicate
+Not
+If loc0344
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0344:Not
+If loc0439
+Push "count", 0.0
+SetVariable
+Push "Big Boo: Mwahaha! Welcome to my Mansion, Mario.  Come on up to my Balcony, IF YOU CAN GET THERE!!  I\'ve locked all the doors that you \'humans\' need to get up to my balcony. MWAHHAAHA!", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc03b5
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc03b5:Not
+If loc0438
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0437
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GotoFrame 0
+}
+loc0437:SetVariable
+}
+loc0438:SetVariable
+}
+loc0439:SetVariable
+loc043a:Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 3
+Equals2
+PushDuplicate
+Not
+If loc0469
+Pop
+Push "_root"
+GetVariable
+Push "lvl4BooMessage"
+GetMember
+Push false
+Equals2
+loc0469:Not
+If loc05ef
+Push "_root"
+GetVariable
+Push "lvl4BooMessage", true
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+PushDuplicate
+Not
+If loc04d7
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc04d7:PushDuplicate
+Not
+If loc04f9
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc04f9:Not
+If loc05ee
+Push "count", 0.0
+SetVariable
+Push "The Mansion is empty...\n The Shine Sprite you are looking for must be in the Basement!  You can get there from the Shack outside", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc056a
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc056a:Not
+If loc05ed
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc05ec
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GotoFrame 0
+}
+loc05ec:SetVariable
+}
+loc05ed:SetVariable
+}
+loc05ee:SetVariable
+loc05ef:

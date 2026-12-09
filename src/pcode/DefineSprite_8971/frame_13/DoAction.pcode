@@ -1,0 +1,8 @@
+Push "widt", 150
+SetVariable
+Push "heigh", 125
+SetVariable
+Push "DeleteF"
+DefineFunction "", 0 {
+}
+SetVariable

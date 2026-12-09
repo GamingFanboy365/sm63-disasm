@@ -1,0 +1,20 @@
+ConstantPool "_root", "BowserKey3", "lvl8keyE", "Camcenter", "none", "playpause", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "BowserKey3", true
+SetMember
+Push "_root"
+GetVariable
+Push "lvl8keyE", true
+SetMember
+Push "_root"
+GetVariable
+Push "Camcenter", "none"
+SetMember
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Stop

@@ -1,0 +1,108 @@
+ConstantPool "al", "", "timer", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "percentloaded", "sc", "onMouseDown", "Skip"
+Push "al", 0.0
+SetVariable
+Push "", 6, 0.0
+SetProperty
+Push "timer", 32
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "timer", "timer"
+GetVariable
+Decrement
+SetVariable
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00d7
+Pop
+Push register2, "percentloaded"
+GetMember
+Push 100
+Less2
+Not
+loc00d7:Not
+If loc0107
+Push "al", 100
+SetVariable
+Push "sc", 120
+SetVariable
+Push "timer", 0.0
+SetVariable
+Jump loc0163
+loc0107:Push "timer"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc0163
+Push register2, "percentloaded"
+GetMember
+Push 100
+Less2
+Not
+Not
+If loc0149
+Push "al", 25
+SetVariable
+Jump loc0158
+loc0149:Push "al", 0.0
+SetVariable
+loc0158:Push "sc", 100
+SetVariable
+loc0163:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+Not
+If loc0252
+Push 0.0, register1, "Skip"
+CallMethod
+Pop
+Push "", 6, 100
+SetProperty
+Push "sc", 100
+SetVariable
+Push "timer", 64
+SetVariable
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+}
+loc0252:SetVariable

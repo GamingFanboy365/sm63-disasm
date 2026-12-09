@@ -1,0 +1,19 @@
+ConstantPool "re", ""
+Push "re"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc005b
+Push "re", "re"
+SetVariable
+Push 30
+RandomNumber
+GotoFrame2 false, true
+Push "", 0.0, 0.0
+SetProperty
+Push "", 1, 0.0
+SetProperty
+loc005b:Push "", 10, 360
+RandomNumber
+SetProperty

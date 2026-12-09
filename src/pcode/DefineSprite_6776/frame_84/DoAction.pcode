@@ -1,0 +1,62 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i>  Gah!!</b> Mario!  What are you doing here!!  You may be Bowser\'s Enemy and Bowser may now be my Enemy,", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "", "Camcenter", "Target1", "PauseGame"
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 2
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Kamek:</i>  Gah!!</b> Mario!  What are you doing here!!  You may be Bowser\'s Enemy and Bowser may now be my Enemy,"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0169
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0169:PushDuplicate
+Not
+If loc017f
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc017f:Not
+If loc01b8
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register2, "Target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Play
+loc01b8:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+Push register1, "Camcenter", register2, "Target1"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

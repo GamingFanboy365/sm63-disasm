@@ -1,0 +1,133 @@
+ConstantPool "_root", "warpframe", "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "downtransition", "attachMovie", "CamEdge", "M3-2", "downtransition2", "changecourse"
+Stop
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc01bf
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc01bf:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01e1
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc01e1:Not
+If loc0268
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0260
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0260:Push "warp", false
+SetVariable
+loc0268:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc02ff
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc02ff
+Push -1600, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push -1600, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push "M3-2", "downtransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+}
+loc02ff:SetVariable

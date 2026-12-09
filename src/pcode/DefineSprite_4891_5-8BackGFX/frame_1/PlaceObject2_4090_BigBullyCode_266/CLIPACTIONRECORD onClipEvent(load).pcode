@@ -1,0 +1,6 @@
+Push "jumpy", -9
+SetVariable
+Push "Message", "Haha!!  You can\'t knock me off this platform now that I have Bowser\'s Shine Sprite!"
+SetVariable
+Push "restart", false
+SetVariable

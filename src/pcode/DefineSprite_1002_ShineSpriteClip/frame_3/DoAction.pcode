@@ -1,0 +1,194 @@
+ConstantPool "counter", "onEnterFrame", "invis", "Course", "Char", "attack", "attackFrame", "Dive", "Run", "hurt1", "hurt2", "hurt3", "Spin", "Ground", "Land", "star", "play", "LevelDesigner", "invis = ", "SilverStars", " > ", "LDSilverStar", "RedCoins", "LDRedCoin"
+Push "counter", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "invis"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0211
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc012a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Dive"
+Equals2
+loc012a:PushDuplicate
+If loc014b
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Run"
+Equals2
+loc014b:PushDuplicate
+If loc016c
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "hurt1"
+Equals2
+loc016c:PushDuplicate
+If loc018d
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "hurt2"
+Equals2
+loc018d:PushDuplicate
+If loc01ae
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "hurt3"
+Equals2
+loc01ae:PushDuplicate
+If loc01cf
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Spin"
+Equals2
+loc01cf:PushDuplicate
+If loc01f0
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Ground"
+Equals2
+loc01f0:PushDuplicate
+If loc0211
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Land"
+Equals2
+loc0211:Not
+If loc022d
+Push 0.0, "star"
+GetVariable
+Push "play"
+CallMethod
+Pop
+loc022d:Push "LevelDesigner"
+GetVariable
+Push true
+Equals2
+Not
+If loc0315
+Push "counter", "counter"
+GetVariable
+Increment
+SetVariable
+Push "invis = ", "invis"
+GetVariable
+Add2
+Trace
+Push register1, "SilverStars"
+GetMember
+Push " > "
+Add2
+Push register1, "LDSilverStar"
+GetMember
+Add2
+Trace
+Push register1, "RedCoins"
+GetMember
+Push register1, "LDRedCoin"
+GetMember
+Less2
+Not
+PushDuplicate
+Not
+If loc0294
+Pop
+Push "counter"
+GetVariable
+Push 12
+Greater
+loc0294:PushDuplicate
+Not
+If loc02b2
+Pop
+Push register1, "RedCoins"
+GetMember
+Push 0.0
+StrictEquals
+Not
+loc02b2:Not
+If loc02c0
+Push "invis", false
+SetVariable
+loc02c0:Push register1, "SilverStars"
+GetMember
+Push register1, "LDSilverStar"
+GetMember
+Less2
+Not
+PushDuplicate
+Not
+If loc02e9
+Pop
+Push "counter"
+GetVariable
+Push 12
+Greater
+loc02e9:PushDuplicate
+Not
+If loc0307
+Pop
+Push register1, "SilverStars"
+GetMember
+Push 0.0
+StrictEquals
+Not
+loc0307:Not
+If loc0315
+Push "invis", false
+SetVariable
+}
+loc0315:SetVariable

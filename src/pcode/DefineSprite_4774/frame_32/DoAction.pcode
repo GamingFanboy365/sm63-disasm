@@ -1,0 +1,143 @@
+ConstantPool "onEnterFrame", "distance", "", "_x", "Course", "Char", "Math", "abs", "max", "min", "charClip", "body", "hitTest", "blink", "none", "MarioHit", "CharHP", "yspeed", "attack", "attackFrame", "Lava"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "distance", "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "distance", 0.0, "distance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "distance", 100, "distance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc0168
+Push "", 2, -100
+SetProperty
+Jump loc0178
+loc0168:Push "", 2, 100
+SetProperty
+loc0178:Push "distance"
+GetVariable
+Push 100
+Less2
+Not
+If loc02fe
+Play
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc02fe
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc02fe
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc024e
+Push "none", 20, 3, 0.0, 90, 2, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc027b
+loc024e:Push "none", 20, -3, 0.0, 90, 2, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc027b:Push register2, "CharHP"
+GetMember
+Push 0.0
+Less2
+Not
+Not
+If loc02fe
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -16, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Lava"
+SetMember
+}
+loc02fe:SetVariable

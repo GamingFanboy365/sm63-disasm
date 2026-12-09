@@ -1,0 +1,16 @@
+ConstantPool "_root", "heldItemMessage", "PlayMessage", "onEnterFrame", "playpause"
+Push "_root"
+GetVariable
+Push "heldItemMessage"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+}
+SetVariable

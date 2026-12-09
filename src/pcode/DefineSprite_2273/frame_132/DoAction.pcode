@@ -1,0 +1,17 @@
+ConstantPool "_root", "playpause", "PauseGame", "onEnterFrame", "_parent", "play"
+Stop
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "_root"
+GetVariable
+Push "PauseGame", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, "_parent"
+GetVariable
+Push "play"
+CallMethod
+Pop

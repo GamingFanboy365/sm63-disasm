@@ -1,0 +1,124 @@
+ConstantPool "num", "", "al", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "sc", "_parent", "Songnum", "onMouseDown"
+Push "num", 1
+SetVariable
+Push "", 10
+GetProperty
+Push 180
+Equals2
+Not
+If loc0081
+Push "num", -1
+SetVariable
+loc0081:Push "al", 100
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00d6
+Push "sc", 105
+SetVariable
+GotoFrame 2
+Jump loc00e6
+loc00d6:Push "sc", 100
+SetVariable
+GotoFrame 1
+loc00e6:Push "", 10
+GetProperty
+Push 180
+Equals2
+Not
+If loc014c
+Push register3, "_parent"
+GetMember
+Push "Songnum"
+GetMember
+Push 1
+Greater
+Not
+If loc012d
+Push "al", 100
+SetVariable
+Jump loc0147
+loc012d:Push "al", 0.0
+SetVariable
+Push "sc", 100
+SetVariable
+loc0147:Jump loc01b1
+loc014c:Push "", 10
+GetProperty
+Push 0.0
+Equals2
+Not
+If loc01b1
+Push register3, "_parent"
+GetMember
+Push "Songnum"
+GetMember
+Push 26
+Less2
+Not
+If loc0197
+Push "al", 100
+SetVariable
+Jump loc01b1
+loc0197:Push "al", 0.0
+SetVariable
+Push "sc", 100
+SetVariable
+loc01b1:Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 105
+Equals2
+Not
+If loc0288
+Push register1, "_parent"
+GetMember
+Push "Songnum", register1, "_parent"
+GetMember
+Push "Songnum"
+GetMember
+Push "num"
+GetVariable
+Add2
+SetMember
+Push "", 2, 130
+SetProperty
+Push "", 3, 130
+SetProperty
+}
+loc0288:SetVariable

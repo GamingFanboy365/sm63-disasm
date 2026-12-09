@@ -1,0 +1,57 @@
+ConstantPool "frame", "idle", "Mood", "Mad", "M1Moo", "Talk", "M1Txt", ".......Oh Hi!  Are you a new recruit?", "M1Sta", "BP", "M1End", "M2Moo", "Confused", "M2Txt", ".......You aren\'t?   Well then, go inside and talk to General Todd.", "M2Sta", "M2End", "M3Moo", "M3Txt", ".......He\'ll give you something to do..... because right now, YOU\'RE DISTRACTING ME!!", "M3Sta", "M3End"
+Push "frame", "idle"
+SetVariable
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......Oh Hi!  Are you a new recruit?"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Confused"
+SetVariable
+Push "M2Txt", ".......You aren\'t?   Well then, go inside and talk to General Todd."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", ".......He\'ll give you something to do..... because right now, YOU\'RE DISTRACTING ME!!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

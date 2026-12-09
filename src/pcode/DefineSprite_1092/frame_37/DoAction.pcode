@@ -1,0 +1,31 @@
+ConstantPool "count", "_root", "Course", "Char", "attack", "attackFrame", "Sleep"
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 12
+Less2
+Not
+If loc0065
+GoToLabel "repeat"
+Play
+Jump loc0099
+loc0065:Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Sleep"
+SetMember
+loc0099:

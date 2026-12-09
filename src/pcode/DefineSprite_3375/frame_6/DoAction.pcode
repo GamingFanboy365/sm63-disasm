@@ -1,0 +1,76 @@
+ConstantPool "_root", "Mariosound", "this", "Sound", "Shy-Guy", "attachSound", "start", "MarioVolume", "setVolume", "Course", "Char", "landtime", "_parent", "bounce", "KeyUP"
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Shy-Guy", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime"
+GetMember
+Push 1
+Equals2
+PushDuplicate
+Not
+If loc013a
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "bounce"
+GetMember
+Push true
+Equals2
+loc013a:Not
+If loc0145
+Jump loc0184
+loc0145:Push 0.0, "_root"
+GetVariable
+Push "KeyUP"
+CallMethod
+Not
+If loc0182
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "landtime", 2
+SetMember
+Jump loc0184
+loc0182:NextFrame
+Play
+loc0184:

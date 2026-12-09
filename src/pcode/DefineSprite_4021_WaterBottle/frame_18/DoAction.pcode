@@ -1,0 +1,56 @@
+ConstantPool "count", "onEnterFrame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+PushDuplicate
+If loc00d9
+Pop
+Push register1, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Greater
+loc00d9:PushDuplicate
+If loc00f9
+Pop
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 960
+Greater
+loc00f9:Not
+If loc010c
+GotoFrame 0
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc010c:SetVariable

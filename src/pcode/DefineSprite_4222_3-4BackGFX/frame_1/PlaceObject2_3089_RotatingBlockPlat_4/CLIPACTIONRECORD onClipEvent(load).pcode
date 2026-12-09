@@ -1,0 +1,4 @@
+Push "rotwait", 30
+SetVariable
+Push "blocktype", 6
+SetVariable

@@ -1,0 +1,14 @@
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Play
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable

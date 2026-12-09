@@ -1,0 +1,23 @@
+ConstantPool "onEnterFrame", "_root", "Camcenter", "", "PauseGame", "playpause", "Course", "Char", "attack"
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "Camcenter", ""
+SetMember
+Push "_root"
+GetVariable
+Push "PauseGame", false
+SetMember
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember

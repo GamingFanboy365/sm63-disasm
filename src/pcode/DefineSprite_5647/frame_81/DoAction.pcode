@@ -1,0 +1,20 @@
+ConstantPool "_parent", "_xscale", "attack"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale", "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "attack", false
+SetMember

@@ -1,0 +1,364 @@
+ConstantPool "_root", "Course", "FrontGFX", "defeated", "rot", "endcount", "onEnterFrame", "bomb1", "_x", "Math", "cos", "_y", "sin", "bomb2", "bomb3", "bomb4", "bomb5", "bombgfx1", "bombgfx2", "bombgfx3", "bombgfx4", "bombgfx5", "camCenter", "Bowser", "Char", "", "distance", "pow", "sqrt", "HP", "Ending", "gotoAndStop", "RemoveCourse"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "defeated", false
+SetMember
+Stop
+Push "rot", 0.0
+SetVariable
+Push "endcount", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "rot", "rot"
+GetVariable
+Push 0.004
+Add2
+SetVariable
+Push "bomb1"
+GetVariable
+Push "_x", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb1"
+GetVariable
+Push "_y", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb2"
+GetVariable
+Push "_x", "rot"
+GetVariable
+Push 1.2566370614359172
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb2"
+GetVariable
+Push "_y", "rot"
+GetVariable
+Push 1.2566370614359172
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb3"
+GetVariable
+Push "_x", "rot"
+GetVariable
+Push 2.5132741228718345
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb3"
+GetVariable
+Push "_y", "rot"
+GetVariable
+Push 2.5132741228718345
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb4"
+GetVariable
+Push "_x", "rot"
+GetVariable
+Push 3.7699111843077517
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb4"
+GetVariable
+Push "_y", "rot"
+GetVariable
+Push 3.7699111843077517
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb5"
+GetVariable
+Push "_x", "rot"
+GetVariable
+Push 5.026548245743669
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bomb5"
+GetVariable
+Push "_y", "rot"
+GetVariable
+Push 5.026548245743669
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 450
+Multiply
+SetMember
+Push "bombgfx1"
+GetVariable
+Push "_x", "bomb1"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "bombgfx1"
+GetVariable
+Push "_y", "bomb1"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+SetMember
+Push "bombgfx2"
+GetVariable
+Push "_x", "bomb2"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "bombgfx2"
+GetVariable
+Push "_y", "bomb2"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+SetMember
+Push "bombgfx3"
+GetVariable
+Push "_x", "bomb3"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "bombgfx3"
+GetVariable
+Push "_y", "bomb3"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+SetMember
+Push "bombgfx4"
+GetVariable
+Push "_x", "bomb4"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "bombgfx4"
+GetVariable
+Push "_y", "bomb4"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+SetMember
+Push "bombgfx5"
+GetVariable
+Push "_x", "bomb5"
+GetVariable
+Push "_x"
+GetMember
+SetMember
+Push "bombgfx5"
+GetVariable
+Push "_y", "bomb5"
+GetVariable
+Push "_y"
+GetMember
+Push 50
+Add2
+SetMember
+Push "camCenter"
+GetVariable
+Push "_x", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Subtract
+Push 2
+Multiply
+Add2
+Push 3
+Divide
+SetMember
+Push "camCenter"
+GetVariable
+Push "_y", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Push 2
+Multiply
+Add2
+Push 3
+Divide
+SetMember
+Push "distance", 2, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_x"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+Push "HP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc063b
+Push "endcount"
+GetVariable
+Push 0.0
+Equals2
+Not
+If loc05fa
+loc05fa:Push "endcount"
+GetVariable
+Push 11
+Greater
+Not
+If loc0631
+Push "Ending", 1, register1, "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, register1, "RemoveCourse"
+CallMethod
+Pop
+loc0631:Push "endcount", "endcount"
+GetVariable
+Increment
+SetVariable
+}
+loc063b:SetVariable

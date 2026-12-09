@@ -1,0 +1,43 @@
+ConstantPool "sind", "", "Math", "sin", "abs", "this", "_xscale", "_yscale"
+Push "sind", "sind"
+GetVariable
+Push 0.1
+Add2
+SetVariable
+Push "", 6, "sind"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 50
+Multiply
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetProperty
+Push "this"
+GetVariable
+Push "_xscale", "sind"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 50
+Multiply
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 90
+Add2
+SetMember
+Push "this"
+GetVariable
+Push "_yscale", "this"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember

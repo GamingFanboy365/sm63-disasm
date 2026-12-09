@@ -1,0 +1,114 @@
+ConstantPool "_root", "PlayLevelFromCode", "TileArray", "GridXSize", "GridYSize", "LDItemArray", "avar", "", "~", "split", "x", "LDMusic", "LDCourseBG", "LDCourseName", "unescape", "ExpandNumbers", "|", "i", "length", ",", "MaxX", "MaxY", "TestLevel", "EraseLevel", "LoadedCode", "LoadCourseFromCode"
+Push "_root"
+GetVariable
+Push "PlayLevelFromCode"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "code" {
+Push register1, "TileArray", 0.0
+InitArray
+SetMember
+Push register1, "GridXSize", 50
+SetMember
+Push register1, "GridYSize", 30
+SetMember
+Push register1, "LDItemArray", 0.0
+InitArray
+SetMember
+Push "avar", ""
+SetVariable
+Push "~", 1, register2, "split"
+CallMethod
+StoreRegister 2
+Pop
+Push register1, "GridXSize", "x", 1, register2, 0.0
+GetMember
+Push "split"
+CallMethod
+Push 0.0
+GetMember
+ToNumber
+SetMember
+Push register1, "GridYSize", "x", 1, register2, 0.0
+GetMember
+Push "split"
+CallMethod
+Push 1
+GetMember
+ToNumber
+SetMember
+Push register1, "LDMusic", register2, 3
+GetMember
+ToNumber
+SetMember
+Push register1, "LDCourseBG", register2, 4
+GetMember
+ToNumber
+SetMember
+Push register1, "LDCourseName", register2, 5
+GetMember
+ToString
+Push 1, "unescape"
+CallFunction
+SetMember
+Push register1, "TileArray", register2, 1
+GetMember
+Push 1, register1, "ExpandNumbers"
+CallMethod
+SetMember
+Push register1, "LDItemArray", "|", 1, register2, 2
+GetMember
+Push "split"
+CallMethod
+SetMember
+Push "i", 0.0
+SetVariable
+loc022f:Push "i"
+GetVariable
+Push register1, "LDItemArray"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc0284
+Push register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+Push ",", 1, register1, "LDItemArray"
+GetMember
+Push "i"
+GetVariable
+GetMember
+Push "split"
+CallMethod
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc022f
+loc0284:Push "MaxX", register1, "GridXSize"
+GetMember
+SetVariable
+Push "MaxY", register1, "GridYSize"
+GetMember
+SetVariable
+Push 0.0, register1, "TestLevel"
+CallMethod
+Pop
+}
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "EraseLevel"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "LoadedCode"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "LoadCourseFromCode"
+CallMethod
+Pop

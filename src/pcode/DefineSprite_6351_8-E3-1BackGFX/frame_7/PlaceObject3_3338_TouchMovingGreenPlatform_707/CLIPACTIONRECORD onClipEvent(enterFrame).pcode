@@ -1,0 +1,22 @@
+ConstantPool "", "this", "_alpha", "OEF"
+Push "", 6
+GetProperty
+Push 100
+Less2
+Not
+If loc0053
+Push "this"
+GetVariable
+Push "_alpha", "this"
+GetVariable
+Push "_alpha"
+GetMember
+Push 1
+Add2
+SetMember
+Jump loc0063
+loc0053:Push "", 6, 100
+SetProperty
+loc0063:Push 0.0, "OEF"
+CallFunction
+Pop

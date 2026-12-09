@@ -1,0 +1,50 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Peach:</b></i> Now that Bowser has been destroyed, we can save Mushroom Kingdom.", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 4
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Peach:</b></i> Now that Bowser has been destroyed, we can save Mushroom Kingdom."
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc012b
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc012b:PushDuplicate
+Not
+If loc0141
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0141:Not
+If loc0159
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc0159:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

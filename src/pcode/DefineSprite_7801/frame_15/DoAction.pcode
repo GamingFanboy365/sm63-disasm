@@ -1,0 +1,5 @@
+GotoFrame 1
+Push "_root"
+GetVariable
+Push "MenuAccess", false
+SetMember

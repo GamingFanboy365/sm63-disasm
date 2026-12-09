@@ -1,0 +1,41 @@
+ConstantPool "_root", "Star", "_parent", "starnum", "alternateoldframe", "gotoAndStop", "_alpha"
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push "_parent"
+GetVariable
+Push "starnum"
+GetMember
+GetMember
+Push true
+Equals2
+Not
+If loc00b6
+Push "_parent"
+GetVariable
+Push "alternateoldframe"
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc0089
+Play
+Jump loc00b1
+loc0089:Push 1, 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "_alpha", 50
+SetMember
+loc00b1:Jump loc00cd
+loc00b6:Push 1, 1, "_parent"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc00cd:

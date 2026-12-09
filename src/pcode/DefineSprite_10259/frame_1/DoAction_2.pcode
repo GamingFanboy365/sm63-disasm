@@ -1,0 +1,10 @@
+ConstantPool "_root", "CinemaMessage", "", "StopBGsong"
+Push "_root"
+GetVariable
+Push "CinemaMessage", ""
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop

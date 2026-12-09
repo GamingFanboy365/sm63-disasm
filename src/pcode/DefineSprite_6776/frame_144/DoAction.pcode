@@ -1,0 +1,16 @@
+ConstantPool "onEnterFrame", "", "_root", "Course", "FrontGFX", "gotoAndStop"
+Push "onEnterFrame", null
+SetVariable
+Push "", 0.0, 873.3
+SetProperty
+Push "", 1, -138.60000000000002
+SetProperty
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop

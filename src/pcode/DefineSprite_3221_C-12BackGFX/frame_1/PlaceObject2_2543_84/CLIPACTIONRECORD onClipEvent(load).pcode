@@ -1,0 +1,484 @@
+ConstantPool "staramount", "this", "_xscale", "Mood", "Sad", "M1Moo", "Mad", "M1Txt", "Mwahahahaha!!!! What are you doing in my Lair!?", "M1Sta", "BP", "M1End", "M2Moo", "Crazy", "M2Txt", "...You dare Challange the All Powerful <b>MEWTWO</b> to a Poke-Match?!?!?!", "M2Sta", "M2End", "M3Moo", "M3Txt", ".......Tremble at the face of my all powerful <i>PSYCHIC ABILITIES!!</i>", "M3Sta", "M3End", "M4Moo", "M4Txt", "........I Said <b>Tremble</b>!!!!!              .....For I am MEWTWO!!!!", "M4Sta", "M4End", "M4F", "no", "Course", "Char", "charClip", "frame", "gotoAndPlay", "M5Moo", "M5Txt", "....I COMMAND YOU TO OBEY ME NOW!!!!!!!", "M5Sta", "M5End", "M5F", "M6Moo", "Shocked", "M6Txt", "..........WHAT??     You think that I\'m just <i>pretending</i> I\'m Mewtwo!?!?!", "M6Sta", "M6End", "M6F", "sped", "OEF", "", "speed", "M7Moo", "M7Txt", "........That I\'m <i>not really</i> the MASTER OF THE POKE-UNIVERSE?!?!?!", "M7Sta", "M7End", "M7F", "yes", "M8Moo", "M8Txt", "...I\'LL SHOW YOU!!!!", "M8Sta", "M8End", "M8F", "M9Moo", "ShadowBall", "M9Txt", "<b>.............SHADOW BALL!!!!!!!!!!!!!!!!!!!!!!!!!!!!</b>", "M9Sta", "M9End", "M9F", "noo", "_x", "_y", "depth", "InvertWave", "FrontGFX", "attachMovie", "count2", "getNextHighestDepth", "M10Moo", "Confused", "M10Txt", "-fatal-error-occured-.........-forced-shut-down-of-system-........-error-M3W2-occured-", "M10Sta", "M10End", "M10F", "M11Moo", "M11Txt", "...Aw Darn it.........Not again........ I ran out of <i>Pokemon Power!!</i>", "M11Sta", "M11End", "M12Moo", "M12Txt", "....TELEPORT!!!!", "M12Sta", "M12End", "M13Moo", "M13Txt", " ", "M13Sta", "M13End", "M13F", "CameraZoom", "ToadMessage", "toaddisp1", "playpause", "attack", "Phase", "onEnterFrame", "swapDepths", "removeMovieClip"
+Push "staramount", 27
+SetVariable
+Push "this"
+GetVariable
+Push "_xscale", -100
+SetMember
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Mad"
+SetVariable
+Push "M1Txt", "Mwahahahaha!!!! What are you doing in my Lair!?"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Crazy"
+SetVariable
+Push "M2Txt", "...You dare Challange the All Powerful <b>MEWTWO</b> to a Poke-Match?!?!?!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", ".......Tremble at the face of my all powerful <i>PSYCHIC ABILITIES!!</i>"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Mad"
+SetVariable
+Push "M4Txt", "........I Said <b>Tremble</b>!!!!!              .....For I am MEWTWO!!!!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "no", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M5Moo", "Crazy"
+SetVariable
+Push "M5Txt", "....I COMMAND YOU TO OBEY ME NOW!!!!!!!"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M6Moo", "Shocked"
+SetVariable
+Push "M6Txt", "..........WHAT??     You think that I\'m just <i>pretending</i> I\'m Mewtwo!?!?!"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "sped", 8
+SetVariable
+Push "OEF"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push "speed", "speed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "speed"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc0854
+Push "speed", undefined
+SetVariable
+Push "OEF", null
+SetVariable
+}
+loc0854:SetVariable
+}
+SetVariable
+Push "M7Moo", "Shocked"
+SetVariable
+Push "M7Txt", "........That I\'m <i>not really</i> the MASTER OF THE POKE-UNIVERSE?!?!?!"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "yes", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M8Moo", "Mad"
+SetVariable
+Push "M8Txt", "...I\'LL SHOW YOU!!!!"
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M9Moo", "ShadowBall"
+SetVariable
+Push "M9Txt", "<b>.............SHADOW BALL!!!!!!!!!!!!!!!!!!!!!!!!!!!!</b>"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9F"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "noo", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "speed", 1, 3
+InitObject
+Push "depth"
+GetVariable
+Push "InvertWave", "depth"
+GetVariable
+Add2
+Push "InvertWave", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "count2", 0.0
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 15
+Greater
+Not
+If loc0af6
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "speed", 1, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "InvertWave", 0.0, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "InvertWave", 4, register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "count2", 0.0
+SetVariable
+}
+loc0af6:SetVariable
+}
+SetVariable
+Push "M10Moo", "Confused"
+SetVariable
+Push "M10Txt", "-fatal-error-occured-.........-forced-shut-down-of-system-........-error-M3W2-occured-"
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M10F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "OEF", null
+SetVariable
+}
+SetVariable
+Push "M11Moo", "Mad"
+SetVariable
+Push "M11Txt", "...Aw Darn it.........Not again........ I ran out of <i>Pokemon Power!!</i>"
+SetVariable
+Push "M11Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M11End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M12Moo", "Crazy"
+SetVariable
+Push "M12Txt", "....TELEPORT!!!!"
+SetVariable
+Push "M12Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M12End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M13Moo", "Crazy"
+SetVariable
+Push "M13Txt", " "
+SetVariable
+Push "M13Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M13End"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M13F"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "OEF"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "", 6, "", 6
+GetProperty
+Push 6
+Subtract
+SetProperty
+Push register2, "CameraZoom", register2, "CameraZoom"
+GetMember
+Push 9
+Subtract
+SetMember
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc0d48
+Push register2, "CameraZoom", 100
+SetMember
+Push register2, "ToadMessage", ""
+SetMember
+Push register3, "toaddisp1", true
+SetMember
+Push register1, "_y", 500
+SetMember
+Push "M1Moo", undefined
+SetVariable
+Push "M1Txt", undefined
+SetVariable
+Push register2, "playpause", false
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "Phase", 9000
+SetVariable
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+Push "OEF", null
+SetVariable
+}
+loc0d48:SetVariable
+}
+SetVariable

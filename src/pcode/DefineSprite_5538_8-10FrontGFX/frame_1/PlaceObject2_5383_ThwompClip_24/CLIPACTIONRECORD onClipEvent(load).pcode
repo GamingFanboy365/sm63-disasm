@@ -1,0 +1,8 @@
+Push "riseaccel", 0.5
+SetVariable
+Push "waittime", 12
+SetVariable
+Push "Xrange", 20
+SetVariable
+Push "mariowait", true
+SetVariable

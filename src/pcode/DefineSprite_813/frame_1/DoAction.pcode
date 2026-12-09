@@ -1,0 +1,84 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "clicked", "sc", "", "onMouseDown", "starwarpframe", "Blackout", "ReturnToTitle"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00ad
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc00ad:Not
+If loc00c3
+Push "sc", 120
+SetVariable
+Jump loc00ce
+loc00c3:Push "sc", 100
+SetVariable
+loc00ce:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+PushDuplicate
+Not
+If loc0147
+Pop
+Push register2, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0147:Not
+If loc01cc
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register2, "clicked", true
+SetMember
+Push register1, "starwarpframe", false
+SetMember
+Push 0.0, register1, "Blackout"
+CallMethod
+Pop
+Push register2, "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "starwarpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc01cb
+Push 0.0, register1, "ReturnToTitle"
+CallMethod
+Pop
+}
+loc01cb:SetMember
+}
+loc01cc:SetVariable

@@ -1,0 +1,6 @@
+Push "array", "Change Grid Size", "Eraser", "Place Tiles", 3
+InitArray
+SetVariable
+Push "arrayf", "WGridSizeF", "WEraseTilesF", "WPlaceTilesF", 3
+InitArray
+SetVariable

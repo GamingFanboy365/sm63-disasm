@@ -1,0 +1,107 @@
+ConstantPool "chang", "_alpha", "selecting", "Tab", "tablast", "onEnterFrame", "", "MenuAccess", "moved", "Reload", "currenttab", "gotoAndStop", "_xscale"
+Push "chang"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "selecting", false
+SetVariable
+Push "Tab"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00aa
+Push "Tab", 0.0
+SetVariable
+loc00aa:Push "tablast", "Tab"
+GetVariable
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "", 4
+GetProperty
+Push 2
+Greater
+Not
+If loc00e7
+Push register2, "MenuAccess", true
+SetMember
+loc00e7:Push "tablast"
+GetVariable
+Push "Tab"
+GetVariable
+StrictEquals
+Not
+Not
+If loc0147
+Push register3, "moved"
+GetMember
+Push "Tab", register1, "Tab"
+GetMember
+SetMember
+Push 0.0, register3, "moved"
+GetMember
+Push "Reload"
+CallMethod
+Pop
+Push "Tab"
+GetVariable
+Push 1
+Add2
+Push 1, "currenttab"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0147:Push "currenttab"
+GetVariable
+Push "_xscale"
+GetMember
+Push 105
+Greater
+PushDuplicate
+Not
+If loc0178
+Pop
+Push "", 4
+GetProperty
+Push 3
+Less2
+loc0178:Not
+If loc01b4
+Push "chang"
+GetVariable
+Push "_alpha", "chang"
+GetVariable
+Push "_alpha"
+GetMember
+Push 100, "chang"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Jump loc01e9
+loc01b4:Push "chang"
+GetVariable
+Push "_alpha", "chang"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "chang"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc01e9:Push "tablast", "Tab"
+GetVariable
+SetVariable
+}
+SetVariable

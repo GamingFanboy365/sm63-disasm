@@ -1,0 +1,4 @@
+Push "chasespeed", 0.5
+SetVariable
+Push "idlespeed", 3
+SetVariable

@@ -1,0 +1,118 @@
+ConstantPool "opening ", "70.87.128.99", "System", "security", "allowDomain", "allowInsecureDomain", "ads.shizmoo.com", "www.cpmstar.com", "server.cpmstar.com", "ngads_redirect", "XML", "ignoreWhite", "onLoad", "[NEWGROUNDS FLASH ADS] :: You may get a \'Security Sandbox Violation\' ... this is normal, do not freak out!", "GET", "toString", "ng_ad", "loadMovie", "load", "NewgroundsAPI", "getAdURL", "startAd", "onAdsApproved"
+DefineFunction2 "startAd", 1, 2, false, false, true, false, true, false, true, false, false, 1, "ngad_url" {
+Push "opening ", register1
+Add2
+Trace
+Push "70.87.128.99", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowDomain"
+CallMethod
+Pop
+Push "70.87.128.99", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowInsecureDomain"
+CallMethod
+Pop
+Push "ads.shizmoo.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowDomain"
+CallMethod
+Pop
+Push "ads.shizmoo.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowInsecureDomain"
+CallMethod
+Pop
+Push "www.cpmstar.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowDomain"
+CallMethod
+Pop
+Push "www.cpmstar.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowInsecureDomain"
+CallMethod
+Pop
+Push "server.cpmstar.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowDomain"
+CallMethod
+Pop
+Push "server.cpmstar.com", 1, "System"
+GetVariable
+Push "security"
+GetMember
+Push "allowInsecureDomain"
+CallMethod
+Pop
+Push "ngads_redirect", 0.0, "XML"
+NewObject
+DefineLocal
+Push "ngads_redirect"
+GetVariable
+Push "ignoreWhite", true
+SetMember
+Push "ngads_redirect"
+GetVariable
+Push "onLoad"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "success" {
+Push "[NEWGROUNDS FLASH ADS] :: You may get a \'Security Sandbox Violation\' ... this is normal, do not freak out!"
+Trace
+Push register1
+Not
+If loc02d1
+Push "GET", 0.0, "ngads_redirect"
+GetVariable
+Push "toString"
+CallMethod
+Push 2, "ng_ad"
+GetVariable
+Push "loadMovie"
+CallMethod
+Pop
+Jump loc02d1
+}
+loc02d1:SetMember
+Push register1, 1, "ngads_redirect"
+GetVariable
+Push "load"
+CallMethod
+Pop
+}
+Push 0.0, "NewgroundsAPI"
+GetVariable
+Push "getAdURL"
+CallMethod
+Not
+If loc0322
+Push 0.0, "NewgroundsAPI"
+GetVariable
+Push "getAdURL"
+CallMethod
+Push 1, "startAd"
+CallFunction
+Pop
+loc0322:Push "NewgroundsAPI"
+GetVariable
+Push "onAdsApproved"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "ad_url" {
+Push register1, 1, "startAd"
+CallFunction
+Pop
+}
+SetMember
+Stop

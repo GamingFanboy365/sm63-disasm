@@ -1,0 +1,117 @@
+ConstantPool "onEnterFrame", "currentCamX", "", "_x", "Math", "abs", "currentCamY", "_y", "Course", "Char", "charClip", "body", "box", "hitTest", "coindata", "playingcourse", "coinnum", "WaterHP", "min", "SilverStars", "cointext", "PauseGame", "clip", "play", "stop"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "currentCamX"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+PushDuplicate
+Not
+If loc0144
+Pop
+Push register2, "currentCamY"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 600
+Less2
+loc0144:Not
+If loc0270
+Push "", 7, true
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0226
+Push register2, "coindata", register2, "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Play
+Push register2, "WaterHP", register2, "WaterHP"
+GetMember
+Push 3
+Add2
+SetMember
+Push register2, "WaterHP", 8, register2, "WaterHP"
+GetMember
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register2, "SilverStars", register2, "SilverStars"
+GetMember
+Increment
+SetMember
+Push "cointext", register2, "SilverStars"
+GetMember
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0224
+Play
+Jump loc0225
+loc0224:Stop
+}
+loc0225:SetVariable
+loc0226:Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0255
+Push 0.0, "clip"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Jump loc026b
+loc0255:Push 0.0, "clip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+loc026b:Jump loc027d
+loc0270:Push "", 7, false
+SetProperty
+}
+loc027d:SetVariable

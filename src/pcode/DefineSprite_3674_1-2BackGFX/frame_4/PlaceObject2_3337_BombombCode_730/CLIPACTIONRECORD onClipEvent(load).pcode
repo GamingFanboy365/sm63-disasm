@@ -1,0 +1,4 @@
+Push "tumble", true
+SetVariable
+Push "xspeed", 1
+SetVariable

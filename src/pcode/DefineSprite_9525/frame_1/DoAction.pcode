@@ -1,0 +1,187 @@
+ConstantPool "num", "", "y2", "al", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "sc", "txt", "_height", "hold", "count", "onMouseDown", "onMouseUp"
+Push "num", 8
+SetVariable
+Push "", 10
+GetProperty
+Push 180
+Equals2
+Not
+If loc0095
+Push "num", -8
+SetVariable
+loc0095:Push "y2", "", 1
+GetProperty
+SetVariable
+Push "al", 100
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00f8
+Push "sc", 105
+SetVariable
+GotoFrame 2
+Jump loc0108
+loc00f8:GotoFrame 1
+Push "sc", 100
+SetVariable
+loc0108:Push "", 10
+GetProperty
+Push 0.0
+Equals2
+Not
+If loc0171
+Push register3, "num"
+GetMember
+Push 0.0
+Less2
+Not
+Not
+If loc0161
+Push "al", 0.0
+SetVariable
+Push "sc", 100
+SetVariable
+Jump loc016c
+loc0161:Push "al", 100
+SetVariable
+loc016c:Jump loc01e6
+loc0171:Push "", 10
+GetProperty
+Push 180
+Equals2
+Not
+If loc01e6
+Push register3, "num"
+GetMember
+Push 0.0, register3, "txt"
+GetMember
+Push "_height"
+GetMember
+Push 300
+Subtract
+Subtract
+Greater
+Not
+Not
+If loc01db
+Push "al", 0.0
+SetVariable
+Push "sc", 100
+SetVariable
+Jump loc01e6
+loc01db:Push "al", 100
+SetVariable
+loc01e6:Push "", 6, "", 6
+GetProperty
+Push "al"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "y2"
+GetVariable
+Push "", 1
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "hold"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc02a9
+Pop
+Push "sc"
+GetVariable
+Push 105
+Equals2
+loc02a9:Not
+If loc033f
+Push "count"
+GetVariable
+Push 0.0
+Equals2
+PushDuplicate
+If loc02d8
+Pop
+Push "count"
+GetVariable
+Push 6
+Greater
+loc02d8:Not
+If loc0335
+Push register3, "num", register3, "num"
+GetMember
+Push "num"
+GetVariable
+Add2
+SetMember
+Push "", 1, "", 1
+GetProperty
+Push "num"
+GetVariable
+Push 5
+Divide
+Add2
+SetProperty
+Push "", 2, 130
+SetProperty
+Push "", 3, 130
+SetProperty
+loc0335:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+loc033f:SetVariable
+Push "onMouseDown"
+DefineFunction "", 0 {
+Push "sc"
+GetVariable
+Push 105
+Equals2
+Not
+If loc0379
+Push "hold", true
+SetVariable
+Push "count", 0.0
+SetVariable
+}
+loc0379:SetVariable
+Push "onMouseUp"
+DefineFunction "", 0 {
+Push "hold", false
+SetVariable
+}
+SetVariable

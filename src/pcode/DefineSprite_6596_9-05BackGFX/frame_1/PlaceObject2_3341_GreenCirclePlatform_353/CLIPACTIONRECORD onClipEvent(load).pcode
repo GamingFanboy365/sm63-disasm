@@ -1,0 +1,4 @@
+Push "angle", 120
+SetVariable
+Push "speed", 3
+SetVariable

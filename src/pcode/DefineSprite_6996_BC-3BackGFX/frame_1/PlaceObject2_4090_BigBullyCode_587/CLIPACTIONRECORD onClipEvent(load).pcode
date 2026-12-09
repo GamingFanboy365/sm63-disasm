@@ -1,0 +1,6 @@
+Push "restart", true
+SetVariable
+Push "scale", 2
+SetVariable
+Push "Direction", -1
+SetVariable

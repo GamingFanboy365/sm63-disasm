@@ -1,0 +1,70 @@
+ConstantPool "_root", "bgsong", "onSoundComplete", "stop", "this", "Sound", "Melty Molten Galaxy - Intro", "attachSound", "start", "setVolume", "Melty Molten Galaxy - Repeat"
+Stop
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Melty Molten Galaxy - Intro", 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Melty Molten Galaxy - Repeat", 1, register1, "bgsong"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 999, 0.0, 2, register1, "bgsong"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push 100, 1, register1, "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register1, "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+}
+SetMember

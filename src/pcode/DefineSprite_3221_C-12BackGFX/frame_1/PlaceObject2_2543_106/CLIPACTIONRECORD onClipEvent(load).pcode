@@ -1,0 +1,139 @@
+ConstantPool "staramount", "_parent", "toaddisp20", "Mood", "Smile", "M1Moo", "Sad", "M1Txt", "...............................", "M1Sta", "BP", "M1End", "M2Moo", "M2Txt", ".................................", "M2Sta", "M2End", "M3Moo", "M3Txt", "....................................", "M3Sta", "M3End", "M4Fra", "walk", "M4Moo", "Happy", "M4Txt", "<b><i>Never gonna    Give    you   up!  </b></i>", "M4Sta", "M4End", "M5Moo", "M5Txt", "<b><i>Never gonna    Let   you   down!    </b></i>", "M5Sta", "M5End", "M6Fra", "idle", "M6Moo", "M6Txt", "...........................................................................Sorry.....", "M6Sta", "M6End", "this", "_y"
+Push "staramount", 15
+SetVariable
+Push "_parent"
+GetVariable
+Push "toaddisp20"
+GetMember
+Push undefined
+Equals2
+Not
+If loc023e
+Push "_parent"
+GetVariable
+Push "toaddisp20", 2
+RandomNumber
+SetMember
+loc023e:Push "_parent"
+GetVariable
+Push "toaddisp20"
+GetMember
+Push 1
+Equals2
+Not
+If loc040c
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Sad"
+SetVariable
+Push "M1Txt", "..............................."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Sad"
+SetVariable
+Push "M2Txt", "................................."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Sad"
+SetVariable
+Push "M3Txt", "...................................."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Fra", "walk"
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "<b><i>Never gonna    Give    you   up!  </b></i>"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Happy"
+SetVariable
+Push "M5Txt", "<b><i>Never gonna    Let   you   down!    </b></i>"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Fra", "idle"
+SetVariable
+Push "M6Moo", "Sad"
+SetVariable
+Push "M6Txt", "...........................................................................Sorry....."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc041d
+loc040c:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc041d:

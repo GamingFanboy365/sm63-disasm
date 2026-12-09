@@ -1,0 +1,25 @@
+ConstantPool "_root", "PauseGame", "playpause", ""
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc004c
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc004c:Not
+If loc0072
+Push "", 10, "", 10
+GetProperty
+Push 0.7
+Add2
+SetProperty
+loc0072:

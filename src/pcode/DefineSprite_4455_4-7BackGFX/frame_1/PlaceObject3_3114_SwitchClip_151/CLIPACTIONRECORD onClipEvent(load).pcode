@@ -1,0 +1,112 @@
+ConstantPool "_root", "lvl4YellowSwitch", "activated", "Switchfunction", "count", "onEnterFrame", "Course", "Char", "air", "Ghost: NOO!!  The Second Ghost Switch has been activated!  Quick! Ghost Squad assemble at the East Tower Chamber!", "PlayMessage", "playpause", "KeySPACE", "KeyZ", "KeyX", "StopMessage", "attack"
+Push "_root"
+GetVariable
+Push "lvl4YellowSwitch"
+GetMember
+Push true
+Equals2
+Not
+If loc0126
+Push "activated", true
+SetVariable
+loc0126:Push "Switchfunction"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "lvl4YellowSwitch", true
+SetMember
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+PushDuplicate
+Not
+If loc019a
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc019a:Not
+If loc02c1
+Push "count", 0.0
+SetVariable
+Push "Ghost: NOO!!  The Second Ghost Switch has been activated!  Quick! Ghost Squad assemble at the East Tower Chamber!", 1, register1, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register1, "KeySPACE"
+CallMethod
+PushDuplicate
+If loc020c
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+loc020c:PushDuplicate
+If loc0224
+Pop
+Push 0.0, register1, "KeyX"
+CallMethod
+loc0224:PushDuplicate
+Not
+If loc023b
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc023b:Not
+If loc02c0
+Push 0.0, register1, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc02bf
+Push register1, "playpause", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+GoToLabel "end"
+}
+loc02bf:SetVariable
+}
+loc02c0:SetVariable
+}
+loc02c1:SetVariable
+}
+SetVariable

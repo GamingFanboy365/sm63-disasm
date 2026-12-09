@@ -1,0 +1,4 @@
+Push "speed", -3
+SetVariable
+Push "frame", 1
+SetVariable

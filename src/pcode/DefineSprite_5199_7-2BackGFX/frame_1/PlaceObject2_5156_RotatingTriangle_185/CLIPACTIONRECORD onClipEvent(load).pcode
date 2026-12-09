@@ -1,0 +1,4 @@
+Push "rotamount", 120
+SetVariable
+Push "rotwait", 0.0
+SetVariable

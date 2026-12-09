@@ -1,0 +1,8 @@
+ConstantPool "this", "removeMovieClip"
+Push "this"
+GetVariable
+Push 1, "this"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop

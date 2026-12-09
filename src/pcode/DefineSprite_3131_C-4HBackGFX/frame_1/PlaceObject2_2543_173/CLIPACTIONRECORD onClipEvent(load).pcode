@@ -1,0 +1,167 @@
+ConstantPool "_root", "TotalStars", "Star", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "<b><i>Eddie: </i></b>Up this elevator;  actually, you know what, take the Sling Star over there.", "M1Sta", "count2", "standnext", "M1End", "BP", "M2Moo", "Happy", "M2Txt", "<b><i>Eddie: </i></b>It\'s faster... Don\'t worry, we had it installed as a suprise for the Party...", "M2Sta", "M2End", "M2F", "OEF2", "Camcenter", "Course", "FrontGFX", "ss1", "M3Moo", "Crazy", "M3Txt", "<b><i>Eddie: </i></b>..... That is, before Bowser came.", "M3Sta", "M3End", "M4Moo", "M4Txt", "<b><i>Eddie: </i></b>Just jump into it and press X to Spin around and blast up to the top!", "M4Sta", "M4End", "M4F", "_y", "this"
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+Greater
+Not
+PushDuplicate
+Not
+If loc027d
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push false
+Equals2
+loc027d:Not
+If loc04b2
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "<b><i>Eddie: </i></b>Up this elevator;  actually, you know what, take the Sling Star over there."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push "count2"
+GetVariable
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push 5
+Greater
+Not
+If loc02dc
+Push true
+Return
+loc02dc:Push false
+Return
+}
+SetVariable
+Push "standnext", false
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b>It\'s faster... Don\'t worry, we had it installed as a suprise for the Party..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "OEF2"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "ss1"
+GetMember
+SetMember
+}
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+}
+SetVariable
+Push "M3Moo", "Crazy"
+SetVariable
+Push "M3Txt", "<b><i>Eddie: </i></b>..... That is, before Bowser came."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "<b><i>Eddie: </i></b>Just jump into it and press X to Spin around and blast up to the top!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4F"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "OEF2", null
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "M1Sta"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "count2"
+GetVariable
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push 10
+Greater
+Not
+If loc04a5
+Push register1, "_y", 500
+SetMember
+Push "M1Sta", undefined
+SetVariable
+Jump loc04ab
+loc04a5:Push false
+Return
+}
+loc04ab:SetVariable
+}
+SetVariable
+Jump loc04c3
+loc04b2:Push "this"
+GetVariable
+Push "_y", 400
+SetMember
+loc04c3:

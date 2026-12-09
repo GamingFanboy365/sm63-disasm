@@ -1,0 +1,18 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "SwitchPL"
+GetMember
+Push true
+Equals2
+Not
+If loc005b
+GotoFrame 0
+Jump loc0060
+loc005b:GotoFrame 1
+}
+loc0060:SetVariable
+Stop

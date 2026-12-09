@@ -1,0 +1,95 @@
+ConstantPool "count", "_x", "", "_y", "_yscale", "_xscale", "time", "_root", "Course", "Enemyhurt", "getNextHighestDepth", "Box", "EnemyHurtBox", "attachMovie", "onEnterFrame", "PauseGame", "Char", "charClip", "body", "clip", "hitTest", "MarioHit", "removeMovieClip"
+Push "count", 0.0
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_yscale", 35, "_xscale", 35, "time", 10, 5
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Box", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "EnemyHurtBox", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0285
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "clip"
+GetMember
+Push "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc0256
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc022d
+Push "", 7, 5, -3, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc0256
+loc022d:Push "", 7, -5, -3, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc0256:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 20
+Greater
+Not
+If loc0285
+Push register1, 1, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0285:SetVariable

@@ -1,0 +1,6 @@
+Push "walk", "front"
+SetVariable
+Push "doorplace", "4-1-1"
+SetVariable
+Push "doortype", 5
+SetVariable

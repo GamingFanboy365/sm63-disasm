@@ -1,0 +1,67 @@
+ConstantPool "otherstar", "ss1", "yblast", "xblast", "_root", "Course", "FrontGFX", "_x", "", "_y", "_xscale", "_yscale", "_rotation"
+Push "otherstar", "ss1"
+SetVariable
+Push "yblast", -35
+SetVariable
+Push "xblast", 3
+SetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_x", "", 0.0
+GetProperty
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_y", "", 1
+GetProperty
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_xscale", "", 2
+GetProperty
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_yscale", "", 3
+GetProperty
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "_rotation", "", 10
+GetProperty
+SetMember

@@ -1,0 +1,53 @@
+ConstantPool "_root", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i></b> It\'s too late Mario;  the Meteor is fully charged and ready to launch!!!   Soon, it will crash into Peach\'s Castle and decimate the World!!!  You Can Not Do Anything To Stop Me Now!!!!!", "onEnterFrame", "OEF", "KeyZ", "lastframeZ", "CinemaMessageFinished", ""
+Stop
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 3
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Bowser:</i></b> It\'s too late Mario;  the Meteor is fully charged and ready to launch!!!   Soon, it will crash into Peach\'s Castle and decimate the World!!!  You Can Not Do Anything To Stop Me Now!!!!!"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc01a0
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc01a0:PushDuplicate
+Not
+If loc01b6
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc01b6:Not
+If loc01e5
+Push register1, "CinemaMessage", ""
+SetMember
+Play
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+}
+SetVariable
+loc01e5:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

@@ -1,0 +1,12 @@
+Stop
+Push "_root"
+GetVariable
+Push "newstar"
+GetMember
+Push true
+Equals2
+Not
+If loc002b
+GotoFrame 57
+Play
+loc002b:

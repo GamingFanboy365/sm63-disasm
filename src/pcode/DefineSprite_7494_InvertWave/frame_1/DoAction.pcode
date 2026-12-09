@@ -1,0 +1,29 @@
+ConstantPool "speed", "onEnterFrame", "i"
+Stop
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0037
+Push "speed", 3
+SetVariable
+loc0037:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "i", 0.0
+SetVariable
+loc0053:Push "i"
+GetVariable
+Push "speed"
+GetVariable
+Less2
+Not
+If loc0076
+NextFrame
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0053
+}
+loc0076:SetVariable

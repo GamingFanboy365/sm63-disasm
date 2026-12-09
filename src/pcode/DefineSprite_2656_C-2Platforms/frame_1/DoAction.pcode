@@ -1,0 +1,22 @@
+ConstantPool "_root", "BowserKey2", "CheatCastleUnlock"
+Push "_root"
+GetVariable
+Push "BowserKey2"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0053
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc0053:Not
+If loc0063
+GotoFrame 1
+Jump loc0064
+loc0063:Stop
+loc0064:

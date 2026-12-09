@@ -1,0 +1,8 @@
+Push "", 7, false
+SetProperty
+Push "touch", false
+SetVariable
+Push "_root"
+GetVariable
+Push "CanSwitchFludd", true
+SetMember

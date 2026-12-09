@@ -1,0 +1,8 @@
+Push "OffWait", 64
+SetVariable
+Push "OnWait", 32
+SetVariable
+Push "offstart", 32
+SetVariable
+Push "graphic", true
+SetVariable

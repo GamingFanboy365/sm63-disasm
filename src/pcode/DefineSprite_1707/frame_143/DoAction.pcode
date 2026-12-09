@@ -1,0 +1,12 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Play
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Push "InsidetheCastleWalls", 1, "_root"
+GetVariable
+Push "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop

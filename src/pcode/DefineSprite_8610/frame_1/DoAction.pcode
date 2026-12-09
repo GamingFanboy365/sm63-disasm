@@ -1,0 +1,70 @@
+ConstantPool "", "aa", "onEnterFrame", "greyness", "_alpha", "_ymouse", "_xmouse", "hitTest", "onMouseDown", "fr", "gotoAndStop"
+Push "", 6, 0.0
+SetProperty
+Push "aa", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 50
+Less2
+Not
+If loc011c
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc00de
+Push "aa", 50
+SetVariable
+Jump loc00ed
+loc00de:Push "aa", 0.0
+SetVariable
+loc00ed:Push "", 6, "", 6
+GetProperty
+Push "aa"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+}
+loc011c:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "greyness"
+GetMember
+Push "_alpha"
+GetMember
+Push 50
+Less2
+Not
+If loc019e
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc019e
+Push "aa", 100
+SetVariable
+Push "", 6, 100
+SetProperty
+Push "fr"
+GetVariable
+Push 1, register3, "gotoAndStop"
+CallMethod
+Pop
+}
+loc019e:SetVariable

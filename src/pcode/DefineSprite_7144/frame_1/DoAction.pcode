@@ -1,0 +1,49 @@
+ConstantPool "speed", "frame", "_root", "Course", "BackGFX", "clockspeed", "onEnterFrame", ""
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc005b
+Push "speed", 1
+SetVariable
+loc005b:Push "frame"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0077
+Push "frame", 1
+SetVariable
+loc0077:Push "speed", "speed"
+GetVariable
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "clockspeed"
+GetMember
+Multiply
+SetVariable
+Push "frame"
+GetVariable
+Push 3
+StrictEquals
+Not
+Not
+If loc00d7
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+}
+SetVariable
+loc00d7:Push "frame"
+GetVariable
+GotoFrame2 false, false

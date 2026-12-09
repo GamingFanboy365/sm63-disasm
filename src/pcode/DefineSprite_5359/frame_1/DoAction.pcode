@@ -1,0 +1,56 @@
+ConstantPool "keycount", "_root", "lvl8keyA", "lvl8keyB", "lvl8keyC", "lvl8keyD"
+Push "keycount", 0.0
+SetVariable
+Push "_root"
+GetVariable
+Push "lvl8keyA"
+GetMember
+Push true
+Equals2
+Not
+If loc0069
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc0069:Push "_root"
+GetVariable
+Push "lvl8keyB"
+GetMember
+Push true
+Equals2
+Not
+If loc008b
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc008b:Push "_root"
+GetVariable
+Push "lvl8keyC"
+GetMember
+Push true
+Equals2
+Not
+If loc00ad
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc00ad:Push "_root"
+GetVariable
+Push "lvl8keyD"
+GetMember
+Push true
+Equals2
+Not
+If loc00cf
+Push "keycount", "keycount"
+GetVariable
+Increment
+SetVariable
+loc00cf:Push "keycount"
+GetVariable
+Push 1
+Add2
+GotoFrame2 false, false

@@ -1,0 +1,37 @@
+ConstantPool "_root", "Invincible", "Metal", "Invisible", "PowerTimer", "CharLives", "bgsong", "stop", "PauseGame", "playpause"
+Stop
+Push "_root"
+GetVariable
+Push "Invincible", false
+SetMember
+Push "_root"
+GetVariable
+Push "Metal", false
+SetMember
+Push "_root"
+GetVariable
+Push "Invisible", false
+SetMember
+Push "_root"
+GetVariable
+Push "PowerTimer", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "CharLives", 4
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "PauseGame", false
+SetMember
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember

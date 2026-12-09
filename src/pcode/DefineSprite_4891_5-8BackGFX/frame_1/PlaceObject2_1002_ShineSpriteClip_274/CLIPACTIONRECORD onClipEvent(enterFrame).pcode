@@ -1,0 +1,51 @@
+ConstantPool "timecount", "_parent", "bully", "deadcount", "_root", "coindata", "playingcourse", "coinnum", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "_parent"
+GetVariable
+Push "bully"
+GetMember
+Push "deadcount"
+GetMember
+Push 32
+Greater
+PushDuplicate
+Not
+If loc0097
+Pop
+Push "_parent"
+GetVariable
+Push "bully"
+GetMember
+Push "deadcount"
+GetMember
+Push undefined
+StrictEquals
+Not
+loc0097:PushDuplicate
+Not
+If loc00ae
+Pop
+Push "timecount"
+GetVariable
+Push 12
+Greater
+loc00ae:Not
+If loc00e1
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Push "invis", false
+SetVariable
+loc00e1:

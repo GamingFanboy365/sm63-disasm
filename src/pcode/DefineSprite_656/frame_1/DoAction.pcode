@@ -1,0 +1,69 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "clicked", "sc", "", "onMouseDown", "options", "Trans"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0096
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0096:Not
+If loc00ac
+Push "sc", 120
+SetVariable
+Jump loc00b7
+loc00ac:Push "sc", 100
+SetVariable
+loc00b7:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "sc"
+GetVariable
+Push 120
+Equals2
+PushDuplicate
+Not
+If loc0130
+Pop
+Push register1, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0130:Not
+If loc0170
+Push "", 2, 140
+SetProperty
+Push "", 3, 140
+SetProperty
+Push register1, "clicked", true
+SetMember
+Push "options", 1, register1, "Trans"
+CallMethod
+Pop
+}
+loc0170:SetVariable

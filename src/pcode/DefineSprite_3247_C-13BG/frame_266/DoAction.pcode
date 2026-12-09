@@ -1,0 +1,29 @@
+ConstantPool "_x", "_root", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "downtransition", "attachMovie"
+Push "_x", "_root"
+GetVariable
+Push "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", "_root"
+GetVariable
+Push "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, "_root"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop

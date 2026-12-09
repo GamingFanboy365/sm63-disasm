@@ -1,0 +1,45 @@
+ConstantPool "_root", "Course", "Char", "charClip", "body", "this", "hitTest", "_parent", "musicswitch", "SongIntro", "BowserTrapIntro", "SongRepeat", "BowserTrapRepeat", "PlayMusicAndIntro"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, "this"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00d7
+Pop
+Push "_parent"
+GetVariable
+Push "musicswitch"
+GetMember
+Push true
+Equals2
+loc00d7:Not
+If loc011d
+Push "_parent"
+GetVariable
+Push "musicswitch", false
+SetMember
+Push "_root"
+GetVariable
+Push "SongIntro", "BowserTrapIntro"
+SetMember
+Push "_root"
+GetVariable
+Push "SongRepeat", "BowserTrapRepeat"
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "PlayMusicAndIntro"
+CallMethod
+Pop
+loc011d:

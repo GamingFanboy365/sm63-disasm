@@ -1,0 +1,19 @@
+ConstantPool "", "this", "_y"
+Push 30
+RandomNumber
+Push "", 4
+GetProperty
+Add2
+GotoFrame2 false, true
+Push "this"
+GetVariable
+Push "_y", "this"
+GetVariable
+Push "_y"
+GetMember
+Push 10
+RandomNumber
+Push 5
+Subtract
+Add2
+SetMember

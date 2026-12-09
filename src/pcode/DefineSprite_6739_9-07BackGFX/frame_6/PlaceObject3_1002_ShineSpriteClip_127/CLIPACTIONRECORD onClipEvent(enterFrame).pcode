@@ -1,0 +1,14 @@
+ConstantPool "timecount", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "timecount"
+GetVariable
+Push 12
+Greater
+Not
+If loc003c
+Push "invis", false
+SetVariable
+loc003c:

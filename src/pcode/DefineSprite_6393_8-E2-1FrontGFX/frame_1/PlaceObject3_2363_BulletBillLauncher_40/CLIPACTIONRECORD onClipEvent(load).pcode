@@ -1,0 +1,10 @@
+Push "frame", "Black"
+SetVariable
+Push "eat", false
+SetVariable
+Push "chase", false
+SetVariable
+Push "waittime", 192
+SetVariable
+Push "addrandomly", true
+SetVariable

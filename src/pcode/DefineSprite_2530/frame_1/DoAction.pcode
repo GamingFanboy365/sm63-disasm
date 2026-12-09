@@ -1,0 +1,10 @@
+ConstantPool "onEnterFrame", "_xscale", "_parent"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_xscale", register2, "_parent"
+GetMember
+Push "_xscale"
+GetMember
+SetMember
+}
+SetVariable

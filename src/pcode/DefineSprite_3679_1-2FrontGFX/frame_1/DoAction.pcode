@@ -1,0 +1,11 @@
+Stop
+Push "_root"
+GetVariable
+Push "Starnum"
+GetMember
+Push 3
+Equals2
+Not
+If loc0029
+NextFrame
+loc0029:

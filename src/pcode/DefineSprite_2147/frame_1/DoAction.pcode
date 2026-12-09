@@ -1,0 +1,265 @@
+ConstantPool "yspeed", "xspeed", "onEnterFrame", "_ymouse", "_xmouse", "bg", "hitTest", "clicked", "hl", "cl", "_xscale", "_yscale", "dist", "_x", "Math", "pow", "_y", "sqrt", "max", "rot", "atan2", "cos", "sin", "", "min", "onMouseDown", "_currentframe", "NoF"
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, "bg"
+GetVariable
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0113
+Pop
+Push register3, "clicked"
+GetMember
+Push true
+StrictEquals
+Not
+loc0113:Not
+If loc0126
+Push "hl", true
+SetVariable
+Jump loc012e
+loc0126:Push "hl", false
+SetVariable
+loc012e:Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc014f
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc014f:Not
+If loc017f
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 125, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+Jump loc01b7
+loc017f:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc01b7
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 4
+Divide
+Add2
+SetMember
+loc01b7:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+Push "dist", 2, register1, "_x"
+GetMember
+Push register3, "_xmouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, register1, "_y"
+GetMember
+Push register3, "_ymouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "dist", 2, "dist"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "rot", register1, "_x"
+GetMember
+Push register3, "_xmouse"
+GetMember
+Subtract
+Push register1, "_y"
+GetMember
+Push register3, "_ymouse"
+GetMember
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "xspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "dist"
+GetVariable
+Push 350
+Divide
+Multiply
+SetVariable
+Push "yspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "dist"
+GetVariable
+Push 350
+Divide
+Multiply
+SetVariable
+Push "hl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0310
+Push register1, "_x", register1, "_x"
+GetMember
+Push "xspeed"
+GetVariable
+Subtract
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push "yspeed"
+GetVariable
+Subtract
+SetMember
+Jump loc034a
+loc0310:Push register1, "_x", register1, "_x"
+GetMember
+Push "xspeed"
+GetVariable
+Push 2
+Divide
+Subtract
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push "yspeed"
+GetVariable
+Push 2
+Divide
+Subtract
+SetMember
+loc034a:Push register1, "_x", "", 0.0
+GetProperty
+Push 225, "", 8
+GetProperty
+Push 2
+Divide
+Subtract
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "_x", "", 0.0
+GetProperty
+Push 0.0, 225, "", 8
+GetProperty
+Push 2
+Divide
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+Push register1, "_y", "", 1
+GetProperty
+Push 150, "", 9
+GetProperty
+Push 2
+Divide
+Subtract
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register1, "_y", "", 1
+GetProperty
+Push 0.0, 150, "", 9
+GetProperty
+Push 2
+Divide
+Subtract
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetMember
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0484
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0484:PushDuplicate
+Not
+If loc049d
+Pop
+Push register1, "_currentframe"
+GetMember
+Push 10
+Equals2
+loc049d:Not
+If loc04bd
+Push 0.0, register1, "NoF"
+CallMethod
+Pop
+Push "cl", true
+SetVariable
+}
+loc04bd:SetVariable

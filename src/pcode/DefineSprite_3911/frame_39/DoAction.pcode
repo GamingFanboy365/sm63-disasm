@@ -1,0 +1,131 @@
+ConstantPool "_root", "bgsoundFX", "this", "Sound", "thwomp-2", "attachSound", "start", "BgVolume", "setVolume", "onEnterFrame", "StopBGsong", "playpause", "Camcenter", "PauseGame", "count", "Next...time...I\'ll...be...stronger...........", "PlayMessage", "KeyZ", "StopMessage", "Explode9"
+Stop
+Push "_root"
+GetVariable
+Push "bgsoundFX", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "thwomp-2", 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "BgVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push register2, "playpause", true
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push "count", 0.0
+SetVariable
+Push "Next...time...I\'ll...be...stronger...........", 1, register2, "PlayMessage"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "playpause", true
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 0.0, register2, "KeyZ"
+CallMethod
+PushDuplicate
+Not
+If loc0218
+Pop
+Push "count"
+GetVariable
+Push 5
+Greater
+loc0218:Not
+If loc0302
+Push 0.0, register2, "StopMessage"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 5
+Greater
+Not
+If loc0301
+Push register2, "bgsoundFX", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Explode9", 1, register2, "bgsoundFX"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "bgsoundFX"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "BgVolume"
+GetMember
+Push 1, register2, "bgsoundFX"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02ff
+Play
+Jump loc0300
+loc02ff:Stop
+}
+loc0300:SetVariable
+}
+loc0301:SetVariable
+}
+loc0302:SetVariable
+}
+SetVariable
+}
+SetVariable

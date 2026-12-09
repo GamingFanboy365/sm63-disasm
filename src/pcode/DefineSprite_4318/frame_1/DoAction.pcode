@@ -1,0 +1,214 @@
+ConstantPool "count", "hit", "onEnterFrame", "PauseGame", "Course", "Char", "_y", "coursescale", "_x", "box", "hitTest", "Metal", "Invincible", "Invisible", "Coure", "xspeed", "yspeed", "fallcount", "Mariosound", "Sound", "sound - Drain", "attachSound", "start", "MarioVolume", "setVolume", "CharHP", "attack", "attackFrame", "Drown"
+Push "count", 0.0
+SetVariable
+Push "hit", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0403
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 7
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01ca
+Pop
+Push register2, "Metal"
+GetMember
+Push true
+StrictEquals
+Not
+loc01ca:Not
+If loc039a
+Push register2, "Metal"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc01f4
+Pop
+Push register2, "Invincible"
+GetMember
+Push false
+Equals2
+loc01f4:PushDuplicate
+Not
+If loc020a
+Pop
+Push register2, "Invisible"
+GetMember
+Push false
+Equals2
+loc020a:Not
+If loc022a
+Push "hit"
+GetVariable
+Push false
+Equals2
+Not
+If loc0222
+loc0222:Push "hit", true
+SetVariable
+loc022a:Push register2, "Coure"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Coure"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.97
+Multiply
+SetMember
+Push register2, "Coure"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Coure"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.95
+Multiply
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "fallcount", 0.0
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 48
+Greater
+Not
+If loc0395
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "sound - Drain", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push register2, "CharHP", register2, "CharHP"
+GetMember
+Decrement
+SetMember
+Push register2, "CharHP"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc0386
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Drown"
+SetMember
+loc0386:Push "count", 0.0
+SetVariable
+loc0395:Jump loc0403
+loc039a:Push register2, "Metal"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc03be
+Pop
+Push register2, "Invincible"
+GetMember
+Push false
+Equals2
+loc03be:PushDuplicate
+Not
+If loc03d4
+Pop
+Push register2, "Invisible"
+GetMember
+Push false
+Equals2
+loc03d4:Not
+If loc03f4
+Push "hit"
+GetVariable
+Push true
+Equals2
+Not
+If loc03ec
+loc03ec:Push "hit", false
+SetVariable
+loc03f4:Push "count", 0.0
+SetVariable
+}
+loc0403:SetVariable

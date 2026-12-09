@@ -1,0 +1,80 @@
+ConstantPool "count", "ty", "speed", "onEnterFrame", ""
+Push "count", 0.0
+SetVariable
+Push "ty"
+GetVariable
+Push 2
+Equals2
+Not
+If loc005a
+Push "speed", -1.1
+SetVariable
+Jump loc008e
+loc005a:Push "ty"
+GetVariable
+Push 3
+Equals2
+Not
+If loc0083
+Push "speed", 0.5
+SetVariable
+Jump loc008e
+loc0083:Push "speed", 1
+SetVariable
+loc008e:Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "", 0.0, "", 0.0
+GetProperty
+Push "speed"
+GetVariable
+Subtract
+SetProperty
+Push "count", "count"
+GetVariable
+Push "speed"
+GetVariable
+Subtract
+SetVariable
+Push "speed"
+GetVariable
+Push 0.0
+Greater
+Not
+If loc0137
+Push "count"
+GetVariable
+Push -48
+Greater
+Not
+Not
+If loc0132
+Push "count", "count"
+GetVariable
+Push 48
+Add2
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 48
+Add2
+SetProperty
+loc0132:Jump loc0183
+loc0137:Push "count"
+GetVariable
+Push 48
+Less2
+Not
+Not
+If loc0183
+Push "count", "count"
+GetVariable
+Push 48
+Subtract
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push 48
+Subtract
+SetProperty
+}
+loc0183:SetVariable

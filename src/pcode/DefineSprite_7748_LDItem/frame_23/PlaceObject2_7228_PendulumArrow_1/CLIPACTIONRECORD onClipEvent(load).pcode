@@ -1,0 +1,4 @@
+Push "graphic", true
+SetVariable
+Push "speed", -0.8
+SetVariable

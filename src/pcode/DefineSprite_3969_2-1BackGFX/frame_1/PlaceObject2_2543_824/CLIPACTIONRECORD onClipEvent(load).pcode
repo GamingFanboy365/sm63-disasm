@@ -1,0 +1,23 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Shocked", "M1Txt", "Wow!!! Look how huge that Snowman is!!", "M1Sta", "BP", "M1End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Shocked"
+SetVariable
+Push "M1Txt", "Wow!!! Look how huge that Snowman is!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

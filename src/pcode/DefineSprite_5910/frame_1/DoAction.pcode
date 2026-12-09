@@ -1,0 +1,292 @@
+ConstantPool "frame", "attackFrame", "", "attack", "air", "idlecount", "HP", "tall", "wide", "yspeed", "xspeed", "blink", "gettingbackoncourse", "OEF", "Camcenter", "Course", "FrontGFX", "Bowser", "PauseGame", "difficulty", "Message1", "CinemaMessageFrame", "CinemaMessage", "<b><i>Bowser:</i></b> Tough Luck! Looks like the Princess isn\'t here... Gwa ha ha!! Go ahead! Just try to grab me by the tail!", "Message2", "<b><i>Bowser:</i></b> A wimp like you could never dive into my tail to grab it and swing me around by pressing Right and Left repeatedly!", "<b><i>Bowser:</i></b> Hahaha!! Mario, You think by appearing here that you\'d be able to stop my Master Plan!!", "Orb", "clip", "gotoAndStop", "<b><i>Bowser:</i></b> I\'ve retrieved what I needed down here, and was just about to leave when you showed up.", "Message3", "<b><i>Bowser:</i></b> I was getting worried you caught onto my plan, and was trying to stop me;  but of course ", "Message4", "<b><i>Bowser:</i></b> your ignorance has lead you straight into another trap of mine.  Now, with you here,", "Message5", "end", "gotoAndPlay", "<b><i>Bowser:</i></b> I can go straight ahead to the next step in my Master Plan... which is to ..... DESTROY YOU!", "messcount", "loopcode", "Message", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", "Controll", "Char", "bosscinema", "_xscale", "playpause", "count", "none"
+Push "frame", 1
+SetVariable
+Push "attackFrame", ""
+SetVariable
+Push "attack", false
+SetVariable
+Push "air", false
+SetVariable
+Push "idlecount", 0.0
+SetVariable
+Push "HP", 3
+SetVariable
+Push "tall", 60
+SetVariable
+Push "wide", 60
+SetVariable
+Push "yspeed", 0.0
+SetVariable
+Push "xspeed", 0.0
+SetVariable
+Push "blink", 0.0
+SetVariable
+Push "gettingbackoncourse", false
+SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Camcenter", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "Bowser"
+GetMember
+SetMember
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Push "difficulty"
+GetVariable
+Push 1
+Equals2
+Not
+If loc05df
+Push "Message1"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessageFrame", 3
+SetMember
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> Tough Luck! Looks like the Princess isn\'t here... Gwa ha ha!! Go ahead! Just try to grab me by the tail!"
+SetMember
+}
+SetVariable
+Push "Message2"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> A wimp like you could never dive into my tail to grab it and swing me around by pressing Right and Left repeatedly!"
+SetMember
+}
+SetVariable
+Jump loc06bb
+loc05df:Push "difficulty"
+GetVariable
+Push 2
+Equals2
+Not
+If loc06bb
+Push "Message1"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessageFrame", 3
+SetMember
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> Hahaha!! Mario, You think by appearing here that you\'d be able to stop my Master Plan!!"
+SetMember
+}
+SetVariable
+Push "Message2"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "Orb", 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> I\'ve retrieved what I needed down here, and was just about to leave when you showed up."
+SetMember
+}
+SetVariable
+Push "Message3"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> I was getting worried you caught onto my plan, and was trying to stop me;  but of course "
+SetMember
+}
+SetVariable
+Push "Message4"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> your ignorance has lead you straight into another trap of mine.  Now, with you here,"
+SetMember
+}
+SetVariable
+Push "Message5"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "end", 1, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "CinemaMessage", "<b><i>Bowser:</i></b> I can go straight ahead to the next step in my Master Plan... which is to ..... DESTROY YOU!"
+SetMember
+}
+SetVariable
+Jump loc06bb
+loc06bb:Push "messcount", 0.0
+SetVariable
+Push "loopcode"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "messcount", "messcount"
+GetVariable
+Increment
+SetVariable
+Push register1, "Message", "messcount"
+GetVariable
+Add2
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc07c2
+Push 0.0, register1, "Message", "messcount"
+GetVariable
+Add2
+CallMethod
+Pop
+Push "lastframeZ", 0.0, register2, "KeyZ"
+CallMethod
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, "OEF"
+CallFunction
+Pop
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0772
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc0772:PushDuplicate
+Not
+If loc0788
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0788:Not
+If loc07a8
+Push register1, "CinemaMessage", ""
+SetMember
+Push 0.0, "loopcode"
+CallFunction
+Pop
+loc07a8:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable
+Jump loc07d9
+loc07c2:Push "loopcode", null
+SetVariable
+Push 0.0, "end"
+CallFunction
+Pop
+}
+loc07d9:SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc08bd
+Push register1, "Controll", false
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc08bd
+GotoFrame 2
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+Not
+If loc08bc
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "bosscinema"
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push register1, "playpause", true
+SetMember
+Push 0.0, "loopcode"
+CallFunction
+Pop
+}
+loc08bc:SetVariable
+}
+loc08bd:SetVariable
+Push "end"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "difficulty"
+GetVariable
+Push 2
+Equals2
+Not
+If loc08fd
+Push "end", 1, "clip"
+GetVariable
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+loc08fd:Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 10
+Greater
+Not
+If loc0984
+Push 1, 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push register1, "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push register1, "Camcenter", "none"
+SetMember
+NextFrame
+}
+loc0984:SetVariable
+}
+SetVariable

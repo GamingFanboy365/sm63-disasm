@@ -1,0 +1,4 @@
+Push "doorplace", "4-2-3"
+SetVariable
+Push "doortype", 5
+SetVariable

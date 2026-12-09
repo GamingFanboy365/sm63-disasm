@@ -1,0 +1,74 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "hl", "sc", "_parent", "touchngo", "", "onMouseDown"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc009b
+Push "hl", true
+SetVariable
+Push "sc", 120
+SetVariable
+Jump loc00ae
+loc009b:Push "hl", false
+SetVariable
+Push "sc", 100
+SetVariable
+loc00ae:Push register3, "_parent"
+GetMember
+Push "touchngo"
+GetMember
+Push false
+Equals2
+Not
+If loc00d2
+GotoFrame 1
+Jump loc00d7
+loc00d2:GotoFrame 2
+loc00d7:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push "hl"
+GetVariable
+Push true
+Equals2
+Not
+If loc017b
+Push register1, "_parent"
+GetMember
+Push "touchngo"
+GetMember
+Push false
+Equals2
+Not
+If loc016b
+Push register1, "_parent"
+GetMember
+Push "touchngo", true
+SetMember
+Jump loc017b
+loc016b:Push register1, "_parent"
+GetMember
+Push "touchngo", false
+SetMember
+}
+loc017b:SetVariable

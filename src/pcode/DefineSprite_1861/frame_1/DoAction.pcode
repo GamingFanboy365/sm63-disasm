@@ -1,0 +1,49 @@
+ConstantPool "onEnterFrame", "PauseGame", "DiveRot", "frame", "_rotation", "water", "_root", "Fluddpow", "R", "T"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00a6
+Push register1, "DiveRot", "frame"
+GetVariable
+Push "_rotation"
+GetMember
+Push 90
+Add2
+SetMember
+Push "water"
+GetVariable
+Push "_rotation", "frame"
+GetVariable
+Push "_rotation"
+GetMember
+SetMember
+Play
+Jump loc00a7
+loc00a6:Stop
+}
+loc00a7:SetVariable
+Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "R"
+Equals2
+Not
+If loc00c6
+GoToLabel "R"
+Play
+loc00c6:Push "_root"
+GetVariable
+Push "Fluddpow"
+GetMember
+Push "T"
+Equals2
+Not
+If loc00e4
+GoToLabel "T"
+Play
+loc00e4:

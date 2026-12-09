@@ -1,0 +1,17 @@
+ConstantPool "_root", "SongIntro", "Super Mario Galaxy Bowser Battle - Repeat", "_parent", "play", "RumbleNum"
+Push "_root"
+GetVariable
+Push "SongIntro", "Super Mario Galaxy Bowser Battle - Repeat"
+SetMember
+Push 0.0, "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "play"
+CallMethod
+Pop
+Stop
+Push "_root"
+GetVariable
+Push "RumbleNum", 0.0
+SetMember

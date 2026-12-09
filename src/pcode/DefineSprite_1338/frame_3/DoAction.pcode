@@ -1,0 +1,60 @@
+ConstantPool "othertime", "onEnterFrame", "PauseGame", "ZoomoutCam", "timeinsong", "bgsong", "position", "lengthofsong", "duration", "Blackout"
+Stop
+Push "othertime", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push 0.0, register1, "ZoomoutCam"
+CallMethod
+Pop
+Push "timeinsong", register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push "lengthofsong", register1, "bgsong"
+GetMember
+Push "duration"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push "othertime", "othertime"
+GetVariable
+Increment
+SetVariable
+Push "timeinsong"
+GetVariable
+Push "lengthofsong"
+GetVariable
+Push 0.5
+Subtract
+Greater
+PushDuplicate
+If loc0115
+Pop
+Push "othertime"
+GetVariable
+Push 276
+Greater
+loc0115:Not
+If loc015b
+Push 0.0, register1, "Blackout"
+CallMethod
+Pop
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+Push 0.0, register1, "ZoomoutCam"
+CallMethod
+Pop
+}
+SetVariable
+}
+loc015b:SetVariable

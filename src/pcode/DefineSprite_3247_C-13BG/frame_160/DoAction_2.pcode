@@ -1,0 +1,76 @@
+ConstantPool "_root", "getNextHighestDepth", "soundclip", "this", "createEmptyMovieClip", "distancevolume", "Sound", "VolcanoErupting", "attachSound", "start", "MarioVolume", "setVolume", "panX", "setPan", "onEnterFrame", "Math", "min"
+Push 0.0, "_root"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "soundclip", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "distancevolume", 0.0
+SetVariable
+Push "soundclip", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetVariable
+Push "VolcanoErupting", 1, "soundclip"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 9, 0.0, 2, "soundclip"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+Push "panX"
+GetVariable
+Push 1, "soundclip"
+GetVariable
+Push "setPan"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "distancevolume", "distancevolume"
+GetVariable
+Push 1
+Add2
+SetVariable
+Push "distancevolume", 75, "distancevolume"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register1, "MarioVolume"
+GetMember
+Push 100
+Divide
+Push "distancevolume"
+GetVariable
+Multiply
+Push 1, "soundclip"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop
+}
+SetVariable

@@ -1,0 +1,44 @@
+ConstantPool "soundclip", "stop", "_root", "Fluddpow", "", "StopBGsong", "lvl8keyA", "lvl8keyB", "lvl8keyC", "lvl8keyD", "lvl8keyE", "Playinglevel", "8-1", "righttransition2", "changecourse"
+Push 0.0, "soundclip"
+GetVariable
+Push "stop"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Fluddpow", ""
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "lvl8keyA", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl8keyB", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl8keyC", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl8keyD", false
+SetMember
+Push "_root"
+GetVariable
+Push "lvl8keyE", false
+SetMember
+Push "_root"
+GetVariable
+Push "Playinglevel", 8
+SetMember
+Push true, 0.0, 0.0, 0.0, 0.0, "8-1", "righttransition2", 7, "_root"
+GetVariable
+Push "changecourse"
+CallMethod
+Pop

@@ -1,0 +1,4 @@
+Push "", 7, false
+SetProperty
+Push "mess", "(Hint: Press <b>Up</b> to enter a door)"
+SetVariable

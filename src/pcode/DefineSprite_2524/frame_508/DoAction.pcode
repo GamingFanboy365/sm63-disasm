@@ -1,0 +1,5 @@
+Push "", 4
+GetProperty
+Push 30
+Subtract
+GotoFrame2 false, true

@@ -1,0 +1,57 @@
+ConstantPool "_root", "PauseGame", "playpause", "Y", "M2-1WaterLevel", ""
+Push "_root"
+GetVariable
+Push "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc005d
+Pop
+Push "_root"
+GetVariable
+Push "playpause"
+GetMember
+Push false
+Equals2
+loc005d:Not
+If loc00e2
+Push "Y"
+GetVariable
+Push "_root"
+GetVariable
+Push "M2-1WaterLevel"
+GetMember
+Subtract
+Push 3
+Greater
+Not
+If loc0097
+Push "Y", "Y"
+GetVariable
+Push 2
+Subtract
+SetVariable
+loc0097:Push "Y"
+GetVariable
+Push "_root"
+GetVariable
+Push "M2-1WaterLevel"
+GetMember
+Subtract
+Push -3
+Less2
+Not
+If loc00cb
+Push "Y", "Y"
+GetVariable
+Push 2
+Add2
+SetVariable
+loc00cb:Push "", 1, "Y"
+GetVariable
+Push 420
+Add2
+SetProperty
+loc00e2:

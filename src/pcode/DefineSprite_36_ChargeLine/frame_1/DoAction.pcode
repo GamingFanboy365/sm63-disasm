@@ -1,0 +1,6 @@
+Push "", 10, 360
+RandomNumber
+SetProperty
+Push 10
+RandomNumber
+GotoFrame2 false, true

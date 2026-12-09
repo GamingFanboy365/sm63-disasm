@@ -1,0 +1,101 @@
+ConstantPool "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "body", "hitTest", "blink", "_parent", "_xscale", "none", "MarioHit", "CharHP", "yspeed", "Math", "min", "attack", "attackFrame", "Lava", "Faint"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0250
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc024a
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink"
+GetMember
+Push 0.0
+Greater
+Not
+Not
+If loc024a
+Push register3, "_parent"
+GetMember
+Push "_xscale"
+GetMember
+Push 0.0
+Less2
+Not
+If loc0169
+Push "none", 20, 3, 0.0, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc0196
+loc0169:Push "none", 20, -3, 0.0, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc0196:Push register2, "CharHP"
+GetMember
+Push 0.0
+Less2
+Not
+Not
+If loc021e
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -16, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Lava"
+SetMember
+Jump loc024a
+loc021e:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Faint"
+SetMember
+loc024a:Play
+Jump loc0251
+loc0250:Stop
+}
+loc0251:SetVariable

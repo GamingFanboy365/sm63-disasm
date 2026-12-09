@@ -1,0 +1,8 @@
+Push "onEnterFrame", null
+SetVariable
+Push "_parent"
+GetVariable
+Push "bg"
+GetMember
+Push "_alpha", 100
+SetMember

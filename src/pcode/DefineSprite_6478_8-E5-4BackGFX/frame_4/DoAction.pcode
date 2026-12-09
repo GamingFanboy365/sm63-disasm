@@ -1,0 +1,20 @@
+ConstantPool "onEnterFrame", "Camcenter", "key", "PauseGame", "BowserBattle2", "_root", "gotoAndStop", "RemoveCourse"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Camcenter", register1, "key"
+GetMember
+SetMember
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable
+Push "BowserBattle2", 1, "_root"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 0.0, "_root"
+GetVariable
+Push "RemoveCourse"
+CallMethod
+Pop

@@ -1,0 +1,154 @@
+ConstantPool "_root", "FallSquish", "Course", "Char", "nohurt", "attack", "attackFrame", "land", "fallingyspeed", "yspeed", "hurtfall", "Math", "round", "Ground", "hurtfallcount", "max", "min", "CharHP", "Squish"
+Push "_root"
+GetVariable
+Push "FallSquish"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push "nohurt", false
+SetVariable
+Push "attack"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+If loc00e1
+Pop
+Push "attackFrame"
+GetVariable
+Push "land"
+Equals2
+loc00e1:PushDuplicate
+Not
+If loc00fd
+Pop
+Push "fallingyspeed"
+GetVariable
+Push 14.5
+Less2
+Not
+loc00fd:PushDuplicate
+Not
+If loc0114
+Pop
+Push "yspeed"
+GetVariable
+Push 10
+Greater
+loc0114:Not
+If loc014f
+Push "hurtfall", "fallingyspeed"
+GetVariable
+Push 14.5
+Subtract
+Push 3
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Jump loc01c9
+loc014f:Push "fallingyspeed"
+GetVariable
+Push 21
+Less2
+Not
+PushDuplicate
+Not
+If loc0176
+Pop
+Push "yspeed"
+GetVariable
+Push 10
+Greater
+loc0176:PushDuplicate
+Not
+If loc018a
+Pop
+Push "attackFrame"
+GetVariable
+Push "Ground"
+Equals2
+loc018a:Not
+If loc01c1
+Push "hurtfall", "fallingyspeed"
+GetVariable
+Push 23
+Subtract
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Jump loc01c9
+loc01c1:Push "nohurt", true
+SetVariable
+loc01c9:Push "fallingyspeed"
+GetVariable
+Push 15
+Less2
+Not
+PushDuplicate
+Not
+If loc01f0
+Pop
+Push "yspeed"
+GetVariable
+Push 10
+Greater
+loc01f0:PushDuplicate
+Not
+If loc0207
+Pop
+Push "hurtfallcount"
+GetVariable
+Push 3
+Greater
+loc0207:PushDuplicate
+Not
+If loc021c
+Pop
+Push "nohurt"
+GetVariable
+Push true
+StrictEquals
+Not
+loc021c:Not
+If loc0284
+Push "hurtfall", 1, "hurtfall"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "hurtfall", 4, "hurtfall"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push register1, "CharHP", register1, "CharHP"
+GetMember
+Push "hurtfall"
+GetVariable
+Subtract
+SetMember
+Push "attack", true
+SetVariable
+Push "attackFrame", "Squish"
+SetVariable
+loc0284:Push "hurtfall", 0.0
+SetVariable
+Push "fallingyspeed", 0.0
+SetVariable
+SetTarget ""
+}
+SetMember

@@ -1,0 +1,182 @@
+ConstantPool "I", "xspeed", "Math", "random", "yspeed", "rotspeed", "count", "OEF", "", "abs", "swapDepths", "removeMovieClip"
+Push "I"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "t" {
+Push register1
+SetTarget2
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 4
+Subtract
+SetVariable
+Push "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 4
+Multiply
+Push 8
+Subtract
+SetVariable
+Push "rotspeed", 16
+RandomNumber
+Push 8
+Subtract
+SetVariable
+Push "count", 0.0
+SetVariable
+SetTarget ""
+}
+SetVariable
+Push "OEF"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "t" {
+Push register1
+SetTarget2
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.2
+Add2
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1
+GetProperty
+Push "", 9
+GetProperty
+Push 2
+Divide
+Add2
+Push 86
+Greater
+Not
+If loc01db
+Push "yspeed", "yspeed"
+GetVariable
+Push -0.8
+Multiply
+SetVariable
+Push "", 1, "", 1
+GetProperty
+Decrement
+SetProperty
+Push "rotspeed", 0.0, "rotspeed"
+GetVariable
+Subtract
+SetVariable
+loc01db:Push "", 0.0
+GetProperty
+Push "", 8
+GetProperty
+Push 2
+Divide
+Add2
+Push 177
+Greater
+Not
+If loc0253
+Push "xspeed", "xspeed"
+GetVariable
+Push -0.9
+Multiply
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Decrement
+SetProperty
+Push "rotspeed", 0.0, "rotspeed"
+GetVariable
+Subtract
+SetVariable
+loc0253:Push "", 0.0
+GetProperty
+Push "", 8
+GetProperty
+Push 2
+Divide
+Subtract
+Push -210
+Less2
+Not
+If loc02cb
+Push "xspeed", "xspeed"
+GetVariable
+Push -0.9
+Multiply
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Increment
+SetProperty
+Push "rotspeed", 0.0, "rotspeed"
+GetVariable
+Subtract
+SetVariable
+loc02cb:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 50
+Greater
+PushDuplicate
+Not
+If loc030c
+Pop
+Push "yspeed"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 3
+Less2
+loc030c:PushDuplicate
+If loc0322
+Pop
+Push "count"
+GetVariable
+Push 200
+Greater
+loc0322:Not
+If loc038c
+Push "", 6, "", 6
+GetProperty
+Push 2
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc038c
+Push 0.0, 1, register1, "swapDepths"
+CallMethod
+Pop
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+loc038c:SetTarget ""
+}
+SetVariable

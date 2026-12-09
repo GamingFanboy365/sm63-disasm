@@ -1,0 +1,6 @@
+Push "array", "Re-Center Camera", "Toggle Layering", "Movement Settings", "CloseWindows", 4
+InitArray
+SetVariable
+Push "arrayf", "ReCenterCameraF", "WToggleLayeringF", "WMovementSettingsF", "WCloseWindowsF", 4
+InitArray
+SetVariable

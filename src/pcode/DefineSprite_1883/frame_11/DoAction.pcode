@@ -1,0 +1,35 @@
+ConstantPool "_root", "Course", "Char", "yspeed", "", "xspeed", "onEnterFrame", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push "yspeed", -4
+SetVariable
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+Not
+If loc0089
+Push "xspeed", 5
+SetVariable
+Jump loc0094
+loc0089:Push "xspeed", -5
+SetVariable
+loc0094:SetTarget ""
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00c2
+Play
+Jump loc00c3
+loc00c2:Stop
+}
+loc00c3:SetVariable

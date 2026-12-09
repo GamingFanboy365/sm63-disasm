@@ -1,0 +1,29 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "", "playpause", "onEnterFrame", "SuperMarioGalaxyPurpleCoin-Repeat", "SuperMarioGalaxyPurpleCoin-Intro", "StartNewMusicAndIntroNoVar"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", ""
+SetMember
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Push "SuperMarioGalaxyPurpleCoin-Repeat", "SuperMarioGalaxyPurpleCoin-Intro", 2, "_root"
+GetVariable
+Push "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+GoToLabel "m1"

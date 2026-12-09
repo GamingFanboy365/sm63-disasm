@@ -1,0 +1,141 @@
+ConstantPool "_root", "KeyTapLEFT", "rotspeed", "KeyTapRIGHT", "KeyLEFT", "KeyRIGHT", "KeySPACE", "_parent", "play", "rotdirection", "", "rotation", "side", "Right", "Math", "max", "min", "Both", "groundFriction"
+Push 0.0, "_root"
+GetVariable
+Push "KeyTapLEFT"
+CallMethod
+Not
+If loc00c6
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 0.5
+Subtract
+SetVariable
+loc00c6:Push 0.0, "_root"
+GetVariable
+Push "KeyTapRIGHT"
+CallMethod
+Not
+If loc00f7
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 0.5
+Add2
+SetVariable
+loc00f7:Push 0.0, "_root"
+GetVariable
+Push "KeyLEFT"
+CallMethod
+Not
+If loc0124
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+loc0124:Push 0.0, "_root"
+GetVariable
+Push "KeyRIGHT"
+CallMethod
+Not
+If loc0151
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 1
+Add2
+SetVariable
+loc0151:Push 0.0, "_root"
+GetVariable
+Push "KeySPACE"
+CallMethod
+Not
+If loc0196
+Push 0.0, "_parent"
+GetVariable
+Push "play"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "rotdirection", "", 10
+GetProperty
+SetMember
+loc0196:Push "rotation", "rotation"
+GetVariable
+Push "rotspeed"
+GetVariable
+Add2
+SetVariable
+Push "", 10, "rotation"
+GetVariable
+SetProperty
+Push "_parent"
+GetVariable
+Push "side"
+GetMember
+Push "Right"
+Equals2
+Not
+If loc0227
+Push "", 10, "", 10
+GetProperty
+Push 0.0, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push 75, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+Jump loc02ed
+loc0227:Push "_parent"
+GetVariable
+Push "side"
+GetMember
+Push "Both"
+StrictEquals
+Not
+Not
+If loc029b
+Push "", 10, "", 10
+GetProperty
+Push 0.0, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push -75, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Jump loc02ed
+loc029b:Push "", 10, "", 10
+GetProperty
+Push -75, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push 75, 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+loc02ed:Push "rotation", "", 10
+GetProperty
+SetVariable
+Push "rotspeed", 1.1, 0.5, "rotspeed"
+GetVariable
+Push 3, "_root"
+GetVariable
+Push "groundFriction"
+CallMethod
+SetVariable

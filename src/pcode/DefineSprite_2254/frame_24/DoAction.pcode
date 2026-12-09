@@ -1,0 +1,3 @@
+PrevFrame
+Push "onEnterFrame", null
+SetVariable

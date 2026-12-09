@@ -1,0 +1,200 @@
+ConstantPool "widt", "heigh", "coursetext", "", "_root", "LoadLDCourse", "file1", "level1Name", "\n", "x:", "level1GridX", "  y:", "level1GridY", "file1BG", "level1BG", "file2", "level2Name", "level2GridX", "level2GridY", "file2BG", "level2BG", "file3", "level3Name", "level3GridX", "level3GridY", "file3BG", "level3BG", "LoadCourse", "LDMenuFrame", "code", "Text", "Text2", " ", "split", "Text3", "i", "length", "linebreak", "/n", "String", "fromCharCode", "LoadCourseFromCode", "FLoad", "should load file ", "LoadCourseFromSave"
+Push "widt", 270
+SetVariable
+Push "heigh", 220
+SetVariable
+Push "coursetext", ""
+SetVariable
+Push 0.0, 1, "_root"
+GetVariable
+Push "LoadLDCourse"
+CallMethod
+Pop
+Push "file1", "_root"
+GetVariable
+Push "level1Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level1GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level1GridY"
+GetMember
+Add2
+SetVariable
+Push "file1BG", "_root"
+GetVariable
+Push "level1BG"
+GetMember
+SetVariable
+Push "file2", "_root"
+GetVariable
+Push "level2Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level2GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level2GridY"
+GetMember
+Add2
+SetVariable
+Push "file2BG", "_root"
+GetVariable
+Push "level2BG"
+GetMember
+SetVariable
+Push "file3", "_root"
+GetVariable
+Push "level3Name"
+GetMember
+Push "\n"
+Add2
+Push "x:"
+Add2
+Push "_root"
+GetVariable
+Push "level3GridX"
+GetMember
+Add2
+Push "  y:"
+Add2
+Push "_root"
+GetVariable
+Push "level3GridY"
+GetMember
+Add2
+SetVariable
+Push "file3BG", "_root"
+GetVariable
+Push "level3BG"
+GetMember
+SetVariable
+Push "LoadCourse"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "filenum" {
+Push register1, "LDMenuFrame", 1
+SetMember
+Push register2, "code"
+Equals2
+Not
+If loc03fa
+Push "Text", "coursetext"
+GetVariable
+SetVariable
+Push "Text2", " ", 1, "Text"
+GetVariable
+Push "split"
+CallMethod
+SetVariable
+Push "Text3", ""
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0305:Push "i"
+GetVariable
+Push "Text2"
+GetVariable
+Push "length"
+GetMember
+Less2
+Not
+If loc0345
+Push "Text3", "Text3"
+GetVariable
+Push "Text2"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+ToString
+Add2
+SetVariable
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0305
+loc0345:Push "Text", "Text3"
+GetVariable
+SetVariable
+Push "linebreak", "/n"
+ToString
+SetVariable
+Push "Text2", 13, 1, "String"
+GetVariable
+Push "fromCharCode"
+CallMethod
+Push 1, "Text"
+GetVariable
+Push "split"
+CallMethod
+SetVariable
+Push "Text3", ""
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0398:Push "i"
+GetVariable
+Push "Text2"
+GetVariable
+Push "length"
+GetMember
+Less2
+Not
+If loc03d8
+Push "Text3", "Text3"
+GetVariable
+Push "Text2"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+ToString
+Add2
+SetVariable
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0398
+loc03d8:Push "Text", "Text3"
+GetVariable
+SetVariable
+Push "Text"
+GetVariable
+Push 1, register1, "LoadCourseFromCode"
+CallMethod
+Pop
+Jump loc03fa
+}
+loc03fa:SetVariable
+Push "FLoad"
+DefineFunction2 "", 1, 3, false, true, true, false, true, false, true, false, false, 2, "filenum" {
+Push register1, "LDMenuFrame", 1
+SetMember
+Push "should load file ", register2
+Add2
+Trace
+Push register2, 1, register1, "LoadCourseFromSave"
+CallMethod
+Pop
+}
+SetVariable

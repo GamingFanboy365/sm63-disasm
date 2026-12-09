@@ -1,0 +1,17 @@
+ConstantPool "_parent", "rotdirection", "_root", "groundFriction", ""
+Push "_parent"
+GetVariable
+Push "rotdirection", 1.2, 3, "_parent"
+GetVariable
+Push "rotdirection"
+GetMember
+Push 3, "_root"
+GetVariable
+Push "groundFriction"
+CallMethod
+SetMember
+Push "", 10, "_parent"
+GetVariable
+Push "rotdirection"
+GetMember
+SetProperty

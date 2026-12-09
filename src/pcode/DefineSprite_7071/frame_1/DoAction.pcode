@@ -1,0 +1,11 @@
+Stop
+Push "", 6, 0.0
+SetProperty
+Push "count", 0.0
+SetVariable
+Push "wait", 32
+SetVariable
+Push "duration", 320
+SetVariable
+Push "onEnterFrame", null
+SetVariable

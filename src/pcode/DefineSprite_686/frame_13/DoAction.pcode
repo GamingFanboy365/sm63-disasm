@@ -1,0 +1,5 @@
+Push "_parent"
+GetVariable
+Push "clicked", false
+SetMember
+GotoFrame 0

@@ -1,0 +1,34 @@
+ConstantPool "t", "Y", "amount", "speed", "FindTrigger", "Trigger", "Course", "Char", "charClip", "body", "hitTest", "yspeed"
+Push "t", "Y"
+SetVariable
+Push "amount", 60
+SetVariable
+Push "speed", 5
+SetVariable
+Push "FindTrigger"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "Trigger", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00cf
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 3
+Less2
+loc00cf:SetVariable
+}
+SetVariable

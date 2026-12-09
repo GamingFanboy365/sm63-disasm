@@ -1,0 +1,138 @@
+ConstantPool "", "charAt", "_parent", "Tab", "this", "_currentframe", "hl", "_alpha", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "MWindow1", "moved", "onMouseDown", "Reload", "bar", "drag", "_y", "Y"
+Stop
+Push 1, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+ToNumber
+Push 1
+Add2
+GotoFrame2 false, false
+Push "_parent"
+GetVariable
+Push "Tab"
+GetMember
+Push "this"
+GetVariable
+Push "_currentframe"
+GetMember
+Push 1
+Subtract
+Equals2
+Not
+If loc00f3
+Push "hl"
+GetVariable
+Push "_alpha", 100
+SetMember
+Jump loc0108
+loc00f3:Push "hl"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+loc0108:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc014d
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc014d:Not
+If loc0186
+Push "", 2, "", 2
+GetProperty
+Push 105, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+Jump loc01b4
+loc0186:Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 3
+Divide
+Add2
+SetProperty
+loc01b4:Push register3, "moved"
+GetMember
+Push "Tab"
+GetMember
+Push register1, "_currentframe"
+GetMember
+Push 1
+Subtract
+Equals2
+Not
+If loc01f0
+Push "hl"
+GetVariable
+Push "_alpha", 100
+SetMember
+Jump loc0205
+loc01f0:Push "hl"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+loc0205:Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc025e
+Pop
+Push register2, "MWindow1"
+GetMember
+Push true
+Equals2
+loc025e:Not
+If loc02ca
+Push register3, "moved"
+GetMember
+Push "Tab", register1, "_currentframe"
+GetMember
+Push 1
+Subtract
+SetMember
+Push 0.0, register3, "moved"
+GetMember
+Push "Reload"
+CallMethod
+Pop
+Push register3, "bar"
+GetMember
+Push "drag"
+GetMember
+Push "_y", -40
+SetMember
+Push register3, "bar"
+GetMember
+Push "drag"
+GetMember
+Push "Y", -80
+SetMember
+}
+loc02ca:SetVariable

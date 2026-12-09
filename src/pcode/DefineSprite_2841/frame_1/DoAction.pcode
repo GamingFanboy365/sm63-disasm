@@ -1,0 +1,168 @@
+ConstantPool "_root", "StarCoin", "StarCoinNum", "count", "onEnterFrame", "CreditsQuiet", "Course", "Char", "_y", "coursescale", "_x", "box", "hitTest", "CharHP", "attack", "attackFrame", "Faint", "Respawn", "Drown", "CalculateStarCoins", "getNextHighestDepth", "StarcoinMessage", "attachMovie", "PauseGame"
+Push "_root"
+GetVariable
+Push "StarCoin"
+GetMember
+Push "StarCoinNum"
+GetVariable
+GetMember
+Push false
+Equals2
+Not
+If loc032d
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 3
+Greater
+Not
+If loc0327
+Push register2, "CreditsQuiet"
+GetMember
+Push true
+Equals2
+Not
+Not
+If loc0327
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 20
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01fe
+Pop
+Push register2, "CharHP"
+GetMember
+Push 0.0
+Less2
+Not
+loc01fe:PushDuplicate
+Not
+If loc0285
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0284
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Faint"
+Equals2
+PushDuplicate
+If loc0263
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Respawn"
+Equals2
+loc0263:PushDuplicate
+If loc0284
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Drown"
+Equals2
+loc0284:Not
+loc0285:Not
+If loc0327
+Push register2, "StarCoin"
+GetMember
+Push "StarCoinNum"
+GetVariable
+Push true
+SetMember
+Push 0.0, register2, "CalculateStarCoins"
+CallMethod
+Pop
+Push "_x", 225, "_y", 150, 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "StarcoinMessage", "StarcoinMessage", 4, register2, "attachMovie"
+CallMethod
+Pop
+Push register2, "PauseGame", true
+SetMember
+GotoFrame 2
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0325
+Play
+Jump loc0326
+loc0325:Stop
+}
+loc0326:SetVariable
+}
+loc0327:SetVariable
+Jump loc0332
+loc032d:GotoFrame 1
+loc0332:

@@ -1,0 +1,412 @@
+ConstantPool "_root", "TotalStars", "Star", "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "<b><i>Eddie: </i></b>OK, Give me the Shine Sprite;", "M1Sta", "count2", "Course", "Char", "_xscale", "standnext", "M1End", "BP", "M2Moo", "Happy", "M2Txt", "<b><i>Eddie: </i></b> I\'ll keep watch over the Shine Sprite Orb as you go retrieve more of the Shine Sprites....", "M2Sta", "M2End", "M2F", "M3Moo", "Sad", "M3Txt", "<b><i>Eddie: </i></b>....  ...... ...   .... ", "M3Sta", "M3End", "M3F", "returnstar", "charClip", "frame", "gotoAndPlay", "M4Moo", "M4Txt", "<b><i>Eddie: </i></b>There! Whenever you collect a Shine Sprite, it should automatically place itself here!", "M4Sta", "M4End", "M5Moo", "M5Txt", "<b><i>Eddie: </i></b>Now we just need enough to overrule the spells Bowser just placed on the Castle...", "M5Sta", "M5End", "M6Moo", "M6Txt", "<b><i>Eddie: </i></b>For our next Shine Sprite, I thought I saw a door on the Left Side of the Main Room...", "M6Sta", "M6End", "M7Moo", "M7Txt", "<b><i>Eddie: </i></b>Go over there; I\'ll stay here and make sure Kamek or Bowser doesn\'t do anything to the Shine Sprite we have...", "M7Sta", "M7End", "SaveGame", "", "<b><i>Eddie: </i></b> Hi Mario!", "<b><i>Eddie: </i></b> There must be lots of Shine Sprites hidden in the Castle...", "<b><i>Eddie: </i></b> Wow!  We\'ve collected quite a few Shine Sprites...", "<b><i>Eddie: </i></b>Amazing!  We\'ve collected a lot of Shine Sprites...", "<b><i>Eddie: </i></b>But there is still more to go before we can stop Bowser\'s evil plan.", "<b><i>Eddie: </i></b>Now that you\'ve defeated Bowser, there are still many stuff still to do in the Castle...", "<b><i>Eddie: </i></b>We\'re so close to beating Bowser!"
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 0.0
+Greater
+Not
+PushDuplicate
+Not
+If loc061e
+Pop
+Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 39
+GetMember
+Push false
+Equals2
+loc061e:Not
+If loc0920
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "<b><i>Eddie: </i></b>OK, Give me the Shine Sprite;"
+SetVariable
+Push "M1Sta"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "count2"
+GetVariable
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push 5
+Greater
+Not
+If loc0699
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push true
+Return
+loc0699:Push false
+Return
+}
+SetVariable
+Push "standnext", false
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "count2", 0.0
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b> I\'ll keep watch over the Shine Sprite Orb as you go retrieve more of the Shine Sprites...."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction "", 0 {
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "<b><i>Eddie: </i></b> I\'ll keep watch over the Shine Sprite Orb as you go retrieve more of the Shine Sprites...."
+SetVariable
+}
+SetVariable
+Push "M3Moo", "Sad"
+SetVariable
+Push "M3Txt", "<b><i>Eddie: </i></b>....  ...... ...   .... "
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta", undefined
+SetVariable
+Push "M2End", undefined
+SetVariable
+Push "M2F", undefined
+SetVariable
+Push "returnstar", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M4Moo", "Happy"
+SetVariable
+Push "M4Txt", "<b><i>Eddie: </i></b>There! Whenever you collect a Shine Sprite, it should automatically place itself here!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", "<b><i>Eddie: </i></b>Now we just need enough to overrule the spells Bowser just placed on the Castle..."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "<b><i>Eddie: </i></b>For our next Shine Sprite, I thought I saw a door on the Left Side of the Main Room..."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7Moo", "Talk"
+SetVariable
+Push "M7Txt", "<b><i>Eddie: </i></b>Go over there; I\'ll stay here and make sure Kamek or Bowser doesn\'t do anything to the Shine Sprite we have..."
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push 0.0, "BP"
+CallFunction
+Not
+If loc090a
+Push register1, "SaveGame", true
+SetMember
+loc090a:Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0bff
+loc0920:Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Happy"
+SetVariable
+Push "M1Txt", "<b><i>Eddie: </i></b> Hi Mario!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b> There must be lots of Shine Sprites hidden in the Castle..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 10
+Greater
+PushDuplicate
+Not
+If loc0a07
+Pop
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 22
+Less2
+loc0a07:Not
+If loc0a54
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b> Wow!  We\'ve collected quite a few Shine Sprites..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0bff
+loc0a54:Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 22
+Less2
+Not
+PushDuplicate
+Not
+If loc0a87
+Pop
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 30
+Less2
+loc0a87:Not
+If loc0b16
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b>Amazing!  We\'ve collected a lot of Shine Sprites..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Talk"
+SetVariable
+Push "M3Txt", "<b><i>Eddie: </i></b>But there is still more to go before we can stop Bowser\'s evil plan."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0bff
+loc0b16:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 36
+GetMember
+Push true
+Equals2
+Not
+If loc0b7e
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b>Now that you\'ve defeated Bowser, there are still many stuff still to do in the Castle..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0bff
+loc0b7e:Push "_root"
+GetVariable
+Push "Star"
+GetMember
+Push 36
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0bb7
+Pop
+Push "_root"
+GetVariable
+Push "TotalStars"
+GetMember
+Push 30
+Less2
+Not
+loc0bb7:Not
+If loc0bff
+Push "M2Moo", "Talk"
+SetVariable
+Push "M2Txt", "<b><i>Eddie: </i></b>We\'re so close to beating Bowser!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+loc0bff:

@@ -1,0 +1,20 @@
+Push "DirectionX", "Right"
+SetVariable
+Push "DirectionY", "Down"
+SetVariable
+Push "distanceX", 800
+SetVariable
+Push "distanceY", 50
+SetVariable
+Push "accelX", 1
+SetVariable
+Push "accelY", 0.4
+SetVariable
+Push "speedX", 4
+SetVariable
+Push "speedY", 2
+SetVariable
+Push "scale", 2
+SetVariable
+Push "disapearcount", 165
+SetVariable

@@ -1,0 +1,31 @@
+ConstantPool "count", "onEnterFrame", "Course", "Char", "attackFrame", "Star"
+Push "count", 0.0
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Star"
+Equals2
+PushDuplicate
+Not
+If loc0090
+Pop
+Push "count"
+GetVariable
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push 3
+Greater
+loc0090:Not
+If loc0097
+NextFrame
+}
+loc0097:SetVariable

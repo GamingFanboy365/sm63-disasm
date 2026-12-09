@@ -1,0 +1,227 @@
+ConstantPool "onEnterFrame", "PauseGame", "playpause", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "KeyZ", "KeyRIGHT", "KeyLEFT", "yspeed", "xspeed", "attackFrame", "Sign", "aa", "_alpha", "X", "", "BackGFX", "_x", "Camcenter"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc03ce
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+Not
+If loc02cc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0133
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc0133:PushDuplicate
+Not
+If loc014c
+Pop
+Push 0.0, register2, "KeyZ"
+CallMethod
+loc014c:PushDuplicate
+Not
+If loc0166
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc0166:PushDuplicate
+Not
+If loc0180
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0180:Not
+If loc02cc
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Sign"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "aa"
+GetVariable
+Push "_alpha", "aa"
+GetVariable
+Push "_alpha"
+GetMember
+Push 0.0, "aa"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc02ca
+Push register2, "playpause", true
+SetMember
+Push "X", "", 0.0
+GetProperty
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register2, "Camcenter", register1
+SetMember
+}
+loc02ca:SetVariable
+Play
+loc02cc:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc031b
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc031b:PushDuplicate
+Not
+If loc0335
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc0335:PushDuplicate
+Not
+If loc034f
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc034f:PushDuplicate
+Not
+If loc0365
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0365:Not
+If loc0381
+Push "aa"
+GetVariable
+Push "aa", 100
+SetMember
+Jump loc0396
+loc0381:Push "aa"
+GetVariable
+Push "aa", 0.0
+SetMember
+loc0396:Push "aa"
+GetVariable
+Push "_alpha", "aa"
+GetVariable
+Push "_alpha"
+GetMember
+Push "aa"
+GetVariable
+Push "aa"
+GetMember
+Push "aa"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+}
+loc03ce:SetVariable

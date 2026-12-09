@@ -1,0 +1,5 @@
+Push 0.0, "NewgroundsAPI"
+GetVariable
+Push "loadNewgrounds"
+CallMethod
+Pop

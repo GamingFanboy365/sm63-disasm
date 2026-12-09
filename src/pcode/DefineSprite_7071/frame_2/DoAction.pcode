@@ -1,0 +1,203 @@
+ConstantPool "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "itemname", "M2-1-SPL1", "attachMovie", "Mariosound", "this", "Sound", "Tick", "attachSound", "start", "MarioVolume", "setVolume", "onEnterFrame", "", "count", "duration", "Math", "min", "wait", "round", "removeMovieClip"
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "itemname", "M2-1-SPL1", "depth"
+GetVariable
+Add2
+SetVariable
+Push 0.0
+InitObject
+Push "depth"
+GetVariable
+Push "itemname"
+GetVariable
+Push "M2-1-SPL1", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Mariosound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+SetMember
+Push "Tick", 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "", 6
+GetProperty
+Push 100
+Greater
+Not
+PushDuplicate
+Not
+If loc01fa
+Pop
+Push "count"
+GetVariable
+Push "duration"
+GetVariable
+Less2
+loc01fa:Not
+If loc0245
+Push "", 6, "", 6
+GetProperty
+Push 20
+Add2
+SetProperty
+Push "", 6, 100, "", 6
+GetProperty
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+loc0245:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push "wait"
+GetVariable
+Divide
+Push "count"
+GetVariable
+Push "wait"
+GetVariable
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Equals2
+Not
+If loc037f
+Push "count"
+GetVariable
+Push 0.5, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc0319
+Push "wait", 16
+SetVariable
+Push "count"
+GetVariable
+Push 0.75, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc02e1
+Push "wait", 8
+SetVariable
+Push "", 6, 60
+SetProperty
+loc02e1:Push "count"
+GetVariable
+Push 0.9, "duration"
+GetVariable
+Multiply
+Greater
+Not
+If loc0319
+Push "wait", 4
+SetVariable
+Push "", 6, 40
+SetProperty
+loc0319:Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "Tick", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc037f:Push "count"
+GetVariable
+Push "duration"
+GetVariable
+Greater
+Not
+If loc040b
+Push "wait", "duration"
+GetVariable
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "", 6
+GetProperty
+Push 0.0
+Greater
+Not
+Not
+If loc040b
+Push "count", 0.0
+SetVariable
+Push 0.0, register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "itemname"
+GetVariable
+GetMember
+Push "removeMovieClip"
+CallMethod
+Pop
+PrevFrame
+}
+loc040b:SetVariable

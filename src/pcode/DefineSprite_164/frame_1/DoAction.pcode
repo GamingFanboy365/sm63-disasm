@@ -1,0 +1,36 @@
+ConstantPool "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "_xscale", "_yscale"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+Not
+If loc009a
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 130, register1, "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+Jump loc00bf
+loc009a:Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 100, register1, "_xscale"
+GetMember
+Subtract
+Push 3
+Divide
+Add2
+SetMember
+loc00bf:Push register1, "_yscale", register1, "_xscale"
+GetMember
+SetMember
+}
+SetVariable

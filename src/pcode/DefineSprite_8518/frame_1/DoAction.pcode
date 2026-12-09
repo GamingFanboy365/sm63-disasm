@@ -1,0 +1,142 @@
+ConstantPool "front", "onEnterFrame", "sfold", "sideframe", "", "_x", "PlaceMode", "_ymouse", "_xmouse", "hitTest", "bar", "held", "MenuAccess", "ma"
+Push "front", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "sfold"
+GetVariable
+Push register2, "sideframe"
+GetMember
+StrictEquals
+Not
+Not
+If loc009b
+Push "front", false
+SetVariable
+loc009b:Push "front"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+Not
+If loc00c7
+Pop
+Push "", 0.0
+GetProperty
+Push 452
+Greater
+loc00c7:Not
+If loc00e9
+Push register2, "sideframe"
+GetMember
+Push undefined
+StrictEquals
+Not
+Not
+If loc00e9
+Push "front", true
+SetVariable
+loc00e9:Push "sfold", register2, "sideframe"
+GetMember
+SetVariable
+Push "front"
+GetVariable
+Push true
+Equals2
+Not
+If loc0143
+Push register1, "_x", register1, "_x"
+GetMember
+Push 350, "", 0.0
+GetProperty
+Subtract
+Push 6
+Divide
+Add2
+SetMember
+Push register2, "sideframe"
+GetMember
+GotoFrame2 false, false
+Jump loc0195
+loc0143:Push register1, "_x", register1, "_x"
+GetMember
+Push 456, "", 0.0
+GetProperty
+Subtract
+Push 6
+Divide
+Add2
+SetMember
+Push register1, "_x"
+GetMember
+Push 450
+Greater
+Not
+If loc0195
+Push register2, "PlaceMode", ""
+SetMember
+GotoFrame 0
+loc0195:Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+If loc01cd
+Pop
+Push "bar"
+GetVariable
+Push "held"
+GetMember
+Push true
+Equals2
+loc01cd:PushDuplicate
+Not
+If loc01e4
+Pop
+Push register2, "MenuAccess"
+GetMember
+Push true
+StrictEquals
+Not
+loc01e4:Not
+If loc0201
+Push register2, "MenuAccess", true
+SetMember
+Push "ma", true
+SetVariable
+Jump loc0266
+loc0201:Push "ma"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc024e
+Pop
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+If loc024d
+Pop
+Push "bar"
+GetVariable
+Push "held"
+GetMember
+Push true
+Equals2
+loc024d:Not
+loc024e:Not
+If loc0266
+Push "ma", false
+SetVariable
+Push register2, "MenuAccess", false
+SetMember
+}
+loc0266:SetVariable
+Stop

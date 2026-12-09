@@ -1,0 +1,526 @@
+ConstantPool "onEnterFrame", "PauseGame", "attack", "totalwindowsopen", "HP", "TextHint", "(Now <b>Ram</b> into King Boo using Turbo Fludd!)", "", "Course", "BackGFX", "w1", "_currentframe", "w2", "Char", "charClip", "body", "clip", "hitTest", "xspeed", "Math", "abs", "attackFrame", "defeated", "hurt", "_x", "none", "MarioHit", "turn", "xdistance", "ydistance", "_y", "distance", "pow", "sqrt", "rotspeed", "rotmovement", "yspeed", "sin", "frame", "move", "max", "min", "movedir", "down", "up", "gotoAndStop"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc097f
+Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc01fe
+Push "totalwindowsopen"
+GetVariable
+Push 2
+Equals2
+PushDuplicate
+Not
+If loc01cb
+Pop
+Push "HP"
+GetVariable
+Push 2
+Greater
+loc01cb:Not
+If loc01e0
+Push register2, "TextHint", "(Now <b>Ram</b> into King Boo using Turbo Fludd!)"
+SetMember
+Jump loc01fe
+loc01e0:Push register2, "TextHint"
+GetMember
+Push "(Now <b>Ram</b> into King Boo using Turbo Fludd!)"
+Equals2
+Not
+If loc01fe
+Push register2, "TextHint", ""
+SetMember
+loc01fe:Push "totalwindowsopen", 0.0
+SetVariable
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w1"
+GetMember
+Push "_currentframe"
+GetMember
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc025d
+Pop
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w1"
+GetMember
+Push "_currentframe"
+GetMember
+Push 11
+Greater
+Not
+loc025d:Not
+If loc02cf
+Push "totalwindowsopen", 1
+SetVariable
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w2"
+GetMember
+Push "_currentframe"
+GetMember
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc02be
+Pop
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w2"
+GetMember
+Push "_currentframe"
+GetMember
+Push 11
+Greater
+Not
+loc02be:Not
+If loc02cf
+Push "totalwindowsopen", 2
+SetVariable
+loc02cf:Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w2"
+GetMember
+Push "_currentframe"
+GetMember
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc031f
+Pop
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w2"
+GetMember
+Push "_currentframe"
+GetMember
+Push 11
+Greater
+Not
+loc031f:Not
+If loc0391
+Push "totalwindowsopen", 1
+SetVariable
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w1"
+GetMember
+Push "_currentframe"
+GetMember
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc0380
+Pop
+Push register2, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "w1"
+GetMember
+Push "_currentframe"
+GetMember
+Push 11
+Greater
+Not
+loc0380:Not
+If loc0391
+Push "totalwindowsopen", 2
+SetVariable
+loc0391:Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc05df
+Push "", 6, "totalwindowsopen"
+GetVariable
+Push 45
+Multiply
+Push 10
+Add2
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "clip"
+GetMember
+Push "body"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc05df
+Push "totalwindowsopen"
+GetVariable
+Push 2
+Less2
+Not
+PushDuplicate
+Not
+If loc0442
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 7
+Greater
+loc0442:Not
+If loc0540
+Push "HP", "HP"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "", 6, 100
+SetProperty
+Push "attack", true
+SetVariable
+Push "HP"
+GetVariable
+Push 0.0
+Greater
+Not
+Not
+If loc0499
+Push "attackFrame", "defeated"
+SetVariable
+Jump loc04a1
+loc0499:Push "attackFrame", "hurt"
+SetVariable
+loc04a1:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc050a
+Push "none", 15, 7, -5, 0.0, 0.0, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc053b
+loc050a:Push "none", 15, -7, -5, 0.0, 0.0, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc053b:Jump loc05df
+loc0540:Push "totalwindowsopen"
+GetVariable
+Push 2
+Less2
+Not
+If loc05df
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc05b6
+Push "", 7, 7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc05df
+loc05b6:Push "", 7, -7, -5, 90, 1, 6, register2, "MarioHit"
+CallMethod
+Pop
+loc05df:Push "attack"
+GetVariable
+Push false
+Equals2
+PushDuplicate
+If loc0612
+Pop
+Push "attack"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0612
+Pop
+Push "attackFrame"
+GetVariable
+Push "turn"
+Equals2
+loc0612:Not
+If loc0834
+Push "xdistance", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "ydistance", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "distance", 2, "xdistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "rotspeed", "xspeed"
+GetVariable
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 2
+Add2
+SetVariable
+Push "rotmovement", "rotmovement"
+GetVariable
+Push "rotspeed"
+GetVariable
+Push 30
+Divide
+Add2
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push "rotmovement"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 0.2
+Multiply
+Add2
+SetVariable
+Push "frame"
+GetVariable
+Push "move"
+Equals2
+Not
+If loc07e0
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.3, -0.3, "ydistance"
+GetVariable
+Push 50
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Add2
+SetVariable
+Push "xspeed", "xspeed"
+GetVariable
+Push 1.5, -1.5, "xdistance"
+GetVariable
+Push 20
+Divide
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+Add2
+SetVariable
+loc07e0:Push "yspeed"
+GetVariable
+Push 0.7
+Greater
+Not
+If loc0806
+Push "movedir", "down"
+SetVariable
+Jump loc0834
+loc0806:Push "yspeed"
+GetVariable
+Push -0.7
+Less2
+Not
+If loc082c
+Push "movedir", "up"
+SetVariable
+Jump loc0834
+loc082c:Push "movedir", "none"
+SetVariable
+loc0834:Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc08d0
+Push "xspeed"
+GetVariable
+Push 1
+Greater
+PushDuplicate
+Not
+If loc0875
+Pop
+Push "", 2
+GetProperty
+Push 0.0
+Greater
+loc0875:Not
+If loc088b
+Push "attack", true
+SetVariable
+Push "attackFrame", "turn"
+SetVariable
+loc088b:Push "xspeed"
+GetVariable
+Push -1
+Less2
+PushDuplicate
+Not
+If loc08ba
+Pop
+Push "", 2
+GetProperty
+Push 0.0
+Less2
+loc08ba:Not
+If loc08d0
+Push "attack", true
+SetVariable
+Push "attackFrame", "turn"
+SetVariable
+loc08d0:Push "attack"
+GetVariable
+Push false
+Equals2
+Not
+If loc08ff
+Push "frame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Jump loc0917
+loc08ff:Push "attackFrame"
+GetVariable
+Push 1, "clip"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0917:Push "xspeed", "xspeed"
+GetVariable
+Push 0.8
+Multiply
+SetVariable
+Push "yspeed", "yspeed"
+GetVariable
+Push 0.8
+Multiply
+SetVariable
+Push "", 0.0, "", 0.0
+GetProperty
+Push "xspeed"
+GetVariable
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "yspeed"
+GetVariable
+Add2
+SetProperty
+}
+loc097f:SetVariable

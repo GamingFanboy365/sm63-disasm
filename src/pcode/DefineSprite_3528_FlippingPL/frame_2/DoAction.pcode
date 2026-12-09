@@ -1,0 +1,345 @@
+ConstantPool "speed", "scale", "pl", "gotoAndStop", "depth", "_root", "Course", "Platforms", "getNextHighestDepth", "_x", "", "_y", "FlippingPLGround", "attachMovie", "this", "onEnterFrame", "PauseGame", "playpause", "ydistance", "Char", "xdistance", "distance", "Math", "pow", "sqrt", "rot", "atan2", "xdiff", "cos", "angleToRadians", "ydiff", "sin", "coursescale", "hitTest", "landedon", "xspeed", "yspeed", "_rotation"
+Stop
+Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc014a
+Push "speed", 3
+SetVariable
+loc014a:Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0166
+Push "scale", 1
+SetVariable
+loc0166:Push "scale"
+GetVariable
+Push 1, "pl"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "depth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetVariable
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push 2
+InitObject
+Push "depth"
+GetVariable
+Push "FlippingPLGround", "depth"
+GetVariable
+Add2
+Push "FlippingPLGround", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "FlippingPLGround", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "", 2, "this"
+GetVariable
+Push "scale"
+GetMember
+Push 100
+Multiply
+SetProperty
+Push "", 3, "this"
+GetVariable
+Push "scale"
+GetMember
+Push 100
+Multiply
+SetProperty
+SetTarget ""
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0287
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0287:Not
+If loc05e4
+Push "", 10, "", 10
+GetProperty
+Push "speed"
+GetVariable
+Add2
+SetProperty
+Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "FlippingPLGround", "depth"
+GetVariable
+Add2
+GetMember
+SetTarget2
+Push "ydistance", "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+SetVariable
+Push "xdistance", "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+SetVariable
+Push "distance", 2, "xdistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Push 2, "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "pow"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sqrt"
+CallMethod
+SetVariable
+Push "rot", "xdistance"
+GetVariable
+Push "ydistance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "xdiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push register1, "speed"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push "ydiff", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "rot"
+GetVariable
+Push register1, "speed"
+GetMember
+Push 1, register2, "angleToRadians"
+CallMethod
+Add2
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Subtract
+SetVariable
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 3
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc055e
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "xdiff"
+GetVariable
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "ydiff"
+GetVariable
+Add2
+SetMember
+Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc0551
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Subtract
+SetMember
+loc0551:Push "landedon", true
+SetVariable
+Jump loc05d0
+loc055e:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc05c8
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push "xdiff"
+GetVariable
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push "ydiff"
+GetVariable
+Add2
+SetMember
+loc05c8:Push "landedon", false
+SetVariable
+loc05d0:Push "", 10, register1, "_rotation"
+GetMember
+SetProperty
+SetTarget ""
+}
+loc05e4:SetVariable

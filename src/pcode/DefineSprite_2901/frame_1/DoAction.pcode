@@ -1,0 +1,23 @@
+ConstantPool "onEnterFrame", "c", "_rotation", "d"
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push "c"
+GetVariable
+Push "_rotation", "c"
+GetVariable
+Push "_rotation"
+GetMember
+Push 0.8
+Add2
+SetMember
+Push "d"
+GetVariable
+Push "_rotation", "d"
+GetVariable
+Push "_rotation"
+GetMember
+Push 0.8
+Subtract
+SetMember
+}
+SetVariable

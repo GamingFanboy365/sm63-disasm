@@ -1,0 +1,4 @@
+Push "rex", 0.0
+SetVariable
+Push "rey", -300
+SetVariable

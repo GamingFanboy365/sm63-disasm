@@ -1,0 +1,181 @@
+ConstantPool "onEnterFrame", "PauseGame", "playpause", "_x", "", "_y", "_yscale", "_xscale", "time", "Course", "Enemyhurt", "getNextHighestDepth", "Box", "EnemyHurtBox", "attachMovie", "Char", "charClip", "body", "box", "hitTest", "air", "Invincible", "Invisible", "Mario-Squish", "MarioHit", "blink", "attack", "attackFrame", "Squish"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 9, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc0127
+Pop
+Push register2, "playpause"
+GetMember
+Push false
+Equals2
+loc0127:Not
+If loc03df
+Push "_x", "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push "_y", "", 1
+GetProperty
+Push register3, "_y"
+GetMember
+Add2
+Push "_yscale", 30, "_xscale", 30, "time", 1, 5
+InitObject
+Push 0.0, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "Box", 0.0, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "EnemyHurtBox", 4, register2, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0223
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc0223:PushDuplicate
+Not
+If loc023a
+Pop
+Push register2, "Invincible"
+GetMember
+Push true
+StrictEquals
+Not
+loc023a:PushDuplicate
+Not
+If loc0251
+Pop
+Push register2, "Invisible"
+GetMember
+Push true
+StrictEquals
+Not
+loc0251:Not
+If loc02f3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push register3, "_x"
+GetMember
+Add2
+Push register3, "_x"
+GetMember
+Add2
+Greater
+Not
+If loc02c3
+Push true, "Mario-Squish", 7, 3, -5, 90, 2, 7, register2, "MarioHit"
+CallMethod
+Pop
+Jump loc02ee
+loc02c3:Push true, "Mario-Squish", 7, -3, -5, 90, 2, 7, register2, "MarioHit"
+CallMethod
+Pop
+loc02ee:Jump loc03df
+loc02f3:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc034a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "blink"
+GetMember
+Push 0.0
+Greater
+Not
+loc034a:PushDuplicate
+Not
+If loc0361
+Pop
+Push register2, "Invincible"
+GetMember
+Push true
+StrictEquals
+Not
+loc0361:PushDuplicate
+Not
+If loc0378
+Pop
+Push register2, "Invisible"
+GetMember
+Push true
+StrictEquals
+Not
+loc0378:Not
+If loc03df
+Push "Mario-Squish", 0.0, 0.0, 0.0, 90, 2, 6, register2, "MarioHit"
+CallMethod
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Squish"
+SetMember
+}
+loc03df:SetVariable

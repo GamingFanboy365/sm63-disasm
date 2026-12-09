@@ -1,0 +1,125 @@
+ConstantPool "onEnterFrame", "Fluddpow", "T", "_ymouse", "_xmouse", "hitTest", "FluddArray", "Playinglevel", "sc", "", "Math", "abs", "onMouseDown", "SaveFluddT", "CanSwitchFludd"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Fluddpow"
+GetMember
+Push "T"
+Equals2
+PushDuplicate
+If loc00ec
+Pop
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00ec
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+loc00ec:Not
+If loc0102
+Push "sc", 115
+SetVariable
+Jump loc010d
+loc0102:Push "sc", 100
+SetVariable
+loc010d:Push "", 2, "", 2
+GetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 2
+Divide
+Add2
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "sc"
+GetVariable
+Push "", 2
+GetProperty
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 1
+Less2
+Not
+If loc018f
+Push "", 2, "sc"
+GetVariable
+SetProperty
+loc018f:Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+Not
+If loc01bf
+GotoFrame 0
+Jump loc01c4
+loc01bf:GotoFrame 1
+}
+loc01c4:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push true, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0231
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0231
+Pop
+Push register2, "SaveFluddT"
+GetMember
+Push true
+Equals2
+loc0231:PushDuplicate
+Not
+If loc0248
+Pop
+Push register2, "CanSwitchFludd"
+GetMember
+Push false
+StrictEquals
+Not
+loc0248:Not
+If loc0258
+Push register2, "Fluddpow", "T"
+SetMember
+}
+loc0258:SetVariable

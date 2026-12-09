@@ -1,0 +1,10 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", false
+SetMember
+}
+SetVariable
+Push "_parent"
+GetVariable
+Push "Skipturn", true
+SetMember

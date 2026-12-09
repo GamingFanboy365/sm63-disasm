@@ -1,0 +1,235 @@
+ConstantPool "", "aa", "txt", "txt2", "num", "bz", "_alpha", "onEnterFrame", "CinemaMessageFinished", "CinemaMessageFrame", "CinemaMessage", "lasttm", "length", " \r ", "i", "charAt", "KeyZ", "lastframeZ"
+Push "", 6, 0.0
+SetProperty
+Push "aa", 0.0
+SetVariable
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push "num", 0.0
+SetVariable
+Push "bz"
+GetVariable
+Push "aa", 0.0
+SetMember
+Push "bz"
+GetVariable
+Push "_alpha", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "CinemaMessageFinished", false
+SetMember
+Push register1, "CinemaMessageFrame"
+GetMember
+GotoFrame2 false, false
+Push "", 6, "", 6
+GetProperty
+Push "aa"
+GetVariable
+Push "", 6
+GetProperty
+Subtract
+Push 4
+Divide
+Add2
+SetProperty
+Push register1, "CinemaMessage"
+GetMember
+Push ""
+Equals2
+Not
+If loc0178
+Push "aa", 0.0
+SetVariable
+Jump loc0183
+loc0178:Push "aa", 100
+SetVariable
+loc0183:Push "bz"
+GetVariable
+Push "_alpha", "bz"
+GetVariable
+Push "_alpha"
+GetMember
+Push "bz"
+GetVariable
+Push "aa"
+GetMember
+Push "bz"
+GetVariable
+Push "_alpha"
+GetMember
+Subtract
+Push 2
+Divide
+Add2
+SetMember
+Push "", 6
+GetProperty
+Push 98
+Greater
+Not
+If loc03f5
+Push "lasttm"
+GetVariable
+Push register1, "CinemaMessage"
+GetMember
+StrictEquals
+Not
+Not
+If loc0236
+Push "num", 0.0
+SetVariable
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push register1, "CinemaMessage"
+GetMember
+Push "length"
+GetMember
+Push 40
+Less2
+Not
+If loc0236
+Push "txt2", "txt2"
+GetVariable
+Push " \r "
+Add2
+SetVariable
+loc0236:Push "i", 0.0
+SetVariable
+loc0245:Push "i"
+GetVariable
+Push 2
+Less2
+Not
+If loc02ee
+Push "num"
+GetVariable
+Push register1, "CinemaMessage"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+If loc02ca
+Push "txt", "txt"
+GetVariable
+Push "num"
+GetVariable
+Push 1, register1, "CinemaMessage"
+GetMember
+Push "charAt"
+CallMethod
+Add2
+SetVariable
+Push "txt2", "txt2"
+GetVariable
+Push "num"
+GetVariable
+Push 1, register1, "CinemaMessage"
+GetMember
+Push "charAt"
+CallMethod
+Add2
+SetVariable
+Push "num", "num"
+GetVariable
+Increment
+SetVariable
+Jump loc02df
+loc02ca:Push register1, "CinemaMessageFinished", true
+SetMember
+Push "txt", register1, "CinemaMessage"
+GetMember
+SetVariable
+loc02df:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0245
+loc02ee:Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc031a
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc031a:Not
+If loc038a
+Push "txt", ""
+SetVariable
+Push "txt2", ""
+SetVariable
+Push register1, "CinemaMessage"
+GetMember
+Push "length"
+GetMember
+Push 40
+Less2
+Not
+If loc035c
+Push "txt2", "txt2"
+GetVariable
+Push " \r "
+Add2
+SetVariable
+loc035c:Push "txt", register1, "CinemaMessage"
+GetMember
+SetVariable
+Push "txt2", "txt2"
+GetVariable
+Push register1, "CinemaMessage"
+GetMember
+Add2
+SetVariable
+Push "num", register1, "CinemaMessage"
+GetMember
+Push "length"
+GetMember
+SetVariable
+loc038a:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+Push "num"
+GetVariable
+Push register1, "CinemaMessage"
+GetMember
+Push "length"
+GetMember
+Less2
+Not
+Not
+If loc03d0
+Push "bz"
+GetVariable
+Push "aa", 100
+SetMember
+Jump loc03e5
+loc03d0:Push "bz"
+GetVariable
+Push "aa", 0.0
+SetMember
+loc03e5:Push "lasttm", register1, "CinemaMessage"
+GetMember
+SetVariable
+Jump loc0418
+loc03f5:Push "", 6
+GetProperty
+Push 2
+Greater
+Not
+Not
+If loc0418
+Push "txt", ""
+SetVariable
+}
+loc0418:SetVariable

@@ -1,0 +1,6 @@
+Push "blocknum", 1
+SetVariable
+Push "stuffinside", "10coins"
+SetVariable
+Push "reappear", false
+SetVariable

@@ -1,0 +1,18 @@
+ConstantPool "_root", "CharHP", "Course", "Char", "attack"
+Push "_root"
+GetVariable
+Push "CharHP"
+GetMember
+Push 0.0
+Greater
+Not
+If loc005e
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+loc005e:

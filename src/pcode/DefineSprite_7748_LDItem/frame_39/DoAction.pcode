@@ -1,0 +1,171 @@
+ConstantPool "_root", "LevelDesignerMenu", "restartvar", "this", "getNextHighestDepth", "line", "createEmptyMovieClip", "onEnterFrame", "restart", "doortype", "LDItemArray", "num", "door", "gotoAndStop", "clip", "_x", "", "_y", "clear", "lineStyle", "beginFill", "moveTo", "lineTo", "endFill", "_visible"
+Push "_root"
+GetVariable
+Push "LevelDesignerMenu"
+GetMember
+Push true
+Equals2
+Not
+If loc0355
+Push "restartvar", false
+SetVariable
+Push 0.0, "this"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "line", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "restartvar"
+GetVariable
+Push true
+Equals2
+Not
+If loc02c4
+Push 0.0, "restart"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "doortype", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 5
+GetMember
+SetVariable
+Push register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 5
+GetMember
+ToNumber
+Push 1, "door"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "clip"
+GetVariable
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Push "", 0.0
+GetProperty
+Subtract
+SetMember
+Push "clip"
+GetVariable
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+Push "", 1
+GetProperty
+Subtract
+SetMember
+Push 0.0, "line"
+GetVariable
+Push "clear"
+CallMethod
+Pop
+Push true, 50, 16777215, 1, 4, "line"
+GetVariable
+Push "lineStyle"
+CallMethod
+Pop
+Push 0.0, "line"
+GetVariable
+Push "beginFill"
+CallMethod
+Pop
+Push 0.0, 0.0, 2, "line"
+GetVariable
+Push "moveTo"
+CallMethod
+Pop
+Push "clip"
+GetVariable
+Push "_y"
+GetMember
+Push "clip"
+GetVariable
+Push "_x"
+GetMember
+Push 2, "line"
+GetVariable
+Push "lineTo"
+CallMethod
+Pop
+Push 0.0, "line"
+GetVariable
+Push "endFill"
+CallMethod
+Pop
+}
+SetVariable
+loc02c4:Push "restartvar", true
+SetVariable
+}
+SetVariable
+Push "restart"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "num"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc034f
+Push "clip"
+GetVariable
+Push "_x", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 3
+GetMember
+ToNumber
+Push "", 0.0
+GetProperty
+Subtract
+SetMember
+Push "clip"
+GetVariable
+Push "_y", register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 4
+GetMember
+ToNumber
+Push "", 1
+GetProperty
+Subtract
+SetMember
+}
+loc034f:SetVariable
+Jump loc0363
+loc0355:Push "clip"
+GetVariable
+Push "_visible", false
+SetMember
+loc0363:

@@ -1,0 +1,66 @@
+ConstantPool "_root", "File", "_parent", "file", "TotalStars", "m", "MenuRedTrans", "YesF"
+Push "_root"
+GetVariable
+Push "File", "_parent"
+GetVariable
+Push "file"
+GetMember
+Add2
+Push "TotalStars"
+Add2
+GetMember
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0093
+Pop
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "file"
+GetMember
+Push "_parent"
+GetVariable
+Push "file"
+GetMember
+StrictEquals
+Not
+loc0093:Not
+If loc00a3
+GotoFrame 34
+Jump loc00f4
+loc00a3:Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "file"
+GetMember
+Push "_parent"
+GetVariable
+Push "file"
+GetMember
+StrictEquals
+Not
+PushDuplicate
+If loc00ed
+Pop
+Push "_root"
+GetVariable
+Push "m"
+GetMember
+Push "MenuRedTrans"
+GetMember
+Push "YesF"
+GetMember
+Push null
+Equals2
+loc00ed:Not
+If loc00f4
+Stop
+loc00f4:

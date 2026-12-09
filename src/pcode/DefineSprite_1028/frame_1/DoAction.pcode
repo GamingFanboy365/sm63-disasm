@@ -1,0 +1,46 @@
+ConstantPool "_root", "WingCap", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "WingCap"
+GetMember
+Push false
+Equals2
+Not
+If loc0068
+NextFrame
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WingCap"
+GetMember
+Push true
+Equals2
+Not
+If loc0062
+GotoFrame 0
+}
+loc0062:SetVariable
+Jump loc00b9
+loc0068:Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WingCap"
+GetMember
+Push false
+Equals2
+Not
+If loc00b7
+NextFrame
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WingCap"
+GetMember
+Push true
+Equals2
+Not
+If loc00b6
+GotoFrame 0
+}
+loc00b6:SetVariable
+}
+loc00b7:SetVariable
+Stop
+loc00b9:

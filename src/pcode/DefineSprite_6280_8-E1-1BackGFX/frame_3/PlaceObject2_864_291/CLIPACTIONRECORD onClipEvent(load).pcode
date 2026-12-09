@@ -1,0 +1,4 @@
+Push "", 7, false
+SetProperty
+Push "mess", "<b>No Mario!  Go Left and read that Sign!</b>"
+SetVariable

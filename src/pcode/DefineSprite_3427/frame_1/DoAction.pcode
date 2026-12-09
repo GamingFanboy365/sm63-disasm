@@ -1,0 +1,53 @@
+ConstantPool "frame", "onEnterFrame", "PauseGame", "_parent", "xspeed", "Math", "abs", "max", "round"
+Push "frame", 1
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0107
+Push "frame", "frame"
+GetVariable
+Push register2, "_parent"
+GetMember
+Push "xspeed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Add2
+SetVariable
+loc009c:Push "frame"
+GetVariable
+Push 20
+Greater
+Not
+If loc00c8
+Push "frame", "frame"
+GetVariable
+Push 20
+Subtract
+SetVariable
+Jump loc009c
+loc00c8:Push "frame", 1, "frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "frame"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+GotoFrame2 false, false
+Jump loc0108
+loc0107:Stop
+}
+loc0108:SetVariable

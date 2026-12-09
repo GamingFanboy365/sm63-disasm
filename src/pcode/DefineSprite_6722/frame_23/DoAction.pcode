@@ -1,0 +1,26 @@
+ConstantPool "_parent", "inv", "yspeed", "onEnterFrame", "action", "Fall"
+Stop
+Push "_parent"
+GetVariable
+Push "inv", true
+SetMember
+Push "_parent"
+GetVariable
+Push "yspeed", -15
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "yspeed", register1, "yspeed"
+GetMember
+Push 0.98
+Multiply
+SetMember
+Push register1, "action"
+GetMember
+Push "Fall"
+Equals2
+Not
+If loc0090
+NextFrame
+}
+loc0090:SetVariable

@@ -1,0 +1,5 @@
+Push "Skip"
+DefineFunction "", 0 {
+GoToLabel "end"
+}
+SetVariable

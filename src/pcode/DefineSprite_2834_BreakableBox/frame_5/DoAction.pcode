@@ -1,0 +1,430 @@
+ConstantPool "_root", "coindata", "playingcourse", "coinnum", "stuffinside", "1coin", "_x", "", "_y", "bounce", "Course", "BackGFX", "getNextHighestDepth", "GoldCoin", "attachMovie", "3coins", "createCoin", "createCoins", "5coins", "yspeed", "Math", "random", "xspeed", "10coins", "20coins", "30coins", "100coins", "bluecoin", "mushroom"
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+GetMember
+Push 1
+StrictEquals
+Not
+Not
+If loc08ba
+Push "_root"
+GetVariable
+Push "coindata", "_root"
+GetVariable
+Push "playingcourse"
+GetMember
+Add2
+GetMember
+Push "coinnum"
+GetVariable
+Push 1
+SetMember
+Push "stuffinside"
+GetVariable
+Push "1coin"
+Equals2
+Not
+If loc01ff
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Jump loc08ba
+loc01ff:Push "stuffinside"
+GetVariable
+Push "3coins"
+Equals2
+Not
+If loc02d3
+Push "createCoin"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, 3
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 1, 3, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc02d3:Push "stuffinside"
+GetVariable
+Push "5coins"
+Equals2
+Not
+If loc03f9
+Push "createCoin"
+DefineFunction2 "", 0, 7, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 5
+Multiply
+Push 7
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 10
+Multiply
+Push 5
+Subtract
+Push 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 2, 5, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc03f9:Push "stuffinside"
+GetVariable
+Push "10coins"
+Equals2
+Not
+If loc051f
+Push "createCoin"
+DefineFunction2 "", 0, 7, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 6
+Multiply
+Push 10
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 6
+Subtract
+Push 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 3, 10, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc051f:Push "stuffinside"
+GetVariable
+Push "20coins"
+Equals2
+Not
+If loc0645
+Push "createCoin"
+DefineFunction2 "", 0, 7, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 7
+Multiply
+Push 15
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 14
+Multiply
+Push 7
+Subtract
+Push 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 5, 20, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc0645:Push "stuffinside"
+GetVariable
+Push "30coins"
+Equals2
+Not
+If loc076b
+Push "createCoin"
+DefineFunction2 "", 0, 7, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 10
+Multiply
+Push 15
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 16
+Multiply
+Push 8
+Subtract
+Push 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 6, 30, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc076b:Push "stuffinside"
+GetVariable
+Push "100coins"
+Equals2
+Not
+If loc0891
+Push "createCoin"
+DefineFunction2 "", 0, 7, false, true, true, false, true, false, true, false, false {
+Push "_x", "", 0.0
+GetProperty
+Push 5
+Subtract
+Push "_y", "", 1
+GetProperty
+Push 12
+Subtract
+Push "bounce", true, "yspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 15
+Multiply
+Push 18
+Subtract
+Push "xspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 18
+Multiply
+Push 9
+Subtract
+Push 5
+InitObject
+Push 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Push "GoldCoin", 0.0, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "GoldCoin", 4, register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+}
+SetVariable
+Push 10, 100, 2, "createCoins"
+CallFunction
+Pop
+Jump loc08ba
+loc0891:Push "stuffinside"
+GetVariable
+Push "bluecoin"
+Equals2
+Not
+If loc08a8
+Jump loc08ba
+loc08a8:Push "stuffinside"
+GetVariable
+Push "mushroom"
+Equals2
+Not
+If loc08ba
+loc08ba:

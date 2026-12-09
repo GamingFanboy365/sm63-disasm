@@ -1,0 +1,54 @@
+ConstantPool "staramount", "", "Mood", "Confused", "M1Moo", "Talk", "M1Txt", "....Our excavational teams haven\'t yet dug up this temple structure here....", "M1Sta", "BP", "M1End", "M1F", "M2Moo", "M2Txt", ".......However, this sand doesn\'t seem to be any <i>normal</i> sand..........", "M2Sta", "M2End", "M2F"
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "Mood", "Confused"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "....Our excavational teams haven\'t yet dug up this temple structure here...."
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1F"
+DefineFunction "", 0 {
+Push "", 2, -100
+SetProperty
+}
+SetVariable
+Push "M2Moo", "Confused"
+SetVariable
+Push "M2Txt", ".......However, this sand doesn\'t seem to be any <i>normal</i> sand.........."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction "", 0 {
+Push "", 2, -100
+SetProperty
+}
+SetVariable

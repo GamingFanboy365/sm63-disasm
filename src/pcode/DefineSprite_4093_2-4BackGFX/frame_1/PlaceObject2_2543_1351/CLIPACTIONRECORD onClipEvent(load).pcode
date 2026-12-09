@@ -1,0 +1,109 @@
+ConstantPool "staramount", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", ".......Wow!!........", "M1Sta", "BP", "M1End", "M1F", "", "M2Moo", "Happy", "M2Txt", "...........I never realized how large this Iceblock Maze really was!", "M2Sta", "M2End", "M2F", "M3Moo", "Mad", "M3Txt", "....However, you better be careful in there.  It <i>is</i> a maze;  an <i>icy</i> one too.", "M3Sta", "M3End", "M3F", "M5Moo", "M5Txt", ".....You can take that Sling Star to get up into the mountains or....", "M5Sta", "M5End", "M6Moo", "M6Txt", "......You can continue right towards the gaint Snowman.......", "M6Sta", "M6End"
+Push "staramount", 0.0
+SetVariable
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", ".......Wow!!........"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "...........I never realized how large this Iceblock Maze really was!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "....However, you better be careful in there.  It <i>is</i> a maze;  an <i>icy</i> one too."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3F"
+DefineFunction "", 0 {
+Push "", 2, 100
+SetProperty
+}
+SetVariable
+Push "M5Moo", "Talk"
+SetVariable
+Push "M5Txt", ".....You can take that Sling Star to get up into the mountains or...."
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6Moo", "Talk"
+SetVariable
+Push "M6Txt", "......You can continue right towards the gaint Snowman......."
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

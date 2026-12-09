@@ -1,0 +1,98 @@
+ConstantPool "_root", "Course", "Char", "attack", "attackFrame", "SlingStar", "fling", "charClip", "frame", "gotoAndPlay", "_x", "_y", "_xscale", "BackGFX", "StartClip", "Camcenter", "this", "Camspeed", "onEnterFrame", "Controll", "PauseGame"
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "SlingStar"
+SetMember
+Push "fling", 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", -1000
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", -500
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_xscale", -100
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_y", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "StartClip"
+GetMember
+Push "_x", 0.0
+SetMember
+Push "_root"
+GetVariable
+Push "Camcenter", "this"
+GetVariable
+SetMember
+Push "_root"
+GetVariable
+Push "Camspeed", 1
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Controll", false
+SetMember
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0206
+Play
+Jump loc0207
+loc0206:Stop
+}
+loc0207:SetVariable

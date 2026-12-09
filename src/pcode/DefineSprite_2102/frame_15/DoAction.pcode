@@ -1,0 +1,10 @@
+Push "block"
+GetVariable
+Push true
+Equals2
+Not
+If loc0023
+GoToLabel "end"
+Jump loc0028
+loc0023:GotoFrame 0
+loc0028:

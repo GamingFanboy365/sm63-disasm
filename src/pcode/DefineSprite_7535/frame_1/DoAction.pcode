@@ -1,0 +1,263 @@
+ConstantPool "", "3", "onEnterFrame", "_currentframe", "stopnum", "_ymouse", "_xmouse", "hitTest", "mousemove", "hl", "cl", "rotspeed", "scaly", "Math", "max", "txt", "_xscale", "_yscale", "KeyZ", "KeyX", "KeySPACE", "SAVEXIT", "onMouseDown", "clicked"
+Push "", 13, "3"
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "_currentframe"
+GetMember
+Push register3, "stopnum"
+GetMember
+Equals2
+Not
+If loc03fe
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0117
+Pop
+Push register3, "mousemove"
+GetMember
+Push true
+Equals2
+loc0117:Not
+If loc0132
+Push register3, "hl", "", 13
+GetProperty
+SetMember
+Jump loc016b
+loc0132:Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+PushDuplicate
+Not
+If loc015c
+Pop
+Push register3, "mousemove"
+GetMember
+Push true
+Equals2
+loc015c:Not
+If loc016b
+Push register3, "hl", undefined
+SetMember
+loc016b:Push "cl"
+GetVariable
+Push true
+Equals2
+Not
+If loc0221
+Push "rotspeed", "rotspeed"
+GetVariable
+Push 1
+Subtract
+SetVariable
+Push "scaly", "scaly"
+GetVariable
+Push 1.2
+Subtract
+Push -50, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push "scaly"
+GetVariable
+Add2
+Push 20, 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Push "", 6, "", 6
+GetProperty
+Push 3
+Subtract
+SetProperty
+Push "", 10, "", 10
+GetProperty
+Push "rotspeed"
+GetVariable
+Add2
+SetProperty
+loc0221:Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+PushDuplicate
+Not
+If loc024a
+Pop
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+loc024a:Not
+If loc02b9
+Push "", 2, "", 2
+GetProperty
+Push 125, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 115, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+Add2
+SetMember
+GotoFrame 1
+Jump loc0330
+loc02b9:Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+Not
+If loc0330
+Push "", 2, "", 2
+GetProperty
+Push 100, "", 2
+GetProperty
+Subtract
+Push 5
+Divide
+Add2
+SetProperty
+Push "txt"
+GetVariable
+Push "_xscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Push 100, "txt"
+GetVariable
+Push "_xscale"
+GetMember
+Subtract
+Push 8
+Divide
+Add2
+SetMember
+GotoFrame 0
+loc0330:Push "", 3, "", 2
+GetProperty
+SetProperty
+Push "txt"
+GetVariable
+Push "_yscale", "txt"
+GetVariable
+Push "_xscale"
+GetMember
+SetMember
+Push 0.0, register2, "KeyZ"
+CallMethod
+PushDuplicate
+If loc0381
+Pop
+Push 0.0, register2, "KeyX"
+CallMethod
+loc0381:PushDuplicate
+If loc0399
+Pop
+Push 0.0, register2, "KeySPACE"
+CallMethod
+loc0399:Not
+If loc03fe
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc03c8
+Pop
+Push register3, "hl"
+GetMember
+Push "", 13
+GetProperty
+Equals2
+loc03c8:Not
+If loc03fe
+Push 0.0, register3, "SAVEXIT"
+CallMethod
+Pop
+Push "rotspeed", 5
+SetVariable
+Push "cl", true
+SetVariable
+Push "scaly", 14
+SetVariable
+}
+loc03fe:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register3, "_currentframe"
+GetMember
+Push register3, "stopnum"
+GetMember
+Equals2
+PushDuplicate
+Not
+If loc0436
+Pop
+Push register3, "clicked"
+GetMember
+Push false
+Equals2
+loc0436:Not
+If loc04b0
+Push "cl"
+GetVariable
+Push true
+StrictEquals
+Not
+PushDuplicate
+Not
+If loc0470
+Pop
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+loc0470:Not
+If loc04b0
+Push register3, "clicked", true
+SetMember
+Push 0.0, register3, "SAVEXIT"
+CallMethod
+Pop
+Push "rotspeed", 5
+SetVariable
+Push "cl", true
+SetVariable
+Push "scaly", 14
+SetVariable
+}
+loc04b0:SetVariable
+Stop

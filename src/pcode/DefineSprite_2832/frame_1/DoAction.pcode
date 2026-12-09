@@ -1,0 +1,16 @@
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register2, "_currentframe"
+GetMember
+Push register2, "blocknum"
+GetMember
+Push 1
+Subtract
+Push 25
+Multiply
+Add2
+Push 1, register1, "gotoAndStop"
+CallMethod
+Pop
+}
+SetVariable

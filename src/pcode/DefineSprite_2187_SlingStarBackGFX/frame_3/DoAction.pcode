@@ -1,0 +1,809 @@
+ConstantPool "count", "onEnterFrame", "PauseGame", "star", "base", "_rotation", "star2", "Course", "FrontGFX", "otherstar", "actualfunction", "Char", "charClip", "body", "box", "hitTest", "attack", "attackFrame", "SlingStar", "Spin", "Dive", "frontflip", "air", "yspeed", "savecamzoom", "CameraZoom", "speed", "frame", "gotoAndPlay", "rotation", "X", "", "_x", "Y", "_y", "xspeed", "Math", "abs"
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0231
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Push 0.5
+Add2
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "count"
+GetVariable
+Push 32
+Greater
+Not
+If loc0231
+Push 0.0, "actualfunction"
+CallFunction
+Pop
+}
+loc0231:SetVariable
+Push "actualfunction"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0b45
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Increment
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc040a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc040a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc040a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+Equals2
+PushDuplicate
+If loc03c8
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Spin"
+Equals2
+loc03c8:PushDuplicate
+If loc03e9
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "Dive"
+Equals2
+loc03e9:PushDuplicate
+If loc040a
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "frontflip"
+Equals2
+loc040a:PushDuplicate
+Not
+If loc042c
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push true
+Equals2
+loc042c:PushDuplicate
+Not
+If loc0451
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push -7
+Greater
+loc0451:Not
+If loc0b45
+Push "savecamzoom", register2, "CameraZoom"
+GetMember
+SetVariable
+Push register2, "CameraZoom", 50
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "speed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+PushDuplicate
+Not
+If loc04ce
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+Equals2
+loc04ce:Not
+If loc04ff
+Push 1, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+loc04ff:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "SlingStar"
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0b44
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation", "rotation"
+GetVariable
+SetMember
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Push 7
+Add2
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "Y", "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "Y"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push 0.6
+Multiply
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push 0.6
+Multiply
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+PushDuplicate
+If loc0783
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+StrictEquals
+Not
+loc0783:Not
+If loc0867
+Push register1, "CameraZoom", "savecamzoom"
+GetVariable
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Push 1
+Add2
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+}
+SetVariable
+GotoFrame 0
+Play
+Jump loc0b44
+loc0867:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "speed"
+GetMember
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 10
+Greater
+PushDuplicate
+Not
+If loc08bd
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push true
+Equals2
+loc08bd:PushDuplicate
+Not
+If loc08df
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame"
+GetMember
+Push "SlingStar"
+Equals2
+loc08df:PushDuplicate
+Not
+If loc0911
+Pop
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "count"
+GetMember
+Push 25
+Greater
+Not
+loc0911:Not
+If loc0b44
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Play
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0b42
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation", "rotation"
+GetVariable
+SetMember
+Push "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+Push 15
+Add2
+SetMember
+Push "star2"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "otherstar"
+GetVariable
+GetMember
+Push "star2"
+GetMember
+Push "base"
+GetMember
+Push "_rotation", "star"
+GetVariable
+Push "base"
+GetMember
+Push "_rotation"
+GetMember
+SetMember
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push "Y", "", 1
+GetProperty
+Push register2, "_y"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "Y"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Play
+Jump loc0b43
+loc0b42:Stop
+}
+loc0b43:SetVariable
+}
+loc0b44:SetVariable
+}
+loc0b45:SetVariable
+}
+SetVariable

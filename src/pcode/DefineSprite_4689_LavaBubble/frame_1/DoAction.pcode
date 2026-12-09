@@ -1,0 +1,107 @@
+ConstantPool "wave", "X", "this", "_x", "Y", "aspeed", "Yheight", "speed", "Math", "random", "onEnterFrame", "_y", "", "sin", "_xscale", "_yscale", "removeMovieClip"
+Push "wave", 90
+RandomNumber
+SetVariable
+Push "X", "this"
+GetVariable
+Push "_x"
+GetMember
+SetVariable
+Push "Y", 0.0
+SetVariable
+Push "aspeed", 50, "Yheight"
+GetVariable
+Push "speed"
+GetVariable
+Divide
+Push 5
+Add2
+Divide
+SetVariable
+Push "Yheight", "Yheight"
+GetVariable
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 0.3
+Multiply
+Push 0.85
+Add2
+Multiply
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push register1, "_y", register1, "_y"
+GetMember
+Push "speed"
+GetVariable
+Subtract
+SetMember
+Push "Y", "Y"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "wave", "wave"
+GetVariable
+Push 0.1
+Add2
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push "aspeed"
+GetVariable
+Subtract
+SetProperty
+Push register1, "_x", "X"
+GetVariable
+Push "wave"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push 10
+Multiply
+Add2
+SetMember
+Push "Y"
+GetVariable
+Push "Yheight"
+GetVariable
+Greater
+Not
+If loc0223
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, false, true, false, true, false, false, true, false {
+Push "", 6, "", 6
+GetProperty
+Push 6
+Subtract
+SetProperty
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push 1.1
+Multiply
+SetMember
+Push register1, "_yscale", register1, "_yscale"
+GetMember
+Push 1.1
+Multiply
+SetMember
+Push "", 6
+GetProperty
+Push 10
+Less2
+Not
+If loc0222
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+GotoFrame 2
+}
+loc0222:SetVariable
+}
+loc0223:SetVariable

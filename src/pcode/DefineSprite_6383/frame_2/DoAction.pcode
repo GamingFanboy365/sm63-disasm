@@ -1,0 +1,447 @@
+ConstantPool "newx", "", "newy", "oldx", "oldy", "newerx", "newery", "olderx", "oldery", "_parent", "exists", "_root", "Course", "Platforms", "ThwompEleavatorPL", "capetdepth", "isNaN", "getNextHighestDepth", "_x", "_y", "scale", "attachMovie", "onEnterFrame", "PauseGame", "accelx", "accely", "diffx", "diffy", "Char", "coursescale", "hitTest", "landedon", "xspeed", "yspeed"
+Stop
+Push "newx", "", 0.0
+GetProperty
+SetVariable
+Push "newy", "", 1
+GetProperty
+SetVariable
+Push "oldx", "", 0.0
+GetProperty
+SetVariable
+Push "oldy", "", 1
+GetProperty
+SetVariable
+Push "newerx", "", 0.0
+GetProperty
+SetVariable
+Push "newery", "", 1
+GetProperty
+SetVariable
+Push "olderx", "", 0.0
+GetProperty
+SetVariable
+Push "oldery", "", 1
+GetProperty
+SetVariable
+Push "_parent"
+GetVariable
+Push "exists"
+GetMember
+Push undefined
+Equals2
+PushDuplicate
+Not
+If loc01d9
+Pop
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompEleavatorPL", "_parent"
+GetVariable
+Push "capetdepth"
+GetMember
+Add2
+GetMember
+Push "exists"
+GetMember
+Push 1, "isNaN"
+CallFunction
+loc01d9:Not
+If loc029f
+Push "_parent"
+GetVariable
+Push "capetdepth", 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "getNextHighestDepth"
+CallMethod
+SetMember
+Push "_x", "", 0.0
+GetProperty
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Push "_y", "", 1
+GetProperty
+Push "_parent"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Push "scale", "scale"
+GetVariable
+Push "exists", true, 4
+InitObject
+Push "_parent"
+GetVariable
+Push "capetdepth"
+GetMember
+Push "ThwompEleavatorPL", "_parent"
+GetVariable
+Push "capetdepth"
+GetMember
+Add2
+Push "ThwompEleavatorPL", 4, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "attachMovie"
+CallMethod
+Pop
+Push "_parent"
+GetVariable
+Push "exists", true
+SetMember
+loc029f:Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0752
+Push "accelx"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc02e9
+Push "accelx", 0.0
+SetVariable
+loc02e9:Push "accely"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc030f
+Push "accely", 0.0
+SetVariable
+loc030f:Push "diffx"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc0335
+Push "diffx", 0.0
+SetVariable
+loc0335:Push "diffy"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc035b
+Push "diffy", 0.0
+SetVariable
+loc035b:Push register2, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "ThwompEleavatorPL", register3, "capetdepth"
+GetMember
+Add2
+GetMember
+SetTarget2
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "diffy"
+GetMember
+Add2
+Push register1, "accely"
+GetMember
+Add2
+Push 3
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "diffx"
+GetMember
+Add2
+Push register1, "accelx"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc05ed
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "diffx"
+GetMember
+Push register1, "accelx"
+GetMember
+Add2
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "diffy"
+GetMember
+Add2
+SetMember
+Push register1, "diffy"
+GetMember
+Push 0.0
+Greater
+Not
+If loc04c6
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Increment
+SetMember
+loc04c6:Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "diffy"
+GetMember
+Add2
+Push register1, "accely"
+GetMember
+Add2
+Push 3
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register1, "diffx"
+GetMember
+Add2
+Push register1, "accelx"
+GetMember
+Add2
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, "hitTest"
+CallFunction
+Not
+If loc0596
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Decrement
+SetMember
+loc0596:Push "landedon"
+GetVariable
+Push false
+Equals2
+Not
+If loc05d6
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "diffx"
+GetMember
+Subtract
+SetMember
+loc05d6:Push "landedon", true
+SetVariable
+Push register3, "landedon", true
+SetMember
+Jump loc0676
+loc05ed:Push "landedon"
+GetVariable
+Push true
+Equals2
+Not
+If loc0664
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed"
+GetMember
+Push register1, "diffx"
+GetMember
+Add2
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "diffy"
+GetMember
+Push 2
+Divide
+Add2
+SetMember
+loc0664:Push "landedon", false
+SetVariable
+Push register3, "landedon", false
+SetMember
+loc0676:Push "", 1, register1, "_y"
+GetMember
+Push register1, "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+SetProperty
+Push "", 0.0, register1, "_x"
+GetMember
+Push register1, "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+SetProperty
+SetTarget ""
+Push "newx", "", 0.0
+GetProperty
+SetVariable
+Push "newy", "", 1
+GetProperty
+SetVariable
+Push "diffy", "newy"
+GetVariable
+Push "oldy"
+GetVariable
+Subtract
+SetVariable
+Push "diffx", "newx"
+GetVariable
+Push "oldx"
+GetVariable
+Subtract
+SetVariable
+Push "oldx", "newx"
+GetVariable
+SetVariable
+Push "oldy", "newy"
+GetVariable
+SetVariable
+Push "newerx", "diffx"
+GetVariable
+SetVariable
+Push "newery", "diffy"
+GetVariable
+SetVariable
+Push "accely", "newery"
+GetVariable
+Push "oldery"
+GetVariable
+Subtract
+SetVariable
+Push "accelx", "newerx"
+GetVariable
+Push "olderx"
+GetVariable
+Subtract
+SetVariable
+Push "olderx", "newerx"
+GetVariable
+SetVariable
+Push "oldery", "newery"
+GetVariable
+SetVariable
+}
+loc0752:SetVariable

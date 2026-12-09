@@ -1,0 +1,10 @@
+ConstantPool "_root", "TotalCoins"
+Push "_root"
+GetVariable
+Push "TotalCoins", "_root"
+GetVariable
+Push "TotalCoins"
+GetMember
+Push 1
+Add2
+SetMember

@@ -1,0 +1,14 @@
+GoToLabel "nes"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0046
+Play
+Jump loc0047
+loc0046:Stop
+}
+loc0047:SetVariable

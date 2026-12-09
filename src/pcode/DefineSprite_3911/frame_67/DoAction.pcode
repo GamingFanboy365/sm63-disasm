@@ -1,0 +1,59 @@
+ConstantPool "onEnterFrame", "_root", "playpause", "Course", "Char", "attack", "StopBGsong", "1-1Music", "PlayBGSong", "SongRepeat", "kingBombdefeated", "Edge", "gotoAndStop", "CamEdge"
+Stop
+Push "onEnterFrame", null
+SetVariable
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", false
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "StopBGsong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "1-1Music"
+GetMember
+Push 1, "_root"
+GetVariable
+Push "PlayBGSong"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "SongRepeat", "_root"
+GetVariable
+Push "1-1Music"
+GetMember
+SetMember
+Push "_root"
+GetVariable
+Push "kingBombdefeated", true
+SetMember
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop

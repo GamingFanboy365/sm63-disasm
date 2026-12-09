@@ -1,0 +1,21 @@
+ConstantPool "_root", "playpause", "Course", "Char", "attack", "attackFrame", "none"
+Push "_root"
+GetVariable
+Push "playpause", false
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember

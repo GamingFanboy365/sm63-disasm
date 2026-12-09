@@ -1,0 +1,20 @@
+ConstantPool "onEnterFrame", "blocktype", "", "sizevar", "Math", "min"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "blocktype"
+GetMember
+GotoFrame2 false, false
+Push "", 2, 80, register1, "sizevar"
+GetMember
+Push 2
+Divide
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+Push "", 3, "", 2
+GetProperty
+SetProperty
+}
+SetVariable

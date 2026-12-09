@@ -1,0 +1,30 @@
+ConstantPool "_parent", "RMP", "onEnterFrame", "_x", ""
+Push 0.0, "_parent"
+GetVariable
+Push "RMP"
+CallMethod
+GotoFrame2 false, false
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, false, true, false, true, false, false, true, false {
+Push register1, "_x", register1, "_x"
+GetMember
+Push 2
+Subtract
+SetMember
+Push register1, "_x"
+GetMember
+Push -345
+Greater
+Not
+Not
+If loc00b2
+Push "", 0.0, "", 0.0
+GetProperty
+Push 675
+Add2
+SetProperty
+Push 0.0, register2, "RMP"
+CallMethod
+GotoFrame2 false, false
+}
+loc00b2:SetVariable

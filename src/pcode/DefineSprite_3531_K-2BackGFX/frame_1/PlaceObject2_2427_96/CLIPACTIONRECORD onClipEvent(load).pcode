@@ -1,0 +1,6 @@
+Push "distance", 200
+SetVariable
+Push "basesize", 150
+SetVariable
+Push "angle", -45
+SetVariable

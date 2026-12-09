@@ -1,0 +1,1606 @@
+ConstantPool "radiansToAngle", "angleToRadians", "groundFriction", "d", "Math", "abs", "moveObject", "_x", "_y", "moveObjectFromAngle", "cos", "sin", "moveObjectFromRadians", "shuffleArray", "push", "i", "e", "f", "g", "_root", "MoveAllPlats", "round", "Course", "Platforms", "BPlatforms", "FrontGFX", "BackGFX", "Water", "Lava", "Puddle", "Ice", "Edge", "CamEdge", "BGCourse", "BG", "MidBackground", "BGCloseCourse", "Char", "Enemyhurt", "KeyUP", "WiiMode", "mousemoveY", "mousemoveX", "pointer", "Key", "isDown", "KeyDOWN", "KeyLEFT", "screensizeX", "KeyRIGHT", "KeyTapRIGHT", "KeyTapLEFT", "KeyTapDOWN", "KeyTapUP", "KeySPACE", "MouseDown", "KeyMinus", "KeyPlus", "KeyHome", "KeySHIFT", "KeySPIN", "KeyX", "KeyZ", "ChangeFludd", "fluddchanged", "Fluddpow", "", "changeFludd", "FluddArray", "Playinglevel", "SaveFluddH", "H", "SaveFluddR", "R", "SaveFluddT", "T", "Mariosound", "Sound", "FluddSwitch", "attachSound", "start", "MarioVolume", "setVolume"
+Push "radiansToAngle"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push 57.29577951308232, register1
+Multiply
+StoreRegister 1
+Pop
+Push register1
+Return
+}
+SetVariable
+Push "angleToRadians"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push register1, 180
+Divide
+Push 3.141592653589793
+Multiply
+StoreRegister 1
+Pop
+Push register1
+Return
+}
+SetVariable
+Push "groundFriction"
+DefineFunction2 "", 3, 4, false, false, true, false, true, false, true, false, false, 1, "a", 3, "b", 2, "c" {
+Push register1, 0.0
+Greater
+Not
+If loc035e
+Push "d", 1
+SetVariable
+Jump loc0369
+loc035e:Push "d", -1
+SetVariable
+loc0369:Push register1, 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+StoreRegister 1
+Pop
+Push register1, register3
+Subtract
+StoreRegister 1
+Pop
+Push register1, 0.0
+Less2
+Not
+If loc03b4
+Push 0.0
+StoreRegister 1
+Pop
+loc03b4:Push register1, register2
+Divide
+StoreRegister 1
+Pop
+Push register1, "d"
+GetVariable
+Multiply
+StoreRegister 1
+Pop
+Push register1
+Return
+}
+SetVariable
+Push "moveObject"
+DefineFunction2 "", 3, 4, false, false, true, false, true, false, true, false, false, 3, "a", 2, "b", 1, "c" {
+Push register1, "_x", register1, "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push register2
+Add2
+SetMember
+}
+SetVariable
+Push "moveObjectFromAngle"
+DefineFunction2 "", 3, 4, false, false, true, false, true, false, true, false, false, 3, "a", 2, "b", 1, "c" {
+Push register1, "_x", register1, "_x"
+GetMember
+Push register2, 1, "angleToRadians"
+CallFunction
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push register3
+Multiply
+Add2
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push register2, 1, "angleToRadians"
+CallFunction
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push register3
+Multiply
+Add2
+SetMember
+}
+SetVariable
+Push "moveObjectFromRadians"
+DefineFunction2 "", 3, 4, false, false, true, false, true, false, true, false, false, 3, "a", 2, "b", 1, "c" {
+Push register1, "_x", register1, "_x"
+GetMember
+Push register2, 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push register3
+Multiply
+Add2
+SetMember
+Push register1, "_y", register1, "_y"
+GetMember
+Push register2, 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push register3
+Multiply
+Add2
+SetMember
+}
+SetVariable
+Push "shuffleArray"
+DefineFunction2 "", 2, 3, false, false, true, false, true, false, true, false, false, 1, "a", 2, "b" {
+Push "d", 0.0, register1, "push"
+CallMethod
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0535:Push "i"
+GetVariable
+Push register2
+Less2
+Not
+If loc05ab
+Push "e", "d"
+GetVariable
+RandomNumber
+SetVariable
+Push "f", "d"
+GetVariable
+RandomNumber
+SetVariable
+Push "e"
+GetVariable
+Push "f"
+GetVariable
+StrictEquals
+Not
+Not
+If loc059c
+Push "g", register1, "e"
+GetVariable
+GetMember
+SetVariable
+Push register1, "e"
+GetVariable
+Push register1, "f"
+GetVariable
+GetMember
+SetMember
+Push register1, "f"
+GetVariable
+Push "g"
+GetVariable
+SetMember
+loc059c:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0535
+loc05ab:Push register1
+Return
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "MoveAllPlats"
+DefineFunction2 "", 2, 4, false, true, true, false, true, false, true, false, false, 2, "Yamount", 3, "Xamount" {
+Push register3, 10
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 10
+Divide
+StoreRegister 3
+Pop
+Push register2, 10
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 10
+Divide
+StoreRegister 2
+Pop
+Push register2, 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 0.1
+Greater
+PushDuplicate
+If loc0675
+Pop
+Push register3, 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push 0.1
+Greater
+loc0675:Not
+If loc0ba9
+Push register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "BPlatforms"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Water"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Puddle"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Ice"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Edge"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y"
+GetMember
+Push register2, 10
+Divide
+Add2
+SetMember
+Push register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "BGCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x"
+GetMember
+Push register3, 10
+Divide
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_y"
+GetMember
+Push register2, 5
+Divide
+Add2
+SetMember
+Push register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "MidBackground"
+GetMember
+Push "BG"
+GetMember
+Push "_x"
+GetMember
+Push register3, 5
+Divide
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y", register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_y"
+GetMember
+Push register2, 2
+Divide
+Add2
+SetMember
+Push register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x", register1, "BGCloseCourse"
+GetMember
+Push "BG"
+GetMember
+Push "_x"
+GetMember
+Push register3, 2
+Divide
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_y", register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_y"
+GetMember
+Push register2
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Enemyhurt"
+GetMember
+Push "_x"
+GetMember
+Push register3
+Add2
+SetMember
+}
+loc0ba9:SetMember
+Push "_root"
+GetVariable
+Push "KeyUP"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc0c57
+Push register1, "mousemoveY"
+GetMember
+Push register1, "mousemoveX"
+GetMember
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Add2
+Push -30
+Less2
+PushDuplicate
+Not
+If loc0c27
+Pop
+Push register1, "pointer"
+GetMember
+Push "_y"
+GetMember
+Push 150
+Less2
+loc0c27:PushDuplicate
+If loc0c45
+Pop
+Push register1, "pointer"
+GetMember
+Push "_y"
+GetMember
+Push 75
+Less2
+loc0c45:Not
+If loc0c51
+Push true
+Return
+loc0c51:Push false
+Return
+loc0c57:Push 38, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+If loc0c8a
+Pop
+Push 65, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc0c8a:PushDuplicate
+If loc0ca7
+Pop
+Push 83, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc0ca7:PushDuplicate
+If loc0cc4
+Pop
+Push 68, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc0cc4:Not
+If loc0cd0
+Push true
+Return
+loc0cd0:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyDOWN"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc0d84
+Push register1, "mousemoveY"
+GetMember
+Push register1, "mousemoveX"
+GetMember
+Push 2
+Divide
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Subtract
+Push 30
+Greater
+PushDuplicate
+Not
+If loc0d54
+Pop
+Push register1, "pointer"
+GetMember
+Push "_y"
+GetMember
+Push 150
+Greater
+loc0d54:PushDuplicate
+If loc0d72
+Pop
+Push register1, "pointer"
+GetMember
+Push "_y"
+GetMember
+Push 200
+Greater
+loc0d72:Not
+If loc0d7e
+Push true
+Return
+loc0d7e:Push false
+Return
+loc0d84:Push 40, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc0da6
+Push true
+Return
+loc0da6:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyLEFT"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc0ebf
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 5
+Divide
+Subtract
+Less2
+PushDuplicate
+If loc0e5b
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push -15
+Less2
+PushDuplicate
+Not
+If loc0e5b
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 6
+Divide
+Subtract
+Less2
+loc0e5b:PushDuplicate
+If loc0ead
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push -40
+Less2
+PushDuplicate
+Not
+If loc0ead
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Add2
+Less2
+loc0ead:Not
+If loc0eb9
+Push true
+Return
+loc0eb9:Push false
+Return
+loc0ebf:Push 37, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc0ee1
+Push true
+Return
+loc0ee1:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyRIGHT"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc0ffa
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 5
+Divide
+Add2
+Greater
+PushDuplicate
+If loc0f96
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 15
+Greater
+PushDuplicate
+Not
+If loc0f96
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 6
+Divide
+Add2
+Greater
+loc0f96:PushDuplicate
+If loc0fe8
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 40
+Greater
+PushDuplicate
+Not
+If loc0fe8
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Subtract
+Greater
+loc0fe8:Not
+If loc0ff4
+Push true
+Return
+loc0ff4:Push false
+Return
+loc0ffa:Push 39, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc101c
+Push true
+Return
+loc101c:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyTapRIGHT"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc1135
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Add2
+Greater
+PushDuplicate
+If loc10d1
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 7
+Greater
+PushDuplicate
+Not
+If loc10d1
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Add2
+Greater
+loc10d1:PushDuplicate
+If loc1123
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 30
+Greater
+PushDuplicate
+Not
+If loc1123
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 7
+Divide
+Subtract
+Greater
+loc1123:Not
+If loc112f
+Push true
+Return
+loc112f:Push false
+Return
+}
+loc1135:SetMember
+Push "_root"
+GetVariable
+Push "KeyTapLEFT"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc1248
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Subtract
+Less2
+PushDuplicate
+If loc11e4
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 7
+Greater
+PushDuplicate
+Not
+If loc11e4
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 8
+Divide
+Subtract
+Less2
+loc11e4:PushDuplicate
+If loc1236
+Pop
+Push register1, "mousemoveX"
+GetMember
+Push 30
+Greater
+PushDuplicate
+Not
+If loc1236
+Pop
+Push register1, "pointer"
+GetMember
+Push "_x"
+GetMember
+Push register1, "screensizeX"
+GetMember
+Push 2
+Divide
+Push register1, "screensizeX"
+GetMember
+Push 7
+Divide
+Subtract
+Less2
+loc1236:Not
+If loc1242
+Push true
+Return
+loc1242:Push false
+Return
+}
+loc1248:SetMember
+Push "_root"
+GetVariable
+Push "KeyTapDOWN"
+DefineFunction "", 0 {
+Push 222, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc127e
+Push true
+Return
+loc127e:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyTapUP"
+DefineFunction "", 0 {
+Push 186, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc12ba
+Push true
+Return
+loc12ba:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeySPACE"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc130b
+Push register1, "MouseDown"
+GetMember
+Push true
+Equals2
+Not
+If loc1305
+Push true
+Return
+loc1305:Push false
+Return
+loc130b:Push 67, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+If loc133e
+Pop
+Push 32, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc133e:Not
+If loc134a
+Push true
+Return
+loc134a:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyMinus"
+DefineFunction "", 0 {
+Push 34, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+If loc1397
+Pop
+Push 189, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc1397:Not
+If loc13a3
+Push true
+Return
+loc13a3:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyPlus"
+DefineFunction "", 0 {
+Push 33, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+PushDuplicate
+If loc13f0
+Pop
+Push 187, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+loc13f0:Not
+If loc13fc
+Push true
+Return
+loc13fc:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyHome"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc1455
+Push 80, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc144f
+Push true
+Return
+loc144f:Push false
+Return
+loc1455:Push 80, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc1477
+Push true
+Return
+loc1477:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeySHIFT"
+DefineFunction "", 0 {
+Push 16, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc14b3
+Push true
+Return
+loc14b3:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeySPIN"
+DefineFunction "", 0 {
+Push 88, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc14ef
+Push true
+Return
+loc14ef:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyX"
+DefineFunction "", 0 {
+Push 88, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc152b
+Push true
+Return
+loc152b:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "KeyZ"
+DefineFunction "", 0 {
+Push 90, 1, "Key"
+GetVariable
+Push "isDown"
+CallMethod
+Not
+If loc1567
+Push true
+Return
+loc1567:Push false
+Return
+}
+SetMember
+Push "_root"
+GetVariable
+Push "ChangeFludd"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+SetTarget2
+Push "fluddchanged", false
+SetVariable
+Push register2, "Fluddpow"
+GetMember
+Push ""
+Equals2
+Not
+If loc16e1
+Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc15f8
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 1
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc15f8
+Pop
+Push register2, "SaveFluddH"
+GetMember
+Push true
+Equals2
+loc15f8:Not
+If loc1615
+Push register2, "Fluddpow", "H"
+SetMember
+Push "fluddchanged", true
+SetVariable
+Jump loc16dc
+loc1615:Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc165e
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 2
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc165e
+Pop
+Push register2, "SaveFluddR"
+GetMember
+Push true
+Equals2
+loc165e:Not
+If loc167b
+Push register2, "Fluddpow", "R"
+SetMember
+Push "fluddchanged", true
+SetVariable
+Jump loc16dc
+loc167b:Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc16c4
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc16c4
+Pop
+Push register2, "SaveFluddT"
+GetMember
+Push true
+Equals2
+loc16c4:Not
+If loc16dc
+Push register2, "Fluddpow", "T"
+SetMember
+Push "fluddchanged", true
+SetVariable
+loc16dc:Jump loc18c5
+loc16e1:Push register2, "Fluddpow"
+GetMember
+Push "H"
+Equals2
+Not
+If loc17ea
+Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc173e
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 2
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc173e
+Pop
+Push register2, "SaveFluddR"
+GetMember
+Push true
+Equals2
+loc173e:Not
+If loc175b
+Push register2, "Fluddpow", "R"
+SetMember
+Push "fluddchanged", true
+SetVariable
+Jump loc17e5
+loc175b:Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc17a4
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc17a4
+Pop
+Push register2, "SaveFluddT"
+GetMember
+Push true
+Equals2
+loc17a4:Not
+If loc17c1
+Push register2, "Fluddpow", "T"
+SetMember
+Push "fluddchanged", true
+SetVariable
+Jump loc17e5
+loc17c1:Push "changeFludd"
+GetVariable
+Push true
+Equals2
+Not
+If loc17e5
+Push register2, "Fluddpow", ""
+SetMember
+Push "fluddchanged", true
+SetVariable
+loc17e5:Jump loc18c5
+loc17ea:Push register2, "Fluddpow"
+GetMember
+Push "R"
+Equals2
+Not
+If loc188d
+Push "changeFludd"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc1847
+Pop
+Push register2, "FluddArray"
+GetMember
+Push register2, "Playinglevel"
+GetMember
+GetMember
+Push 3
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc1847
+Pop
+Push register2, "SaveFluddT"
+GetMember
+Push true
+Equals2
+loc1847:Not
+If loc1864
+Push register2, "Fluddpow", "T"
+SetMember
+Push "fluddchanged", true
+SetVariable
+Jump loc1888
+loc1864:Push "changeFludd"
+GetVariable
+Push true
+Equals2
+Not
+If loc1888
+Push register2, "Fluddpow", ""
+SetMember
+Push "fluddchanged", true
+SetVariable
+loc1888:Jump loc18c5
+loc188d:Push register2, "Fluddpow"
+GetMember
+Push "T"
+Equals2
+Not
+If loc18c5
+Push "changeFludd"
+GetVariable
+Push true
+Equals2
+Not
+If loc18c5
+Push register2, "Fluddpow", ""
+SetMember
+Push "fluddchanged", true
+SetVariable
+loc18c5:Push "fluddchanged"
+GetVariable
+Push true
+Equals2
+Not
+If loc193d
+Push register2, "Mariosound", register1, 1, "Sound"
+NewObject
+SetMember
+Push "FluddSwitch", 1, register2, "Mariosound"
+GetMember
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, register2, "Mariosound"
+GetMember
+Push "start"
+CallMethod
+Pop
+Push register2, "MarioVolume"
+GetMember
+Push 1, register2, "Mariosound"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+loc193d:SetTarget ""
+}
+SetMember

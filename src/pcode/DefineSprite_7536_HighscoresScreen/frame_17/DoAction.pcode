@@ -1,0 +1,4 @@
+Stop
+Push "stopnum", "", 4
+GetProperty
+SetVariable

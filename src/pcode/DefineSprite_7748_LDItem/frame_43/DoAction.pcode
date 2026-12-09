@@ -1,0 +1,62 @@
+ConstantPool "onEnterFrame", "LDItemArray", "num", "Math", "round", "", "i", "LevelItems", "length", "43"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 1, register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 1
+GetMember
+ToNumber
+Push 32
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+Push 32
+Multiply
+SetMember
+Push "", 0.0, register1, "LDItemArray"
+GetMember
+Push "num"
+GetVariable
+GetMember
+Push 1
+GetMember
+SetProperty
+Push "i", 0.0
+SetVariable
+loc00d9:Push "i"
+GetVariable
+Push "LevelItems"
+GetVariable
+Push "length"
+GetMember
+Less2
+Not
+If loc0127
+Push "LevelItems"
+GetVariable
+Push "i"
+GetVariable
+GetMember
+Push 0.0
+GetMember
+Push "43"
+Equals2
+Not
+If loc0118
+loc0118:Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc00d9
+}
+loc0127:SetVariable

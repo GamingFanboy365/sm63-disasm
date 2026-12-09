@@ -1,0 +1,8 @@
+Push "angle", 300
+SetVariable
+Push "distance", 100
+SetVariable
+Push "armscale", 100
+SetVariable
+Push "speed", -1
+SetVariable

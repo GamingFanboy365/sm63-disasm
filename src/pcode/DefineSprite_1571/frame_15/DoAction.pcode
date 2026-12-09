@@ -1,0 +1,25 @@
+ConstantPool "wsound", "this", "Sound", "WarpPipe", "attachSound", "start", "_root", "MarioVolume", "setVolume"
+Push "wsound", "this"
+GetVariable
+Push 1, "Sound"
+NewObject
+DefineLocal
+Push "WarpPipe", 1, "wsound"
+GetVariable
+Push "attachSound"
+CallMethod
+Pop
+Push 1, 0.0, 2, "wsound"
+GetVariable
+Push "start"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "MarioVolume"
+GetMember
+Push 1, "wsound"
+GetVariable
+Push "setVolume"
+CallMethod
+Pop

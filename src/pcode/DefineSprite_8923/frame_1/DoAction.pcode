@@ -1,0 +1,45 @@
+ConstantPool "num", "", "charAt", "array", "_root", "MaxStarCoins", "greuy", "_visible"
+Stop
+Push "num", 1, 1, "", 13
+GetProperty
+Push "charAt"
+CallMethod
+ToNumber
+SetVariable
+Push "num"
+GetVariable
+GotoFrame2 false, false
+Push "array", 43, 38, 28, 25, 21, 13, 10, 0.0, 8
+InitArray
+SetVariable
+Push "array"
+GetVariable
+Push "num"
+GetVariable
+GetMember
+Trace
+Push "_root"
+GetVariable
+Push "MaxStarCoins"
+GetMember
+Push "array"
+GetVariable
+Push "num"
+GetVariable
+GetMember
+Less2
+Not
+Not
+If loc00dd
+Push "greuy"
+GetVariable
+Push "_visible", false
+SetMember
+Jump loc00fb
+loc00dd:Push "", 6, 75
+SetProperty
+Push "greuy"
+GetVariable
+Push "_visible", true
+SetMember
+loc00fb:

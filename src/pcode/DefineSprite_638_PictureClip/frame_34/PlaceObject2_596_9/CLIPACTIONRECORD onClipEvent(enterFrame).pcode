@@ -1,0 +1,41 @@
+ConstantPool "", "movement", "moved", "left", "right"
+Push "", 0.0, "", 0.0
+GetProperty
+Push "movement"
+GetVariable
+Add2
+SetProperty
+Push "movement"
+GetVariable
+Push 1
+Greater
+Not
+If loc005f
+Push "moved", "left"
+SetVariable
+loc005f:Push "movement"
+GetVariable
+Push -1
+Less2
+Not
+If loc007c
+Push "moved", "right"
+SetVariable
+loc007c:Push "moved"
+GetVariable
+Push "right"
+Equals2
+Not
+If loc00a9
+Push "movement", "movement"
+GetVariable
+Push 0.3
+Add2
+SetVariable
+Jump loc00bf
+loc00a9:Push "movement", "movement"
+GetVariable
+Push 0.3
+Subtract
+SetVariable
+loc00bf:

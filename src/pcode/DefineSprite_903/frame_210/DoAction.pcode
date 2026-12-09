@@ -1,0 +1,13 @@
+ConstantPool "_parent", "_alpha", "attack"
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "_alpha", 10
+SetMember
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "attack", false
+SetMember

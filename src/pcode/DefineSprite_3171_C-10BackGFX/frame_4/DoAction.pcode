@@ -1,0 +1,394 @@
+ConstantPool "Inside the Castle:\r<i>Upper Hallway</i>", "_root", "AreaTextClipF", "playedsound", "warpframe", "Starnamenum", "onEnterFrame", "Course", "Char", "charClip", "feet", "warp1", "hitTest", "BowserKey2", "CheatCastleUnlock", "attack", "xspeed", "yspeed", "attackFrame", "none", "warp", "warpnum", "warp2", "warp3", "warp4", "_x", "screensizeX", "_y", "screensizeY", "getNextHighestDepth", "lefttransition", "attachMovie", "downtransition", "PaintingSound", "C-2", "lefttransition2", "changecourse", "C-9", "downtransition2", "Fluddpow", "", "Restartcoins", "StopBGsong", "9-10", "9-03-2"
+Stop
+Push 55, "Inside the Castle:\r<i>Upper Hallway</i>", 2, "_root"
+GetVariable
+Push "AreaTextClipF"
+CallMethod
+Pop
+Push "playedsound", false
+SetVariable
+Push "_root"
+GetVariable
+Push "warpframe", false
+SetMember
+Push "_root"
+GetVariable
+Push "Starnamenum", 0.0
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp1"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0274
+Pop
+Push register2, "BowserKey2"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc0274
+Pop
+Push register2, "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc0274:Not
+If loc02f3
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 1
+SetVariable
+loc02f3:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp2"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc039f
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 2
+SetVariable
+loc039f:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp3"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc044b
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 3
+SetVariable
+loc044b:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet"
+GetMember
+Push 1, register1, "warp4"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+If loc04f7
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "none"
+SetMember
+Push "warp", true
+SetVariable
+Push "warpnum", 4
+SetVariable
+loc04f7:Push "warp"
+GetVariable
+Push true
+Equals2
+PushDuplicate
+Not
+If loc0519
+Pop
+Push register2, "warpframe"
+GetMember
+Push false
+Equals2
+loc0519:Not
+If loc075b
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc0598
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0598:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc0611
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc0611:Push "warpnum"
+GetVariable
+Push 3
+Equals2
+Not
+If loc06b6
+Push "playedsound"
+GetVariable
+Push false
+Equals2
+Not
+If loc064a
+Push 0.0, register2, "PaintingSound"
+CallMethod
+Pop
+loc064a:Push "playedsound", true
+SetVariable
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "lefttransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "lefttransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc06b6:Push "warpnum"
+GetVariable
+Push 4
+Equals2
+Not
+If loc075b
+Push "playedsound"
+GetVariable
+Push false
+Equals2
+Not
+If loc06ef
+Push 0.0, register2, "PaintingSound"
+CallMethod
+Pop
+loc06ef:Push "playedsound", true
+SetVariable
+Push "_x", register2, "screensizeX"
+GetMember
+Push 2
+Divide
+Push "_y", register2, "screensizeY"
+GetMember
+Push 2
+Divide
+Push 2
+InitObject
+Push 0.0, register2, "getNextHighestDepth"
+CallMethod
+Push "downtransition", 0.0, register2, "getNextHighestDepth"
+CallMethod
+Add2
+Push "downtransition", 4, register2, "attachMovie"
+CallMethod
+Pop
+loc075b:Push register2, "warpframe"
+GetMember
+Push true
+Equals2
+Not
+If loc08cb
+Push "warpnum"
+GetVariable
+Push 1
+Equals2
+Not
+If loc07ae
+Push -425, 270, 0.0, -150, "C-2", "lefttransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+loc07ae:Push "warpnum"
+GetVariable
+Push 2
+Equals2
+Not
+If loc07ed
+Push -390, -90, 0.0, 90, "C-9", "downtransition2", 6, register2, "changecourse"
+CallMethod
+Pop
+loc07ed:Push "warpnum"
+GetVariable
+Push 3
+Equals2
+Not
+If loc0860
+Push register2, "Fluddpow", ""
+SetMember
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push true, -230, 0.0, -230, 0.0, "9-10", "lefttransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+loc0860:Push "warpnum"
+GetVariable
+Push 4
+Equals2
+Not
+If loc08cb
+Push register2, "Fluddpow", ""
+SetMember
+Push 0.0, register2, "Restartcoins"
+CallMethod
+Pop
+Push 0.0, register2, "StopBGsong"
+CallMethod
+Pop
+Push true, -990, -270, -990, -270, "9-03-2", "downtransition2", 7, register2, "changecourse"
+CallMethod
+Pop
+}
+loc08cb:SetVariable

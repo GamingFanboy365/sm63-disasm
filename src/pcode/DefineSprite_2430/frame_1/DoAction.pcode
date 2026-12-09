@@ -1,0 +1,217 @@
+ConstantPool "", "newx", "newy", "oldx", "oldy", "newerx", "newery", "olderx", "oldery", "onEnterFrame", "Course", "Char", "charClip", "frame", "followpath", "PauseGame", "accelx", "isNaN", "accely", "diffx", "diffy", "_rotation", "yspeed", "xspeed", "distx", "_x", "_parent", "disty", "_y"
+Stop
+Push "", 7, false
+SetProperty
+Push "newx", "", 0.0
+GetProperty
+SetVariable
+Push "newy", "", 1
+GetProperty
+SetVariable
+Push "oldx", "", 0.0
+GetProperty
+SetVariable
+Push "oldy", "", 1
+GetProperty
+SetVariable
+Push "newerx", "", 0.0
+GetProperty
+SetVariable
+Push "newery", "", 1
+GetProperty
+SetVariable
+Push "olderx", "", 0.0
+GetProperty
+SetVariable
+Push "oldery", "", 1
+GetProperty
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "followpath", true
+SetMember
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc03f9
+Push "accelx"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc01bf
+Push "accelx", 0.0
+SetVariable
+loc01bf:Push "accely"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc01e5
+Push "accely", 0.0
+SetVariable
+loc01e5:Push "diffx"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc020b
+Push "diffx", 0.0
+SetVariable
+loc020b:Push "diffy"
+GetVariable
+Push 1, "isNaN"
+CallFunction
+Not
+If loc0231
+Push "diffy", 0.0
+SetVariable
+loc0231:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_rotation", "", 10
+GetProperty
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "diffy"
+GetMember
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", register1, "diffx"
+GetMember
+SetMember
+Push "distx", register3, "_x"
+GetMember
+Push register3, "_parent"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push "", 0.0
+GetProperty
+Add2
+SetVariable
+Push "disty", register3, "_y"
+GetMember
+Push register3, "_parent"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push "", 1
+GetProperty
+Add2
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "distx"
+GetVariable
+Subtract
+Push 10
+Divide
+Subtract
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y", register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "disty"
+GetVariable
+Subtract
+Push 10
+Divide
+Subtract
+SetMember
+Push "newx", "", 0.0
+GetProperty
+SetVariable
+Push "newy", "", 1
+GetProperty
+SetVariable
+Push "diffy", "newy"
+GetVariable
+Push "oldy"
+GetVariable
+Subtract
+SetVariable
+Push "diffx", "newx"
+GetVariable
+Push "oldx"
+GetVariable
+Subtract
+SetVariable
+Push "oldx", "newx"
+GetVariable
+SetVariable
+Push "oldy", "newy"
+GetVariable
+SetVariable
+Push "newerx", "diffx"
+GetVariable
+SetVariable
+Push "newery", "diffy"
+GetVariable
+SetVariable
+Push "accely", "newery"
+GetVariable
+Push "oldery"
+GetVariable
+Subtract
+SetVariable
+Push "accelx", "newerx"
+GetVariable
+Push "olderx"
+GetVariable
+Subtract
+SetVariable
+Push "olderx", "newerx"
+GetVariable
+SetVariable
+Push "oldery", "newery"
+GetVariable
+SetVariable
+}
+loc03f9:SetVariable

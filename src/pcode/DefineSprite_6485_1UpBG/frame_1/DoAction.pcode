@@ -1,0 +1,65 @@
+ConstantPool "onEnterFrame", "BGquality", "HIGH", "MEDIUM", "m1", "_x", "m2"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+PushDuplicate
+If loc0064
+Pop
+Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+loc0064:Not
+If loc010a
+GotoFrame 0
+Push "m1"
+GetVariable
+Push "_x", "m1"
+GetVariable
+Push "_x"
+GetMember
+Push 3
+Add2
+SetMember
+Push "m1"
+GetVariable
+Push "_x"
+GetMember
+Push 320
+Less2
+Not
+Not
+If loc00ba
+Push "m1"
+GetVariable
+Push "_x", -330
+SetMember
+loc00ba:Push "m2"
+GetVariable
+Push "_x", "m2"
+GetVariable
+Push "_x"
+GetMember
+Push 3
+Subtract
+SetMember
+Push "m2"
+GetVariable
+Push "_x"
+GetMember
+Push -320
+Greater
+Not
+Not
+If loc0105
+Push "m2"
+GetVariable
+Push "_x", 330
+SetMember
+loc0105:Jump loc010f
+loc010a:GotoFrame 1
+}
+loc010f:SetVariable

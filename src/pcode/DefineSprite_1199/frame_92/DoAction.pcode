@@ -1,0 +1,8 @@
+Push 0.0, "_root"
+GetVariable
+Push "ReturnToCastle"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable
+Stop

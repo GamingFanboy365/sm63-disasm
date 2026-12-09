@@ -1,0 +1,20 @@
+Stop
+Push "", 6, 0.0
+SetProperty
+Push "count", 0.0
+SetVariable
+Push "wait", 64
+SetVariable
+Push "duration", 640
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "SwitchPL"
+GetMember
+Push true
+Equals2
+Not
+If loc0084
+NextFrame
+}
+loc0084:SetVariable

@@ -1,0 +1,40 @@
+ConstantPool "_root", "GetStarMusic2", "othertime", "onEnterFrame", "PauseGame", "timeinsong", "bgsong", "position"
+Stop
+Push 0.0, "_root"
+GetVariable
+Push "GetStarMusic2"
+CallMethod
+Pop
+Push "othertime", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "othertime", "othertime"
+GetVariable
+Increment
+SetVariable
+Push register1, "PauseGame", false
+SetMember
+Push "timeinsong", register1, "bgsong"
+GetMember
+Push "position"
+GetMember
+Push 1000
+Divide
+SetVariable
+Push "timeinsong"
+GetVariable
+Push 2.2
+Greater
+PushDuplicate
+If loc00e2
+Pop
+Push "othertime"
+GetVariable
+Push 96
+Greater
+loc00e2:Not
+If loc00e9
+Play
+}
+loc00e9:SetVariable

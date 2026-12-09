@@ -1,0 +1,23 @@
+ConstantPool "starfunction", "MetalCap - Repeat", "MetalCap - Intro", "StartNewMusicAndIntroNoVar", "Time", "isNaN", "PowerTimer", "Metal"
+Push "starfunction"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "MetalCap - Repeat", "MetalCap - Intro", 2, register1, "StartNewMusicAndIntroNoVar"
+CallMethod
+Pop
+Push register2, "Time"
+GetMember
+Push 1, "isNaN"
+CallFunction
+Not
+If loc00b4
+Push register2, "Time", 30
+SetMember
+loc00b4:Push register1, "PowerTimer", register2, "Time"
+GetMember
+Push 32
+Multiply
+SetMember
+Push register1, "Metal", true
+SetMember
+}
+SetVariable

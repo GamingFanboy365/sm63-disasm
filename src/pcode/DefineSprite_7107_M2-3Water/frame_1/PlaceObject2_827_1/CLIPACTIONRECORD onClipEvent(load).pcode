@@ -1,0 +1,26 @@
+ConstantPool "WaterDeepness", "WaterLength", "polygons", "_root", "M2-3WaterLevel", "Y", "Math", "max", ""
+Push "WaterDeepness", 3000
+SetVariable
+Push "WaterLength", 2700
+SetVariable
+Push "polygons", 120
+SetVariable
+Push "_root"
+GetVariable
+Push "M2-3WaterLevel", 50
+SetMember
+Push "Y", "_root"
+GetVariable
+Push "M2-3WaterLevel"
+GetMember
+SetVariable
+Push "Y", 50, "Y"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "", 1, "Y"
+GetVariable
+SetProperty

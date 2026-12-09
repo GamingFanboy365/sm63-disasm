@@ -1,0 +1,13 @@
+ConstantPool "_root", "newstar", "ReturnToCastle", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "newstar", true
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "ReturnToCastle"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable
+Stop

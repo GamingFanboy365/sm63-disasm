@@ -1,0 +1,57 @@
+ConstantPool "_root", "bgsong", "setVolume", "CinemaMessageFrame", "CinemaMessage", "<b><i>Kamek:</i></b> YOU! Your n-n-not welcome HERE!!! Yoshi, please hand OVER THE BABY!", "lastframeZ", "KeyZ", "onEnterFrame", "CinemaMessageFinished", ""
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "_root"
+GetVariable
+Push "CinemaMessageFrame", 2
+SetMember
+Push "_root"
+GetVariable
+Push "CinemaMessage", "<b><i>Kamek:</i></b> YOU! Your n-n-not welcome HERE!!! Yoshi, please hand OVER THE BABY!"
+SetMember
+Push "lastframeZ", 0.0, "_root"
+GetVariable
+Push "KeyZ"
+CallMethod
+SetVariable
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 0.0, register1, "KeyZ"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+Not
+If loc015b
+Pop
+Push "lastframeZ"
+GetVariable
+Push true
+StrictEquals
+Not
+loc015b:PushDuplicate
+Not
+If loc0171
+Pop
+Push register1, "CinemaMessageFinished"
+GetMember
+Push true
+Equals2
+loc0171:Not
+If loc0189
+Push register1, "CinemaMessage", ""
+SetMember
+Push "onEnterFrame", null
+SetVariable
+Play
+loc0189:Push "lastframeZ", 0.0, register1, "KeyZ"
+CallMethod
+SetVariable
+}
+SetVariable

@@ -1,0 +1,6 @@
+Push "Switchfunction"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "Switched", true
+SetMember
+}
+SetVariable

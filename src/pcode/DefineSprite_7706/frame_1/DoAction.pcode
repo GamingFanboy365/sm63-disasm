@@ -1,0 +1,296 @@
+ConstantPool "Start", "clip", "removeMovieClip", "clip2", "RES", "onEnterFrame", "OEF", "scale", "angle", "distance", "speed", "dotdistance", "armscale", "num", "getNextHighestDepth", "createEmptyMovieClip", "i", "_y", "angleToRadians", "Math", "cos", "_x", "sin", "dot", "Path dot", "attachMovie", "pl", "GreenPLClip", "gotoAndStop", "this", "pl0"
+Push "Start"
+DefineFunction "", 0 {
+Push 0.0, "clip"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Push 0.0, "clip2"
+GetVariable
+Push "removeMovieClip"
+CallMethod
+Pop
+Push 0.0, "RES"
+CallFunction
+Pop
+Push "onEnterFrame"
+DefineFunction "", 0 {
+Push 0.0, "OEF"
+CallFunction
+Pop
+}
+SetVariable
+}
+SetVariable
+Push "RES"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, false, true, false {
+Push "scale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc018d
+Push "scale", 2
+SetVariable
+loc018d:Push "angle"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01ad
+Push "angle", 0.0
+SetVariable
+loc01ad:Push "distance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01c9
+Push "distance", 50
+SetVariable
+loc01c9:Push "speed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01e5
+Push "speed", 5
+SetVariable
+loc01e5:Push "dotdistance"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0201
+Push "dotdistance", 20
+SetVariable
+loc0201:Push "armscale"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0221
+Push "armscale", 0.0
+SetVariable
+loc0221:Push "num"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc023d
+Push "num", 2
+SetVariable
+loc023d:Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "clip", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push "dotdistance"
+GetVariable
+Push 360
+Less2
+Not
+If loc035a
+Push "i", 0.0
+SetVariable
+loc0282:Push "i"
+GetVariable
+Push 360
+Less2
+Not
+If loc035a
+Push "_y", "i"
+GetVariable
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+Push "_x", 0.0, "i"
+GetVariable
+Push 1, register2, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "distance"
+GetVariable
+Multiply
+Push 2
+InitObject
+Push 0.0, "clip"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "dot", 0.0, "clip"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Add2
+Push "Path dot", 4, "clip"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Push "dotdistance"
+GetVariable
+Add2
+SetVariable
+Jump loc0282
+loc035a:Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "clip2", 2, register1, "createEmptyMovieClip"
+CallMethod
+Pop
+Push "i", 0.0
+SetVariable
+loc038a:Push "i"
+GetVariable
+Push "num"
+GetVariable
+Less2
+Not
+If loc0407
+Push "scale"
+GetVariable
+Trace
+Push 0.0, "clip2"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "pl", "i"
+GetVariable
+Add2
+Push "GreenPLClip", 3, "clip2"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push "scale"
+GetVariable
+Push 1, "clip2"
+GetVariable
+Push "pl", "i"
+GetVariable
+Add2
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc038a
+}
+loc0407:SetVariable
+Push "OEF"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "angle", "angle"
+GetVariable
+Push "speed"
+GetVariable
+Add2
+SetVariable
+Push "i", 0.0
+SetVariable
+loc0437:Push "i"
+GetVariable
+Push "num"
+GetVariable
+Less2
+Not
+If loc0507
+Push "clip2"
+GetVariable
+Push "pl", "i"
+GetVariable
+Add2
+GetMember
+Push "_x", 0.0, "angle"
+GetVariable
+Push 360, "num"
+GetVariable
+Divide
+Push "i"
+GetVariable
+Multiply
+Add2
+Push 1, register1, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Subtract
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "clip2"
+GetVariable
+Push "pl", "i"
+GetVariable
+Add2
+GetMember
+Push "_y", "angle"
+GetVariable
+Push 360, "num"
+GetVariable
+Divide
+Push "i"
+GetVariable
+Multiply
+Add2
+Push 1, register1, "angleToRadians"
+CallMethod
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "distance"
+GetVariable
+Multiply
+SetMember
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc0437
+}
+loc0507:SetVariable
+Push 0.0, "this"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "clip2", 2, "this"
+GetVariable
+Push "createEmptyMovieClip"
+CallMethod
+Pop
+Push 0.0, "clip2"
+GetVariable
+Push "getNextHighestDepth"
+CallMethod
+Push "pl0", "GreenPLClip", 3, "clip2"
+GetVariable
+Push "attachMovie"
+CallMethod
+Pop
+Push 2, 1, "clip2"
+GetVariable
+Push "pl0"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+NextFrame

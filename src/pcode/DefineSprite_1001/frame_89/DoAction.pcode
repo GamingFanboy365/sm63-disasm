@@ -1,0 +1,37 @@
+ConstantPool "onEnterFrame", "playpause", "Camcenter", "alphacount", "Math", "min", "_x", "_y", "_rotation", "_alpha", "getNextHighestDepth", "ChargeLight", "attachMovie", "PauseGame"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 8, true, true, true, false, true, false, false, true, false {
+Push register2, "playpause", true
+SetMember
+Push register2, "Camcenter", register3
+SetMember
+Push "alphacount", "alphacount"
+GetVariable
+Push 5
+Subtract
+SetVariable
+Push "alphacount", 100, "alphacount"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "_x", 0.0, "_y", 0.0, "_rotation", 360
+RandomNumber
+Push "_alpha", "alphacount"
+GetVariable
+Push 4
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "ChargeLight", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "ChargeLight", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push register2, "PauseGame", false
+SetMember
+}
+SetVariable

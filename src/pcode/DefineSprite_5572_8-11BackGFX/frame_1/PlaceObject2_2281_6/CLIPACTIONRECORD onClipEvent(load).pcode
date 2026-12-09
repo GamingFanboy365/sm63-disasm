@@ -1,0 +1,6 @@
+Push "sound", "Wind Repeat"
+SetVariable
+Push "maxvolume", 80
+SetVariable
+Push "range", 0.02
+SetVariable

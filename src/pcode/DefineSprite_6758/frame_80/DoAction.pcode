@@ -1,0 +1,14 @@
+Push "onEnterFrame", null
+SetVariable
+Push 0.0, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "Kamek"
+GetMember
+Push "play"
+CallMethod
+Pop
+Stop

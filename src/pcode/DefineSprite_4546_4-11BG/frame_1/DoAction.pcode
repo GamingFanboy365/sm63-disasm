@@ -1,0 +1,119 @@
+ConstantPool "m1", "gotoAndStop", "m2", "onEnterFrame", "BGquality", "HIGH", "MEDIUM", "_x", "_rotation"
+Push 6
+RandomNumber
+Push 1
+Add2
+Push 1, "m1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 6
+RandomNumber
+Push 1
+Add2
+Push 1, "m2"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "BGquality"
+GetMember
+Push "HIGH"
+Equals2
+PushDuplicate
+If loc00c2
+Pop
+Push register1, "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+loc00c2:Not
+If loc01ec
+GotoFrame 0
+Push "m1"
+GetVariable
+Push "_x", "m1"
+GetVariable
+Push "_x"
+GetMember
+Push 3
+Add2
+SetMember
+Push "m1"
+GetVariable
+Push "_rotation", "m1"
+GetVariable
+Push "_rotation"
+GetMember
+Push 3
+Add2
+SetMember
+Push "m1"
+GetVariable
+Push "_x"
+GetMember
+Push 320
+Less2
+Not
+Not
+If loc015a
+Push "m1"
+GetVariable
+Push "_x", -330
+SetMember
+Push 6
+RandomNumber
+Push 1
+Add2
+Push 1, "m1"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc015a:Push "m2"
+GetVariable
+Push "_x", "m2"
+GetVariable
+Push "_x"
+GetMember
+Push 3
+Subtract
+SetMember
+Push "m1"
+GetVariable
+Push "_rotation", "m1"
+GetVariable
+Push "_rotation"
+GetMember
+Push 3
+Subtract
+SetMember
+Push "m2"
+GetVariable
+Push "_x"
+GetMember
+Push -320
+Greater
+Not
+Not
+If loc01e7
+Push "m2"
+GetVariable
+Push "_x", 330
+SetMember
+Push 6
+RandomNumber
+Push 1
+Add2
+Push 1, "m2"
+GetVariable
+Push "gotoAndStop"
+CallMethod
+Pop
+loc01e7:Jump loc01f1
+loc01ec:GotoFrame 1
+}
+loc01f1:SetVariable

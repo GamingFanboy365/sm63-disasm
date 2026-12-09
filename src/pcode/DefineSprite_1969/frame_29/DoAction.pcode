@@ -1,0 +1,46 @@
+ConstantPool "followpath", "onEnterFrame", "PauseGame", "Course", "Char", "yspeed", "gravity"
+Push "followpath"
+GetVariable
+Push true
+Equals2
+Not
+If loc00cf
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc00cd
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "yspeed"
+GetMember
+Push register1, "gravity"
+GetMember
+Subtract
+SetMember
+Push "followpath"
+GetVariable
+Push true
+Equals2
+Not
+If loc00bf
+Stop
+Jump loc00c0
+loc00bf:Play
+loc00c0:Push "followpath", false
+SetVariable
+Jump loc00ce
+loc00cd:Stop
+}
+loc00ce:SetVariable
+loc00cf:

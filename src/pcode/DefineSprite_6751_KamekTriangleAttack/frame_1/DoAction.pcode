@@ -1,0 +1,216 @@
+ConstantPool "rotation", "rotspeed", "Math", "random", "yspeed", "xspeed", "explodetype", "small", "explodetimer", "_root", "framerate", "color", "ra", "rb", "ga", "gb", "ba", "bb", "aa", "ab", "explodecolor", "bouncecount", "count", "myColor", "this", "Color", "colorTrans", "Object", "setTransform", "", "speed", "xdiff", "Course", "Char", "_x", "_parent", "ydiff", "_y", "rot", "atan2", "cos", "sin"
+Push "rotation"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc012e
+Push "rotation", 0.0
+SetVariable
+loc012e:Push "rotspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01b0
+Push 2
+RandomNumber
+Push 1
+Equals2
+Not
+If loc0186
+Push "rotspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 8
+Multiply
+Push 12
+Add2
+SetVariable
+Jump loc01b0
+loc0186:Push "rotspeed", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push -8
+Multiply
+Push 12
+Subtract
+SetVariable
+loc01b0:Push "yspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01cc
+Push "yspeed", -4
+SetVariable
+loc01cc:Push "xspeed"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01e8
+Push "xspeed", -6
+SetVariable
+loc01e8:Push "explodetype"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0201
+Push "explodetype", "small"
+SetVariable
+loc0201:Push "explodetimer"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc022a
+Push "explodetimer", "_root"
+GetVariable
+Push "framerate"
+GetMember
+Push 3
+Multiply
+SetVariable
+loc022a:Push "color"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02fe
+Push "explodetype"
+GetVariable
+Push "small"
+Equals2
+Not
+If loc02aa
+Push "color", "ra", 0.0, "rb", 0.0, "ga", 100, "gb", 0.0, "ba", 100, "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+Jump loc02fe
+loc02aa:Push "color", "ra", 100, "rb", 0.0, "ga", 100, "gb", 0.0, "ba", 100, "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+loc02fe:Push "explodecolor"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0363
+Push "explodecolor", "ra", 100, "rb", 0.0, "ga", 100, "gb", 0.0, "ba", 100, "bb", 0.0, "aa", 100, "ab", 0.0, 8
+InitObject
+SetVariable
+loc0363:Push "bouncecount", 0.0
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "myColor", "this"
+GetVariable
+Push 1, "Color"
+NewObject
+SetVariable
+Push "colorTrans", 0.0, "Object"
+NewObject
+SetVariable
+Push "colorTrans", "color"
+GetVariable
+SetVariable
+Push "colorTrans"
+GetVariable
+Push 1, "myColor"
+GetVariable
+Push "setTransform"
+CallMethod
+Pop
+Push "", 10, "rotation"
+GetVariable
+SetProperty
+Push "xspeed"
+GetVariable
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc0404
+Pop
+Push "yspeed"
+GetVariable
+Push 0.0
+Equals2
+loc0404:Not
+If loc04ff
+Push "speed", 4, 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 3
+Multiply
+Add2
+SetVariable
+Push "xdiff", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "", 0.0
+GetProperty
+Push "_parent"
+GetVariable
+Push "_x"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "ydiff", "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push "", 1
+GetProperty
+Push "_parent"
+GetVariable
+Push "_y"
+GetMember
+Add2
+Subtract
+SetVariable
+Push "rot", "xdiff"
+GetVariable
+Push "ydiff"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+SetVariable
+Push "xspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "cos"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+Push "yspeed", "rot"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "sin"
+CallMethod
+Push "speed"
+GetVariable
+Multiply
+SetVariable
+loc04ff:

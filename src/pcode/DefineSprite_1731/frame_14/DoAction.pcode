@@ -1,0 +1,22 @@
+ConstantPool "_root", "CharHP", "WaterHP", "WaterAmount", "TotalWater", "Power"
+Push "_root"
+GetVariable
+Push "CharHP", 8
+SetMember
+Push "_root"
+GetVariable
+Push "WaterHP", 8
+SetMember
+Push "_root"
+GetVariable
+Push "WaterAmount", "_root"
+GetVariable
+Push "TotalWater"
+GetMember
+Push 2
+Divide
+SetMember
+Push "_root"
+GetVariable
+Push "Power", 0.0
+SetMember

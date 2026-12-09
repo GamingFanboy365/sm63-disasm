@@ -1,0 +1,205 @@
+ConstantPool "", "_root", "_ymouse", "_xmouse", "newY", "newX", "oldX", "oldY", "moveY", "moveX", "mousepress", "MouseDown", "WiiMode", "onEnterFrame", "repeats", "Math", "abs", "ceil", "i", "_x", "_y", "_rotation", "random", "atan2", "radiansToAngle", "getNextHighestDepth", "trail", "attachMovie", "mousemoveY", "mousemoveX", "onMouseDown", "onMouseUp"
+Push "", 1, "_root"
+GetVariable
+Push "_ymouse"
+GetMember
+SetProperty
+Push "", 0.0, "_root"
+GetVariable
+Push "_xmouse"
+GetMember
+SetProperty
+Push "newY", "_root"
+GetVariable
+Push "_ymouse"
+GetMember
+SetVariable
+Push "newX", "_root"
+GetVariable
+Push "_xmouse"
+GetMember
+SetVariable
+Push "oldX", "newX"
+GetVariable
+SetVariable
+Push "oldY", "newY"
+GetVariable
+SetVariable
+Push "moveY", 0.0
+SetVariable
+Push "moveX", 0.0
+SetVariable
+Push "mousepress", false
+SetVariable
+Push "_root"
+GetVariable
+Push "MouseDown", false
+SetMember
+Push "_root"
+GetVariable
+Push "WiiMode"
+GetMember
+Push false
+Equals2
+Not
+If loc01b8
+Push "", 6, 0.0
+SetProperty
+loc01b8:Push "onEnterFrame"
+DefineFunction2 "", 0, 5, false, true, true, false, true, false, true, false, false {
+Push register1, "WiiMode"
+GetMember
+Push true
+Equals2
+Not
+If loc040a
+Push "newY", register1, "_ymouse"
+GetMember
+SetVariable
+Push "newX", register1, "_xmouse"
+GetMember
+SetVariable
+Push "moveY", "newY"
+GetVariable
+Push "oldY"
+GetVariable
+Subtract
+SetVariable
+Push "moveX", "newX"
+GetVariable
+Push "oldX"
+GetVariable
+Subtract
+SetVariable
+Push "oldX", "newX"
+GetVariable
+SetVariable
+Push "oldY", "newY"
+GetVariable
+SetVariable
+Push "repeats", "moveY"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Push "moveX"
+GetVariable
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+Add2
+Push 50
+Divide
+Push 1, "Math"
+GetVariable
+Push "ceil"
+CallMethod
+SetVariable
+Push "i", 0.0
+SetVariable
+loc027f:Push "i"
+GetVariable
+Push "repeats"
+GetVariable
+Less2
+Not
+If loc03bb
+Push "", 0.0, "", 0.0
+GetProperty
+Push "moveX"
+GetVariable
+Push "repeats"
+GetVariable
+Divide
+Add2
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push "moveY"
+GetVariable
+Push "repeats"
+GetVariable
+Divide
+Add2
+SetProperty
+Push "_x", "", 0.0
+GetProperty
+Push "_y", "", 1
+GetProperty
+Push "_rotation", 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Push 0.0, "Math"
+GetVariable
+Push "random"
+CallMethod
+Push 12
+Multiply
+Subtract
+Push "moveY"
+GetVariable
+Push 0.0, "moveX"
+GetVariable
+Subtract
+Push 2, "Math"
+GetVariable
+Push "atan2"
+CallMethod
+Push 1, register1, "radiansToAngle"
+CallMethod
+Add2
+Push 3
+InitObject
+Push 0.0, register1, "getNextHighestDepth"
+CallMethod
+Push "trail", 0.0, register1, "getNextHighestDepth"
+CallMethod
+Add2
+Push "trail", 4, register1, "attachMovie"
+CallMethod
+Pop
+Push "i", "i"
+GetVariable
+Increment
+SetVariable
+Jump loc027f
+loc03bb:Push "", 1, register1, "_ymouse"
+GetMember
+SetProperty
+Push "", 0.0, register1, "_xmouse"
+GetMember
+SetProperty
+Push register1, "mousemoveY", "moveY"
+GetVariable
+SetMember
+Push register1, "mousemoveX", "moveX"
+GetVariable
+SetMember
+Push "", 6, 100
+SetProperty
+Jump loc0442
+loc040a:Push "", 0.0, 275
+SetProperty
+Push "", 1, 200
+SetProperty
+Push "", 6, 0.0
+SetProperty
+}
+loc0442:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "MouseDown", true
+SetMember
+}
+SetVariable
+Push "onMouseUp"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "MouseDown", false
+SetMember
+}
+SetVariable

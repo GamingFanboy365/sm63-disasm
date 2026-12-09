@@ -1,0 +1,130 @@
+ConstantPool "count", "onEnterFrame", "Course", "Char", "air", "charClip", "body", "box", "hitTest", "_y", "coursescale", "_x", "key", "attack", "attackFrame", "Item", "heldItemObtained", "lvl4keyA", "heldItemMessage", "You got Boo\'s Key to the Staircase", "lvl4keyB", "You got Boo\'s Key to the West Tower (a.k.a. The Cable Room)."
+Stop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count"
+GetVariable
+Push 3
+Greater
+PushDuplicate
+Not
+If loc0154
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc0154:Not
+If loc02b9
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "body"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+If loc0216
+Pop
+Push true, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push 15
+Subtract
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_y"
+GetMember
+Add2
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push register2, "coursescale"
+GetMember
+Multiply
+Push 100
+Divide
+Push register2, "Course"
+GetMember
+Push "_x"
+GetMember
+Add2
+Push 3, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+loc0216:Not
+If loc02b4
+Push register2, "key"
+GetVariable
+GetMember
+Push true
+StrictEquals
+Not
+Not
+If loc02a1
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Item"
+SetMember
+Push register2, "heldItemObtained", "key"
+GetVariable
+SetMember
+Push "key"
+GetVariable
+Push "lvl4keyA"
+Equals2
+Not
+If loc0285
+Push register2, "heldItemMessage", "You got Boo\'s Key to the Staircase"
+SetMember
+loc0285:Push "key"
+GetVariable
+Push "lvl4keyB"
+Equals2
+Not
+If loc02a1
+Push register2, "heldItemMessage", "You got Boo\'s Key to the West Tower (a.k.a. The Cable Room)."
+SetMember
+loc02a1:Push register2, "key"
+GetVariable
+Push true
+SetMember
+GotoFrame 3
+loc02b4:Jump loc02c3
+loc02b9:Push "count", "count"
+GetVariable
+Increment
+SetVariable
+}
+loc02c3:SetVariable

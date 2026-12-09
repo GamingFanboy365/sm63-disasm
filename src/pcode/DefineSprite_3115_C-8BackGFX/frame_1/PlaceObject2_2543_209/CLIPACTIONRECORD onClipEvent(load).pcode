@@ -1,0 +1,435 @@
+ConstantPool "staramount", "_parent", "toaddisp20", "Mood", "Sad", "M1Moo", "Mad", "M1Txt", ".......I\'m Scared......", "M1Sta", "BP", "M1End", "M2Moo", "Shocked", "M2Txt", ".....I\'d move away from this Evil painting, but I\'m <i>Paralyzed with Fright</i>!!!", "M2Sta", "M2End", "M3Moo", "M3Txt", "And so my legs won\'t move...................<i>(Help Me!)</i>....", "M3Sta", "M3End", "M5Moo", "M5Txt", "Why are you staring at me?!?!?!?", "M5Sta", "M5End", "M5F", "count2", "", "OEF", "M6Moo", "Crazy", "M6Txt", "<b>Are you trying to annoy me?</b>", "M6Sta", "M6End", "M6F", "no", "Course", "Char", "charClip", "frame", "gotoAndPlay", "M7Moo", "M7Txt", "..........................You know,", "M7Sta", "M7End", "M7F", "M8Moo", "M8Txt", "I once looked up to you, ", "_root", "CurrentPlayer", "M8Sta", "M8End", "M8F", "M9Moo", "M9Txt", "I thought you were a nice person!!", "M9Sta", "M9End", "M9F", "M10Moo", "M10Txt", "And then you come here and Destroyed all my Dreams!", "M10Sta", "M10End", "M11Moo", "M11Txt", "DESTROYED IT!!!!", "M11Sta", "M11End", "M11F", "noo", "M12Moo", "M12Txt", "......", "M12Sta", "M12End", "M12F", "talk", "M13Moo", "M13Txt", "...Gee, Thanks for ruining my life...", "M13Sta", "M13End", "M13F", "_xscale", "StartMood", "......Go Away!!", "this", "_y"
+Push "staramount", 17
+SetVariable
+Push "_parent"
+GetVariable
+Push "toaddisp20"
+GetMember
+Push undefined
+Equals2
+Not
+If loc040a
+Push "_parent"
+GetVariable
+Push "toaddisp20", 2
+RandomNumber
+SetMember
+loc040a:Push "_parent"
+GetVariable
+Push "toaddisp20"
+GetMember
+Push 0.0
+Equals2
+Not
+If loc0a6f
+Push "Mood", "Sad"
+SetVariable
+Push "M1Moo", "Mad"
+SetVariable
+Push "M1Txt", ".......I\'m Scared......"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Shocked"
+SetVariable
+Push "M2Txt", ".....I\'d move away from this Evil painting, but I\'m <i>Paralyzed with Fright</i>!!!"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Mad"
+SetVariable
+Push "M3Txt", "And so my legs won\'t move...................<i>(Help Me!)</i>...."
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Mad"
+SetVariable
+Push "M5Txt", "Why are you staring at me?!?!?!?"
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5F"
+DefineFunction "", 0 {
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc0681
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc0680
+Push "count2", 0.0
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF"
+DefineFunction "", 0 {
+Push "count2", "count2"
+GetVariable
+Increment
+SetVariable
+Push "count2"
+GetVariable
+Push 16
+Greater
+Not
+If loc067f
+Push "count2", undefined
+SetVariable
+Push "", 2, "", 2
+GetProperty
+Push -1
+Multiply
+SetProperty
+Push "OEF", null
+SetVariable
+}
+loc067f:SetVariable
+}
+loc0680:SetVariable
+}
+loc0681:SetVariable
+}
+SetVariable
+Push "M6Moo", "Crazy"
+SetVariable
+Push "M6Txt", "<b>Are you trying to annoy me?</b>"
+SetVariable
+Push "M6Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M6End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M6F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "no", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M7Moo", "Shocked"
+SetVariable
+Push "M7Txt", "..........................You know,"
+SetVariable
+Push "M7Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M7End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M7F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push 1, 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M8Moo", "Sad"
+SetVariable
+Push "M8Txt", "I once looked up to you, ", "_root"
+GetVariable
+Push "CurrentPlayer"
+GetMember
+Add2
+SetVariable
+Push "M8Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M8End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M8F"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "M9Moo", "Mad"
+SetVariable
+Push "M9Txt", "I thought you were a nice person!!"
+SetVariable
+Push "M9Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M9End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M9F"
+DefineFunction "", 0 {
+}
+SetVariable
+Push "M10Moo", "Sad"
+SetVariable
+Push "M10Txt", "And then you come here and Destroyed all my Dreams!"
+SetVariable
+Push "M10Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M10End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11Moo", "Crazy"
+SetVariable
+Push "M11Txt", "DESTROYED IT!!!!"
+SetVariable
+Push "M11Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M11End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M11F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "noo", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M12Moo", "Mad"
+SetVariable
+Push "M12Txt", "......"
+SetVariable
+Push "M12Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M12End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M12F"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "talk", 1, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+}
+SetVariable
+Push "M13Moo", "Mad"
+SetVariable
+Push "M13Txt", "...Gee, Thanks for ruining my life..."
+SetVariable
+Push "M13Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M13End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M13F"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 1, 1, register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "gotoAndPlay"
+CallMethod
+Pop
+Push register1, "_xscale", register1, "_xscale"
+GetMember
+Push -1
+Multiply
+SetMember
+Push "Mood", "Mad"
+SetVariable
+Push "StartMood", "Mad"
+SetVariable
+Push "M1Moo", "Mad"
+SetVariable
+Push "M1Txt", "......Go Away!!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", undefined
+SetVariable
+Push "M2Txt", undefined
+SetVariable
+Push "M2Sta", null
+SetVariable
+Push "M2End", null
+SetVariable
+}
+SetVariable
+Jump loc0a80
+loc0a6f:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc0a80:

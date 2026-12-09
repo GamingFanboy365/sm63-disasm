@@ -1,0 +1,9 @@
+ConstantPool "_root", "QuakeX", "QuakeY"
+Push "_root"
+GetVariable
+Push "QuakeX", -7
+SetMember
+Push "_root"
+GetVariable
+Push "QuakeY", -9
+SetMember

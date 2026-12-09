@@ -1,0 +1,105 @@
+ConstantPool "_root", "BowserKey2", "CheatCastleUnlock", "Mood", "Mad", "M1Moo", "Crazy", "M1Txt", "<b>NNNOOOOOOOO!!!!!!!!!!</b>", "M1Sta", "BP", "M1End", "M2Fra", "walk", "M2Moo", "M2Txt", "<b>What is Bowser doing with that Meteor of his!!?!?!?</b>", "M2Sta", "M2End", "M3Moo", "M3Txt", "<b>We\'re All Gonna DIE!!!</b>", "M3Sta", "M3End", "M5Moo", "Happy", "M5Txt", "With all the other Toads returning, this place is starting to feel lively again! ", "M5Sta", "M5End", "this", "_y"
+Push 3
+RandomNumber
+Push 0.0
+Equals2
+PushDuplicate
+Not
+If loc01c4
+Pop
+Push "_root"
+GetVariable
+Push "BowserKey2"
+GetMember
+Push true
+Equals2
+PushDuplicate
+If loc01c4
+Pop
+Push "_root"
+GetVariable
+Push "CheatCastleUnlock"
+GetMember
+Push true
+Equals2
+loc01c4:Not
+If loc02f1
+Push "Mood", "Mad"
+SetVariable
+Push "M1Moo", "Crazy"
+SetVariable
+Push "M1Txt", "<b>NNNOOOOOOOO!!!!!!!!!!</b>"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Fra", "walk"
+SetVariable
+Push "M2Moo", "Crazy"
+SetVariable
+Push "M2Txt", "<b>What is Bowser doing with that Meteor of his!!?!?!?</b>"
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Crazy"
+SetVariable
+Push "M3Txt", "<b>We\'re All Gonna DIE!!!</b>"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M5Moo", "Happy"
+SetVariable
+Push "M5Txt", "With all the other Toads returning, this place is starting to feel lively again! "
+SetVariable
+Push "M5Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M5End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Jump loc0302
+loc02f1:Push "this"
+GetVariable
+Push "_y", 500
+SetMember
+loc0302:

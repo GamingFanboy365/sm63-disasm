@@ -1,0 +1,96 @@
+ConstantPool "onEnterFrame", "PauseGame", "_parent", "_alpha", "Camcenter", "HP", "_root", "Course", "FrontGFX", "gotoAndStop"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push true
+Equals2
+Not
+If loc0084
+Stop
+Jump loc00b4
+loc0084:Push register2, "_parent"
+GetMember
+Push "_alpha", register2, "_parent"
+GetMember
+Push "_alpha"
+GetMember
+Push 5
+Subtract
+SetMember
+Push register1, "Camcenter", register2, "_parent"
+GetMember
+SetMember
+Play
+}
+loc00b4:SetVariable
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 3
+Equals2
+PushDuplicate
+If loc00f7
+Pop
+Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 0.0
+Greater
+Not
+loc00f7:Not
+If loc0120
+Push 1, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0120:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 2
+Equals2
+Not
+If loc0164
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc0164:Push "_parent"
+GetVariable
+Push "_parent"
+GetMember
+Push "HP"
+GetMember
+Push 1
+Equals2
+Not
+If loc01a8
+Push 3, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "FrontGFX"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+loc01a8:

@@ -1,0 +1,35 @@
+ConstantPool ""
+Push "", 0.0
+GetProperty
+Push 50
+Greater
+Not
+If loc0071
+Push "", 0.0, "", 0.0
+GetProperty
+Push 0.2
+Subtract
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push 0.2
+Add2
+SetProperty
+Jump loc00d7
+loc0071:Push "", 0.0
+GetProperty
+Push 30
+Greater
+Not
+If loc00d7
+Push "", 0.0, "", 0.0
+GetProperty
+Push 0.1
+Subtract
+SetProperty
+Push "", 1, "", 1
+GetProperty
+Push 0.1
+Add2
+SetProperty
+loc00d7:

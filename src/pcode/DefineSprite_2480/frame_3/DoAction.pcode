@@ -1,0 +1,367 @@
+ConstantPool "waittoopen", "_root", "unlockdooritem", "", "onEnterFrame", "PauseGame", "Course", "Char", "charClip", "feet2", "box", "hitTest", "attack", "air", "KeyUP", "KeyTapUP", "KeyRIGHT", "KeyLEFT", "walk", "front", "xspeed", "dooropenarray", "DoorOpenedArray", "locked", "removelock", "attackFrame", "UnlockDoor", "unlockitem", "heldItemObtained", "Item", "openwithkey", "far", "FarDoor", "Door", "door", "doorplace", "X", "_x", "frame", "done", "KeyDOWN", "KeyTapDOWN", "FrontDoor"
+Stop
+Push "waittoopen", false
+SetVariable
+Push "_root"
+GetVariable
+Push "unlockdooritem", ""
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push register2, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0669
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "feet2"
+GetMember
+Push 1, register1, "box"
+GetMember
+Push "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc01ec
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack"
+GetMember
+Push false
+Equals2
+loc01ec:PushDuplicate
+Not
+If loc020e
+Pop
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "air"
+GetMember
+Push false
+Equals2
+loc020e:Not
+If loc0669
+Push 0.0, register2, "KeyUP"
+CallMethod
+PushDuplicate
+If loc023d
+Pop
+Push 0.0, register2, "KeyTapUP"
+CallMethod
+loc023d:PushDuplicate
+Not
+If loc0257
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc0257:PushDuplicate
+Not
+If loc0271
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0271:PushDuplicate
+Not
+If loc0286
+Pop
+Push "walk"
+GetVariable
+Push "front"
+StrictEquals
+Not
+loc0286:Not
+If loc0595
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push "dooropenarray"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc037c
+Push register2, "DoorOpenedArray"
+GetMember
+Push "dooropenarray"
+GetVariable
+GetMember
+Push false
+Equals2
+PushDuplicate
+Not
+If loc02fa
+Pop
+Push "locked"
+GetVariable
+Push true
+Equals2
+loc02fa:PushDuplicate
+Not
+If loc030e
+Pop
+Push "removelock"
+GetVariable
+Push true
+Equals2
+loc030e:Not
+If loc037c
+Push register2, "DoorOpenedArray"
+GetMember
+Push "dooropenarray"
+GetVariable
+Push true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "UnlockDoor"
+SetMember
+Push "unlockitem"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc036a
+Push register2, "heldItemObtained", "unlockitem"
+GetVariable
+SetMember
+Push register2, "unlockdooritem", "Item"
+SetMember
+Jump loc0374
+loc036a:Push register2, "unlockdooritem", ""
+SetMember
+loc0374:Push "waittoopen", true
+SetVariable
+loc037c:Push "openwithkey"
+GetVariable
+Push true
+Equals2
+Not
+If loc03e2
+Push "waittoopen", true
+SetVariable
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "UnlockDoor"
+SetMember
+Push "unlockitem"
+GetVariable
+Push undefined
+StrictEquals
+Not
+Not
+If loc03d8
+Push register2, "heldItemObtained", "unlockitem"
+GetVariable
+SetMember
+Push register2, "unlockdooritem", "Item"
+SetMember
+Jump loc03e2
+loc03d8:Push register2, "unlockdooritem", ""
+SetMember
+loc03e2:Push "waittoopen"
+GetVariable
+Push false
+Equals2
+Not
+If loc0450
+Push "walk"
+GetVariable
+Push "far"
+Equals2
+Not
+If loc0421
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FarDoor"
+SetMember
+Jump loc0437
+loc0421:Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Door"
+SetMember
+loc0437:Push register2, "door", "doorplace"
+GetVariable
+SetMember
+GoToLabel "play"
+Play
+Jump loc0590
+loc0450:Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc058f
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "UnlockDoor"
+SetMember
+Push "X", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+SetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x", register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Push "X"
+GetVariable
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 5
+Divide
+Add2
+SetMember
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "charClip"
+GetMember
+Push "frame"
+GetMember
+Push "done"
+GetMember
+Push true
+Equals2
+Not
+If loc058f
+Push "walk"
+GetVariable
+Push "far"
+Equals2
+Not
+If loc055e
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FarDoor"
+SetMember
+Jump loc0574
+loc055e:Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "Door"
+SetMember
+loc0574:Push register1, "door", "doorplace"
+GetVariable
+SetMember
+GoToLabel "play"
+Play
+Push "onEnterFrame", null
+SetVariable
+}
+loc058f:SetVariable
+loc0590:Jump loc0669
+loc0595:Push "walk"
+GetVariable
+Push "front"
+Equals2
+PushDuplicate
+Not
+If loc05d2
+Pop
+Push 0.0, register2, "KeyDOWN"
+CallMethod
+PushDuplicate
+If loc05d2
+Pop
+Push 0.0, register2, "KeyTapDOWN"
+CallMethod
+loc05d2:PushDuplicate
+Not
+If loc05ec
+Pop
+Push 0.0, register2, "KeyRIGHT"
+CallMethod
+Not
+loc05ec:PushDuplicate
+Not
+If loc0606
+Pop
+Push 0.0, register2, "KeyLEFT"
+CallMethod
+Not
+loc0606:Not
+If loc0669
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attack", true
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "xspeed", 0.0
+SetMember
+Push register2, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "attackFrame", "FrontDoor"
+SetMember
+Push register2, "door", "doorplace"
+GetVariable
+SetMember
+GoToLabel "play"
+Play
+}
+loc0669:SetVariable

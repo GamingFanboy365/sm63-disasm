@@ -1,0 +1,116 @@
+ConstantPool "WaterDeepness", "WaterLength", "polygons", "_root", "BGquality", "LOW", "Math", "round", "MEDIUM", "randomwave", "waterstength", "redcolor", "greencolor", "bluecolor", "alpha", "graphics"
+Push "WaterDeepness"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00af
+Push "WaterDeepness", 400
+SetVariable
+loc00af:Push "WaterLength"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00cb
+Push "WaterLength", 500
+SetVariable
+loc00cb:Push "polygons"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc00e7
+Push "polygons", 50
+SetVariable
+loc00e7:Push "_root"
+GetVariable
+Push "BGquality"
+GetMember
+Push "LOW"
+Equals2
+Not
+If loc0126
+Push "polygons", "polygons"
+GetVariable
+Push 0.5
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+loc0126:Push "_root"
+GetVariable
+Push "BGquality"
+GetMember
+Push "MEDIUM"
+Equals2
+Not
+If loc0165
+Push "polygons", "polygons"
+GetVariable
+Push 0.75
+Multiply
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+loc0165:Push "randomwave"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0181
+Push "randomwave", 1
+SetVariable
+loc0181:Push "waterstength"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01a1
+Push "waterstength", 0.3
+SetVariable
+loc01a1:Push "redcolor"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01bd
+Push "redcolor", 40
+SetVariable
+loc01bd:Push "greencolor"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01d9
+Push "greencolor", 128
+SetVariable
+loc01d9:Push "bluecolor"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc01f5
+Push "bluecolor", 215
+SetVariable
+loc01f5:Push "alpha"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc0211
+Push "alpha", 50
+SetVariable
+loc0211:Push "graphics"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc022a
+Push "graphics", false
+SetVariable
+loc022a:

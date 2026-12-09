@@ -1,0 +1,153 @@
+ConstantPool "txt", "View", "rev", "onEnterFrame", "_ymouse", "_xmouse", "hitTest", "M", "Window1", "cl", "", "Bar", "getDepth", "frontwindow", "swapDepths", "onMouseDown"
+Stop
+Push "txt", "View"
+SetVariable
+Push "rev", false
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc00e9
+Pop
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register2, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+loc00e9:PushDuplicate
+If loc00ff
+Pop
+Push register3, "cl"
+GetMember
+Push "txt"
+GetVariable
+Equals2
+loc00ff:PushDuplicate
+Not
+If loc0113
+Pop
+Push "rev"
+GetVariable
+Push false
+Equals2
+loc0113:Not
+If loc01e4
+Push "", 4
+GetProperty
+Push 3
+Less2
+Not
+If loc0154
+NextFrame
+Push register3, "cl"
+GetMember
+Push ""
+StrictEquals
+Not
+Not
+If loc0154
+Push register3, "cl", "txt"
+GetVariable
+SetMember
+loc0154:Push register3, "cl"
+GetMember
+Push "txt"
+GetVariable
+Equals2
+Not
+If loc01df
+Push 0.0, register2, "M"
+GetMember
+Push "Bar"
+GetMember
+Push "getDepth"
+CallMethod
+Push register2, "M"
+GetMember
+Push "frontwindow"
+GetMember
+StrictEquals
+Not
+Not
+If loc01c4
+Push register2, "M"
+GetMember
+Push "frontwindow"
+GetMember
+Push 1, register2, "M"
+GetMember
+Push "Bar"
+GetMember
+Push "swapDepths"
+CallMethod
+Pop
+loc01c4:Push "", 4
+GetProperty
+Push 8
+Less2
+Not
+If loc01df
+NextFrame
+loc01df:Jump loc01ff
+loc01e4:Push "", 4
+GetProperty
+Push 1
+Greater
+Not
+If loc01ff
+PrevFrame
+}
+loc01ff:SetVariable
+Push "onMouseDown"
+DefineFunction2 "", 0, 4, true, true, true, false, true, false, false, true, false {
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register1, "hitTest"
+CallMethod
+PushDuplicate
+Not
+If loc0263
+Pop
+Push false, register2, "_ymouse"
+GetMember
+Push register2, "_xmouse"
+GetMember
+Push 3, register2, "M"
+GetMember
+Push "Window1"
+GetMember
+Push "hitTest"
+CallMethod
+Not
+loc0263:Not
+If loc0279
+Push register3, "cl", "txt"
+GetVariable
+SetMember
+Jump loc0298
+loc0279:Push register3, "cl"
+GetMember
+Push "txt"
+GetVariable
+Equals2
+Not
+If loc0298
+Push register3, "cl", ""
+SetMember
+}
+loc0298:SetVariable

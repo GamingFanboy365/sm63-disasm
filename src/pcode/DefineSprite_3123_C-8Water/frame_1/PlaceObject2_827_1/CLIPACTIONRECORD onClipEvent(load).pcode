@@ -1,0 +1,14 @@
+ConstantPool "WaterLength", "polygons", "count", "Y", ""
+Push "WaterLength", 1800
+SetVariable
+Push "polygons", 180
+SetVariable
+Push "count", 0.0
+SetVariable
+Push "Y", 0.0
+SetVariable
+Push "", 1, "Y"
+GetVariable
+Push 20
+Add2
+SetProperty

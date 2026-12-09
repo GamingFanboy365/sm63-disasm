@@ -1,0 +1,24 @@
+ConstantPool "timecount", "_root", "kingBoodefeated", "invis"
+Push "timecount", "timecount"
+GetVariable
+Increment
+SetVariable
+Push "timecount"
+GetVariable
+Push 12
+Greater
+PushDuplicate
+Not
+If loc005e
+Pop
+Push "_root"
+GetVariable
+Push "kingBoodefeated"
+GetMember
+Push true
+Equals2
+loc005e:Not
+If loc006c
+Push "invis", false
+SetVariable
+loc006c:

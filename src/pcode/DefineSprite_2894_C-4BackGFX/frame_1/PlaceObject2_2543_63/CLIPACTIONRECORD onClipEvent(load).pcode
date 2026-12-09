@@ -1,0 +1,76 @@
+ConstantPool "staramount", "", "Mood", "Smile", "M1Moo", "Talk", "M1Txt", "The Level Designer!", "M1Sta", "BP", "M1End", "M2Moo", "Happy", "M2Txt", "Hurry!  Jump into it and start creating your VERY OWN LEVELS...", "M2Sta", "M2End", "M3Moo", "M3Txt", "And you can even share your levels with other people!", "M3Sta", "M3End", "M4Moo", "Sad", "M4Txt", "But don\'t stay too long, Mushroom Kingdom still needs saving!", "M4Sta", "M4End"
+Push "staramount", 0.0
+SetVariable
+Push "", 2, -100
+SetProperty
+Push "Mood", "Smile"
+SetVariable
+Push "M1Moo", "Talk"
+SetVariable
+Push "M1Txt", "The Level Designer!"
+SetVariable
+Push "M1Sta"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M1End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M2Moo", "Happy"
+SetVariable
+Push "M2Txt", "Hurry!  Jump into it and start creating your VERY OWN LEVELS..."
+SetVariable
+Push "M2Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M2End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M3Moo", "Happy"
+SetVariable
+Push "M3Txt", "And you can even share your levels with other people!"
+SetVariable
+Push "M3Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M3End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable
+Push "M4Moo", "Sad"
+SetVariable
+Push "M4Txt", "But don\'t stay too long, Mushroom Kingdom still needs saving!"
+SetVariable
+Push "M4Sta"
+DefineFunction "", 0 {
+Push true
+Return
+}
+SetVariable
+Push "M4End"
+DefineFunction "", 0 {
+Push 0.0, "BP"
+CallFunction
+Return
+}
+SetVariable

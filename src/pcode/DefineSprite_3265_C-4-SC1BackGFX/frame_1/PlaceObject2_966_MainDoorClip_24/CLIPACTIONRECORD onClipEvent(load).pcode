@@ -1,0 +1,4 @@
+Push "doorplace", "C-4-SC1-back2"
+SetVariable
+Push "doortype", 2
+SetVariable

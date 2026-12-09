@@ -1,0 +1,216 @@
+ConstantPool "SAVE", "SaveFile", "count", "onEnterFrame", "", "DoneWithHighScores", "PauseGame", "removeMovieClip", "NOSAVE", "ChangeHL", "1", "2", "CheckChange", "lastkey", "hl", "Stats", "Pause", "gotoAndStop", "clicked", "key", "KeyRIGHT", "KeyDOWN", "KeyLEFT", "KeyUP", "lastxmouse", "lastymouse", "mousemove"
+Push "SAVE"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push 0.0, register2, "SaveFile"
+CallMethod
+Pop
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "count"
+GetVariable
+Push 10
+Less2
+Not
+Not
+If loc0185
+Push register2, "DoneWithHighScores", true
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0185:SetVariable
+}
+SetVariable
+Push "NOSAVE"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", 0.0
+SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, false, true, true, false, true, false, false, true, false {
+Push "count", "count"
+GetVariable
+Increment
+SetVariable
+Push "", 6, "", 6
+GetProperty
+Push 10
+Subtract
+SetProperty
+Push "count"
+GetVariable
+Push 10
+Less2
+Not
+Not
+If loc0218
+Push register2, "DoneWithHighScores", true
+SetMember
+Push register2, "PauseGame", false
+SetMember
+Push 0.0, register1, "removeMovieClip"
+CallMethod
+Pop
+}
+loc0218:SetVariable
+}
+SetVariable
+Push "ChangeHL"
+DefineFunction2 "", 2, 3, false, false, true, false, true, false, true, false, false, 2, "a", 1, "hl" {
+Push register1
+ToNumber
+Push register2
+Add2
+ToString
+StoreRegister 1
+Pop
+Push register1
+ToNumber
+Push 2
+Greater
+Not
+If loc0267
+Push "1"
+StoreRegister 1
+Pop
+Jump loc0286
+loc0267:Push register1
+ToNumber
+Push 1
+Less2
+Not
+If loc0286
+Push "2"
+StoreRegister 1
+Pop
+loc0286:Push register1
+Return
+}
+SetVariable
+Push "CheckChange"
+DefineFunction2 "", 1, 2, false, false, true, false, true, false, true, false, false, 1, "a" {
+Push "lastkey"
+GetVariable
+Push false
+Equals2
+Not
+If loc02e6
+Push "hl"
+GetVariable
+Push undefined
+Equals2
+Not
+If loc02d0
+Push "hl", "1"
+SetVariable
+Jump loc02e6
+loc02d0:Push "hl", "hl"
+GetVariable
+Push register1, 2, "ChangeHL"
+CallFunction
+SetVariable
+}
+loc02e6:SetVariable
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame", true
+SetMember
+Push 1, 1, register1, "Stats"
+GetMember
+Push "Pause"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push "clicked"
+GetVariable
+Push false
+Equals2
+Not
+If loc0459
+Push "lastkey", "key"
+GetVariable
+SetVariable
+Push 0.0, register1, "KeyRIGHT"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+If loc0370
+Pop
+Push 0.0, register1, "KeyDOWN"
+CallMethod
+Push true
+Equals2
+loc0370:Not
+If loc0394
+Push "key", true
+SetVariable
+Push 1, 1, "CheckChange"
+CallFunction
+Pop
+Jump loc03f5
+loc0394:Push 0.0, register1, "KeyLEFT"
+CallMethod
+Push true
+Equals2
+PushDuplicate
+If loc03c9
+Pop
+Push 0.0, register1, "KeyUP"
+CallMethod
+Push true
+Equals2
+loc03c9:Not
+If loc03ed
+Push "key", true
+SetVariable
+Push -1, 1, "CheckChange"
+CallFunction
+Pop
+Jump loc03f5
+loc03ed:Push "key", false
+SetVariable
+loc03f5:Push "", 20
+GetProperty
+Push "lastxmouse"
+GetVariable
+StrictEquals
+Not
+PushDuplicate
+If loc0422
+Pop
+Push "", 21
+GetProperty
+Push "lastymouse"
+GetVariable
+StrictEquals
+Not
+loc0422:Not
+If loc0435
+Push "mousemove", true
+SetVariable
+Jump loc043d
+loc0435:Push "mousemove", false
+SetVariable
+loc043d:Push "lastxmouse", "", 20
+GetProperty
+SetVariable
+Push "lastymouse", "", 21
+GetProperty
+SetVariable
+}
+loc0459:SetVariable

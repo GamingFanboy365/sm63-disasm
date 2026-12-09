@@ -1,0 +1,28 @@
+ConstantPool "_root", "Course", "CamEdge", "gotoAndStop", "Lava", "Platforms"
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "CamEdge"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Lava"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop
+Push 2, 1, "_root"
+GetVariable
+Push "Course"
+GetMember
+Push "Platforms"
+GetMember
+Push "gotoAndStop"
+CallMethod
+Pop

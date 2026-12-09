@@ -1,0 +1,15 @@
+Stop
+Push "", 10, 0.0
+SetProperty
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "seeing"
+GetMember
+Push false
+Equals2
+Not
+If loc0051
+GotoFrame 0
+Play
+}
+loc0051:SetVariable

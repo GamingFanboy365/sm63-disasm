@@ -1,0 +1,22 @@
+ConstantPool "_parent", "hp", "onEnterFrame", "PauseGame"
+Push "_parent"
+GetVariable
+Push "hp", "_parent"
+GetVariable
+Push "hp"
+GetMember
+Increment
+SetMember
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "PauseGame"
+GetMember
+Push false
+Equals2
+Not
+If loc0067
+Play
+Jump loc0068
+loc0067:Stop
+}
+loc0068:SetVariable

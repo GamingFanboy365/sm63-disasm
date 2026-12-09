@@ -1,0 +1,23 @@
+ConstantPool "_root", "bgsong", "onSoundComplete", "stop", "setVolume", "onEnterFrame"
+Push "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "onSoundComplete", null
+SetMember
+Push 0.0, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "stop"
+CallMethod
+Pop
+Push 100, 1, "_root"
+GetVariable
+Push "bgsong"
+GetMember
+Push "setVolume"
+CallMethod
+Pop
+Push "onEnterFrame", null
+SetVariable

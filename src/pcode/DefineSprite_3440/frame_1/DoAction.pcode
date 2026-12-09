@@ -1,0 +1,34 @@
+ConstantPool "onEnterFrame", "Course", "BackGFX", "inroom", "", "Math", "max", "min"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "inroom"
+GetMember
+Push true
+Equals2
+Not
+If loc00a1
+Push "", 6, 0.0, "", 6
+GetProperty
+Push 3
+Subtract
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetProperty
+Jump loc00d3
+loc00a1:Push "", 6, 100, "", 6
+GetProperty
+Push 3
+Add2
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetProperty
+}
+loc00d3:SetVariable

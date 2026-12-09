@@ -1,0 +1,4 @@
+Push "movedirection", "right"
+SetVariable
+Push "State", "Flying"
+SetVariable

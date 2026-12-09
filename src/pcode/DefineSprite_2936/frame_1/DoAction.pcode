@@ -1,0 +1,51 @@
+ConstantPool "onEnterFrame", "distance", "", "_x", "Course", "Char", "Math", "abs", "max", "min", "peach", "_alpha"
+Push "onEnterFrame"
+DefineFunction2 "", 0, 3, true, true, true, false, true, false, true, false, false {
+Push "distance", "", 0.0
+GetProperty
+Push register2, "_x"
+GetMember
+Add2
+Push register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_x"
+GetMember
+Subtract
+Push 1, "Math"
+GetVariable
+Push "abs"
+CallMethod
+SetVariable
+Push "distance", "distance"
+GetVariable
+Push 2
+Multiply
+SetVariable
+Push "distance", "distance"
+GetVariable
+Push 70
+Subtract
+SetVariable
+Push "distance", 0.0, "distance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "distance", 100, "distance"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "peach"
+GetVariable
+Push "_alpha", "distance"
+GetVariable
+SetMember
+}
+SetVariable

@@ -1,0 +1,6 @@
+Push "array", "Exit", "Load Course", "Save Course", "Test Course", "Reset Course", "Course Info", 6
+InitArray
+SetVariable
+Push "arrayf", "WExitF", "WLoadF", "WSaveF", "WTestF", "WResetF", "WInfoF", 6
+InitArray
+SetVariable

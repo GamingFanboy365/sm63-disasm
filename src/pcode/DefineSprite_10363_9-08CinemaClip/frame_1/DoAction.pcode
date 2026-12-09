@@ -1,0 +1,9 @@
+Push "Skip"
+DefineFunction "", 0 {
+GoToLabel "end"
+}
+SetVariable
+Push "_root"
+GetVariable
+Push "BGSpeed", 0.5
+SetMember

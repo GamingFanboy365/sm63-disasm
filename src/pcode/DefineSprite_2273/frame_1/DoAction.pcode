@@ -1,0 +1,12 @@
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, true, false, true, false, true, false, true, false, false {
+Push register1, "cannonsetup"
+GetMember
+Push true
+Equals2
+Not
+If loc003d
+Play
+}
+loc003d:SetVariable

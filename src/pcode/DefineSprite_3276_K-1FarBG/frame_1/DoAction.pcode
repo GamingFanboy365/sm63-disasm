@@ -1,0 +1,44 @@
+ConstantPool "onEnterFrame", "frame", "Course", "Char", "_y", "BackGFX", "Math", "round", "min", "max"
+Stop
+Push "onEnterFrame"
+DefineFunction2 "", 0, 2, false, true, true, false, true, false, true, false, false {
+Push "frame", 0.0, register1, "Course"
+GetMember
+Push "Char"
+GetMember
+Push "_y"
+GetMember
+Push register1, "Course"
+GetMember
+Push "BackGFX"
+GetMember
+Push "_y"
+GetMember
+Subtract
+Subtract
+Push 4
+Divide
+Push 1, "Math"
+GetVariable
+Push "round"
+CallMethod
+SetVariable
+Push "frame", 300, "frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "min"
+CallMethod
+SetVariable
+Push "frame", 1, "frame"
+GetVariable
+Push 2, "Math"
+GetVariable
+Push "max"
+CallMethod
+SetVariable
+Push "frame"
+GetVariable
+GotoFrame2 false, false
+}
+SetVariable
