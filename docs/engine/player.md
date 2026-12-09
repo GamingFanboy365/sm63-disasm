@@ -763,8 +763,10 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
 4. ~~**`charClip.gotoAndStop("1")`**~~ **Measured in Ruffle 0.8.0 and the 2023-07-16 nightly
    (ingame-probe goto-string):** a numeric string with no matching label is a frame number
    (`"1"` -> frame 1, `"3"` -> frame 3); an unknown label or `" 3"` leaves the clip where it is.
-5. Sprites 1144/1149 (swim) read `_parent.yspeed`, i.e. `charClip.yspeed`, which is never set; they
-   probably always show their frame 2 (hypothesis).
+5. ~~Sprites 1144/1149 (swim)~~ **Confirmed (code + Ruffle, ingame-probe swim-frames):** they sit
+   in `charClip.frame`, whose `_parent` is `charClip`; nothing sets `charClip.yspeed` (no write in
+   #1732 or elsewhere), so it is `undefined`, both tests (`> 0`, `< 0.5`) are false and both always
+   show frame 2. The up/down swim poses they were meant to pick never appear.
 6. Sprite 1103 line 26 feeds degrees to `Math.sin` (`groundrot`) - intended radians?
 7. ~~Sprite 1466 calls `_root.KeyUp`~~ **Confirmed from the code:** no script defines
    `_root.KeyUp` (the wrapper is `KeyUP`; identifiers are case-sensitive in SWF 7+; the only

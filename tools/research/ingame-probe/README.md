@@ -224,3 +224,9 @@ On Mario's `charClip` (94 frames, no label "1" or "3"), from frame 5. Ruffle 0.8
 goto("1") -> 1   goto("3") -> 3   goto("nosuchlabel") -> 5 (no move)   goto(" 3") -> 5 (no move)
 ```
 
+## swim-frames (swim1/swim2 child sprites)
+
+Freezes Mario (engine no longer called), puts `charClip` on `swim1` then `swim2`, and reports its
+2-frame children. Ruffle 0.8.0: `charClip.frame` (#1144 on swim1, #1149 on swim2) is on frame 2
+both times, `_parent` is `charClip`, `_parent.yspeed` is `undefined`.
+
