@@ -12,7 +12,7 @@ char_id,name,confidence,evidence
 7201,FrameSpinner32,medium,DefineSprite_7201: steps a 32-frame cycle by speed*4 per frame (decoration/rotating prop)
 7197,FrameSpinner32,medium,DefineSprite_7197: same code as 7201
 5002,DecoLoopRandomStart,medium,DefineSprite_5002: pause-aware looping animation starting at a random frame
-2301,DecoLoop,medium,DefineSprite_2301: pause-aware looping animation
+2301,CapBox,medium,frame_3: touch → per-instance starfunction(); placements set MetalCap music + timers (docs/levels/notes/instance-scripts.md)
 6551,DecoLoopJitter,medium,DefineSprite_6551: random start frame and +/-5 px y jitter
 5084,DecoRandomScale,medium,DefineSprite_5084: random 80-120% uniform scale
 4959,DecoLoopRandomStart,medium,DefineSprite_4959: gotoAndPlay(random(15)+32)
@@ -297,3 +297,30 @@ char_id,name,confidence,evidence
 7191,ClockCarpetTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: host of 7190, 450 f"
 7279,GameOverContinueBlock,high,"docs/levels/notes/worlds-1-7-castle-mini.md: head-hit → Blackout → CharLives 4, ReturnToCastle"
 9158,LDOrangeSwitchBlockPL,high,docs/levels/notes/worlds-1-7-castle-mini.md: solid while OrangeBlockPLCount > 0 (LDTilePlatforms)
+275,GlintSparkle,high,docs/levels/notes/instance-scripts.md: four-point sparkle shape; 6-3/8-11 placements spin it +1/−0.6/+0.35 °/f (PlaceObject2_275_* enterFrame); two copies insi
+3436,HintArrow,high,docs/levels/notes/instance-scripts.md: bobbing arrow child of #3437/#4118; placed alone in M2-3FrontGFX (6) and 8-E1-1FrontGFX (1) with fade-out-and-remove cli
+3672,CameraZoomOutZone,high,docs/levels/notes/instance-scripts.md: 1-2BackGFX f2 PlaceObject2_3672_837: _visible=false; enterFrame hitTest body lowers CameraZoom to 75 on HIGH quality and
+3707,RollingBallHazard,high,"docs/levels/notes/instance-scripts.md: #3707/frame_2/DoAction.as:6 attaches EnemyHurtBox each frame; :7-23 MarioHit(2,…,""Mario-Squish"")"
+3708,RollingBallPathA,high,docs/levels/notes/instance-scripts.md: 495-frame tween carrying #3707 on frames 16-485; frame_1 pause-aware play(); 1-4 placement starts at frame 200
+3709,RollingBallPathB,high,docs/levels/notes/instance-scripts.md: 626-frame tween variant; two 1-4 placements at the same point start at frames 210 and 420
+3714,StarFadeOverlay,low,"docs/levels/notes/instance-scripts.md: 1-4FrontGFX PlaceObject2_3714_25 load: _alpha = max(0, Starnum*10-20) (low confidence)"
+5273,RockingTowerArt,high,"docs/levels/notes/instance-scripts.md: 8-1FrontGFX PlaceObject2_5273_4 enterFrame: rotspeed -0.1, reverses every 151 f; no solid twin"
+5280,RockingBlock,high,"docs/levels/notes/instance-scripts.md: 8-1/9-08 art+Platforms twins; enterFrame rotates 0.03 °/f, reverses every 261 f; art copy carries Mario"
+5285,RockingPillar,high,docs/levels/notes/instance-scripts.md: 8-1/8-5/9-08 art+Platforms twins; enterFrame rotates 0.02-0.1 °/f with reversal; art copy carries Mario
+5550,SinkPillarArt,high,"docs/levels/notes/instance-scripts.md: 8-10-bBackGFX enterFrame: _y = sink1._y - 3 or mean(sink2, sink3) - 3"
+5561,SinkPillarSolid,high,"docs/levels/notes/instance-scripts.md: 8-10-bPlatforms enterFrame: _y = sink1._y or mean(sink2, sink3)"
+6022,BC1SpinningDebris,high,"docs/levels/notes/instance-scripts.md: BC-1 BackGFX/Platforms twins: speed -2.5 °/f, fallspeed 0.1; Platforms copy carries Mario"
+6882,BC1SinkingSlab,high,"docs/levels/notes/instance-scripts.md: BC-1 twins: _Y += 0.5, _X += cos(count)*0.5; Platforms copy carries Mario"
+6886,BC1RotatingRubble,high,"docs/levels/notes/instance-scripts.md: BC-1 twins: speed -0.4 °/f, no fall"
+6888,BC1SpinningChunk,high,"docs/levels/notes/instance-scripts.md: BC-1 twins: speed 3 °/f, no fall"
+6890,BC1FallingSlab,high,"docs/levels/notes/instance-scripts.md: BC-1 fall0: Platforms copy starts on landing (sets BackGFX.fall0.Start), accelerates +0.005, drifts -0.4 px/f"
+6910,BC2FallingWall,high,"docs/levels/notes/instance-scripts.md: BC-2 fall2: starts on landing (FrontGFX.fall2.started), falls 1 px/f, drifts 1.2 px/f"
+6913,BC2RubbleStreamA,high,docs/levels/notes/instance-scripts.md: BC-2FrontGFX/Platforms twins (6 pairs): rotate + fall/rise with 700/-600 wrap
+6915,BC2RubbleStreamB,high,"docs/levels/notes/instance-scripts.md: BC-2 rubble stream, 4 pairs; two rising pairs lack the up-wrap"
+6917,BC2RubbleStreamC,high,"docs/levels/notes/instance-scripts.md: BC-2 rubble stream, 4 pairs"
+6919,BC2RubbleStreamD,high,"docs/levels/notes/instance-scripts.md: BC-2 rubble stream, 4 pairs; art/solid wrap mismatch at FrontGFX d912/d918"
+6921,BC2SinkingSlab,high,"docs/levels/notes/instance-scripts.md: BC-2 twins: speed -0.1 °/f, fallspeed 0.6"
+6925,BC2FallingDebrisSolid,high,docs/levels/notes/instance-scripts.md: BC-2Platforms solid for #6908 fall1; enterFrame sets FrontGFX.fall1.started on landing
+6999,BC3FallingDebrisA,high,"docs/levels/notes/instance-scripts.md: BC-3 fall0 twins: start on landing, -0.1 °/f, 1 px/f"
+7001,BC3FallingDebrisB,high,"docs/levels/notes/instance-scripts.md: BC-3 fall1 twins: start on landing, -0.05 °/f, 1 px/f"
+7003,BC3FallingDebrisC,high,"docs/levels/notes/instance-scripts.md: BC-3 fall2 twins: start on landing, -0.05 °/f, 1 px/f"

@@ -291,6 +291,9 @@ Scripts: `DefineSprite_1002_ShineSpriteClip/frame_1/DoAction.as`, `frame_3/DoAct
   LDSilverStar` (each non-zero) after 12 frames; it does not touch `Star[]`
   (`frame_1/DoAction.as:6-21`, `frame_3/DoAction.as:8-20`).
 
+> **Correction (from `docs/levels/notes/instance-scripts.md`):** 23 placed shines do set `coinnum` through
+> their instance scripts; their `coindata = 1` write records that the shine was *revealed*, not collected.
+
 ### 2.7 Key pickups (#4426, #5377; #2938)
 
 Three near-identical sprites with one script each plus a hidden `box` and two sparkles
@@ -736,6 +739,8 @@ When triggered it shakes for `fallwait` frames, falls carrying Mario, fades out 
 10 of `fallamount` frames, then returns to its start and fades in again (+10 alpha/frame)
 before it can trigger again (`DefineSprite_5190/frame_1/DoAction.as:21-97`). FallingLog's
 `fallspeed` default (10) is unused.
+
+> **Correction (from `docs/levels/notes/instance-scripts.md`):** the 7-2 placements set `fallspeed = gravity/3`.
 
 ### 6.10 Sinking lava platform (#4622)
 

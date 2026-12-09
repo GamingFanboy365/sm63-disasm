@@ -200,6 +200,12 @@ so the per-subsystem byte totals in the README overlap slightly.
   Checked by me: the 6-1-2 → 6-1 exit reads `_root.Course.Cha._x` (typo, gives NaN);
   the 6-2 → 6-3 up-exit puts Mario's x offset into the y argument.
 
+- Per-instance object scripts (643) are in `docs/levels/notes/instance-scripts.md`, with
+  corrections to `level-objects.md` (Shine coin slots, 7-2 FallingBlockSpawner speed).
+  Checked by me: sprite 2301 is a pickup (`frame_3` calls `starfunction()` on touch), so it
+  was renamed from `DecoLoop` to `CapBox`; no sound is exported as `BowserLaugh` (the only
+  laugh sound is "Bowser - Laugh Muffled"), so the two doors that attach it are silent.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
