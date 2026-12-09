@@ -30,3 +30,168 @@ char_id,name,confidence,evidence
 2832,BreakableBoxArt,high,docs/engine/level-objects.md: child of BreakableBox
 2661,BoxContentsIcon,high,"docs/engine/level-objects.md: instance ""stuff"" in BreakableBox"
 2275,CannonBarrel,high,docs/engine/level-objects.md: child of CannonClip
+2426,SwingAnchorPoint,high,docs/levels/notes/world-9.md: instances b2/b5 in SwingingShip; #2426/frame_1/DoAction.as:1 _visible=false; positioned by #2427/frame_1/DoAction.as:67-
+2430,SlingPathNode,high,docs/levels/notes/world-8.md: #2430/frame_1/DoAction.as:13 followpath=true; :32-38 drags Char along its tween
+3437,VanishCapReveal,high,docs/levels/notes/world-8.md: #3437/frame_1/DoAction.as:7-16 alpha follows _root.Invisible; only in courses with an Invisible cap box
+3440,RoomCoverFade,high,docs/levels/notes/world-9.md: #3440/frame_1/DoAction.as:3-10 alpha ∓3 on BackGFX.inroom; K-1 inroom triggers 864_1095/1097
+3524,SpinningHeart,high,"docs/levels/notes/world-8.md: #3524/frame_1/DoAction.as:15 xscale=sin spin; :18-20 run-through trigger; :36,:41 hpcoincount += 5"
+4118,MetalCapReveal,high,docs/levels/notes/world-9.md: #4118/frame_1/DoAction.as:7 fades in on _root.Metal; child 3436 arrow
+5297,Lvl8SwayingScenery,high,"docs/levels/notes/world-8.md: 8-1BackGFX only; child #5280 with rotate-only clip events (PlaceObject2_5280_66 enterFrame:2-8), no carry code"
+5359,Lvl8CannonKeyLock,high,"docs/levels/notes/world-8.md: #5359/frame_1/DoAction.as:1-18 gotoAndStop(keys+1); placed on the 8-2 cannon (0,-650)"
+5525,TurboBreakDoor,high,"docs/levels/notes/world-8.md: #5525/frame_1/DoAction.as:4-8 needs Fluddpow ""T"", KeySPACE, xspeed<-7; opens Platforms.turbodoor"
+5528,MagicCarpet,high,"docs/levels/notes/world-8.md: #5528/frame_2/DoAction.as:13 attaches ""8-10CarpetPlatformBClip"" into BPlatforms; carry block :36-66"
+5529,MagicCarpetRide,high,docs/levels/notes/world-8.md: #5529/frame_1/DoAction.as:12-15 starts on landedon; 418-frame path; frame_418 resets
+5542,TurboDoorSolid,high,"docs/levels/notes/world-8.md: instance ""turbodoor"" in 8-10/9-03-2 Platforms; frame 1 solid 2452, frame 2 empty"
+5608,RobotTalkAnim,high,docs/levels/notes/world-8.md: label Talk of 5688; pause-aware loop
+5616,RobotTurnMove,high,docs/levels/notes/world-8.md: label move of 5688; frame_7 flips _parent._parent._xscale
+5631,RobotFireballVolley,high,docs/levels/notes/world-8.md: label atk1 of 5688; frame_16 attaches BowserFire1 types 0-4 from fireball[]
+5634,RobotStompAnim,high,"docs/levels/notes/world-8.md: label stomp of 5688 (frame 5); 4 frames, stop"
+5643,RobotSummon,high,docs/levels/notes/world-8.md: label summon; frame_16/21/29 KamekTriangleAttack Goomba/Bobomb + BlueCoin
+5644,RobotFlameWindup,high,"docs/levels/notes/world-8.md: label atk2pre; ""Bowser - Inhale""; frame_45 sets frame=""atk2"""
+5647,RobotFlameSweep,high,"docs/levels/notes/world-8.md: label atk2; frame_22 MarioHit(1,90,0,±3,20,""none"") + Lava"
+5653,RobotHurtAnim,high,"docs/levels/notes/world-8.md: label hurt (frame 9) of 5688; ""flippers""; frame_23 → move"
+5687,RobotDefeatSequence,high,"docs/levels/notes/world-8.md: label hurt2; frame_161 BowserKey3=true, lvl8keyE=true"
+5688,BowserRobotAnim,high,"docs/levels/notes/world-8.md: labels Idle…hurt2 (10 frames), instance ""clip"" of 5689"
+5689,BowserRobotBoss,high,"docs/levels/notes/world-8.md: bosses-cutscenes.md §3.2; #5689/frame_1/DoAction.as:13 hp=3, frame_3 AI"
+5724,SlingStarEntry,high,"docs/levels/notes/world-8.md: #5724/frame_1/DoAction.as:4-8 teleports Mario, attackFrame ""SlingStar""; frame_2 ""fling""; child #2430 path"
+5792,BowserIdleAnim,high,docs/levels/notes/world-8.md: frame 1 of 5908; frame step +2/+3/+5 by HP
+5798,BowserStepAnim,high,"docs/levels/notes/world-8.md: label step; moves Bowser 2 px/frame, ""BowserStep"""
+5805,BowserTurnAnim,high,docs/levels/notes/world-8.md: label turn; frame_5 flips _xscale
+5827,BowserRecoverDefeat,high,docs/levels/notes/world-8.md: label recover/defeated; frame_103 FrontGFX.defeated=true
+5839,BowserFireGround,high,docs/levels/notes/world-8.md: label fire1; frame_16 BowserFire1 speed 6/7/8
+5843,BowserFireAir,high,docs/levels/notes/world-8.md: label fire1air; frame_7 bounce or straight shot
+5861,BowserFlameBreath,high,"docs/levels/notes/world-8.md: label fire2; frame_47 MarioHit(2,90,0,±3,20,""none"") + Lava"
+5866,BowserFireAngled,high,docs/levels/notes/world-8.md: label fire2air; frame_24 rotation -45/-135
+5871,BowserFireSteep,high,"docs/levels/notes/world-8.md: label fire3air; frame_15 rotation 70±10, speed 11, bounce"
+5883,BowserChargeAnim,high,docs/levels/notes/world-8.md: label charge; never selected by 5910 (unused)
+5888,BowserLandingShockwave,high,docs/levels/notes/world-8.md: label Shockwave; frame_3 GroundShockwave ×2 if difficulty ≥ 2
+5889,BowserJumpAnim,high,"docs/levels/notes/world-8.md: label Jumping; frame_5 yspeed=-12, shockwave=true"
+5907,BowserOrbShow,high,docs/levels/notes/world-8.md: label Orb; shown by 5910 frame_1 Message2/Message5 (difficulty 2)
+5908,BowserAnim,high,"docs/levels/notes/world-8.md: 18 labelled frames step…Orb; instance ""clip"" of 5910"
+5910,BowserBoss,high,"docs/levels/notes/world-8.md: bosses-cutscenes.md §3.1; instance ""Bowser"" in 8-E2-2/8-E5-4/8-16 FrontGFX, difficulty 1/2/3"
+6277,IntroPipeSink,high,docs/levels/notes/world-8.md: 41-frame tween of warp-pipe art 2445 sinking at the 8-E1-1 spawn; frame_1 TotalStars/Respawn skip
+6279,StarTintArt8E1_1Back,high,docs/levels/notes/world-8.md: 8-E1-1BackGFX art group; frame_1/DoAction.as:1-26 TotalStars colour transform (no 0-star guard)
+6285,StarTintArt8E1_1Front,high,"docs/levels/notes/world-8.md: 8-E1-1FrontGFX art group; frame_1/DoAction.as:1-29 tint, :30-33 drops pipe lip unless Cinema"
+6300,StarTintArt8E1_1_2Back,high,docs/levels/notes/world-8.md: 8-E1-1-2BackGFX art group; frame_1/DoAction.as:1-29 TotalStars tint
+6306,StarTintArt8E1_1_2Front,high,docs/levels/notes/world-8.md: 8-E1-1-2FrontGFX art group; identical to 6300
+6321,StarTintArt8E1_2Back,high,docs/levels/notes/world-8.md: 8-E1-2BackGFX art group; identical to 6300
+6327,StarTintArt8E1_2Front,high,docs/levels/notes/world-8.md: 8-E1-2FrontGFX art group; identical to 6300
+6383,EvilElevatorPlatform,high,"docs/levels/notes/world-8.md: #6383/frame_2/DoAction.as:13 attaches ""ThwompEleavatorPL"" into Platforms; carry block :36-69"
+6384,EvilElevator,high,"docs/levels/notes/world-8.md: #6384/frame_1/DoAction.as:9 ""…my Evil Elevator!!""; 1106-frame rise/descent tween with label repeat"
+6446,LavaRockFrontOverlay,high,docs/levels/notes/world-8.md: #6446/frame_1/DoAction.as:3 copies BackGFX.lavarock2._y; holds SinkingLavaGround frame-17 shape 4608
+6527,TidalWave,high,"docs/levels/notes/world-9.md: #6527/frame_1/DoAction.as:5-9 pushes Mario xspeed-=2, *=0.8 unless Invincible/Invisible; shape 596x237"
+6528,TidalWavePath,high,docs/levels/notes/world-9.md: 301-frame tween x 3181→-446 holding #6527; #6528/frame_1/DoAction.as pause-aware play
+6529,TropicalIslandWater,high,"docs/levels/notes/world-9.md: 9-02Water child: WaterSurface (WaterLength 3200, #6529/frame_1/PlaceObject2_827_1/…:2-4) + wave #6528"
+6540,SwitchGateBar,high,docs/levels/notes/world-9.md: #6540/frame_1/DoAction.as:10-43 sinks 160 px with WaterGurgle when BackGFX.Switched (9-03 SwitchClip)
+6605,DecoClusterSky,high,docs/levels/notes/world-9.md: 9-05FrontGFX holder of 37 DecoLoopRandomStart + 18 #6604 with random start/scale load events
+6677,KamekWavesMode1,high,docs/levels/notes/world-9.md: Kamek 9-07 m1 clip; labels Rgoomba..Lwait; #6677/frame_241/DoAction.as:1-37 random summon/warp
+6687,KamekWavesSides,high,"docs/levels/notes/world-9.md: labels LS1..RA1, Rwait/Lwait; #6687/frame_1/DoAction.as:12-27 RF summons; frame_179 Bob-omb rain; used in 9-07 m2/m4/m6 "
+6691,KamekPipeReveal,high,docs/levels/notes/world-9.md: #6691/frame_71/DoAction.as:1 FrontGFX.nextFrame() (reveals pipe #6741); frame_121 _parent.nextFrame()
+6698,MagicSparkle,low,docs/levels/notes/world-9.md: 20-frame effect in rows before the barrier morph shapes in #6707/#6775; #6698/frame_1/DoAction.as:1-5 random start (low 
+6707,KamekExitTrapGoomba,high,"docs/levels/notes/world-9.md: #6707/frame_2 BossCheckpoint=true; frame_44 ""…my goomba's!""; frame_311 BackGFX.gotoAndStop(5)"
+6708,KamekBoss907,high,docs/levels/notes/world-9.md: instance Kamek in 9-07BackGFX; labels m1..m7; #6708/frame_14/DoAction.as mode chain + summons
+6717,BigGoombaWalkAnim,high,"docs/levels/notes/world-9.md: instance clip in #6738 frame 1; stops at 1/13, played while |xspeed|>1 (#6738/frame_1/DoAction.as:255-261)"
+6722,BigGoombaSuperJump,high,docs/levels/notes/world-9.md: #6738 state 2; #6722/frame_23 yspeed=-15 inv=true; frame_24 BowserStep on landing
+6729,BigGoombaTurnHop,high,docs/levels/notes/world-9.md: #6738 state 3; #6729/frame_7 yspeed=-8; frame_17 _parent._xscale*=-1
+6732,BigGoombaStomped,high,docs/levels/notes/world-9.md: #6738 state 4; #6732/frame_22 BlueCoin; frame_28 grow+tint; frame_33 _parent.hp++
+6737,BigGoombaDeath,high,docs/levels/notes/world-9.md: #6738 state 5; #6737/frame_27 Explode9 + fade; frame_68 BackGFX.gotoAndStop(6)
+6738,BigGoomba,high,"docs/levels/notes/world-9.md: #6738/frame_1/DoAction.as: hp/inv, ground-pound SompedFunction, super jump, MarioHit(1,90,-3,±5,7)"
+6741,GoombaPipeSpawner,high,docs/levels/notes/world-9.md: #6741/frame_33/DoAction.as:1 attaches GoombaCode battleArena:true; frame_37 waittime random(30)+45
+6758,KamekCastleSlingIntro,high,"docs/levels/notes/world-9.md: #6758/frame_1-2 Mario SlingStar fling, CharHP=8; contains path node #2430; frame_80 BackGFX.Kamek.play()"
+6770,KamekReactionFX,low,docs/levels/notes/world-9.md: 15-frame one-shot next to Kamek at #6776 f86 (low confidence)
+6775,KamekExitTrapBully,high,"docs/levels/notes/world-9.md: #6775/frame_41 ""…my Big Bully!""; frame_295 BackGFX/FrontGFX gotoAndStop(3)"
+6776,KamekBoss908,high,docs/levels/notes/world-9.md: instance Kamek in 9-08BackGFX; labels skip/boss; #6776/frame_143/DoAction.as chase + aimed summons
+6779,ChaseScrollWall,high,docs/levels/notes/world-9.md: #6779/frame_1/DoAction.as:8-12 +0.5 px/f up to 1400 px; in 9-08CamEdge and 9-08Lava
+6814,DecoClusterCave,high,docs/levels/notes/world-9.md: 9-10-2FrontGFX holder of 12 DecoLoopJitter with random(100) start
+6834,FloatingCannonBuoy,high,"docs/levels/notes/world-9.md: instance cannon; #6834/frame_1/DoAction.as:13-35 water buoyancy, drives BackGFX.cannon2 and Platforms.cannon _y"
+6847,FloatingCannonSolid,high,"docs/levels/notes/world-9.md: instance cannon in Platforms (9-03-2, M2-1); CannonClip sends it to frame 2"
+6859,PlanetoidArtA,high,"docs/levels/notes/world-9.md: 9-11FrontGFX, #6859/frame_1/DoAction.as:5 rotation -1/f; twin of #6867"
+6863,PlanetoidArtB,high,"docs/levels/notes/world-9.md: 9-11FrontGFX, #6863/frame_1/DoAction.as:5 rotation +0.25/f; twin of #6869"
+6867,PlanetoidSolidA,high,"docs/levels/notes/world-9.md: 9-11Platforms, #6867/frame_1/DoAction.as:7-31 rotates -1/f and carries Mario"
+6869,PlanetoidSolidB,high,"docs/levels/notes/world-9.md: 9-11Platforms, same code with speed 0.25"
+6898,LavaPoolEdge,high,docs/levels/notes/world-9.md: BC-1Edge/CamEdge static zone under the #573 lava pool; #6898/frame_2/DoAction.as empty loop
+6899,LavaWallEdge,high,docs/levels/notes/world-9.md: #6899/frame_1/DoAction.as:6 _X-=1.5 in BC-1/2/3 Edge (death) and CamEdge
+6908,FallingDebrisArt,high,docs/levels/notes/world-9.md: instance fall1 in BC-2FrontGFX; started by BC-2Platforms 6925 (…enterFrame.as:24); falls 1 px/f
+6972,CastleExplosionAnimA,high,"docs/levels/notes/world-9.md: 185-frame collapse with explosion puffs #3879, in #6994 (BC-3)"
+6993,CastleExplosionAnimB,high,"docs/levels/notes/world-9.md: 197-frame collapse, started when Char x - BackGFX x < -750 (#6994/frame_1/PlaceObject2_6993_31/…enterFrame.as:2-6)"
+6994,CastleExplosionBackdrop,high,docs/levels/notes/world-9.md: BC-3BackGFX depth 1 holder of #6972 and #6993
+6995,SlingPathBC3,high,"docs/levels/notes/world-9.md: instance sst1 = trackclip of BC-3 SlingStarBackGFX; frame_2 places #2430; path (-0.9,-0.75)→(-976.55,-374.55)"
+85,HUDScreenFilter,high,docs/engine/hud-ui.md: instance screenfilter in 825; #85/frame_1/DoAction.as shows black shape 84 only while _alpha > 0; levels write Stats.scr
+94,HUDHPCoinRing,high,"docs/engine/hud-ui.md: frame hpcoincount+1, 6 at full HP; #94/frame_1/DoAction.as:3-8"
+111,HUDHealthPie,high,docs/engine/hud-ui.md: 9 frames = CharHP 0..8; #111/frame_1/DoAction.as:1-13
+113,HUDBreathPie,high,docs/engine/hud-ui.md: 9 frames = WaterHP 0..8; #113/frame_1/DoAction.as:1-13
+114,HUDHealthBreathMeter,high,docs/engine/hud-ui.md: labels water/hurtwater/both/hpaway/wateraway; #114/frame_1/DoAction.as polls CharHP/WaterHP
+127,HUDNozzleIcon,high,"docs/engine/hud-ui.md: labels H/R/T; gotoAndStop(_root.Fluddpow), #127/frame_1/DoAction.as:8-15"
+135,HUDFluddTankWave,high,"docs/engine/hud-ui.md: 400-frame loop with a random start, two copies in 149"
+141,HUDFluddBubbleShape,high,docs/engine/hud-ui.md: gotoAndStop(random(3)+1) inside 142
+142,HUDFluddTankBubble,high,docs/engine/hud-ui.md: rising/fading bubble keyed to WaterPercent; #142/frame_2/DoAction.as
+149,HUDFluddTankWater,high,"docs/engine/hud-ui.md: instance cl in 160, 500 frames indexed by Waterpercent*5"
+153,HUDPressureGauge,high,docs/engine/hud-ui.md: 101 frames = powernum; #153/frame_1/DoAction.as:3
+159,HUDWaterPercentText,high,"docs/engine/hud-ui.md: text _parent.percentnum, shadowed variant at BGquality LOW"
+160,HUDFluddMeter,high,"docs/engine/hud-ui.md: #160/frame_1/DoAction.as: tank cl from Waterpercent, powernum, hides when Fluddpow == """""
+164,HUDQualityTab,high,docs/engine/hud-ui.md: instance clip in 169; 22-frame fold-out stepped by 179 CloseFunction
+169,HUDQualityIndicator,high,docs/engine/hud-ui.md: instance mm; frames = qnum+1 from _root._quality
+179,HUDQualityChooser,high,docs/engine/hud-ui.md: q0..q3 set _root._quality = QualityArray[i]; #179/frame_1/DoAction.as:40-53
+180,HUDQualityWidget,high,docs/engine/hud-ui.md: holds mm (169) and chooser 179 at the bottom-left of 825
+184,TextBoxZPrompt,high,docs/engine/hud-ui.md: instance bz in 186 and 646; alpha raised when the text is complete
+250,HUDLivesCounter,high,docs/engine/hud-ui.md: _root.CharLives fields; hidden when TotalStars == 0
+263,ContinuePrompt,high,docs/engine/hud-ui.md: blinking loop 80-135 at the bottom of Message and PictureClip pages
+266,HUDMessageBox,high,docs/engine/hud-ui.md: instance Message; field mtext; PlayMessage/StopMessage go to frames 1/7
+418,PicturePlayerVariant,high,docs/engine/hud-ui.md: goomba page: frame 1 Mario / 2 Luigi by CurrentPlayer
+573,HeatShimmer,high,docs/engine/hud-ui.md: sin-scaled _yscale; on the PictureClip metal page and many lava FrontGFX
+614,PictureBreakBoxArt,high,docs/engine/hud-ui.md: breakbox page; frame 2 when _parent.mini
+637,PictureSilverStarsLeft,high,docs/engine/hud-ui.md: frame 6-SilverStars (12- when mini)
+639,HUDPictureBox,high,docs/engine/hud-ui.md: instance Picture; zooms PictureClip 10%→100%; picturenum
+646,CinemaMessageBox,high,"docs/engine/hud-ui.md: ""cinema message box"" in bosses-cutscenes.md; inside Stats at (246,259)"
+652,PauseFluddButton,high,"docs/engine/hud-ui.md: Trans(""fludd"")"
+656,PauseOptionsButton,high,"docs/engine/hud-ui.md: Trans(""options"")"
+660,PauseStarMapButton,high,"docs/engine/hud-ui.md: Trans(""starmap"")"
+666,PauseExitButton,high,"docs/engine/hud-ui.md: Trans(""exit"")"
+686,PausePageFader,high,"docs/engine/hud-ui.md: instance trans; frame 7 → refresh, frame 8 → _parent.fr"
+691,PauseBackButton,high,"docs/engine/hud-ui.md: Trans(""default"")"
+694,PauseScrollArrow,high,docs/engine/hud-ui.md: scrolls sm._y ±4; second copy rotated 180
+699,StarMapStarsTabButton,high,"docs/engine/hud-ui.md: active on sm frame 2, click → sm frame 3"
+703,StarMapCoinsTabButton,high,"docs/engine/hud-ui.md: active on sm frame 3, click → sm frame 2"
+711,StarMapStarIcon,high,"docs/engine/hud-ui.md: frame from Star[_name], shine; CheatStarToggle click"
+714,StarMapRowCourse1,high,"docs/engine/hud-ui.md: st = 1, 5 stars"
+717,StarMapRowCourse2,high,docs/engine/hud-ui.md: st = 6
+720,StarMapRowCourse3,high,docs/engine/hud-ui.md: st = 11
+723,StarMapRowCourse4,high,docs/engine/hud-ui.md: st = 16
+726,StarMapRowCourse5,high,docs/engine/hud-ui.md: st = 21
+729,StarMapRowCourse6,high,docs/engine/hud-ui.md: st = 26
+732,StarMapRowCourse7,high,docs/engine/hud-ui.md: st = 31
+735,StarMapRowMini1,high,"docs/engine/hud-ui.md: st = 55, 3 stars"
+738,StarMapRowMini2,high,docs/engine/hud-ui.md: st = 58
+741,StarMapRowMini3,high,docs/engine/hud-ui.md: st = 61
+760,StarMapStarCoinIcon,high,docs/engine/hud-ui.md: frame from StarCoin[_name]; CheatStarToggle click
+762,PauseStarMap,high,"docs/engine/hud-ui.md: instance sm; stars page, star-coin page, RecordCoin column"
+769,PauseNozzleTurboButton,high,"docs/engine/hud-ui.md: sets Fluddpow ""T"""
+772,PauseNozzleRocketButton,high,"docs/engine/hud-ui.md: sets Fluddpow ""R"""
+774,PauseNozzleHoverButton,high,"docs/engine/hud-ui.md: sets Fluddpow ""H"""
+782,PauseNozzleNoneButton,high,"docs/engine/hud-ui.md: sets Fluddpow """""
+813,PauseExitToTitleButton,high,docs/engine/hud-ui.md: Blackout → ReturnToTitle
+818,PauseExitCourseButton,high,"docs/engine/hud-ui.md: Blackout → LastItemGot ""Exit"", ReturnToCastle"
+819,PauseMenu,high,docs/engine/hud-ui.md: labels default/starmap/fludd/options/exit/refresh; Trans()
+820,PauseMenuSlider,high,docs/engine/hud-ui.md: P toggles; slides 819 in over frames 2-15; #820/frame_1/DoAction.as
+822,FPSCounterAutoQuality,high,"docs/engine/hud-ui.md: frtxt ""fps: …""; adjusts _quality when AutoQuality"
+2144,DeleteYesButton,high,docs/engine/hud-ui.md: instance yes in MenuRedTrans; flees the cursor; YesF()
+2147,DeleteNoButton,high,docs/engine/hud-ui.md: instance no in MenuRedTrans; follows the cursor; NoF()
+7447,SoundExportHolder,high,docs/engine/hud-ui.md: root frame 2; stop() before 161 StartSound tags
+7514,HighscoreCoinTally,high,"docs/engine/hud-ui.md: counts TotalCoins, ""New Highscore!"", label nohighscore"
+7524,PromptButtonBG,high,docs/engine/hud-ui.md: random-start morph loop under each prompt button
+7529,PromptSaveButton,high,"docs/engine/hud-ui.md: _name ""1"", calls _parent.SAVE()"
+7532,PromptNoSaveButton,high,"docs/engine/hud-ui.md: _name ""2"", calls _parent.NOSAVE()"
+7535,PromptSaveQuitButton,high,"docs/engine/hud-ui.md: _name ""3"", calls _parent.SAVEXIT()"
+7543,AreaTextFader,high,docs/engine/hud-ui.md: fades AreaTextClip bg in/out and removes the banner at frame 95
+9396,FileSlotStarDigits,high,docs/engine/hud-ui.md: t/o digits of File<X>TotalStars
+9397,FileSlotStarCoinDigits,high,docs/engine/hud-ui.md: t/o digits of File<X>TotalStarCoins
+9402,FileSlotBowserKeys,high,docs/engine/hud-ui.md: frame 2 + number of BowserKey1..3
+9421,FilePlayNewOrContinue,low,"docs/engine/hud-ui.md: frame 1 at 0 stars, 2 otherwise (hypothesis)"
+9506,QualityButtonLow,high,"docs/engine/hud-ui.md: qual ""LOW"" in 9516"
+9509,QualityButtonMedium,high,"docs/engine/hud-ui.md: qual ""MEDIUM"""
+9512,QualityButtonHigh,high,"docs/engine/hud-ui.md: qual ""HIGH"""
+9515,QualityButtonBest,high,"docs/engine/hud-ui.md: qual ""BEST"""
+9525,CreditsScrollArrow,high,docs/engine/hud-ui.md: scrolls _parent.num ±8
+9526,CreditsScrollText,high,docs/engine/hud-ui.md: eases txt._y toward num
+9542,MenuCloudLarge,high,docs/engine/hud-ui.md: drifting cloud in 9546
+9544,MenuCloudSmall,high,docs/engine/hud-ui.md: drifting cloud in 9546

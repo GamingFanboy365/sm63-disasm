@@ -1,0 +1,169 @@
+script,status,subsystem,doc
+DefineSprite_2430/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_2938/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_2938/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_2938/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_2938/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_3437/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_3524/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_3524/frame_92/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_4622/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_4622/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5359/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5377/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5377/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5377/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5377/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5405/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5525/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5525/frame_32/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5528/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5529/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5529/frame_418/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5542/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5542/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5608/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5616/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5616/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5616/frame_7/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5631/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5631/frame_16/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5631/frame_23/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5631/frame_27/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5631/frame_34/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5634/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5634/frame_4/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_16/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_21/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_29/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_50/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_52/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5643/frame_56/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5644/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5644/frame_41/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5644/frame_45/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5644/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_14/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_22/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_47/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_48/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_50/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_57/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_62/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_73/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5647/frame_81/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5653/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5653/frame_10/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5653/frame_15/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5653/frame_20/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5653/frame_23/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_10/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_126/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_127/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_132/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_136/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_137/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_142/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_147/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_152/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_156/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_16/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_161/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5687/frame_73/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_10/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_4/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_6/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_7/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_8/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5688/frame_9/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_3/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_3/PlaceObject2_864_5/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_3/PlaceObject2_864_7/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5689/frame_3/PlaceObject2_864_9/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5724/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5724/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5724/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5724/frame_38/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5792/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5798/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5798/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5798/frame_9/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5805/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5805/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_103/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_26/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_30/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_31/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5827/frame_7/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5839/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5839/frame_16/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5839/frame_36/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5839/frame_44/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5843/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5843/frame_17/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5843/frame_21/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5843/frame_7/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5861/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5861/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5861/frame_42/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5861/frame_47/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5861/frame_85/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5866/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5866/frame_24/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5866/frame_31/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5866/frame_36/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5871/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5871/frame_15/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5871/frame_22/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5871/frame_27/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5883/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5888/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5888/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5888/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5889/frame_5/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5907/frame_10/PlaceObject2_275_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5907/frame_15/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5907/frame_23/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5908/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_3/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_10/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_12/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_14/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_16/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_18/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_6/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_5910/frame_4/PlaceObject2_921_8/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6277/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6277/frame_41/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6279/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6285/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6300/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6306/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6321/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6327/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6383/frame_2/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_1/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_1106/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_12/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_13/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_583/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6384/frame_6/DoAction.as,documented,course-props,docs/levels/notes/world-8.md
+DefineSprite_6446/frame_1/DoAction.as,documented,course-props,docs/levels/notes/world-8.md

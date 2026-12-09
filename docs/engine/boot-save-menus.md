@@ -183,7 +183,7 @@ Index evidence for the arrays (writers are outside this scope):
 - `StarCoin[k]`, k=1..64 (`StarCoinNum` values 1..64 in placed
   `DefineSprite_2841` instances; write at `DefineSprite_2841/frame_1/DoAction.as:14`).
   Course select counts `StarCoin[(L-1)*6 + i]`, i=1..6 (→1..42) for main courses
-  (`frame_11/DoAction.as:9`) and `StarCoin[N*3-3+i+49]`, i=1..3 (→50..58) for minis
+  (`frame_11/DoAction.as:9`) and `StarCoin[N*3-3+i+49]`, i=1..3 (→50..58) for minis — **bug:** the coins placed in M1–M3 are numbered 43–51 (`data/level_objects.csv`, `StarCoinNum`), so this count is off by 7 and misses M1's coins (see `docs/engine/hud-ui.md`)
   (`frame_12/DoAction.as:9`).
 - `FluddArray[_root.Playinglevel][1|2|3] = true` set by Hover/Rocket/Turbo nozzle
   boxes (`DefineSprite_997_HoverFluddBox/frame_2/DoAction.as:1`,

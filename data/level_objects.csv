@@ -2712,7 +2712,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 8-16,BackGFX,5782,3,48,864,TriggerBox (#864),bomb3,32.3,-369.3,113.1,874.8,0.0,load,_visible=false,DefineSprite_5782_8-16BackGFX/frame_3/PlaceObject2_864_48
 8-16,BackGFX,5782,3,50,864,TriggerBox (#864),bomb4,-253.9,-254.6,113.1,874.8,0.0,load,_visible=false,DefineSprite_5782_8-16BackGFX/frame_3/PlaceObject2_864_50
 8-16,BackGFX,5782,3,52,864,TriggerBox (#864),bomb5,270.4,-254.6,113.1,874.8,0.0,load,_visible=false,DefineSprite_5782_8-16BackGFX/frame_3/PlaceObject2_864_52
-8-16,FrontGFX,5911,1,2,5910,~BowserGround,Bowser,129.55,23.0,100.0,100.0,0.0,load,difficulty=3,DefineSprite_5911_8-16FrontGFX/frame_1/PlaceObject2_5910_2
+8-16,FrontGFX,5911,1,2,5910,BowserBoss (#5910),Bowser,129.55,23.0,100.0,100.0,0.0,load,difficulty=3,DefineSprite_5911_8-16FrontGFX/frame_1/PlaceObject2_5910_2
 8-2,BackGFX,5352,1,62,5323,DoorWarp (#5323),,0.0,-48.0,100.0,100.0,0.0,load,doorplace=8-1-2,DefineSprite_5352_8-2BackGFX/frame_1/PlaceObject2_5323_62
 8-2,BackGFX,5352,1,67,5323,DoorWarp (#5323),,758.95,-145.0,50.0,50.0,0.0,load,doorplace=8-4,DefineSprite_5352_8-2BackGFX/frame_1/PlaceObject2_5323_67
 8-2,BackGFX,5352,1,72,5323,DoorWarp (#5323),,-812.95,-144.0,50.0,50.0,0.0,load,doorplace=8-3,DefineSprite_5352_8-2BackGFX/frame_1/PlaceObject2_5323_72
@@ -3287,7 +3287,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 8-E2-2,BackGFX,6405,3,29,864,TriggerBox (#864),bomb1,-335.0,-20.0,75.4,624.8,0.0,load,_visible=false,DefineSprite_6405_8-E2-2BackGFX/frame_3/PlaceObject2_864_29
 8-E2-2,BackGFX,6405,3,31,864,TriggerBox (#864),falloff,0.0,256.45,7850.2,428.0,0.0,load,_visible=false,DefineSprite_6405_8-E2-2BackGFX/frame_3/PlaceObject2_864_31
 8-E2-2,BackGFX,6405,110,1,2938,BowserKeyPickup (#2938),,0.0,-13.15,100.0,100.0,0.0,load,key=BowserKeyA,DefineSprite_6405_8-E2-2BackGFX/frame_110/PlaceObject2_2938_1
-8-E2-2,FrontGFX,6406,1,1,5910,~BowserGround,Bowser,174.55,1.5,100.0,100.0,0.0,load,difficulty=1,DefineSprite_6406_8-E2-2FrontGFX/frame_1/PlaceObject2_5910_1
+8-E2-2,FrontGFX,6406,1,1,5910,BowserBoss (#5910),Bowser,174.55,1.5,100.0,100.0,0.0,load,difficulty=1,DefineSprite_6406_8-E2-2FrontGFX/frame_1/PlaceObject2_5910_1
 8-E3-1,BackGFX,6351,1,6,1011,CodedSign,,776.6,5.05,100.0,100.0,0.0,load,picture=true; signmessage=turbo,DefineSprite_6351_8-E3-1BackGFX/frame_1/PlaceObject2_1011_CodedSign_6
 8-E3-1,BackGFX,6351,1,102,3429,KoopaCode,,317.45,29.0,100.0,100.0,0.0,load,,DefineSprite_6351_8-E3-1BackGFX/frame_1/PlaceObject2_3429_KoopaCode_102
 8-E3-1,BackGFX,6351,1,108,2259,CheepCheepCode,,1175.95,157.95,100.0,100.0,0.0,load,scale=1; hungry=false; chasespeed=0.3; idlespeed=2,DefineSprite_6351_8-E3-1BackGFX/frame_1/PlaceObject2_2259_CheepCheepCode_108
@@ -3516,7 +3516,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 8-E5-4,BackGFX,6478,3,29,864,TriggerBox (#864),bomb1,-395.0,-42.45,75.4,418.9,0.0,load,_visible=false,DefineSprite_6478_8-E5-4BackGFX/frame_3/PlaceObject2_864_29
 8-E5-4,BackGFX,6478,3,31,864,TriggerBox (#864),falloff,0.0,256.4,9737.0,428.0,0.0,load,_visible=false,DefineSprite_6478_8-E5-4BackGFX/frame_3/PlaceObject2_864_31
 8-E5-4,BackGFX,6478,110,1,2938,BowserKeyPickup (#2938),,-0.5,-13.55,100.0,100.0,0.0,load,key=BowserKeyB,DefineSprite_6478_8-E5-4BackGFX/frame_110/PlaceObject2_2938_1
-8-E5-4,FrontGFX,6479,1,1,5910,~BowserGround,Bowser,149.6,1.95,100.0,100.0,0.0,load,difficulty=2,DefineSprite_6479_8-E5-4FrontGFX/frame_1/PlaceObject2_5910_1
+8-E5-4,FrontGFX,6479,1,1,5910,BowserBoss (#5910),Bowser,149.6,1.95,100.0,100.0,0.0,load,difficulty=2,DefineSprite_6479_8-E5-4FrontGFX/frame_1/PlaceObject2_5910_1
 9-01,BackGFX,6495,1,2,3341,GreenCirclePlatform,,1937.0,-404.5,100.0,100.0,0.0,load,angle=180; distance=60; speed=4,DefineSprite_6495_9-01BackGFX/frame_1/PlaceObject3_3341_GreenCirclePlatform_2
 9-01,BackGFX,6495,1,12,3341,GreenCirclePlatform,,1154.9,-350.0,100.0,100.0,0.0,load,angle=0; speed=3,DefineSprite_6495_9-01BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_12
 9-01,BackGFX,6495,1,16,3502,TippingLog,,-320.0,136.1,100.0,100.0,0.0,load,scale=3,DefineSprite_6495_9-01BackGFX/frame_1/PlaceObject2_3502_TippingLog_16
@@ -4175,8 +4175,8 @@ BC-1,FrontGFX,6878,1,65,4658,SkeletonGoonieCode,,-181.95,5.8,100.0,100.0,0.0,loa
 BC-1,FrontGFX,6878,1,71,4658,SkeletonGoonieCode,,-323.85,253.9,100.0,100.0,0.0,load,_xscale=100,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_4658_SkeletonGoonieCode_71
 BC-1,FrontGFX,6878,1,77,4658,SkeletonGoonieCode,,-835.95,741.75,100.0,100.0,0.0,load,_xscale=100,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_4658_SkeletonGoonieCode_77
 BC-1,FrontGFX,6878,1,83,4658,SkeletonGoonieCode,,-1091.6,475.8,100.0,100.0,0.0,load,_xscale=100,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_4658_SkeletonGoonieCode_83
-BC-1,FrontGFX,6878,1,90,573,#573,,-896.25,719.3,61.5,562.4,-11.6,enterFrame,,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_573_90
-BC-1,FrontGFX,6878,1,924,573,#573,,301.7,492.35,61.5,562.1,-90.0,enterFrame,,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_573_924
+BC-1,FrontGFX,6878,1,90,573,HeatShimmer (#573),,-896.25,719.3,61.5,562.4,-11.6,enterFrame,,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_573_90
+BC-1,FrontGFX,6878,1,924,573,HeatShimmer (#573),,301.7,492.35,61.5,562.1,-90.0,enterFrame,,DefineSprite_6878_BC-1FrontGFX/frame_1/PlaceObject2_573_924
 BC-1,Platforms,6895,1,2,6882,#6882,,-65.4,184.4,100.0,100.0,0.0,enterFrame load,count=0; landedon=false,DefineSprite_6895_BC-1Platforms/frame_1/PlaceObject2_6882_2
 BC-1,Platforms,6895,1,4,6886,#6886,,-1306.9,546.8,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.4; fallspeed=0,DefineSprite_6895_BC-1Platforms/frame_1/PlaceObject2_6886_4
 BC-1,Platforms,6895,1,6,6022,#6022,,-391.9,287.9,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-2.5; fallspeed=0.1,DefineSprite_6895_BC-1Platforms/frame_1/PlaceObject2_6022_6
@@ -4216,7 +4216,7 @@ BC-2,BackGFX,6931,3,534,2307,CameraOffsetTrigger (#2307),,-1283.95,284.4,417.0,4
 BC-2,BackGFX,6931,3,536,864,TriggerBox (#864),,-647.75,138.45,766.5,4313.2,180.0,enterFrame load,_visible=false,DefineSprite_6931_BC-2BackGFX/frame_3/PlaceObject2_864_536
 BC-2,BackGFX,6931,3,538,2307,CameraOffsetTrigger (#2307),,-1235.3,95.45,694.3,313.3,0.0,load,t=Y; amount=-50; speed=10,DefineSprite_6931_BC-2BackGFX/frame_3/PlaceObject2_2307_538
 BC-2,BackGFX,6931,3,540,864,TriggerBox (#864),warp1,-2560.15,162.85,249.3,4646.0,0.0,load,_visible=false,DefineSprite_6931_BC-2BackGFX/frame_3/PlaceObject2_864_540
-BC-2,FrontGFX,6922,1,2,6908,#6908,fall1,-1144.1,239.75,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.1; fallspeed=1; started=false,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6908_2
+BC-2,FrontGFX,6922,1,2,6908,FallingDebrisArt (#6908),fall1,-1144.1,239.75,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.1; fallspeed=1; started=false,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6908_2
 BC-2,FrontGFX,6922,1,15,3544,FlameTowerClip,,-1966.4,324.95,100.0,112.5,0.0,load,OffWait=0; OnWait=endless; offstart=128,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_3544_FlameTowerClip_15
 BC-2,FrontGFX,6922,1,19,6910,#6910,fall2,-2295.4,539.85,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=0.3; fallspeed=1; started=false; xspeed=1.2,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6910_19
 BC-2,FrontGFX,6922,1,859,6913,#6913,,-297.1,72.0,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-2.5; fallspeed=0.6,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6913_859
@@ -4238,7 +4238,7 @@ BC-2,FrontGFX,6922,1,912,6919,#6919,,-680.75,-17.5,100.0,100.0,0.0,enterFrame lo
 BC-2,FrontGFX,6922,1,914,6917,#6917,,-704.5,563.3,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=0.7; fallspeed=-0.7,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6917_914
 BC-2,FrontGFX,6922,1,916,6915,#6915,,-693.75,-312.55,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=1; fallspeed=-0.7,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6915_916
 BC-2,FrontGFX,6922,1,918,6919,#6919,,-745.8,-469.9,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-1.7; fallspeed=-0.7,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_6919_918
-BC-2,FrontGFX,6922,1,922,573,#573,,234.85,236.05,61.5,562.1,-90.0,enterFrame,,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_573_922
+BC-2,FrontGFX,6922,1,922,573,HeatShimmer (#573),,234.85,236.05,61.5,562.1,-90.0,enterFrame,,DefineSprite_6922_BC-2FrontGFX/frame_1/PlaceObject2_573_922
 BC-2,Platforms,6927,1,2,6925,#6925,,-1109.25,241.75,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.1; fallspeed=1; started=false,DefineSprite_6927_BC-2Platforms/frame_1/PlaceObject2_6925_2
 BC-2,Platforms,6927,1,4,6910,#6910,,-2295.4,539.85,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=0.3; fallspeed=1; started=false; xspeed=1.2,DefineSprite_6927_BC-2Platforms/frame_1/PlaceObject2_6910_4
 BC-2,Platforms,6927,1,6,6913,#6913,,-297.1,72.0,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-2.5; fallspeed=0.6,DefineSprite_6927_BC-2Platforms/frame_1/PlaceObject2_6913_6
@@ -4313,7 +4313,7 @@ BC-3,FrontGFX,7004,1,935,3544,FlameTowerClip,,-2452.4,112.5,100.0,100.0,0.0,load
 BC-3,FrontGFX,7004,1,939,3544,FlameTowerClip,,-2252.4,112.5,100.0,100.0,0.0,load,OffWait=20; OnWait=20; offstart=40,DefineSprite_7004_BC-3FrontGFX/frame_1/PlaceObject2_3544_FlameTowerClip_939
 BC-3,FrontGFX,7004,1,943,3544,FlameTowerClip,,-2492.4,112.5,100.0,100.0,0.0,load,OffWait=20; OnWait=20; offstart=40,DefineSprite_7004_BC-3FrontGFX/frame_1/PlaceObject2_3544_FlameTowerClip_943
 BC-3,FrontGFX,7004,1,947,3544,FlameTowerClip,,-2292.4,112.5,100.0,100.0,0.0,load,OffWait=20; OnWait=20; offstart=0,DefineSprite_7004_BC-3FrontGFX/frame_1/PlaceObject2_3544_FlameTowerClip_947
-BC-3,FrontGFX,7004,1,988,573,#573,,234.85,236.05,61.5,562.1,-90.0,enterFrame,,DefineSprite_7004_BC-3FrontGFX/frame_1/PlaceObject2_573_988
+BC-3,FrontGFX,7004,1,988,573,HeatShimmer (#573),,234.85,236.05,61.5,562.1,-90.0,enterFrame,,DefineSprite_7004_BC-3FrontGFX/frame_1/PlaceObject2_573_988
 BC-3,Platforms,7010,1,6,6999,#6999,fall0,-1111.05,134.5,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.1; fallspeed=1; started=false,DefineSprite_7010_BC-3Platforms/frame_1/PlaceObject2_6999_6
 BC-3,Platforms,7010,1,8,7001,#7001,fall1,-1431.0,105.5,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.05; fallspeed=1; started=false,DefineSprite_7010_BC-3Platforms/frame_1/PlaceObject2_7001_8
 BC-3,Platforms,7010,1,10,7003,#7003,fall2,-2731.0,89.05,100.0,100.0,0.0,enterFrame load,count=0; landedon=false; speed=-0.05; fallspeed=1; started=false,DefineSprite_7010_BC-3Platforms/frame_1/PlaceObject2_7003_10

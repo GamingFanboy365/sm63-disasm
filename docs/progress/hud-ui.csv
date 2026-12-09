@@ -1,0 +1,131 @@
+script,status,subsystem,doc
+DefineSprite_825_Stats Clip/frame_2/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_85/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_94/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_111/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_113/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_15/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_20/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_35/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_45/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_55/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_65/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_75/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_85/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_114/frame_96/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_127/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_135/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_135/frame_400/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_141/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_142/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_142/frame_2/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_153/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_159/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_160/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_164/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_164/frame_22/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_169/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_169/frame_1/PlaceObject2_164_1/CLIPACTIONRECORD onClipEvent(load).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_179/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_250/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_263/frame_135/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_266/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_266/frame_6/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_418/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_573/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_614/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_1/PlaceObject2_275_6/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_1/PlaceObject2_275_8/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_2/PlaceObject2_275_6/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_3/PlaceObject3_275_10/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_4/PlaceObject3_275_14/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_5/PlaceObject3_275_18/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_6/PlaceObject3_275_22/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_637/frame_7/PlaceObject2_275_6/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_1009/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_820/frame_15/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_819/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_819/frame_3/PlaceObject3_694_29/CLIPACTIONRECORD onClipEvent(load).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_819/frame_4/PlaceObject2_780_34/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_652/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_656/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_660/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_666/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_686/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_686/frame_13/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_686/frame_7/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_686/frame_8/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_691/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_694/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_699/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_703/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_711/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_714/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_717/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_720/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_723/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_726/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_729/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_732/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_735/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_738/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_741/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_760/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_762/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_769/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_772/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_774/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_782/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_813/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_818/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_822/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7536_HighscoresScreen/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7536_HighscoresScreen/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7536_HighscoresScreen/frame_40/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7514/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7514/frame_68/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7514/frame_74/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7524/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7524/frame_159/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7535/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7556_SaveMessage/frame_15/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7543/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7543/frame_11/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7543/frame_2/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7543/frame_85/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7543/frame_95/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_6503_1upAnimation/frame_13/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_6503_1upAnimation/frame_40/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_6485_1UpBG/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7467_righttransition2/frame_18/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7470_righttransition/frame_16/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7470_righttransition/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7474_downtransition2/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7477_uptransition/frame_16/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7477_uptransition/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7481_uptransition2/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7484_downtransition/frame_15/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7484_downtransition/frame_16/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7487_lefttransition/frame_16/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7487_lefttransition/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7491_lefttransition2/frame_17/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7494_InvertWave/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7494_InvertWave/frame_100/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_31_trail/frame_6/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_47_redX/frame_2/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_7447/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_2144/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_2147/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9396/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9397/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9402/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9421/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9506/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9509/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9512/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9515/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9525/frame_1/DoAction.as,documented,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9542/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md
+DefineSprite_9544/frame_1/DoAction.as,identified,hud-ui,docs/engine/hud-ui.md

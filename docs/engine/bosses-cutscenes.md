@@ -291,7 +291,7 @@ robot moves away and advances BackGFX, FrontGFX and Platforms, so the fight is s
   until the count passes 192, plus a BlueCoin.
 - 5644 `atk2pre` leads into 5647 `atk2`, a flame: `MarioHit(1,90,0,±3,20,"none")` plus `Lava`
   (`DefineSprite_5647/frame_22/DoAction.as:11-15`).
-- 5653 `stomp`.
+- 5634 `stomp`; 5653 `hurt`, 5687 `hurt2` (frame labels 5, 9, 10 of sprite 5688).
 
 **Damage**
 - To Mario: blade or shell contact, `MarioHit(1,90,-5,±7,7)` (`frame_3/DoAction.as:286-301`).

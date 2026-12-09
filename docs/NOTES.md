@@ -158,6 +158,27 @@ so the per-subsystem byte totals in the README overlap slightly.
   nothing and is never jumped to. The review also resolved input note Q6: the `8-12-Warp` and
   `C-13-Warp` doors exist as InvisibleDoor parameters.
 
+### Session 3: level objects, HUD and course props
+
+- New notes: `docs/engine/level-objects.md` (collectibles, boxes, doors, launchers, platforms,
+  signs, triggers), `docs/engine/hud-ui.md` (Stats HUD, pause menu and star map, high-score
+  screen, wipes) and per-world course-prop notes in `docs/levels/notes/`.
+- About 180 curated names added to `data/sprite_names.csv` from those notes. When two
+  notes named a shared sprite differently, I chose after reading the code (e.g. 3437
+  `VanishCapReveal` / 4118 `MetalCapReveal`, 2430 `SlingPathNode`).
+- Checked against the code or tag stream by me:
+  - The 8-12 robot's `stomp` clip is 5634; 5653 is `hurt` (frame labels of sprite 5688).
+    `bosses-cutscenes.md` said 5653 and is fixed.
+  - The cap-reveal clips (3437, 4118) flicker instead of fading in: their `onEnterFrame`
+    sets `a = 100` and then `a = 0` on alternate frames while the cap is active.
+  - Mini-course star coins are placed with numbers 43–51, but MiniCourseSelect counts
+    `StarCoin[50..58]` (`frame_12/DoAction.as:9`), so the course-select count is off by 7.
+  - Placed BlueCoins do persist (`coindata`, BlueCoin frame 4).
+- Reported by the agents and recorded in the notes as found, not yet re-checked by me:
+  the 9-08 Goomba pipes never stop spawning; `_root.Stats.Pause` has no target, so two
+  save prompts' reset does nothing; the FLUDD tank bubbles read `WaterPercent` while the
+  engine writes `Waterpercent` (SWF 7+ is case-sensitive, so they never move).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
