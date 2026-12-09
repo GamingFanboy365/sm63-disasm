@@ -230,3 +230,12 @@ Freezes Mario (engine no longer called), puts `charClip` on `swim1` then `swim2`
 2-frame children. Ruffle 0.8.0: `charClip.frame` (#1144 on swim1, #1149 on swim2) is on frame 2
 both times, `_parent` is `charClip`, `_parent.yspeed` is `undefined`.
 
+## remove-and-undefined-x
+
+On three timeline-placed objects of 1-1's BackGFX (depths -15768 .. -15772). Ruffle 0.8.0 and the
+2023-07-16 nightly agree:
+- `this.removeMovieClip()` on a timeline object: ignored, the object is still there 3 frames later.
+- `swapDepths(positive)` then `removeMovieClip()`: removed.
+- `_X = undefined` and `_X = NaN` (set with `tellTarget`, as the object's own code would): ignored,
+  `_x` stays 501.1; `_X = 506.1` moves it.
+
