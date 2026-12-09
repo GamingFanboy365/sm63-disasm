@@ -286,10 +286,10 @@ In air the tilt decays: `_rotation = gf(_rotation, 3, 1.3)` (`:1192`). `_rotatio
 
 The dive sprites (§6.8) have their own, steeper slope code with real slope acceleration.
 
-Bug (hypothesis about impact): the refinement loops increment `count` and break at `count > 50`, but
-the reset is misspelt `coint = 0` (`src/as/frame_4/DoAction_2.as:17,29,61,73`). `count` is a `Char`
-variable never reset in scope, so after the first 50 total iterations each refinement loop runs at
-most once per call. The same `coint` typo exists in the dive sprite (`src/as/DefineSprite_1103/frame_1/DoAction.as:76`),
+Bug: the refinement loops increment `count` and break at `count > 50`, but the reset is misspelt
+`coint = 0` (`src/as/frame_4/DoAction_2.as:17,29,61,73`). `count` is a `Char` variable that is never
+initialised, so it is `NaN` (measured in Ruffle) and the cap never fires: the loops are uncapped,
+not limited to one step. The same `coint` typo exists in the dive sprite (`src/as/DefineSprite_1103/frame_1/DoAction.as:76`),
 where `count` is at least reset on frame 1 (`:4`; the SDive copy 1193 lacks that reset).
 
 ## 6. Moves and states
@@ -752,9 +752,10 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
 1. ~~**Handler order.**~~ **Resolved (Ruffle measurement, §2.3):** child state handlers run before
    the root engine handler. Run top speed is 10.0 px/f moved. Exact jump and spin arcs should be
    re-derived with this order.
-2. **`"Land"` vs `"land"`** (`:510`): as written, landing lag resets `doublejump` to 0. Since holding
-   Up at touchdown with `yspeed > 3` forces `land` (`:1055-1060`), double/triple jumps require
-   re-pressing Up just after touching down. Confirm in-game whether combos break when Up is held.
+2. ~~**`"Land"` vs `"land"`**~~ **Confirmed in Ruffle (ingame-probe player-1-1):** with Up held,
+   Mario jumps once, lands into `land`, `doublejump` drops to 0 two frames later and he does not
+   jump again while Up stays down. Tapping Up just after touchdown chains the double jump
+   (`doublejump = 2`, `yspeed = -12.5`). So combos need a fresh press (`:510`, `:1055-1060`).
 3. ~~**`!_root.Fluddpow == ""`**~~ **Resolved:** in SWF 8, `""` converts to `NaN`, so
    `false == ""` and `true == ""` are both `false` (measured in Ruffle: `Number("") -> NaN`,
    `false=="" -> false`, `0=="" -> false`). The test is always false, so the triple jump is
@@ -763,9 +764,15 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
 5. Sprites 1144/1149 (swim) read `_parent.yspeed`, i.e. `charClip.yspeed`, which is never set; they
    probably always show their frame 2 (hypothesis).
 6. Sprite 1103 line 26 feeds degrees to `Math.sin` (`groundrot`) - intended radians?
-7. Sprite 1466 calls `_root.KeyUp` (undefined): confirm the land-skip never triggers.
-8. `CharRotationCode` `count`/`coint` typo: confirm `Char.count` is never reset elsewhere and measure
-   the effect on slope tracking.
+7. ~~Sprite 1466 calls `_root.KeyUp`~~ **Confirmed from the code:** no script defines
+   `_root.KeyUp` (the wrapper is `KeyUP`; identifiers are case-sensitive in SWF 7+; the only
+   `onKeyUp` is a key listener in #9384). Calling an undefined function returns `undefined`, so the
+   land-skip in #1466 (and its Luigi copy #1895) never triggers.
+8. ~~`CharRotationCode` `count`/`coint` typo~~ **Measured in Ruffle (player-1-1):** `Char.count` is
+   `NaN` from the first frame (`count` is never initialised on the fresh Char clip, and
+   `undefined++` is `NaN` in SWF 8). `NaN > 50` is false, so the 50-step cap never applies and the
+   refinement loops run until their own conditions stop them. Slope tracking is therefore not
+   degraded; the cap is simply dead.
 9. Unused content: nozzle `"S"` frames and drain rule, unlabeled spin frames 30/43/56, `Shell`,
    `waterBounce1/2`, `hurt` flag, `Faint` frames 2-30. Are any reachable from other subsystems (e.g.
    the level designer)?

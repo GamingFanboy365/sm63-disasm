@@ -203,3 +203,15 @@ t=1250 Front f1  pipes=0  goombas=7   no more spawns
 So the pipes do stop: not by their own `BackGFX._currentframe >= 6` test, which 9-08 never
 meets, but because the Shine clip removes them.
 
+## player-1-1 (Char.count, held Up)
+
+Starts 1-1 at (0,0), replaces the key wrappers: hold Right (t=100-299), Right + Up held
+(t=300-499), Right + Up tapped for 2 ticks every 24 (t=500-699). Ruffle 0.8.0:
+- `Char.count` is `NaN` (type number) from the first frame: the slope code's 50-step cap is dead.
+- Up held: jump at t=301 (`doublejump 1`), touchdown t=339 into `land`, `doublejump 0` at t=341,
+  no further jump while Up stays held.
+- Up tapped: t=505 jump (`doublejump 1`), touchdown t=529, tap at t=530 gives `doublejump 2`,
+  `yspeed -12.5` (the double jump).
+Mario is hurt now and then near this spawn point (an improvised one, not the course's start); it
+does not affect these readings.
+
