@@ -18,10 +18,10 @@ Method:
   `DefineSprite_1707` and `DefineSprite_2072` have 39 scripts each. All 39 pairs are
   byte-identical, but 1707 is 3 frames longer from frame 160 on (§3.2).
 
-All paths are relative to `src/as/`. "pause-aware loop" means the 11-line handler
+Citations give full paths. Script references in the stub tables (§5) are written as `DefineSprite_N/frame_F`, relative to `src/as/`. "pause-aware loop" means the 11-line handler
 `onEnterFrame = function(){ if(_root.PauseGame == false) play(); else stop(); }`, for example
-`DefineSprite_1465/frame_1/DoAction.as:1-11`. "pause+playpause-aware loop" is the same handler
-that also stops while `_root.playpause` is set (`DefineSprite_3288/frame_1/DoAction.as:1-11`).
+`src/as/DefineSprite_1465/frame_1/DoAction.as:1-11`. "pause+playpause-aware loop" is the same handler
+that also stops while `_root.playpause` is set (`src/as/DefineSprite_3288/frame_1/DoAction.as:1-11`).
 
 Related notes: [player.md](player.md), [luigi.md](luigi.md),
 [level-objects.md](level-objects.md), [hud-ui.md](hud-ui.md),
@@ -39,7 +39,7 @@ Related notes: [player.md](player.md), [luigi.md](luigi.md),
 `StartChar` attaches four background clips by linkage name: `_root[id+"FarBackground"]`
 (fixed sky), `…Background` (1/10 parallax), `…MidBackground` (1/5) and `…CloseBackground` (1/2)
 ([input-flow-audio.md §3.1](input-flow-audio.md)). The per-course names are assigned in
-`frame_3/DoAction_2.as`. `data/sprite_graph.csv` lists the clips below as "placed by #7286". 7286
+`src/as/frame_3/DoAction_2.as`. `data/sprite_graph.csv` lists the clips below as "placed by #7286". 7286
 is the linkage holder, whose frame 107 is labelled `linkage`; the clips are really attached by
 name.
 
@@ -51,26 +51,26 @@ settings.
 
 | Sprite | Linkage | Used as | Frames chosen | Art (renders) | Evidence |
 |---|---|---|---|---|---|
-| 3572 | `1-FarBG` | FarBackground of 1-1…1-4, 9-02, 9-05, 9-07, M2-1, M2-2 | HIGH → f1, MEDIUM → f2, else f3 | ocean, sky and clouds; f3 is a smaller copy. f4 (plain blue) is never selected | `DefineSprite_3572_1-FarBG/frame_1/DoAction.as:1-15` |
-| 4136 | `3-BG` | Background of 3-1…3-8, 9-03, 9-03-D, 9-03-2, 9-10, 9-10-2 | same code | cave lattice; f3 is empty | `DefineSprite_4136_3-BG/frame_1/DoAction.as:1-15` |
-| 4140 | `3-farBG` | FarBackground of 3-1…3-7, 9-03 family, 9-10 family | same code | cave scene; f3 is a flat dark fill | `DefineSprite_4140_3-farBG/frame_1/DoAction.as:1-15` |
-| 2175 | `CastleColoredBG` | Background of most castle rooms (C-2-2, C-4, C-7, C-10, C-11, C-O, 8-E1-1, …) | LOW → f2 (empty), else f1 | green hills `GrassandHillsBG` (2174), star-tinted (§1.2) | `DefineSprite_2175_CastleColoredBG/frame_1/DoAction.as:1-11` |
-| 2457 | `CastleColoredBGHigh` | Background of C-1 only | identical to 2175 | same hills | `DefineSprite_2457_CastleColoredBGHigh/frame_1/DoAction.as:1-11` |
-| 2169 | `CastleColoredFarBG` | FarBackground of the castle rooms | LOW → f3, MEDIUM → f2, else f1 | cloud sky, star-tinted (§1.2) | `DefineSprite_2169_CastleColoredFarBG/frame_1/DoAction.as:26-37` |
-| 3950 | child `bg` of `2-1MidBG` (3951) | MidBackground of 2-1 and 2-3 | HIGH → f2, MEDIUM → f3, else f4 (empty) | snowy hills; f2 adds a snowman (3948) | `DefineSprite_3950/frame_1/DoAction.as:1-15` |
-| 4451 | — | BackGFX of 4-7, 8-1, 8-E2-1, M3-1; inside 7164 (M3-1/M3-2 CloseBG) | `_root._quality` HIGH or BEST → f1, else f2 | lattice girder; f2 has fewer struts | `DefineSprite_4451/frame_1/DoAction.as:1-11` |
+| 3572 | `1-FarBG` | FarBackground of 1-1…1-4, 9-02, 9-05, 9-07, M2-1, M2-2 | HIGH → f1, MEDIUM → f2, else f3 | ocean, sky and clouds; f3 is a smaller copy. f4 (plain blue) is never selected | `src/as/DefineSprite_3572_1-FarBG/frame_1/DoAction.as:1-15` |
+| 4136 | `3-BG` | Background of 3-1…3-8, 9-03, 9-03-D, 9-03-2, 9-10, 9-10-2 | same code | cave lattice; f3 is empty | `src/as/DefineSprite_4136_3-BG/frame_1/DoAction.as:1-15` |
+| 4140 | `3-farBG` | FarBackground of 3-1…3-7, 9-03 family, 9-10 family | same code | cave scene; f3 is a flat dark fill | `src/as/DefineSprite_4140_3-farBG/frame_1/DoAction.as:1-15` |
+| 2175 | `CastleColoredBG` | Background of most castle rooms (C-2-2, C-4, C-7, C-10, C-11, C-O, 8-E1-1, …) | LOW → f2 (empty), else f1 | green hills `GrassandHillsBG` (2174), star-tinted (§1.2) | `src/as/DefineSprite_2175_CastleColoredBG/frame_1/DoAction.as:1-11` |
+| 2457 | `CastleColoredBGHigh` | Background of C-1 only | identical to 2175 | same hills | `src/as/DefineSprite_2457_CastleColoredBGHigh/frame_1/DoAction.as:1-11` |
+| 2169 | `CastleColoredFarBG` | FarBackground of the castle rooms | LOW → f3, MEDIUM → f2, else f1 | cloud sky, star-tinted (§1.2) | `src/as/DefineSprite_2169_CastleColoredFarBG/frame_1/DoAction.as:26-37` |
+| 3950 | child `bg` of `2-1MidBG` (3951) | MidBackground of 2-1 and 2-3 | HIGH → f2, MEDIUM → f3, else f4 (empty) | snowy hills; f2 adds a snowman (3948) | `src/as/DefineSprite_3950/frame_1/DoAction.as:1-15` |
+| 4451 | — | BackGFX of 4-7, 8-1, 8-E2-1, M3-1; inside 7164 (M3-1/M3-2 CloseBG) | `_root._quality` HIGH or BEST → f1, else f2 | lattice girder; f2 has fewer struts | `src/as/DefineSprite_4451/frame_1/DoAction.as:1-11` |
 
 Notes:
 
 * 2175 and 2457 differ only in the linkage name. Their scripts are byte-identical, and so are the
-  clip events on the hills (`…/PlaceObject2_2174_GrassandHillsBG_1/…`).
+  clip events on the hills (`src/as/DefineSprite_2175_CastleColoredBG/frame_1/PlaceObject2_2174_GrassandHillsBG_1/CLIPACTIONRECORD onClipEvent(load).as`, `src/as/DefineSprite_2175_CastleColoredBG/frame_1/PlaceObject2_2174_GrassandHillsBG_1/CLIPACTIONRECORD onClipEvent(enterFrame).as`; 2457 has the same pair).
 * 4451 reads the Flash render quality `_root._quality`, not `BGquality`. So its detail follows
   the automatic quality system ([hud-ui.md §9](hud-ui.md)) rather than the background option.
 * **3950 in 2-3.** Frame 2 runs `if(_root.playingcourse == "2-3") { snowman.gotoAndStop(2); this._xscale = -50; }`
-  (`DefineSprite_3950/frame_2/DoAction.as:1-5`). This mirrors the hills and hides the snowman
+  (`src/as/DefineSprite_3950/frame_2/DoAction.as:1-5`). This mirrors the hills and hides the snowman
   (3948 f2 is empty). `playingcourse` is set by `StartChar` before the layers are attached
-  (`frame_3/DoAction.as:3`). The snowman also checks for itself: `if(_parent._xscale == -50) gotoAndStop(2)`
-  (`DefineSprite_3948/frame_1/DoAction.as:1-5`). However, the frame-2 script only runs when the
+  (`src/as/frame_3/DoAction.as:3`). The snowman also checks for itself: `if(_parent._xscale == -50) gotoAndStop(2)`
+  (`src/as/DefineSprite_3948/frame_1/DoAction.as:1-5`). However, the frame-2 script only runs when the
   quality is HIGH (`gotoAndStop(2)`). On MEDIUM, `gotoAndStop(3)` from frame 1 skips frame 2's
   actions, but the snowman (placed on f2 and removed on f4) is still on the display list. So on
   MEDIUM, 2-3 shows the unmirrored 2-1 hills **with** the snowman (bug B5).
@@ -88,11 +88,11 @@ The castle backgrounds and the distant castle use the castle-tint formula descri
 
 | Sprite | Where | Evidence |
 |---|---|---|
-| 2169 `CastleColoredFarBG` | whole clip | `DefineSprite_2169_CastleColoredFarBG/frame_1/DoAction.as:1-25` |
-| 2175 / 2457, hills instance 2174 | load event uses a different formula: red `100 − (c2/2 + max(c2−50,0)) − c2/5`, green = blue = `color` (c2 = `|100−color|`). That is 22.5 % red and 25 % green/blue at 0 stars. From the next frame on, the enterFrame event replaces it with the standard formula. The load-time tint is therefore only visible on the first frame (hypothesis), the same pattern as `CastleBackGFX` f1 in layer-scripts §9 | `…/PlaceObject2_2174_GrassandHillsBG_1/CLIPACTIONRECORD onClipEvent(load).as:2-7`, `…onClipEvent(enterFrame).as:2-18` |
-| 833 | Peach's Castle on the horizon of `8-E1-2-2CloseBG` (844), at (191.5, −228.5) | `DefineSprite_833/frame_1/DoAction.as:1-26` |
+| 2169 `CastleColoredFarBG` | whole clip | `src/as/DefineSprite_2169_CastleColoredFarBG/frame_1/DoAction.as:1-25` |
+| 2175 / 2457, hills instance 2174 | load event uses a different formula: red `100 − (c2/2 + max(c2−50,0)) − c2/5`, green = blue = `color` (c2 = `|100−color|`). That is 22.5 % red and 25 % green/blue at 0 stars. From the next frame on, the enterFrame event replaces it with the standard formula. The load-time tint is therefore only visible on the first frame (hypothesis), the same pattern as `CastleBackGFX` f1 in layer-scripts §9 | `src/as/DefineSprite_2175_CastleColoredBG/frame_1/PlaceObject2_2174_GrassandHillsBG_1/CLIPACTIONRECORD onClipEvent(load).as:2-7`, `src/as/DefineSprite_2175_CastleColoredBG/frame_1/PlaceObject2_2174_GrassandHillsBG_1/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-18` |
+| 833 | Peach's Castle on the horizon of `8-E1-2-2CloseBG` (844), at (191.5, −228.5) | `src/as/DefineSprite_833/frame_1/DoAction.as:1-26` |
 
-844 is the CloseBackground of 8-E1-2-2 and 8-E3-2 (`frame_3/DoAction_2.as`). The Intro cutscene
+844 is the CloseBackground of 8-E1-2-2 and 8-E3-2 (`src/as/frame_3/DoAction_2.as`). The Intro cutscene
 9773 also places it, on frames 546 and 697 (display list). So the distant castle, like the
 grounds, looks grey until stars are collected.
 
@@ -101,20 +101,20 @@ grounds, looks grey until stars are collected.
 * **`K-1FarBG` (3276), altitude sky.** It is 300 frames long and goes from a blue sky (f1) to a
   red sunset (f300). Every frame it shows frame `round(−(Char._y − BackGFX._y)/4)`, clamped to
   1..300. One frame of sky equals 4 px of height above the BackGFX origin, so the sky reddens as
-  Mario climbs (`DefineSprite_3276_K-1FarBG/frame_1/DoAction.as:1-8`).
+  Mario climbs (`src/as/DefineSprite_3276_K-1FarBG/frame_1/DoAction.as:1-8`).
 * **`C-13FarBG` (3236) and `C-13BG` (3247), the endless-staircase exit.**
-  * Both stop on frame 1 (`DefineSprite_3236_C-13FarBG/frame_1/DoAction.as:1`,
-    `DefineSprite_3247_C-13BG/frame_1/DoAction.as:1`).
+  * Both stop on frame 1 (`src/as/DefineSprite_3236_C-13FarBG/frame_1/DoAction.as:1`,
+    `src/as/DefineSprite_3247_C-13BG/frame_1/DoAction.as:1`).
   * The C-13 SlingStar track 3251 plays `BGCourse.BG` (3247)
     ([worlds-1-7-castle-mini.md, 3251](../levels/notes/worlds-1-7-castle-mini.md)). 3247 is a
     volcano-fortress silhouette. On f160 it erupts: it plays the far sky 3236
-    (`frame_160/DoAction.as:1`), where pillars sink over 105 frames and then stop
-    (`DefineSprite_3236_C-13FarBG/frame_105/DoAction.as:1`).
+    (`src/as/DefineSprite_3247_C-13BG/frame_160/DoAction.as:1`), where pillars sink over 105 frames and then stop
+    (`src/as/DefineSprite_3236_C-13FarBG/frame_105/DoAction.as:1`).
   * At the same time it starts `"VolcanoErupting"` (9 loops) at volume 0 and raises it by 1 per
-    frame up to 75 (`frame_160/DoAction_2.as:1-13`).
+    frame up to 75 (`src/as/DefineSprite_3247_C-13BG/frame_160/DoAction_2.as:1-13`).
   * f261 lowers the volume by 5 per frame. That takes 15 frames, exactly the gap to f276
-    (`frame_261/DoAction.as:1-5`).
-  * f266 attaches the `downtransition` wipe (`frame_266/DoAction.as:1`).
+    (`src/as/DefineSprite_3247_C-13BG/frame_261/DoAction.as:1-5`).
+  * f266 attaches the `downtransition` wipe (`src/as/DefineSprite_3247_C-13BG/frame_266/DoAction.as:1`).
   * f276 stops the sound and loads 8-1. That script is already documented
     ([input-flow-audio.md §5](input-flow-audio.md)).
   * 3247 also places Mario's SlingStar pose 1498 (display list), so Mario is shown flying across
@@ -123,20 +123,20 @@ grounds, looks grey until stars are collected.
   (frame 1) two flying-book clips `m1`/`m2` (sprite 4545: five book covers and a Boo) cross the
   screen.
   * `m1` moves +3 px/f and `m2` −3 px/f. Each wraps at ±320 to ∓330 and picks a random
-    frame 1–6 (`DefineSprite_4546_4-11BG/frame_1/DoAction.as:1-27`).
+    frame 1–6 (`src/as/DefineSprite_4546_4-11BG/frame_1/DoAction.as:1-27`).
   * Both instances also carry `onClipEvent(enterFrame){ _rotation += 2; }`
-    (`…/PlaceObject2_4545_2/…`, `…/PlaceObject2_4545_7/…`).
+    (`src/as/DefineSprite_4546_4-11BG/frame_1/PlaceObject2_4545_2/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`, `src/as/DefineSprite_4546_4-11BG/frame_1/PlaceObject2_4545_7/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`).
   * The script adds 3° to `m1` on line 9 and subtracts 3° from `m1` again on line 16.
     Line 16 should clearly be `m2` (bug B2). The net effect is that both books spin +2°/f in the
     same direction.
   * On LOW it shows frame 2: a static picture.
 * **`5-3MidBG` (4733).** A 1-frame MidBackground. A small wheel (4708, at 21 % scale) turns
   +0.7°/f while neither `PauseGame` nor `playpause` is set
-  (`DefineSprite_4733_5-3MidBG/frame_1/PlaceObject2_4708_6/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-5`).
+  (`src/as/DefineSprite_4733_5-3MidBG/frame_1/PlaceObject2_4708_6/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-5`).
 * **`8-E1-2-2CloseBG` (844).** It holds the distant castle 833 and a `WaterSurface` (#827,
   [level-objects.md §7](level-objects.md)) with `WaterLength = 210`, `polygons = 13` and
   `graphics = true` (Mario makes no splashes)
-  (`DefineSprite_844_8-E1-2-2CloseBG/frame_1/PlaceObject2_827_1/CLIPACTIONRECORD onClipEvent(load).as:2-4`).
+  (`src/as/DefineSprite_844_8-E1-2-2CloseBG/frame_1/PlaceObject2_827_1/CLIPACTIONRECORD onClipEvent(load).as:2-4`).
   This is a decorative water strip in the half-speed parallax layer.
 
 ---
@@ -147,21 +147,21 @@ grounds, looks grey until stars are collected.
 
 | Sprite | What it is (art from renders) | Script | Placed by |
 |---|---|---|---|
-| 3628 | cloud, 3 shapes | `gotoAndStop(random(3)+1)`, a random cloud shape (`DefineSprite_3628/frame_1/DoAction.as:1`; the same code as HUD bubble 141) | 3629 (9 copies), the `DecoLoop*`/`DecoRandomScale*` sprites 4959/5002/5083/5084, 9-04 FrontGFX (11 copies), 6604 |
-| 3629 `DecoLoopPaused` | a 120-frame tween of 3628 clouds drifting | pause-aware loop (`DefineSprite_3629/frame_1/DoAction.as:1-11`) | 1-3 FrontGFX. This answers the "art is not known" in [worlds-1-7 F10](../levels/notes/worlds-1-7-castle-mini.md): it is a cloud drift |
-| 3742 `KingBobombIdleAnim` | King Bob-omb sub-clip | pause-aware loop (`DefineSprite_3742/frame_1/DoAction.as:1-11`) | 3912 ([worlds-1-7 F10](../levels/notes/worlds-1-7-castle-mini.md)) |
-| 3723 `KingBobombAntiMirror` | counter-mirror inside every King Bob-omb pose | `_xscale = −_parent._parent._parent._xscale` (`DefineSprite_3723/frame_1/DoAction.as:1`) | King Bob-omb anims ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)) |
-| 4184 `DecoIntroLoop` | 271-frame track carrying the rolling ball 3707 (3-2) | pause+playpause-aware loop (`frame_1/DoAction.as:1-11`); f271 jumps to label `repeat` (22) and plays (`frame_271/DoAction.as:1-2`) | 3-2 BackGFX |
+| 3628 | cloud, 3 shapes | `gotoAndStop(random(3)+1)`, a random cloud shape (`src/as/DefineSprite_3628/frame_1/DoAction.as:1`; the same code as HUD bubble 141) | 3629 (9 copies), the `DecoLoop*`/`DecoRandomScale*` sprites 4959/5002/5083/5084, 9-04 FrontGFX (11 copies), 6604 |
+| 3629 `DecoLoopPaused` | a 120-frame tween of 3628 clouds drifting | pause-aware loop (`src/as/DefineSprite_3629/frame_1/DoAction.as:1-11`) | 1-3 FrontGFX. This answers the "art is not known" in [worlds-1-7 F10](../levels/notes/worlds-1-7-castle-mini.md): it is a cloud drift |
+| 3742 `KingBobombIdleAnim` | King Bob-omb sub-clip | pause-aware loop (`src/as/DefineSprite_3742/frame_1/DoAction.as:1-11`) | 3912 ([worlds-1-7 F10](../levels/notes/worlds-1-7-castle-mini.md)) |
+| 3723 `KingBobombAntiMirror` | counter-mirror inside every King Bob-omb pose | `_xscale = −_parent._parent._parent._xscale` (`src/as/DefineSprite_3723/frame_1/DoAction.as:1`) | King Bob-omb anims ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)) |
+| 4184 `DecoIntroLoop` | 271-frame track carrying the rolling ball 3707 (3-2) | pause+playpause-aware loop (`src/as/DefineSprite_4184/frame_1/DoAction.as:1-11`); f271 jumps to label `repeat` (22) and plays (`src/as/DefineSprite_4184/frame_271/DoAction.as:1-2`) | 3-2 BackGFX |
 | 2417 | Gold/Bullet Bill mouth chomp, 16 frames | f16: `gotoAndStop("repeat"); play();` gives a 2–16 loop. Label `repeat` = f2 (`data/frame_labels.csv`) | `GoldBill` (2418) and LD copy 8763, as `clip` ([level-objects.md §5.3](level-objects.md)) |
-| 2203 | pair of sparkles 2201 | `onClipEvent(load){ gotoAndPlay(random(8)+1); }` on both (`DefineSprite_2203/frame_1/PlaceObject2_2201_17/…:2`, `…_19/…:2`) | `CastleTwinkleGroup` 2223; title backdrop 9303 |
-| 2226 `CastleTwinkleField` | f1: twinkle group 2223; f2: five sparkles | f1 `gotoAndStop(1)` (`DefineSprite_2226/frame_1/DoAction.as:1`); the five f2 sparkles have the same random-phase load event (`frame_2/PlaceObject2_2201_{2,4,6,8,10}/…:2`) | Castle BackGFX, depth 12, **unnamed and without clip events** (display list). Nothing can move it to f2, so the five sparkles never appear. This answers open question 2 of the worlds note: f2 is dead |
-| 2222 `CastleStarGlow` | star glow, 3 quality frames | [worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md) | see open question 1 of that note, answered here: `s` (sprite 275) is placed only on **f2** at depth 10, and stays on the display list on f3. So the f1 `s.swapDepths(0); s.removeMovieClip()` (`DefineSprite_2222/frame_1/DoAction.as:28-29`) runs while `s` does not exist yet and does nothing. On MEDIUM the glow `s` grows and spins as described. On HIGH `s` is still shown, at its authored size and not animated. `st` exists only on f3, so its scaling only takes effect on HIGH |
-| 277 | Shine Sprite icon with two glints (275) | both glints `_rotation += 1` per frame (`DefineSprite_277/frame_1/PlaceObject2_275_1/…:2`, `…_275_3/…:2`) | `PictureClip` pages (f3, 7, 10, 12, 14) at 50 %; `HeldItemIcon` 1646 f9 |
-| 573 `HeatShimmer` | vertical "breathing" | already in [hud-ui.md §7.3](hud-ui.md) (`DefineSprite_573/frame_1/DoAction.as:1-9`) | lava/desert FrontGFX layers, PictureClip `metal` page |
-| 3651 | `SilverStar` art (star 234 plus a light ray `light`) | HIGH → f1 and `light._rotation += 3`; MEDIUM → f2; LOW → f3 (`DefineSprite_3651/frame_1/DoAction.as:1-17`). `light` also has its own `+2°/f` event (`frame_1/PlaceObject3_275_1/…:2`), so it turns 5°/f on HIGH. Frame 2 removes `light` (display list), so the MEDIUM branch's `light._rotation += 3` (line 10) acts on nothing | `SilverStar` 3669 ([level-objects.md §2.4](level-objects.md)) |
-| 2886 | glow behind the Shine Orb in C-4 (named `s`), children `b`, `c` (275) | `b._rotation −= 3; c._rotation += 1.1` per frame (`DefineSprite_2886/frame_1/DoAction.as:1-5`) | C-4 BackGFX (`s`); Intro2 cutscenes 9773/10014 |
-| 2901 | front glow of the Orb (named `s`) | `c += 0.8°`, `d −= 0.8°` per frame (`DefineSprite_2901/frame_1/DoAction.as:1-5`) | C-4 FrontGFX f2 (`s`), 10014 |
-| 4200 | small rock piles (3-2 BackGFX art) | f1 `stop()`, and `nextFrame()` (f2 is empty) when `_root.Starnum >= 3` (`DefineSprite_4200/frame_1/DoAction.as:1-5`) | 3-2 BackGFX at (716, 2124); title child 9334. It is the art twin of `StarnumTerrainSwitch` 4208 ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)): for stars 3–5 the rocks and their collision are gone |
+| 2203 | pair of sparkles 2201 | `onClipEvent(load){ gotoAndPlay(random(8)+1); }` on both (`src/as/DefineSprite_2203/frame_1/PlaceObject2_2201_17/CLIPACTIONRECORD onClipEvent(load).as:2`, `src/as/DefineSprite_2203/frame_1/PlaceObject2_2201_19/CLIPACTIONRECORD onClipEvent(load).as:2`) | `CastleTwinkleGroup` 2223; title backdrop 9303 |
+| 2226 `CastleTwinkleField` | f1: twinkle group 2223; f2: five sparkles | f1 `gotoAndStop(1)` (`src/as/DefineSprite_2226/frame_1/DoAction.as:1`); the five f2 sparkles have the same random-phase load event (`src/as/DefineSprite_2226/frame_2/PlaceObject2_2201_2/CLIPACTIONRECORD onClipEvent(load).as:2`, likewise `_4`, `_6`, `_8`, `_10`) | Castle BackGFX, depth 12, **unnamed and without clip events** (display list). Nothing can move it to f2, so the five sparkles never appear. This answers open question 2 of the worlds note: f2 is dead |
+| 2222 `CastleStarGlow` | star glow, 3 quality frames | [worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md) | see open question 1 of that note, answered here: `s` (sprite 275) is placed only on **f2** at depth 10, and stays on the display list on f3. So the f1 `s.swapDepths(0); s.removeMovieClip()` (`src/as/DefineSprite_2222/frame_1/DoAction.as:28-29`) runs while `s` does not exist yet and does nothing. On MEDIUM the glow `s` grows and spins as described. On HIGH `s` is still shown, at its authored size and not animated. `st` exists only on f3, so its scaling only takes effect on HIGH |
+| 277 | Shine Sprite icon with two glints (275) | both glints `_rotation += 1` per frame (`src/as/DefineSprite_277/frame_1/PlaceObject2_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`, `src/as/DefineSprite_277/frame_1/PlaceObject2_275_3/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`) | `PictureClip` pages (f3, 7, 10, 12, 14) at 50 %; `HeldItemIcon` 1646 f9 |
+| 573 `HeatShimmer` | vertical "breathing" | already in [hud-ui.md §7.3](hud-ui.md) (`src/as/DefineSprite_573/frame_1/DoAction.as:1-9`) | lava/desert FrontGFX layers, PictureClip `metal` page |
+| 3651 | `SilverStar` art (star 234 plus a light ray `light`) | HIGH → f1 and `light._rotation += 3`; MEDIUM → f2; LOW → f3 (`src/as/DefineSprite_3651/frame_1/DoAction.as:1-17`). `light` also has its own `+2°/f` event (`src/as/DefineSprite_3651/frame_1/PlaceObject3_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`), so it turns 5°/f on HIGH. Frame 2 removes `light` (display list), so the MEDIUM branch's `light._rotation += 3` (line 10) acts on nothing | `SilverStar` 3669 ([level-objects.md §2.4](level-objects.md)) |
+| 2886 | glow behind the Shine Orb in C-4 (named `s`), children `b`, `c` (275) | `b._rotation −= 3; c._rotation += 1.1` per frame (`src/as/DefineSprite_2886/frame_1/DoAction.as:1-5`) | C-4 BackGFX (`s`); Intro2 cutscenes 9773/10014 |
+| 2901 | front glow of the Orb (named `s`) | `c += 0.8°`, `d −= 0.8°` per frame (`src/as/DefineSprite_2901/frame_1/DoAction.as:1-5`) | C-4 FrontGFX f2 (`s`), 10014 |
+| 4200 | small rock piles (3-2 BackGFX art) | f1 `stop()`, and `nextFrame()` (f2 is empty) when `_root.Starnum >= 3` (`src/as/DefineSprite_4200/frame_1/DoAction.as:1-5`) | 3-2 BackGFX at (716, 2124); title child 9334. It is the art twin of `StarnumTerrainSwitch` 4208 ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)): for stars 3–5 the rocks and their collision are gone |
 | 3948 | snowman | see §1.1 | 3950 |
 
 The 2886/2901 glows are faded by the C-4 layer scripts and by Mario's `returnstar` animation
@@ -171,9 +171,9 @@ The 2886/2901 glows are faded by the C-4 layer scripts and by Mario's `returnsta
 
 * **Setup.** An invisible marker (art 2280). Frame 1 sets `_visible = false` and the defaults
   `sound = "waterfall"`, `range = 0.15`, `maxvolume = 100`
-  (`DefineSprite_2281/frame_1/DoAction.as:1-14`).
+  (`src/as/DefineSprite_2281/frame_1/DoAction.as:1-14`).
 * **Loop.** Frame 3 does nothing during the credits (`CreditsQuiet`). Otherwise it installs a
-  per-frame loop (`frame_3/DoAction.as:1-49`):
+  per-frame loop (`src/as/DefineSprite_2281/frame_3/DoAction.as:1-49`):
   * `d = dist(camera, emitter) · range`, clamped to `[100 − maxvolume, 100]`; the volume is
     `100 − d`, i.e. `max(0, 100 − dist·range)` capped at `maxvolume`, then multiplied by
     `MarioVolume/100`.
@@ -195,23 +195,23 @@ The 2886/2901 glows are faded by the C-4 layer scripts and by Mario's `returnsta
 | 8-11 BackGFX d6 | `"Wind Repeat"`, `maxvolume = 80`, `range = 0.02` |
 
 The load scripts are cited as
-`DefineSprite_<layer>/frame_1/PlaceObject2_2281_<depth>/CLIPACTIONRECORD onClipEvent(load).as`.
+`src/as/DefineSprite_<layer>/frame_1/PlaceObject2_2281_<depth>/CLIPACTIONRECORD onClipEvent(load).as`.
 
 ### 2.3 Particles and splashes
 
 | Sprite | Linkage | Spawned by | Behaviour | Evidence |
 |---|---|---|---|---|
-| 2615 | `WaterBubble` | engine, each breath tick under water, into FrontGFX (`frame_4/DoAction.as:851`) | rises 3 px/f; removes itself on f40 | `DefineSprite_2615_WaterBubble/frame_1/DoAction.as:1-4`, `frame_40/DoAction.as:1` |
-| 2605 / 2613 | `Run-Splash1` / `Run-Splash2` | engine, `Run-Splash(random(2)+1)` while running on water, `\|xspeed\|/7 + random(2)` per frame (`frame_4/DoAction.as:802-806`); 2613 is also placed inside both water bottles | droplet bursts, 18 / 8 frames; `stop(); removeMovieClip(this)` on the last frame | `DefineSprite_2605_Run-Splash1/frame_18/DoAction.as:1-2`, `DefineSprite_2613_Run-Splash2/frame_8/DoAction.as:1-2` |
-| 2635 | `Med-Splash` | engine on water entry with `yspeed > 7` and on a water bounce (`frame_4/DoAction.as:284`, `:1017`); also placed on `WaterBottle` f4 | 21 frames, in two parts: f1–9 a small ring of droplets, f11–20 a tall splash column. f10 does `removeMovieClip(this); stop()`, so f11–21 and the second identical f21 script never run (bug B4). Its f1 script is empty | `DefineSprite_2635_Med-Splash/frame_1/DoAction.as:1`, `frame_10/DoAction.as:1-2`, `frame_21/DoAction.as:1-2` |
-| 4689 | `LavaBubble` | `LavaBubbleEmitter` 4690 ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)), passing `speed` and `Yheight` | rises `speed` px/f with an x wobble `sin(wave)·10`, fading `aspeed = 50/(Yheight/speed+5)` per frame. `Yheight` is then randomised ×0.85–1.15 (line 5, after `aspeed` was computed from the unrandomised value). At the top it grows ×1.1 and fades 6 per frame, and removes itself below alpha 10. The second script on f1 is `stop()`, so the solid-red f2 art is never shown | `DefineSprite_4689_LavaBubble/frame_1/DoAction.as:1-27`, `frame_1/DoAction_2.as:1` |
-| 4803 / 4807 | `5-4VolFire1` / `5-4VolFire2` | `VolcanoEruptionCutscene` 4786 into FrontGFX (`DefineSprite_4786/frame_2/DoAction.as:9,14`) | red / orange glow blobs, 88 frames. Launched with `yspeed = −(9..21)` and `xspeed ∈ {−7.5, −4.5, −1.5, 1.5, 4.5, 7.5}`; gravity +0.5, drag ×0.98; f88 sets `end = true`, and the next tick removes the clip | `DefineSprite_4803_5-4VolFire1/frame_1/DoAction.as:1-17`, `frame_88/DoAction.as:1`; 4807 identical |
-| 3879 | — | `KingBobombHurtAnim`, `RobotDefeatSequence`, castle-collapse anims 6972/6993, BC-1..3 backgrounds, `LifeLost`, cutscenes | large fire puff: starts at 50 % scale, alpha 0, random spin `±(2..7)`; grows +12.5 %/f for 4 frames, then shrinks 3 %/f and fades; removes itself on f17; pause-aware | `DefineSprite_3879/frame_1/DoAction.as:1-20`, `frame_5/DoAction.as:1-15`, `frame_17/DoAction.as:1-3` |
-| 3886 | — | same family (FrontGFX of 8-13…8-16, BC-1…3, `LifeLost`) | small puff: the same pattern, twice as fast (+25 %/f, then −6 %/f), removed on f9 | `DefineSprite_3886/frame_1/DoAction.as:1-20`, `frame_3/DoAction.as:1-15`, `frame_9/DoAction.as:1-3` |
-| 3893 | — | `KingBobombHurtAnim`, `RobotHurtAnim`, `RobotDefeatSequence`, 10249 | star-shaped spark: alpha +50 and +25 %/f in frames 1–2, then −25 alpha and −3 %/f; removed on f7 | `DefineSprite_3893/frame_1/DoAction.as:1-18`, `frame_3/DoAction.as:1-15`, `frame_7/DoAction.as:1-3` |
-| 3910 | — | `BowserFire1`, `ExplosionHazard` 5781, `KamekTriangleAttack`, `LifeLost`, `KingBobombHurtAnim`, `RobotDefeatSequence` | white explosion flash and shockwave ring (17 frames, child `body` 921); pause-aware; stops and clears its handler on f17 | `DefineSprite_3910/frame_1/DoAction.as:1-11`, `frame_17/DoAction.as:1-2` |
-| 2691 | — | `BreakableBoxArt` 2832 (many), Kamek exit traps 6707/6775, `KamekTriangleAttack`, 10249 | grey smoke puff, 6 frames: fades `alpha/10` and shrinks ×0.98 per tick, turns a random −2..2°/tick, advances one frame every `speed` ticks (default 2); pause-aware; removes itself on f6 | `DefineSprite_2691/frame_1/DoAction.as:1-28`, `frame_6/DoAction.as:1-4` |
-| 3288 | — | Bob-omb fuse clip 3291, f2 ([enemies-objects.md](enemies-objects.md)) | 3-frame fuse spark; pause+playpause-aware loop | `DefineSprite_3288/frame_1/DoAction.as:1-11` |
+| 2615 | `WaterBubble` | engine, each breath tick under water, into FrontGFX (`src/as/frame_4/DoAction.as:851`) | rises 3 px/f; removes itself on f40 | `src/as/DefineSprite_2615_WaterBubble/frame_1/DoAction.as:1-4`, `src/as/DefineSprite_2615_WaterBubble/frame_40/DoAction.as:1` |
+| 2605 / 2613 | `Run-Splash1` / `Run-Splash2` | engine, `Run-Splash(random(2)+1)` while running on water, `\|xspeed\|/7 + random(2)` per frame (`src/as/frame_4/DoAction.as:802-806`); 2613 is also placed inside both water bottles | droplet bursts, 18 / 8 frames; `stop(); removeMovieClip(this)` on the last frame | `src/as/DefineSprite_2605_Run-Splash1/frame_18/DoAction.as:1-2`, `src/as/DefineSprite_2613_Run-Splash2/frame_8/DoAction.as:1-2` |
+| 2635 | `Med-Splash` | engine on water entry with `yspeed > 7` and on a water bounce (`src/as/frame_4/DoAction.as:284`, `src/as/frame_4/DoAction.as:1017`); also placed on `WaterBottle` f4 | 21 frames, in two parts: f1–9 a small ring of droplets, f11–20 a tall splash column. f10 does `removeMovieClip(this); stop()`, so f11–21 and the second identical f21 script never run (bug B4). Its f1 script is empty | `src/as/DefineSprite_2635_Med-Splash/frame_1/DoAction.as` (empty), `src/as/DefineSprite_2635_Med-Splash/frame_10/DoAction.as:1-2`, `src/as/DefineSprite_2635_Med-Splash/frame_21/DoAction.as:1-2` |
+| 4689 | `LavaBubble` | `LavaBubbleEmitter` 4690 ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)), passing `speed` and `Yheight` | rises `speed` px/f with an x wobble `sin(wave)·10`, fading `aspeed = 50/(Yheight/speed+5)` per frame. `Yheight` is then randomised ×0.85–1.15 (line 5, after `aspeed` was computed from the unrandomised value). At the top it grows ×1.1 and fades 6 per frame, and removes itself below alpha 10. The second script on f1 is `stop()`, so the solid-red f2 art is never shown | `src/as/DefineSprite_4689_LavaBubble/frame_1/DoAction.as:1-27`, `src/as/DefineSprite_4689_LavaBubble/frame_1/DoAction_2.as:1` |
+| 4803 / 4807 | `5-4VolFire1` / `5-4VolFire2` | `VolcanoEruptionCutscene` 4786 into FrontGFX: `"5-4VolFire" + (random(4)+1)` on line 9 and `random(2)+1` on line 14 (`src/as/DefineSprite_4786/frame_2/DoAction.as:9,14`); siblings 4813/4821 (`5-4VolFire3/4`) are outside this list | red / orange glow blobs, 88 frames. Launched with `yspeed = −(9..21)` and `xspeed ∈ {−7.5, −4.5, −1.5, 1.5, 4.5, 7.5}`; gravity +0.5, drag ×0.98; f88 sets `end = true`, and the next tick removes the clip | `src/as/DefineSprite_4803_5-4VolFire1/frame_1/DoAction.as:1-17`, `src/as/DefineSprite_4803_5-4VolFire1/frame_88/DoAction.as:1`; 4807 identical |
+| 3879 | — | `KingBobombHurtAnim`, `RobotDefeatSequence`, castle-collapse anims 6972/6993, BC-1..3 backgrounds, `LifeLost`, cutscenes | large fire puff: starts at 50 % scale, alpha 0, random spin `±(2..7)`; grows +12.5 %/f for 4 frames, then shrinks 3 %/f and fades; removes itself on f17; pause-aware | `src/as/DefineSprite_3879/frame_1/DoAction.as:1-20`, `src/as/DefineSprite_3879/frame_5/DoAction.as:1-15`, `src/as/DefineSprite_3879/frame_17/DoAction.as:1-3` |
+| 3886 | — | same family (FrontGFX of 8-13…8-16, BC-1…3, `LifeLost`) | small puff: the same pattern, twice as fast (+25 %/f, then −6 %/f), removed on f9 | `src/as/DefineSprite_3886/frame_1/DoAction.as:1-20`, `src/as/DefineSprite_3886/frame_3/DoAction.as:1-15`, `src/as/DefineSprite_3886/frame_9/DoAction.as:1-3` |
+| 3893 | — | `KingBobombHurtAnim`, `RobotHurtAnim`, `RobotDefeatSequence`, 10249 | star-shaped spark: alpha +50 and +25 %/f in frames 1–2, then −25 alpha and −3 %/f; removed on f7 | `src/as/DefineSprite_3893/frame_1/DoAction.as:1-18`, `src/as/DefineSprite_3893/frame_3/DoAction.as:1-15`, `src/as/DefineSprite_3893/frame_7/DoAction.as:1-3` |
+| 3910 | — | `BowserFire1`, `ExplosionHazard` 5781, `KamekTriangleAttack`, `LifeLost`, `KingBobombHurtAnim`, `RobotDefeatSequence` | white explosion flash and shockwave ring (17 frames, child `body` 921); pause-aware; stops and clears its handler on f17 | `src/as/DefineSprite_3910/frame_1/DoAction.as:1-11`, `src/as/DefineSprite_3910/frame_17/DoAction.as:1-2` |
+| 2691 | — | `BreakableBoxArt` 2832 (many), Kamek exit traps 6707/6775, `KamekTriangleAttack`, 10249 | grey smoke puff, 6 frames: fades `alpha/10` and shrinks ×0.98 per tick, turns a random −2..2°/tick, advances one frame every `speed` ticks (default 2); pause-aware; removes itself on f6 | `src/as/DefineSprite_2691/frame_1/DoAction.as:1-28`, `src/as/DefineSprite_2691/frame_6/DoAction.as:1-4` |
+| 3288 | — | Bob-omb fuse clip 3291, f2 ([enemies-objects.md](enemies-objects.md)) | 3-frame fuse spark; pause+playpause-aware loop | `src/as/DefineSprite_3288/frame_1/DoAction.as:1-11` |
 
 `removeMovieClip` only works on clips at a non-negative depth. Copies placed on a timeline (2613
 inside the bottles, 2635 inside `WaterBottle`) cannot remove themselves. They simply stop on
@@ -228,8 +228,8 @@ These are three book-art sprites with random cover colours:
 | 4496 | 5 | thin book spine, f1–4 colours, f5 orange |
 
 * **Script.** All three run `if(small == true) gotoAndStop(<last>); gotoAndStop(random(N)+1);`
-  (`DefineSprite_3056/frame_1/DoAction.as:1-5`, `DefineSprite_4490/frame_1/DoAction.as:1-5`,
-  `DefineSprite_4496/frame_1/DoAction.as:1-5`).
+  (`src/as/DefineSprite_3056/frame_1/DoAction.as:1-5`, `src/as/DefineSprite_4490/frame_1/DoAction.as:1-5`,
+  `src/as/DefineSprite_4496/frame_1/DoAction.as:1-5`).
 * **Placements.**
   * 4-9 BackGFX places them, eight with `onClipEvent(load){ small = true; }`
     ([docs/levels/4-9.md](../levels/4-9.md)).
@@ -256,22 +256,22 @@ The player's animation clip `charClip` shows one child sprite per state label
 
 * **Freeze handler.** Most state sprites install `onEnterFrame = function(){ _root.PauseGame = false; _root.Course.Char.yspeed = Math.max(0, _root.Course.Char.yspeed); }`.
   This keeps the world running and stops Mario from rising, for example
-  `DefineSprite_1567/frame_1/DoAction.as:1-5`.
+  `src/as/DefineSprite_1567/frame_1/DoAction.as:1-5`.
 * **FLUDD skip.** `if(_root.Fluddpow !== "") gotoAndPlay(_currentframe + 3)` (doors) or `+ 2`
   (painting) jumps past the no-FLUDD turn-around frames to the frames that carry the nozzle
-  selector 780. Examples: `DefineSprite_1547/frame_2/DoAction.as:1-4` (display list: f3–4 show
-  1531, f5 shows 1511 + 780) and `DefineSprite_1579/frame_3/DoAction.as:1-4`.
+  selector 780. Examples: `src/as/DefineSprite_1547/frame_2/DoAction.as:1-4` (display list: f3–4 show
+  1531, f5 shows 1511 + 780) and `src/as/DefineSprite_1579/frame_3/DoAction.as:1-4`.
 
 **Star dance (state `Star` and its nozzle variants):**
 
 | Mario | Luigi | Label | Scripts |
 |---|---|---|---|
-| 1155 | 1826 | `Star` | f1 `stop()`, `GetStarMusic1()` ("Star Swish" on `bgsong`), wait until grounded. f2 `GetStarMusic2()` ("GetStar" jingle), wait until the song is past 2.2 s or 96 frames have passed. f3 `ZoomoutCam()` every frame until the song is within 0.5 s of its end or 276 frames have passed, then `Blackout()`. f15 `ReturnToCastle()`, stop (`DefineSprite_1155/frame_1/DoAction.as:1-9`, `frame_2/DoAction.as:1-13`, `frame_3/DoAction.as:1-20`, `frame_15/DoAction.as:1-3`). Two glints: one spins with a decaying speed (`count = 5`, ×0.97 per frame; `frame_3/PlaceObject2_275_2/…`), the other +1°/f (`…_275_4/…`) |
-| 1268 / 1338 / 1424 | 1826 | `HStar` / `TStar` / `RStar` | the same four scripts; one glint at +3°/f (`DefineSprite_1268/frame_3/PlaceObject2_275_3/…:2`; 1826 `…_275_6`) |
-| 1199 | — | `SStar` | the unused "S" nozzle ([player.md §10 Q9](player.md)). Timed by frames, not by the song: f1 as `Star`; f2 `GetStarMusic2()` without a stop; f43 `ZoomoutCam()`; f80 `Blackout()`; f92 `ReturnToCastle()` (`DefineSprite_1199/frame_2/DoAction.as:1-5`, `frame_43/DoAction.as:1-5`, `frame_80/DoAction.as:1`, `frame_92/DoAction.as:1-3`) |
+| 1155 | 1826 | `Star` | f1 `stop()`, `GetStarMusic1()` ("Star Swish" on `bgsong`), wait until grounded. f2 `GetStarMusic2()` ("GetStar" jingle), wait until the song is past 2.2 s or 96 frames have passed. f3 `ZoomoutCam()` every frame until the song is within 0.5 s of its end or 276 frames have passed, then `Blackout()`. f15 `ReturnToCastle()`, stop (`src/as/DefineSprite_1155/frame_1/DoAction.as:1-9`, `src/as/DefineSprite_1155/frame_2/DoAction.as:1-13`, `src/as/DefineSprite_1155/frame_3/DoAction.as:1-20`, `src/as/DefineSprite_1155/frame_15/DoAction.as:1-3`). Two glints: one spins with a decaying speed (`count = 5`, ×0.97 per frame; `src/as/DefineSprite_1155/frame_3/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(load).as:2`, `src/as/DefineSprite_1155/frame_3/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-3`), the other +1°/f (`src/as/DefineSprite_1155/frame_3/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`) |
+| 1268 / 1338 / 1424 | 1826 | `HStar` / `TStar` / `RStar` | the same four scripts; one glint at +3°/f (`src/as/DefineSprite_1268/frame_3/PlaceObject2_275_3/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`; 1826: `src/as/DefineSprite_1826/frame_3/PlaceObject2_275_6/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`) |
+| 1199 | — | `SStar` | the unused "S" nozzle ([player.md §10 Q9](player.md)). Timed by frames, not by the song: f1 as `Star`; f2 `GetStarMusic2()` without a stop; f43 `ZoomoutCam()`; f80 `Blackout()`; f92 `ReturnToCastle()` (`src/as/DefineSprite_1199/frame_2/DoAction.as:1-5`, `src/as/DefineSprite_1199/frame_43/DoAction.as:1-5`, `src/as/DefineSprite_1199/frame_80/DoAction.as:1`, `src/as/DefineSprite_1199/frame_92/DoAction.as:1-3`) |
 
-The root helpers are `GetStarMusic1/2` (`frame_3/DoAction_3.as:132-147`) and `ZoomoutCam`
-(`frame_3/DoAction_3.as:1-7`: `nullCam = true`, `coursescale2` shrinks).
+The root helpers are `GetStarMusic1/2` (`src/as/frame_3/DoAction_3.as:132-147`) and `ZoomoutCam`
+(`src/as/frame_3/DoAction_3.as:1-7`: `nullCam = true`, `coursescale2` shrinks).
 
 **`NewStar` (1157 Mario, 1830 Luigi): unused.** This is a 65/66-frame "star collected without
 leaving" sequence:
@@ -285,8 +285,10 @@ leaving" sequence:
 * f62: release `playpause`;
 * f65: `attack = false`.
 
-Citations: `DefineSprite_1157/frame_1/DoAction.as:1-9`, `frame_15:1`, `frame_40:1-2`,
-`frame_52:1-18`, `frame_57:1-11`, `frame_62:1-2`, `frame_65:1`; frames 2 and 63 only clear
+Citations: `src/as/DefineSprite_1157/frame_1/DoAction.as:1-9`, `src/as/DefineSprite_1157/frame_15/DoAction.as:1`,
+`src/as/DefineSprite_1157/frame_40/DoAction.as:1-2`, `src/as/DefineSprite_1157/frame_52/DoAction.as:1-18`,
+`src/as/DefineSprite_1157/frame_57/DoAction.as:1-11`, `src/as/DefineSprite_1157/frame_62/DoAction.as:1-2`,
+`src/as/DefineSprite_1157/frame_65/DoAction.as:1`; frames 2 and 63 only clear
 `onEnterFrame`. 1830 is the same, shifted +1 from f15. **No script sets
 `attackFrame = "NewStar"`** (`grep -rn NewStar src/as` finds only the engine's state list, which
 does not include it), so both sprites are dead content.
@@ -297,7 +299,7 @@ does not include it), so both sprites are dead content.
 * f1 installs a pause-aware play loop, and f3 `prevFrame()` makes frames 2–3 an idle toggle.
 * Each reaction ends by jumping back to the start of its own label, so it repeats until the NPC
   changes it: `talk` (4–20), `no` (21–37), `yes` (38–52), `noo` (53–59)
-  (`DefineSprite_1528/frame_20/DoAction.as:1-2`, `frame_37`, `frame_52`, `frame_59`).
+  (`src/as/DefineSprite_1528/frame_20/DoAction.as:1-2`, and the same on frames 37, 52 and 59).
 * `returnstar` (60–123) hands the tutorial star to Eddie: f60 faces Mario right, f97 fades in
   the Orb clips and sets `Star[39]`, f117 saves, and f123 resets everything and loops to f1.
   This is already explained in [npc-dialogue.md](../levels/notes/npc-dialogue.md).
@@ -306,56 +308,57 @@ does not include it), so both sprites are dead content.
 
 | State | Mario | Luigi | Frames | Script points |
 |---|---|---|---|---|
-| `Door` | 1547 | 1998 | 42 | f1 freeze; Mario only: `Skipturn` → f5 (`DefineSprite_1547/frame_1/DoAction.as:6-10`, [luigi.md §4.9](luigi.md)); f2 FLUDD skip; f30 `Blackout()`; f42 `DoorTrasition(_root.door)`, stop |
+| `Door` | 1547 | 1998 | 42 | f1 freeze; Mario only: `Skipturn` → f5 (`src/as/DefineSprite_1547/frame_1/DoAction.as:6-10`, [luigi.md §4.9](luigi.md)); f2 FLUDD skip; f30 `Blackout()`; f42 `DoorTrasition(_root.door)`, stop |
 | `FrontDoor` | 1567 | 2018 | 42 | f1 freeze; f2 FLUDD skip; f30 `Blackout()`; f42 `DoorTrasition` |
 | `FarDoor` | 1568 | 2020 | 36 | the same with `Blackout` on f24 and `DoorTrasition` on f36 |
-| `WarpPipe` | 1571 | 2021 | 47 | f1 freeze; f2 FLUDD skip; f15 "WarpPipe" sound (Mario: local `Sound` at `MarioVolume`, `DefineSprite_1571/frame_15/DoAction.as:1-4`; Luigi differs, luigi.md §4.9); f35 `Blackout`; f47 `DoorTrasition` |
+| `WarpPipe` | 1571 | 2021 | 47 | f1 freeze; f2 FLUDD skip; f15 "WarpPipe" sound (Mario: local `Sound` at `MarioVolume`, `src/as/DefineSprite_1571/frame_15/DoAction.as:1-4`; Luigi differs, luigi.md §4.9); f35 `Blackout`; f47 `DoorTrasition` |
 | `BigDoor` | 1572 | 2022 | 100 | f1 freeze; f2 FLUDD skip; f88 `Blackout`; f100 `DoorTrasition` |
-| `Painting` | 1579 | 2026 | 68 | f1 freeze, `Maxzoomin = 200`, `CameraZoom = 100`; f3 FLUDD skip (+2); f24 `PaintingSound()` ("enter-painting"); f30 zoom-in that accelerates by 0.5 per frame up to +7 per frame; f55 the same decelerating; f68 `Whiteout()`, stop (`DefineSprite_1579/frame_1/DoAction.as:1-7`, `frame_24:1`, `frame_30:1-10`, `frame_55:1-9`, `frame_68:1-2`) |
+| `Painting` | 1579 | 2026 | 68 | f1 freeze, `Maxzoomin = 200`, `CameraZoom = 100`; f3 FLUDD skip (+2); f24 `PaintingSound()` ("enter-painting"); f30 zoom-in that accelerates by 0.5 per frame up to +7 per frame; f55 the same decelerating; f68 `Whiteout()`, stop (`src/as/DefineSprite_1579/frame_1/DoAction.as:1-7`, `src/as/DefineSprite_1579/frame_24/DoAction.as:1`, `src/as/DefineSprite_1579/frame_30/DoAction.as:1-10`, `src/as/DefineSprite_1579/frame_55/DoAction.as:1-9`, `src/as/DefineSprite_1579/frame_68/DoAction.as:1-2`) |
 
 The `Blackout` and `DoorTrasition` lines are shared by all ten sprites
-(`DefineSprite_1547/frame_30/DoAction.as:1`, `frame_42/DoAction.as:1-2`). `DoorTrasition` is
-defined at `frame_3/DoAction_3.as:580`.
+(`src/as/DefineSprite_1547/frame_30/DoAction.as:1`, `src/as/DefineSprite_1547/frame_42/DoAction.as:1-2`). `DoorTrasition` is
+defined at `src/as/frame_3/DoAction_3.as:580`.
 
 **Item, key, unlock and held icon:**
 
 * **`Item` (1647 Mario; Luigi 2046 in luigi.md).** 31 frames. f16 `PlayMessage(heldItemMessage)`
   and holds `playpause`; f21 waits for Z, then `StopMessage()`; f26 releases `playpause`; f31
-  `_parent._parent.attack = false` (`DefineSprite_1647/frame_16/DoAction.as:1-5`,
-  `frame_21/DoAction.as:1-11`, `frame_26:1`, `frame_31:1`). Key pickups 4426/5377 enter it
+  `_parent._parent.attack = false` (`src/as/DefineSprite_1647/frame_16/DoAction.as:1-5`,
+  `src/as/DefineSprite_1647/frame_21/DoAction.as:1-11`, `src/as/DefineSprite_1647/frame_26/DoAction.as:1`,
+  `src/as/DefineSprite_1647/frame_31/DoAction.as:1`). Key pickups 4426/5377 enter it
   ([level-objects.md §2.7](level-objects.md)).
 * **`Key` (1648).** Waits for the "mario-gotkey" jingle, zooms out, `Blackout`, then
   `newstar = true` and `ReturnToCastle()`
-  (`DefineSprite_1648/frame_1/DoAction.as:1-17`, `frame_2/DoAction.as:1-21`,
-  `frame_14/DoAction.as:1-4`). The frame-count fallback (92/276) is compared with Luigi's
+  (`src/as/DefineSprite_1648/frame_1/DoAction.as:1-17`, `src/as/DefineSprite_1648/frame_2/DoAction.as:1-21`,
+  `src/as/DefineSprite_1648/frame_14/DoAction.as:1-4`). The frame-count fallback (92/276) is compared with Luigi's
   version in [luigi.md §4.9](luigi.md). Only the Bowser key 2938 enters `Key`.
 * **`UnlockDoor` (1657, shared by both players).** 84 frames.
-  * f1 keeps the game running and sets `_parent.Skipturn = true` (`frame_1/DoAction.as:1-5`).
-  * f3 jumps to label `Item` (33) when `_root.unlockdooritem == "Item"` (`frame_3/DoAction.as:1-5`).
-  * f5 plays "Star Swish" on `bgsoundFX` (`frame_5/DoAction.as:1-4`).
+  * f1 keeps the game running and sets `_parent.Skipturn = true` (`src/as/DefineSprite_1657/frame_1/DoAction.as:1-5`).
+  * f3 jumps to label `Item` (33) when `_root.unlockdooritem == "Item"` (`src/as/DefineSprite_1657/frame_3/DoAction.as:1-5`).
+  * f5 plays "Star Swish" on `bgsoundFX` (`src/as/DefineSprite_1657/frame_5/DoAction.as:1-4`).
   * f32 and f84 set `done = true`, which the door polls through `charClip.frame.done`
-    (`DefineSprite_966_MainDoorClip/frame_3/DoAction.as:70`).
-  * f64 plays "TimerEnd" (`frame_64/DoAction.as:1-4`).
+    (`src/as/DefineSprite_966_MainDoorClip/frame_3/DoAction.as:70`).
+  * f64 plays "TimerEnd" (`src/as/DefineSprite_1657/frame_64/DoAction.as:1-4`).
   * Frames 1–32 are the plain unlock; 33–84 first hold up the `unlockitem` icon (1646).
 * **`HeldItemIcon` (1646).** `gotoAndStop(_root.heldItemObtained)`
-  (`DefineSprite_1646/frame_1/DoAction.as:1`). Its labels are `BowserKeyA`, `BowserKeyB`,
+  (`src/as/DefineSprite_1646/frame_1/DoAction.as:1`). Its labels are `BowserKeyA`, `BowserKeyB`,
   `lvl4keyA/B`, `lvl8keyA..D`, `GreenStar`, `RedStar` and `BlueStar` (f1–11). The star frames
-  use the Shine icon 277. Two glints turn +2°/f and −1.5°/f (`frame_1/PlaceObject2_275_2/…`,
-  `…_275_4/…`). It is placed in 1647, 1648, 1657, 2046 and 2047.
+  use the Shine icon 277. Two glints turn +2°/f and −1.5°/f (`src/as/DefineSprite_1646/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`,
+  `src/as/DefineSprite_1646/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as:2`). It is placed in 1647, 1648, 1657, 2046 and 2047.
 
 **Other player children:**
 
 | Sprite | Role | Script | Evidence |
 |---|---|---|---|
-| 1585 | `grabbed` pose, also used inside `KingBobombGrabAnim` 3811 and by Luigi | `stop()`; `nextFrame()` (Luigi art) when `_root.CurrentPlayer == "Luigi"` | `DefineSprite_1585/frame_1/DoAction.as:1-5` |
-| 1529 / 1980 | `bosscinema` (Mario 385 frames, Luigi 25) | pause-aware loop | `DefineSprite_1529/frame_1/DoAction.as:1-11` |
-| 1498, 1499, 1500 / 1966, 1967, 1968 | poses inside `SlingStar` 1501 / 1969 (16, 8, 15 frames); 1498 is also in `C-13BG` | pause-aware loop | `DefineSprite_1498/frame_1/DoAction.as:1-11` |
-| 1509 / 1970 | `Flying` turn-around (frame 4 of 1510/1971, which the glider selects when reversing) | f7 `_parent.frame = 1` returns the glider to its normal pose selection | `DefineSprite_1509/frame_7/DoAction.as:1`; `DefineSprite_1510/frame_1/DoAction.as:39-72` |
-| 1465 / 1894 | `animation` inside `land` 1466 / 1895 | pause-aware loop; f5 `stop(); onEnterFrame = null`. f6–8 (label `jump`) end with the same stop. 1466's re-jump shortcut calls `animation.gotoAndPlay("land")`, a label 1465 does not have, through the undefined `_root.KeyUp` (bug B6) | `DefineSprite_1465/frame_1/DoAction.as:1-11`, `frame_5/DoAction.as:1-2`, `frame_8/DoAction.as:1-2`; `DefineSprite_1466/frame_1/DoAction.as:12-15` |
-| 358 | FLUDD tank on Mario's back (pack 352 + nozzle selector 357) | `nextFrame()` (empty frame) when `Fluddpow == ""`, else `stop()` | `DefineSprite_358/frame_1/DoAction.as:1-8`; nozzle selectors in [player.md §7.5](player.md) |
-| 1028 | WingCap wing holder, placed in almost every pose sprite | f1 shows wing 1027, f2 is empty. It switches between them as `_root.WingCap` changes | `DefineSprite_1028/frame_1/DoAction.as:1-29` |
-| 1027 | the wing itself (f1–3 flap, f4–6 folded) | see below | `DefineSprite_1027/frame_1/DoAction.as:1-41` |
-| 1700 | white warp flash, an oval that grows over 20 frames | f20 `stop()` | `DefineSprite_1700/frame_20/DoAction.as:1`; placed in 1707 f225 / 2072 f222 |
+| 1585 | `grabbed` pose, also used inside `KingBobombGrabAnim` 3811 and by Luigi | `stop()`; `nextFrame()` (Luigi art) when `_root.CurrentPlayer == "Luigi"` | `src/as/DefineSprite_1585/frame_1/DoAction.as:1-5` |
+| 1529 / 1980 | `bosscinema` (Mario 385 frames, Luigi 25) | pause-aware loop | `src/as/DefineSprite_1529/frame_1/DoAction.as:1-11` |
+| 1498, 1499, 1500 / 1966, 1967, 1968 | poses inside `SlingStar` 1501 / 1969 (16, 8, 15 frames); 1498 is also in `C-13BG` | pause-aware loop | `src/as/DefineSprite_1498/frame_1/DoAction.as:1-11` |
+| 1509 / 1970 | `Flying` turn-around (frame 4 of 1510/1971, which the glider selects when reversing) | f7 `_parent.frame = 1` returns the glider to its normal pose selection | `src/as/DefineSprite_1509/frame_7/DoAction.as:1`; `src/as/DefineSprite_1510/frame_1/DoAction.as:39-72` |
+| 1465 / 1894 | `animation` inside `land` 1466 / 1895 | pause-aware loop; f5 `stop(); onEnterFrame = null`. f6–8 (label `jump`) end with the same stop. 1466's re-jump shortcut calls `animation.gotoAndPlay("land")`, a label 1465 does not have, through the undefined `_root.KeyUp` (bug B6) | `src/as/DefineSprite_1465/frame_1/DoAction.as:1-11`, `src/as/DefineSprite_1465/frame_5/DoAction.as:1-2`, `src/as/DefineSprite_1465/frame_8/DoAction.as:1-2`; `src/as/DefineSprite_1466/frame_1/DoAction.as:12-15` |
+| 358 | FLUDD tank on Mario's back (pack 352 + nozzle selector 357) | `nextFrame()` (empty frame) when `Fluddpow == ""`, else `stop()` | `src/as/DefineSprite_358/frame_1/DoAction.as:1-8`; nozzle selectors in [player.md §7.5](player.md) |
+| 1028 | WingCap wing holder, placed in almost every pose sprite | f1 shows wing 1027, f2 is empty. It switches between them as `_root.WingCap` changes | `src/as/DefineSprite_1028/frame_1/DoAction.as:1-29` |
+| 1027 | the wing itself (f1–3 flap, f4–6 folded) | see below | `src/as/DefineSprite_1027/frame_1/DoAction.as:1-41` |
+| 1700 | white warp flash, an oval that grows over 20 frames | f20 `stop()` | `src/as/DefineSprite_1700/frame_20/DoAction.as:1`; placed in 1707 f225 / 2072 f222 |
 
 The wing 1027 picks one of two handlers when it is created:
 
@@ -372,7 +375,7 @@ recreated. Both handlers blink the wing with the power-up timer formula
 ### 3.2 `ExitPainting` (1707 Mario, 2072 Luigi)
 
 This is Mario's state when he arrives in the hub with `newstar == true` (engine:
-`frame_4/DoAction.as:69-73`; `ReturnToCastle` in
+`src/as/frame_4/DoAction.as:69-73`; `ReturnToCastle` in
 [input-flow-audio.md §5.4](input-flow-audio.md)).
 
 **Mario vs Luigi.** All 39 scripts are byte-identical between the two sprites. 1707 has 255
@@ -380,10 +383,10 @@ frames and 2072 has 252. The scripts from 1707 f167 on sit 3 frames later than i
 f164…252). All labels are at or before frame 143 in both sprites, so the shift changes no
 `gotoAndStop` target.
 
-**Frame 1 (`frame_1/DoAction.as:1-52`).** It holds Mario in place for 33 frames: `xspeed = 0`
+**Frame 1 (`src/as/DefineSprite_1707/frame_1/DoAction.as:1-52`).** It holds Mario in place for 33 frames: `xspeed = 0`
 and `yspeed = −gravity`, which cancels the gravity applied that tick. Then it:
 
-* plays the "exit-painting" jingle (`PaintingSound2()`, `frame_3/DoAction_3.as:165`) unless
+* plays the "exit-painting" jingle (`PaintingSound2()`, `src/as/frame_3/DoAction_3.as:165`) unless
   `changemusic === false` (set by C-13 trigger O2 in
   [triggers.md](../levels/notes/triggers.md));
 * jumps by `_root.LastItemGot`. Line 3 is a leftover `trace(LastItemGot)`.
@@ -393,8 +396,8 @@ and `yspeed = −gravity`, which cancels the gravity applied that tick. Then it:
 | `oldstar` (2) | `"oldStar"` | 10, 15, 18 | wait to land → `StartNewMusicAndIntroNoVar("InsidetheCastleWalls")`; f15 attach `HighscoresScreen`, wait for `DoneWithHighScores`; f18 `newstar = false`, `attack = false` |
 | `gotstar` (19) | `"gotStar"` | 29, 30, 41, 48, 58, 63, 67, 72 | land → castle music; f41 `CalculateStars()` and a glint at +2°/f; f48 high scores; f58 if `StarMessage<TotalStars>` exists: `StopBGsong`, "mario-goodnews", `PlayMessage`, else jump to `end` (70); f63 wait for **Z** then `StopMessage`; f67 `PlayMusicAndIntro()`; f72 clear `newstar`/`attack` |
 | `gotitem` (73) | `"Key"` | (none until 101) | plays into the `exit` tail. **No script sets `LastItemGot = "Key"`** (`grep -rn 'LastItemGot *=' src/as`), so this label is unreachable |
-| `exit` (93) | `"Exit"` (pause-menu exit, `DefineSprite_818/frame_1/DoAction.as:28`) | 101, 108 | land → castle music unless `changemusic === false`; f108 clear |
-| `GameOver` (109) | `"GameOver"` (`LifeLost` with no lives left, `frame_3/DoAction_3.as:1317`) | 112, 126, 130 | land; f126 castle music unless `changemusic === false`; f130 clear |
+| `exit` (93) | `"Exit"` (pause-menu exit, `src/as/DefineSprite_818/frame_1/DoAction.as:28`) | 101, 108 | land → castle music unless `changemusic === false`; f108 clear |
+| `GameOver` (109) | `"GameOver"` (`LifeLost` with no lives left, `src/as/frame_3/DoAction_3.as:1317`) | 112, 126, 130 | land; f126 castle music unless `changemusic === false`; f130 clear |
 | `bowserkey1` (131) | `"BowserKey1"` | 131, 132, 133, 142 | f131 `_xscale = 100`, `yspeed = −14.5`, `xspeed = 6` (a hop to the right in C-5); f132 waits for `yspeed > −2`; f133 waits to land → `bowserkey1land`; f142 `stop()` in case he is still airborne |
 | `bowserkey1land` (143) | — | 143 … 255 | see the list below |
 
@@ -408,11 +411,11 @@ and `yspeed = −gravity`, which cancels the gravity applied that tick. Then it:
 * f171: `StopBGsong()`.
 * f178 and f182: two Bowser cinema lines ("…the key you have is cursed! It will warp you far
   away…"), each waiting for a Z rising edge with `CinemaMessageFinished`
-  (`frame_178/DoAction.as:1-18`).
+  (`src/as/DefineSprite_1707/frame_178/DoAction.as:1-18`).
 * f188–220: a "Tick" sound every 5–6 frames. `T()` is defined on f188 and called on f193…220.
 * f225: "WarpEnterSFX", and the warp flash 1700.
 * f255: `newstar = false`; `changecourse("StarIn","8-E3-1",0,0,0,0,true)`
-  (`frame_255/DoAction.as:1-2`).
+  (`src/as/DefineSprite_1707/frame_255/DoAction.as:1-2`).
 
 The 8-E3-1 arrival drop is trigger O10 in [triggers.md](../levels/notes/triggers.md).
 
@@ -429,16 +432,16 @@ The Toad's dialogue logic is in [level-objects.md §8.2](level-objects.md) and
 
 | Sprite | Role | Script |
 |---|---|---|
-| 2527 | `body` (120 frames, the pose changes on f60) with the head 2524 as `head` | f1 and f60: `gotoAndPlay(random(40) + _currentframe)`, which desynchronises Toads (`DefineSprite_2527/frame_1/DoAction.as:1`, `frame_60/DoAction.as:1`). Also placed 3× in the Intro cutscene 9773 |
+| 2527 | `body` (120 frames, the pose changes on f60) with the head 2524 as `head` | f1 and f60: `gotoAndPlay(random(40) + _currentframe)`, which desynchronises Toads (`src/as/DefineSprite_2527/frame_1/DoAction.as:1`, `src/as/DefineSprite_2527/frame_60/DoAction.as:1`). Also placed 3× in the Intro cutscene 9773 |
 | 2524 | `head`, 508 frames of faces | below |
-| 2531 | `bz`, the "press Z" bubble (Z key 2530 on a speech tail 2528) | `aa = 0; _alpha = 0`; eases `_alpha` toward `aa` by 1/4 per frame. 2543 sets `aa`. f51 `gotoAndPlay(2)` loops the Z wobble (`DefineSprite_2531/frame_1/DoAction.as:1-6`, `frame_51/DoAction.as:1`) |
-| 2530 | the Z key | `_xscale = _parent._parent._xscale` every frame (`DefineSprite_2530/frame_1/DoAction.as:1-4`). When the Toad faces left (−100) this mirrors the key a second time, so the Z stays readable |
-| 2497 | talking Toad face (mouth open), placed in the head's `Talk` face (f85) and in 2544 | f1: 50 % chance `gotoAndPlay(6)`; f5 and f8 `stop()`, i.e. one of two mouth shapes at random (`DefineSprite_2497/frame_1/DoAction.as:1-4`, `frame_5:1`, `frame_8:1`) |
+| 2531 | `bz`, the "press Z" bubble (Z key 2530 on a speech tail 2528) | `aa = 0; _alpha = 0`; eases `_alpha` toward `aa` by 1/4 per frame. 2543 sets `aa`. f51 `gotoAndPlay(2)` loops the Z wobble (`src/as/DefineSprite_2531/frame_1/DoAction.as:1-6`, `src/as/DefineSprite_2531/frame_51/DoAction.as:1`) |
+| 2530 | the Z key | `_xscale = _parent._parent._xscale` every frame (`src/as/DefineSprite_2530/frame_1/DoAction.as:1-4`). When the Toad faces left (−100) this mirrors the key a second time, so the Z stays readable |
+| 2497 | talking Toad face (mouth open), placed in the head's `Talk` face (f85) and in 2544 | f1: 50 % chance `gotoAndPlay(6)`; f5 and f8 `stop()`, i.e. one of two mouth shapes at random (`src/as/DefineSprite_2497/frame_1/DoAction.as:1-4`, `src/as/DefineSprite_2497/frame_5/DoAction.as:1`, `src/as/DefineSprite_2497/frame_8/DoAction.as:1`) |
 
 **Head 2524.** Frame 1 defines `ChangeFrame()` = `gotoAndPlay(_parent._parent.Mood)` and
 `Skip(a)` = `gotoAndPlay(random(a) + _currentframe)`. It then calls `ChangeFrame()`, and with
 `Mood` undefined it does `gotoAndStop(2)` (whose script starts the `Smile` loop)
-(`DefineSprite_2524/frame_1/DoAction.as:1-13`). Each face runs to its last frame and calls
+(`src/as/DefineSprite_2524/frame_1/DoAction.as:1-13`). Each face runs to its last frame and calls
 `ChangeFrame()` again, so a face loops until `Mood` changes. Random `Skip`s at the face starts
 vary the phase.
 
@@ -453,10 +456,10 @@ vary the phase.
 | `Confused` (300) | `Skip(20)` | f360 |
 | `Crazy` (361) | `Skip(8)` | f398 |
 | `Sleep` (399) | — | f410 |
-| `WakeUp` (411) | — | f431: if `Mood == "WakeUp"`, set `Mood = "Sad"`, then `ChangeFrame()`. A Toad that is woken up stays sad (`frame_431/DoAction.as:1-5`) |
-| `ShadowBall` (432) | — | f477 installs a watcher that calls `ChangeFrame()` once when `Mood` changes; f508 `gotoAndPlay(_currentframe − 30)` loops 478–508 (`frame_477/DoAction.as:1-10`, `frame_508/DoAction.as:1`) |
+| `WakeUp` (411) | — | f431: if `Mood == "WakeUp"`, set `Mood = "Sad"`, then `ChangeFrame()`. A Toad that is woken up stays sad (`src/as/DefineSprite_2524/frame_431/DoAction.as:1-5`) |
+| `ShadowBall` (432) | — | f477 installs a watcher that calls `ChangeFrame()` once when `Mood` changes; f508 `gotoAndPlay(_currentframe − 30)` loops 478–508 (`src/as/DefineSprite_2524/frame_477/DoAction.as:1-10`, `src/as/DefineSprite_2524/frame_508/DoAction.as:1`) |
 
-The end scripts are `frame_69, 99, 160, 185, 270, 299, 360, 398, 410/DoAction.as:1`. The
+The end scripts are `src/as/DefineSprite_2524/frame_69/DoAction.as:1` and the same one-liner on frames 99, 160, 185, 270, 299, 360, 398 and 410. The
 mood-name mismatches (`"Talking"`, `"Wake-up"`) are covered in
 [npc-dialogue.md §4](../levels/notes/npc-dialogue.md).
 
@@ -470,7 +473,7 @@ mood-name mismatches (`"Talking"`, `"Wake-up"`) are covered in
 | 2556 | worried | 119 | f1, f60 |
 
 Each of the eight scripts is `gotoAndPlay(random(40) + _currentframe)`
-(`DefineSprite_2544/frame_1/DoAction.as:1`, `frame_60/DoAction.as:1`, and so on). They decorate
+(`src/as/DefineSprite_2544/frame_1/DoAction.as:1`, `src/as/DefineSprite_2544/frame_60/DoAction.as:1`, and so on). They decorate
 the C-1 main hall (C-1 BackGFX d370–382) and the cutscenes: root frame 19 (`Intro2`, depths
 116–128), its Stuff clips 9938/10065, BowserBattle2's 10249, credits 10626 and 10229/10236
 ([bosses-cutscenes.md §2](bosses-cutscenes.md)).
@@ -482,9 +485,9 @@ the C-1 main hall (C-1 BackGFX d370–382) and the cutscenes: root frame 19 (`In
 
 | Style (frames) | Child | Art | Script |
 |---|---|---|---|
-| 1 (f4) | 2682 | orange debris, 23 frames | pause-aware loop; f23 `onEnterFrame = null; stop()` (`DefineSprite_2682/frame_1/DoAction.as:1-11`, `frame_23/DoAction.as:1-2`) |
+| 1 (f4) | 2682 | orange debris, 23 frames | pause-aware loop; f23 `onEnterFrame = null; stop()` (`src/as/DefineSprite_2682/frame_1/DoAction.as:1-11`, `src/as/DefineSprite_2682/frame_23/DoAction.as:1-2`) |
 | 2 (f29) | 2713 | glass shards, 23 frames | same as 2682 |
-| 3 (f51–75) | 2718 | purple glow ring (f1) / solid purple block (f2); f1 `stop()` | in 2832: f51 glow pulses (`sind += 0.1`, `alpha = |sin|·50`, scale 90–140 %; `frame_51/PlaceObject3_2718_1/…onClipEvent(enterFrame).as:2-5`); f54 re-placed with an empty `load` (`frame_54/PlaceObject2_2718_1/…`), shrinking; f74 a 25 % remnant flickers (`sind++`, `frame_74/PlaceObject2_2718_1/…onClipEvent(enterFrame).as:2-3`) |
+| 3 (f51–75) | 2718 | purple glow ring (f1) / solid purple block (f2); f1 `stop()` | in 2832: f51 glow pulses (`sind += 0.1`, `alpha = |sin|·50`, scale 90–140 %; `src/as/DefineSprite_2832/frame_51/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-5`); f54 re-placed with an empty `load` (`src/as/DefineSprite_2832/frame_54/PlaceObject2_2718_1/CLIPACTIONRECORD onClipEvent(load).as`), shrinking; f74 a 25 % remnant flickers (`sind++`, `src/as/DefineSprite_2832/frame_74/PlaceObject2_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as:2-3`) |
 | 4 (f79) | 2757 | stone debris, 30 frames | f30 `stop()` only |
 | 5 (f104) | 2794 | grey debris | f30 `stop()` |
 | 6 (f129) | 2831 | blue debris | f30 `stop()` |
@@ -505,14 +508,14 @@ paused, unlike 2682/2713 (cosmetic inconsistency).
     hold.
   * f132: `stop()`, release `playpause`/`PauseGame` and `_parent.play()`, so the cannon goes
     on to its ready frame 3.
-  * Citations: `DefineSprite_2273/frame_1/DoAction.as:1-8`, `frame_2/DoAction.as:1-6`,
-    `frame_42/DoAction.as:1-4`, `frame_77/DoAction.as:1-4`, `frame_118/DoAction.as:1-5`,
-    `frame_132/DoAction.as:1-5`.
+  * Citations: `src/as/DefineSprite_2273/frame_1/DoAction.as:1-8`, `src/as/DefineSprite_2273/frame_2/DoAction.as:1-6`,
+    `src/as/DefineSprite_2273/frame_42/DoAction.as:1-4`, `src/as/DefineSprite_2273/frame_77/DoAction.as:1-4`,
+    `src/as/DefineSprite_2273/frame_118/DoAction.as:1-5`, `src/as/DefineSprite_2273/frame_132/DoAction.as:1-5`.
 * **Rolling balls (1-4).** 3707/3708/3709 are documented in
   [instance-scripts.md §10.2](../levels/notes/instance-scripts.md).
   * 3710 is a third, 180-frame path tween carrying 3707. Its frame 1 has the same
-    pause+playpause-aware loop (`DefineSprite_3710/frame_1/DoAction.as:1-11`).
-  * The `box` child of 3707 hides itself (`DefineSprite_3707/frame_2/PlaceObject2_3706_2/…onClipEvent(load).as:2`).
+    pause+playpause-aware loop (`src/as/DefineSprite_3710/frame_1/DoAction.as:1-11`).
+  * The `box` child of 3707 hides itself (`src/as/DefineSprite_3707/frame_2/PlaceObject2_3706_2/CLIPACTIONRECORD onClipEvent(load).as:2`).
   * **Correction.** The display list of 1-4 BackGFX (3711) has **six** ball paths, not three.
     3708 at d831 (unscripted) and d833 (`gotoAndPlay(200)`); 3709 at d835 (unscripted), d837
     and d841; and 3710 at d839, at (1882.3, −32.05). The note above lists only the scripted
@@ -520,25 +523,25 @@ paused, unlike 2682/2713 (cosmetic inconsistency).
 * **`SlideBrakeBlock` (4044, 2-3).** Its `box` tweens left 4.15 px/f over 150 frames.
   * While not paused, a placement without `ground = true` (the BackGFX art copy) pushes a
     belly-sliding Mario (`attackFrame == "Dive"`, grounded, `box` touching `feet`): `_x −= 3`,
-    `xspeed = xspeed·0.6 − 0.8` (`DefineSprite_4044/frame_1/DoAction.as:1-20`).
+    `xspeed = xspeed·0.6 − 0.8` (`src/as/DefineSprite_4044/frame_1/DoAction.as:1-20`).
   * The Platforms copies set `ground = true` and only animate.
   * Placements: [instance-scripts.md §7.4](../levels/notes/instance-scripts.md).
 * **`RainbowCarpet` driver (4249).** This is the template of the F3 drivers in
   [worlds-1-7 F3](../levels/notes/worlds-1-7-castle-mini.md). It is byte-identical to 5182
   except that it attaches and tests `RainbowCarpetPL` in `Course.BPlatforms`. 5182 uses
-  `CustomMovingPL` in `Platforms` (`diff`: `DefineSprite_4249/frame_2/DoAction.as:10,12-13,36`).
+  `CustomMovingPL` in `Platforms` (`diff`: `src/as/DefineSprite_4249/frame_2/DoAction.as:10,12-13,36`).
   It therefore has 5182's riding rules: carry by `diffx+accelx`/`diffy`,
   `groundFriction(xspeed,0.3,1.1)`, `−diffx` on landing, `+diffx`/`+diffy/2` on leaving
   (`:16-80`). It is placed in the 3-5, 7-1, 7-3 and 7-4 carpet tracks and in 6790.
 * **`WaterPLclip` raft (3104) art.** Child `clip` (3101) has 2 frames: a short and a long plank.
-  Its f1 is `stop()`. 3104 chooses `clip.gotoAndStop(Scale)` (`DefineSprite_3104_WaterPLclip/frame_2/DoAction.as:9`).
-  3104's frame-3 script is a plain `stop()` (`frame_3/DoAction.as:1`) that ends the timeline;
+  Its f1 is `stop()`. 3104 chooses `clip.gotoAndStop(Scale)` (`src/as/DefineSprite_3104_WaterPLclip/frame_2/DoAction.as:9`).
+  3104's frame-3 script is a plain `stop()` (`src/as/DefineSprite_3104_WaterPLclip/frame_3/DoAction.as:1`) that ends the timeline;
   the physics is in frame 2 ([level-objects.md §6.8](level-objects.md)).
 * **`BookGround` (74).** This is the 326-frame collision proxy of `FlippingBookPlatform` 4570
   ([worlds-1-7](../levels/notes/worlds-1-7-castle-mini.md)). Its f1 is `stop()`
-  (`DefineSprite_74_BookGround/frame_1/DoAction.as:1`); 4570 steps it with `gotoAndStop` from
-  inside a `tellTarget` (`DefineSprite_4570/frame_1/DoAction.as:47-53`).
-* **`ShineAppearAnim` (1001).** Its f1 `stop()` (`DefineSprite_1001/frame_1/DoAction.as:1`)
+  (`src/as/DefineSprite_74_BookGround/frame_1/DoAction.as:1`); 4570 steps it with `gotoAndStop` from
+  inside a `tellTarget` (`src/as/DefineSprite_4570/frame_1/DoAction.as:47-53`).
+* **`ShineAppearAnim` (1001).** Its f1 `stop()` (`src/as/DefineSprite_1001/frame_1/DoAction.as:1`)
   holds the hidden-shine reveal until `ShineSpriteClip` plays it
   ([level-objects.md §2.6](level-objects.md)).
 
@@ -548,14 +551,14 @@ paused, unlike 2682/2713 (cosmetic inconsistency).
 
 | Sprite | Script(s) | Purpose / link |
 |---|---|---|
-| 135 `HUDFluddTankWave` | f1 `gotoAndPlay(random(399)+1)`; f400 `gotoAndPlay(2)` | FLUDD tank surface wave loop ([hud-ui.md §5](hud-ui.md)); `DefineSprite_135/frame_1/DoAction.as:1`, `frame_400/DoAction.as:1` |
-| 141 `HUDFluddBubbleShape` | `gotoAndStop(random(3)+1)` | bubble shape ([hud-ui.md §5](hud-ui.md)); `DefineSprite_141/frame_1/DoAction.as:1` |
-| 263 `ContinuePrompt` | f135 `gotoAndPlay(80)` | blinking prompt loop 80–135 ([hud-ui.md §7.2](hud-ui.md)); `DefineSprite_263/frame_135/DoAction.as:1` |
+| 135 `HUDFluddTankWave` | f1 `gotoAndPlay(random(399)+1)`; f400 `gotoAndPlay(2)` | FLUDD tank surface wave loop ([hud-ui.md §5](hud-ui.md)); `src/as/DefineSprite_135/frame_1/DoAction.as:1`, `src/as/DefineSprite_135/frame_400/DoAction.as:1` |
+| 141 `HUDFluddBubbleShape` | `gotoAndStop(random(3)+1)` | bubble shape ([hud-ui.md §5](hud-ui.md)); `src/as/DefineSprite_141/frame_1/DoAction.as:1` |
+| 263 `ContinuePrompt` | f135 `gotoAndPlay(80)` | blinking prompt loop 80–135 ([hud-ui.md §7.2](hud-ui.md)); `src/as/DefineSprite_263/frame_135/DoAction.as:1` |
 | 638 `PictureClip` | f1 `stop()`; f24 `stomp` load `gotoAndPlay(50)`; f25 `mini` → `nextFrame()`; f33/f34 `percentnum = "0"`; f34 two swaying bottles 596 (random starts 1–40 and 41–80; ±0.3 acceleration, turning at ±1) | tutorial picture book, every script already explained in [hud-ui.md §7.3](hud-ui.md) |
-| 639 `HUDPictureBox` | f1 `stop()`; f2 `picture.gotoAndStop(picturenum)` every frame; f6 `stop()`; f11 `onEnterFrame = null` | picture zoom box ([hud-ui.md §7.3](hud-ui.md)); `DefineSprite_639/frame_2/DoAction.as:1-5`, `frame_11/DoAction.as:1` |
-| 646 `CinemaMessageBox` | the typing box | [bosses-cutscenes.md §1.2](bosses-cutscenes.md). Details not stated there: it fades toward alpha 100/0 by 1/4 per frame depending on whether `CinemaMessage` is empty; a new message resets typing only when it differs from the last one shown (`lasttm`); lines shorter than 40 characters get a leading blank line in the second text field `txt2` (vertical centring); a Z press shows the whole text; the Z prompt `bz` (184) fades in at 1/2 per frame once the text is complete (`DefineSprite_646/frame_1/DoAction.as:1-77`) |
+| 639 `HUDPictureBox` | f1 `stop()`; f2 `picture.gotoAndStop(picturenum)` every frame; f6 `stop()`; f11 `onEnterFrame = null` | picture zoom box ([hud-ui.md §7.3](hud-ui.md)); `src/as/DefineSprite_639/frame_2/DoAction.as:1-5`, `src/as/DefineSprite_639/frame_11/DoAction.as:1` |
+| 646 `CinemaMessageBox` | the typing box | [bosses-cutscenes.md §1.2](bosses-cutscenes.md). Details not stated there: it fades toward alpha 100/0 by 1/4 per frame depending on whether `CinemaMessage` is empty; a new message resets typing only when it differs from the last one shown (`lasttm`); lines shorter than 40 characters get a leading blank line in the second text field `txt2` (vertical centring); a Z press shows the whole text; the Z prompt `bz` (184) fades in at 1/2 per frame once the text is complete (`src/as/DefineSprite_646/frame_1/DoAction.as:1-77`) |
 | 787 / 791 | shared OFF / ON buttons | see below and bug B1 |
-| 2152 `MenuRedTrans` | f10, f30, f51 `stop()` | delete-file confirmation ([boot-save-menus.md §8](boot-save-menus.md)). The stops end the intro (1–10), the "Yes" outro (`YesF` → `play()`, 11–30) and the "No" outro (`NoF` → `gotoAndPlay(40)`, 40–51). The fade handlers then remove the clip (`DefineSprite_2152_MenuRedTrans/frame_1/DoAction.as:21-60`) |
+| 2152 `MenuRedTrans` | f10, f30, f51 `stop()` | delete-file confirmation ([boot-save-menus.md §8](boot-save-menus.md)). The stops end the intro (1–10), the "Yes" outro (`YesF` → `play()`, 11–30) and the "No" outro (`NoF` → `gotoAndPlay(40)`, 40–51). The fade handlers then remove the clip (`src/as/DefineSprite_2152_MenuRedTrans/frame_1/DoAction.as:21-60`) |
 | 31 `trail` | f6 `this.removeMovieClip(this)` | Wii-pointer trail ([hud-ui.md §13](hud-ui.md)) |
 | 47 `redX` | f2 `this.removeMovieClip(this)` | orphan export, a red X ([hud-ui.md §13](hud-ui.md)) |
 
@@ -568,9 +571,9 @@ paused, unlike 2682/2713 (cosmetic inconsistency).
 * On a mouse-down while hovered, it **always** changes the music:
   * 787 (OFF): `MuteBGMusic = false`, `PlayMusicAndIntro()`, `_parent.Mode = "Off"`;
   * 791 (ON): `MuteBGMusic = true`, `StopBGsong()`, `_parent.Mode = "On"`.
-* Citations: `DefineSprite_787/frame_1/DoAction.as:1-30`, `DefineSprite_791/frame_1/DoAction.as:1-30`.
+* Citations: `src/as/DefineSprite_787/frame_1/DoAction.as:1-30`, `src/as/DefineSprite_791/frame_1/DoAction.as:1-30`.
 * The panels' own click handlers toggle their setting only when neither button is hovered
-  (`ON.sc == 100 && OFF.sc == 100`; `DefineSprite_9532/frame_1/DoAction.as:28-47`). The
+  (`ON.sc == 100 && OFF.sc == 100`; `src/as/DefineSprite_9532/frame_1/DoAction.as:28-47`). The
   consequences are bug B1.
 
 ---
@@ -581,7 +584,7 @@ Trivial scripts not discussed above, by owner. "stop" = `stop();`.
 
 | Script(s) | Code | Owner / purpose |
 |---|---|---|
-| `DefineSprite_74_BookGround/frame_1`, `DefineSprite_638_PictureClip/frame_1`, `DefineSprite_639/frame_1`, `frame_6`, `DefineSprite_1001/frame_1`, `DefineSprite_1700/frame_20`, `DefineSprite_2152_MenuRedTrans/frame_10/30/51`, `DefineSprite_2497/frame_5/8`, `DefineSprite_2718/frame_1`, `DefineSprite_2757/frame_30`, `DefineSprite_2794/frame_30`, `DefineSprite_2831/frame_30`, `DefineSprite_3101/frame_1`, `DefineSprite_3104_WaterPLclip/frame_3`, `DefineSprite_3236_C-13FarBG/frame_1`, `frame_105`, `DefineSprite_3247_C-13BG/frame_1`, `DefineSprite_4689_LavaBubble/frame_1/DoAction_2` | stop | 23 files, all described in their sections above |
+| `DefineSprite_74_BookGround/frame_1`, `DefineSprite_638_PictureClip/frame_1`, `DefineSprite_639/frame_1`, `frame_6`, `DefineSprite_1001/frame_1`, `DefineSprite_1700/frame_20`, `DefineSprite_2152_MenuRedTrans/frame_10/30/51`, `DefineSprite_2497/frame_5/8`, `DefineSprite_2718/frame_1`, `DefineSprite_2757/frame_30`, `DefineSprite_2794/frame_30`, `DefineSprite_2831/frame_30`, `DefineSprite_3101/frame_1`, `DefineSprite_3104_WaterPLclip/frame_3`, `DefineSprite_3236_C-13FarBG/frame_1`, `frame_105`, `DefineSprite_3247_C-13BG/frame_1`, `DefineSprite_4689_LavaBubble/frame_1/DoAction_2`, `DefineSprite_1707/frame_142`, `DefineSprite_2072/frame_142` | stop | 23 files, all described in their sections above |
 | `DefineSprite_31_trail/frame_6`, `DefineSprite_47_redX/frame_2`, `DefineSprite_2615_WaterBubble/frame_40` | `this.removeMovieClip(this)` | self-removal at the end of the animation |
 | `DefineSprite_2605_Run-Splash1/frame_18`, `DefineSprite_2613_Run-Splash2/frame_8` | `stop(); removeMovieClip(this)` | §2.3 |
 | `DefineSprite_2635_Med-Splash/frame_10`, `frame_21` | `this.removeMovieClip(this); stop()` | §2.3 (B4) |
@@ -600,6 +603,9 @@ Trivial scripts not discussed above, by owner. "stop" = `stop();`.
 | `DefineSprite_1528/frame_3`, `DefineSprite_1979/frame_3` | `prevFrame()` | §3.1 Talk idle |
 | `DefineSprite_1199/frame_80` and the ten door/pipe `Blackout` frames (`1547/30`, `1567/30`, `1568/24`, `1571/35`, `1572/88`, `1998/30`, `2018/30`, `2020/24`, `2021/35`, `2022/88`) | `_root.Blackout()` | §3.1 |
 | `DefineSprite_1155/frame_15`, `1199/frame_92`, `1268/frame_15`, `1338/frame_15`, `1424/frame_15`, `1826/frame_15` | `ReturnToCastle(); onEnterFrame = null; stop()` | §3.1 |
+| `frame_2` of `DefineSprite_1547`, `1567`, `1568`, `1571`, `1572`, `1998`, `2018`, `2020`, `2021`, `2022` | `if(_root.Fluddpow !== "") gotoAndPlay(_currentframe + 3)` | FLUDD skip, §3.1 |
+| `DefineSprite_1547/frame_42`, `1567/frame_42`, `1568/frame_36`, `1571/frame_47`, `1572/frame_100` and Luigi's `1998/42`, `2018/42`, `2020/36`, `2021/47`, `2022/100` | `_root.DoorTrasition(_root.door); stop()` | §3.1 |
+| `DefineSprite_1707/frame_193`, `199`, `205`, `210`, `215`, `220`; `DefineSprite_2072/frame_190`, `196`, `202`, `207`, `212`, `217` | `T()` | "Tick" countdown before the Bowser-key warp, §3.2 |
 | `DefineSprite_1157/frame_65`, `DefineSprite_1830/frame_66` | `Char.attack = false` | §3.1 |
 | clip events `_rotation += 1` (`277/…275_1`, `277/…275_3`, `1155/frame_3/…275_4`), `+= 2` (`1646/…275_2`, `3651/…275_1`, `4546/…4545_2`, `4546/…4545_7`, `1707/frame_41`, `1707/frame_151`, `2072/frame_41`, `2072/frame_151`), `+= 3` (`1268`, `1338`, `1424` `frame_3/…275_3`, `1826/frame_3/…275_6`), `−= 1.5` (`1646/…275_4`) | glint spin | decorative glints |
 | `DefineSprite_2203/frame_1/…2201_17`, `…_19`, `DefineSprite_2226/frame_2/…2201_{2,4,6,8,10}` | `gotoAndPlay(random(8)+1)` in `load` | random-phase sparkles (§2.1) |
@@ -610,36 +616,36 @@ Trivial scripts not discussed above, by owner. "stop" = `stop();`.
 
 * **B1. Option ON/OFF buttons change the music on every panel, and the cheat toggles
   desynchronise.** 787/791 always write `MuteBGMusic` and call `PlayMusicAndIntro()` or
-  `StopBGsong()` (`DefineSprite_787/frame_1/DoAction.as:21-28`,
-  `DefineSprite_791/frame_1/DoAction.as:21-28`). They are also the buttons of the auto-quality
+  `StopBGsong()` (`src/as/DefineSprite_787/frame_1/DoAction.as:21-28`,
+  `src/as/DefineSprite_791/frame_1/DoAction.as:21-28`). They are also the buttons of the auto-quality
   panel 794 and the cheat panels 9532/9535.
   * **Auto quality (794).** Clicking ON turns auto quality on **and mutes the music**. Clicking
     OFF un-mutes and restarts the song. 794 applies `AutoQuality` from `Mode` every frame
-    (`DefineSprite_794/frame_1/DoAction.as:26-33`), so the quality part still works.
+    (`src/as/DefineSprite_794/frame_1/DoAction.as:26-33`), so the quality part still works.
   * **Cheat panels (9532/9535).** The panels write `CheatCastleUnlock`/`CheatStarToggle` only
     in their own click branch, which is skipped while a live button is hovered
-    (`DefineSprite_9532/frame_1/DoAction.as:28-47`). Clicking the ON/OFF button therefore flips
+    (`src/as/DefineSprite_9532/frame_1/DoAction.as:28-47`). Clicking the ON/OFF button therefore flips
     the displayed `Mode` and the music, but **not** the cheat. Only clicking the label area (or
     the greyed button) toggles the cheat. When the menu page is rebuilt, `Mode` is re-read from
     the real flag (`:1-9`), so the display then snaps back.
 * **B2. 4-11 sky books.** `m1._rotation -= 3` should be `m2`
-  (`DefineSprite_4546_4-11BG/frame_1/DoAction.as:9,16`). `m1`'s ±3 cancel out, and `m2` never
+  (`src/as/DefineSprite_4546_4-11BG/frame_1/DoAction.as:9,16`). `m1`'s ±3 cancel out, and `m2` never
   gets its counter-rotation. Cosmetic.
 * **B3. "small" books never show.** The `if(small == true) gotoAndStop(k)` in 3056/4490/4496 is
   overridden by the unconditional `gotoAndStop(random(N)+1)` on the next line (missing `else`).
   This affects the eight `small = true` placements in 4-9 (§2.4).
 * **B4. `Med-Splash` column never plays.** f10 removes (or, for timeline copies, stops) the clip,
   so f11–21 (the tall splash) and the f21 script are unreachable
-  (`DefineSprite_2635_Med-Splash/frame_10/DoAction.as:1-2`). Water entry only ever shows the
+  (`src/as/DefineSprite_2635_Med-Splash/frame_10/DoAction.as:1-2`). Water entry only ever shows the
   small droplet ring. Whether the column was meant for water entry is a hypothesis.
 * **B5. 2-3 mid background depends on quality.** The 2-3 mirroring and snowman removal are in
   3950's frame-2 script, which runs only on HIGH (§1.1). On MEDIUM, 2-3 shows the 2-1 hills
   unmirrored and with the snowman.
 * **B6. `land` animation shortcut is doubly dead.** 1466 calls `animation.gotoAndPlay("land")`
-  (`DefineSprite_1466/frame_1/DoAction.as:12-15`), but its child 1465 (and Luigi's 1894) has
+  (`src/as/DefineSprite_1466/frame_1/DoAction.as:12-15`), but its child 1465 (and Luigi's 1894) has
   only the label `jump` (f6) (`data/frame_labels.csv`). This adds to
   [player.md §10 Q7](player.md), where the call is already unreachable because `_root.KeyUp` is
-  undefined (only `KeyUP` exists, `frame_2/DoAction_2.as:102`). Frames 6–8 of 1465/1894 are
+  undefined (only `KeyUP` exists, `src/as/frame_2/DoAction_2.as:102`). Frames 6–8 of 1465/1894 are
   never shown.
 
 Dead content found on the way, not bugs: `NewStar` 1157/1830; `SStar` 1199; the `gotitem` label

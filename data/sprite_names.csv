@@ -424,3 +424,90 @@ char_id,name,confidence,evidence
 10257,CinemaFarBGTint,high,docs/engine/misc-b.md: 10259 farBG; warm star tint on 9807
 10258,CinemaBGTint,high,docs/engine/misc-b.md: 10259 BG; warm star tint on 9809
 10293,KamekFlashbackLoop,high,docs/engine/misc-b.md: intro then loop to repeat (f13) in flashback 10358
+277,ShineSpriteIcon,high,docs/engine/misc-a.md: Shine art 276 + two glints 275 (+1°/f); PictureClip pages and HeldItemIcon f9
+358,FluddPackOnBack,high,"docs/engine/misc-a.md: pack 352 + nozzle selector 357; #358/frame_1/DoAction.as:1-8 hides it when Fluddpow == """""
+787,OptionOffButton,high,docs/engine/misc-a.md: OFF child of 794/798/9532/9535; unmutes music on click
+791,OptionOnButton,high,docs/engine/misc-a.md: ON child of 794/798/9532/9535; mutes music on click
+833,DistantCastleStarTint,high,docs/engine/misc-a.md: Peach's Castle in 8-E1-2-2CloseBG tinted by TotalStars
+1027,WingCapWingFlap,high,docs/engine/misc-a.md: 6-frame wing; flaps in Flying or when falling with Up; PowerTimer blink (#1027/frame_1/DoAction.as:1-41)
+1028,WingCapWing,high,docs/engine/misc-a.md: shows 1027 only while _root.WingCap (#1028/frame_1/DoAction.as:1-29); placed in nearly every pose sprite
+1155,MarioStarDance,high,"docs/engine/misc-a.md: charClip label Star; GetStarMusic1/2, ZoomoutCam, Blackout, ReturnToCastle"
+1157,MarioNewStarUnused,high,"docs/engine/misc-a.md: label NewStar, never set by any script; CalculateStars/StarMessage/SaveFile"
+1199,MarioStarDanceS,high,docs/engine/misc-a.md: label SStar (unused S nozzle); frame-timed variant
+1268,MarioStarDanceHover,high,docs/engine/misc-a.md: label HStar; scripts = 1155 except the glint
+1338,MarioStarDanceTurbo,high,docs/engine/misc-a.md: label TStar; identical to 1268
+1424,MarioStarDanceRocket,high,docs/engine/misc-a.md: label RStar; identical to 1268
+1465,MarioLandAnim,high,docs/engine/misc-a.md: animation child of land 1466; label jump (f6) unreachable
+1498,MarioSlingStarPoseA,high,docs/engine/misc-a.md: 16-frame pose in SlingStar 1501 and C-13BG; pause-aware loop
+1499,MarioSlingStarPoseB,high,docs/engine/misc-a.md: 8-frame pose in SlingStar 1501
+1500,MarioSlingStarPoseC,high,docs/engine/misc-a.md: 15-frame pose in SlingStar 1501
+1509,MarioFlyingTurn,high,docs/engine/misc-a.md: Flying 1510 frame 4; f7 _parent.frame = 1
+1528,MarioTalk,high,docs/engine/misc-a.md: labels talk/no/yes/noo/returnstar; Star[39] on returnstar
+1529,MarioBossCinema,high,"docs/engine/misc-a.md: label bosscinema, 385-frame pause-aware loop"
+1547,MarioDoor,high,"docs/engine/misc-a.md: label Door; Skipturn, Blackout f30, DoorTrasition f42"
+1567,MarioFrontDoor,high,"docs/engine/misc-a.md: label FrontDoor; Blackout f30, DoorTrasition f42"
+1568,MarioFarDoor,high,"docs/engine/misc-a.md: label FarDoor; Blackout f24, DoorTrasition f36"
+1571,MarioWarpPipe,high,"docs/engine/misc-a.md: label WarpPipe; ""WarpPipe"" sound f15, DoorTrasition f47"
+1572,MarioBigDoor,high,"docs/engine/misc-a.md: label BigDoor; Blackout f88, DoorTrasition f100"
+1579,MarioPaintingEnter,high,"docs/engine/misc-a.md: label Painting; PaintingSound f24, zoom-in, Whiteout f68"
+1585,PlayerGrabbedPose,high,docs/engine/misc-a.md: label grabbed and KingBobombGrabAnim; nextFrame for Luigi
+1646,HeldItemIcon,high,docs/engine/misc-a.md: gotoAndStop(_root.heldItemObtained); labels BowserKeyA..BlueStar
+1647,MarioItemGet,high,"docs/engine/misc-a.md: label Item; PlayMessage(heldItemMessage), wait Z, attack=false"
+1648,MarioKeyGet,high,"docs/engine/misc-a.md: label Key; mario-gotkey, Blackout, newstar, ReturnToCastle"
+1657,PlayerUnlockDoor,high,"docs/engine/misc-a.md: label UnlockDoor; Skipturn, done flag f32/f84, Item branch f33"
+1700,WarpFlash,high,"docs/engine/misc-a.md: 20-frame expanding white oval, placed at the warp frame of 1707/2072"
+1707,MarioExitPainting,high,docs/engine/misc-a.md: label ExitPainting; branches oldstar/gotstar/exit/GameOver/bowserkey1 by LastItemGot
+1826,LuigiStarDance,high,docs/engine/misc-a.md: Luigi Star/HStar/TStar/RStar; identical to 1268
+1830,LuigiNewStarUnused,high,"docs/engine/misc-a.md: Luigi copy of 1157, frames shifted +1"
+1894,LuigiLandAnim,high,docs/engine/misc-a.md: animation child of 1895; identical to 1465
+1966,LuigiSlingStarPoseA,high,docs/engine/misc-a.md: Luigi copy of 1498 in 1969
+1967,LuigiSlingStarPoseB,high,docs/engine/misc-a.md: Luigi copy of 1499 in 1969
+1968,LuigiSlingStarPoseC,high,docs/engine/misc-a.md: Luigi copy of 1500 in 1969
+1970,LuigiFlyingTurn,high,docs/engine/misc-a.md: Flying 1971 frame 4; f7 _parent.frame = 1
+1979,LuigiTalk,high,docs/engine/misc-a.md: identical to 1528
+1980,LuigiBossCinema,high,"docs/engine/misc-a.md: label bosscinema, 25 frames"
+1998,LuigiDoor,high,docs/engine/misc-a.md: Luigi Door (no Skipturn)
+2018,LuigiFrontDoor,high,docs/engine/misc-a.md: identical to 1567
+2020,LuigiFarDoor,high,docs/engine/misc-a.md: identical to 1568
+2021,LuigiWarpPipe,high,docs/engine/misc-a.md: WarpPipe with the sound on bgsong
+2022,LuigiBigDoor,high,docs/engine/misc-a.md: identical to 1572
+2026,LuigiPaintingEnter,high,docs/engine/misc-a.md: identical to 1579
+2072,LuigiExitPainting,high,"docs/engine/misc-a.md: byte-identical scripts to 1707, frames 164+ three earlier"
+2203,CastleTwinklePair,high,docs/engine/misc-a.md: two 2201 sparkles with random start; in 2223 and 9303
+2273,CannonLidOpenSequence,high,"docs/engine/misc-a.md: CannonClip f2; waits cannonsetup, camera on cannon, cannon2/cannon1, _parent.play()"
+2417,BulletBillChompAnim,high,docs/engine/misc-a.md: GoldBill/8763 child clip; loops 2-16 via label repeat
+2497,ToadTalkFace,high,"docs/engine/misc-a.md: open-mouth Toad face, random one of two; in 2524 Talk and 2544"
+2524,ToadHead,high,docs/engine/misc-a.md: head; faces Smile..ShadowBall = labels; ChangeFrame()=gotoAndPlay(Mood)
+2527,ToadBody,high,docs/engine/misc-a.md: ToadNPC body with head 2524; random phase f1/f60
+2530,ToadZPromptKey,high,docs/engine/misc-a.md: Z key; _xscale = grandparent _xscale keeps it readable
+2531,ToadZPrompt,high,docs/engine/misc-a.md: ToadNPC bz; alpha eases to aa; Z wobble loop 2-51
+2544,BackgroundToadTalking,high,docs/engine/misc-a.md: standing Toad with talking face 2497; C-1 and cutscenes
+2547,BackgroundToadSmiling,high,"docs/engine/misc-a.md: standing Toad, smiling; C-1 and cutscenes"
+2553,BackgroundToadGoofy,high,"docs/engine/misc-a.md: standing Toad, tongue out, 188 frames"
+2556,BackgroundToadWorried,high,"docs/engine/misc-a.md: standing Toad, worried face"
+2682,BreakBoxDebrisOrange,high,docs/engine/misc-a.md: BreakableBoxArt style 1 f4; 23-frame debris
+2691,SmokePuff,high,"docs/engine/misc-a.md: 6-frame fading puff; BreakableBoxArt, Kamek traps, 10249"
+2713,BreakBoxDebrisGlass,high,docs/engine/misc-a.md: BreakableBoxArt style 2 f29; glass shards
+2718,PurpleBoxGlow,high,docs/engine/misc-a.md: style 3 glow ring/block in 2832 and LD tiles
+2757,BreakBoxDebrisStone,high,docs/engine/misc-a.md: style 4 f79
+2794,BreakBoxDebrisGrey,high,docs/engine/misc-a.md: style 5 f104
+2831,BreakBoxDebrisBlue,high,docs/engine/misc-a.md: style 6 f129
+2886,ShineOrbGlowBack,high,docs/engine/misc-a.md: C-4 BackGFX s; b/c glows rotate -3/+1.1 deg/f
+2901,ShineOrbGlowFront,high,docs/engine/misc-a.md: C-4 FrontGFX s; c/d rotate ±0.8 deg/f
+3056,LibraryBookUpright,high,"docs/engine/misc-a.md: random cover colour 1-5, unreachable small f6; 4-9/4-11, RotatingBlockPlat f9"
+3101,WaterRaftArt,high,"docs/engine/misc-a.md: WaterPLclip child clip; frame = Scale (1 short, 2 long)"
+3288,BobombFuseSpark,high,docs/engine/misc-a.md: 3-frame spark on fuse clip 3291 f2
+3628,CloudRandom,high,"docs/engine/misc-a.md: gotoAndStop(random(3)+1); clouds in 3629, 9-04, Deco* sprites"
+3651,SilverStarArt,high,docs/engine/misc-a.md: SilverStar 3669 art; light ray by BGquality
+3710,RollingBallPathC,high,docs/engine/misc-a.md: 180-frame tween carrying 3707; 1-4 BackGFX d839
+3879,ExplosionPuffLarge,high,"docs/engine/misc-a.md: grow +12.5%/f then fade, self-remove f17; KB/robot/castle explosions"
+3886,ExplosionPuffSmall,high,"docs/engine/misc-a.md: twice as fast as 3879, self-remove f9"
+3893,ExplosionSparkStar,high,"docs/engine/misc-a.md: star spark, self-remove f7"
+3910,ExplosionShockwave,high,"docs/engine/misc-a.md: flash + ring with body 921; BowserFire1, ExplosionHazard, LifeLost"
+3948,SnowmanDeco,high,docs/engine/misc-a.md: 2-1MidBG snowman; hides when bg mirrored (2-3)
+3950,SnowyHillsMidBG,high,docs/engine/misc-a.md: 2-1MidBG child bg; BGquality frames; 2-3 mirror on f2
+4200,StarnumRocksArt,high,docs/engine/misc-a.md: 3-2 BackGFX art twin of 4208; gone when Starnum >= 3
+4249,RainbowCarpetDriver,high,docs/engine/misc-a.md: attaches RainbowCarpetPL on BPlatforms; template of 5182/7190
+4451,LatticeGirderQuality,high,"docs/engine/misc-a.md: _root._quality HIGH/BEST f1 else f2; 4-7, 8-1, 8-E2-1, M3-1"
+4490,LibraryBookFlat,high,"docs/engine/misc-a.md: random cover 1-6, unreachable small f7"
+4496,LibraryBookSpine,high,"docs/engine/misc-a.md: random cover 1-4, unreachable small f5"

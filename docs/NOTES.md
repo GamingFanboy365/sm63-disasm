@@ -212,6 +212,13 @@ so the per-subsystem byte totals in the README overlap slightly.
   Checked by me: 8-E1-1CloseBG (6264) tests `HIGH || MEDIUM` and then `else if MEDIUM`, so
   its medium-quality frame is unreachable.
 
+- Long tail, part A (413 scripts) is in `docs/engine/misc-a.md`. 1707 and 2072 (Mario and
+  Luigi `ExitPainting`) have byte-identical scripts. Checked by me: `4-11BG` moves `m2` but
+  rotates `m1` (`DefineSprite_4546_4-11BG/frame_1/DoAction.as:15-16`).
+- **Milestone: all 8,882 script blocks are documented**, and every placed object type is
+  named. Not every claim has been re-checked: bugs and statements marked "(hypothesis)" or
+  reported by agents without a "checked by me" line here still need checking, ideally at runtime in Ruffle.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
