@@ -1,0 +1,389 @@
+script,status,subsystem,doc
+DefineSprite_4813_5-4VolFire3/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4813_5-4VolFire3/frame_88/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4820/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4821_5-4VolFire4/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4821_5-4VolFire4/frame_88/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4825_5-5BG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4833/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4851_5-5FarBG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4941/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4941/frame_221/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4959/frame_31/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_4959/frame_50/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5002/frame_31/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5002/frame_80/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5083/frame_17/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5083/frame_66/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5084/frame_100/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5084/frame_51/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5274/frame_1/PlaceObject2_5273_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5274/frame_1/PlaceObject2_5273_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5274/frame_1/PlaceObject2_5273_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5274/frame_1/PlaceObject2_5273_5/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5280_8/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5280_8/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_12/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_12/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_14/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_14/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_36/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5289_8-1CloseBG/frame_1/PlaceObject2_5285_36/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5527_8-10CarpetPlatformBClip/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5655/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5655/frame_19/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5655/frame_6/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5672/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5672/frame_17/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5672/frame_3/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5702/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5704/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5704/frame_15/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5705/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5705/frame_13/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5719/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5719/frame_3/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5719/frame_52/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5780/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5780/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5780/frame_29/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5781/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5781/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5781/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5814/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5894/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5899/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5917/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5918/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5920_MiniMiniMeteor/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5921_MiniMeteor/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5922/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5969/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5970_8-16BG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5970_8-16BG/frame_1/PlaceObject2_275_56/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5970_8-16BG/frame_1/PlaceObject3_5930_41/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5970_8-16BG/frame_1/PlaceObject3_5930_43/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_5970_8-16BG/frame_1/PlaceObject3_5930_45/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6020_BC-1BG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6020_BC-1BG/frame_1359/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_17/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_17/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_19/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_19/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_3/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_5/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_7/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6022_7/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_11/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_11/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_13/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_13/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_15/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_15/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_21/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_21/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6025_BC-1CloseBG/frame_1/PlaceObject2_6024_9/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6067_BC-2BG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6067_BC-2BG/frame_1040/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6088/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6088/frame_326/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_17/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_17/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_19/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_19/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_3/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_5/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_7/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_7/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_95/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6022_95/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_11/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_11/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_13/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_13/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_15/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_15/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_21/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_21/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6024_9/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_23/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_41/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_59/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_59/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_77/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6089_BC-2CloseBG/frame_1/PlaceObject2_6088_77/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6165_BC-3BG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6165_BC-3BG/frame_1241/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6231/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6231/frame_371/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6232/frame_693/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6088_63/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6088_63/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6088_81/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6088_81/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6231_32/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6231_32/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6232_99/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6234_BC-3CloseBG/frame_1/PlaceObject2_6232_99/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6236/frame_1/PlaceObject2_5273_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6236/frame_1/PlaceObject2_5273_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6236/frame_1/PlaceObject2_5285_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6236/frame_1/PlaceObject2_5285_5/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6245_8-2CloseBG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6245_8-2CloseBG/frame_1/PlaceObject2_5285_24/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6245_8-2CloseBG/frame_1/PlaceObject2_5285_24/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6264_8-E1-1CloseBG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6272/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6319_8-E1-2CloseBG/frame_1/PlaceObject2_827_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6338/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6342/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6415_GroundShockwave/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6415_GroundShockwave/frame_71/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6420_GroundShockwaveBGFX/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6420_GroundShockwaveBGFX/frame_82/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6425_GroundShockwaveFGFX/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6425_GroundShockwaveFGFX/frame_82/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6485_1UpBG/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6549/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6551/frame_61/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6604/frame_100/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6604/frame_51/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6671/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6753/frame_1/PlaceObject2_5280_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6753/frame_1/PlaceObject2_5280_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6790/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6791/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_6791/frame_1/PlaceObject2_1002_ShineSpriteClip_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7142/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7144/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7155/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7155/frame_60/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_3205_PendulumCode_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_3205_PendulumCode_102/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_3205_PendulumCode_7/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_110/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_113/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_116/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_120/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_123/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_126/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_130/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_133/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_136/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_139/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_142/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_145/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_1/PlaceObject2_7144_148/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_3205_PendulumCode_102/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_3205_PendulumCode_7/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_65/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_68/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_71/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_74/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_88/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_91/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_94/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7144_98/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7155_55/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_2/PlaceObject2_7155_86/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_25/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_28/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_31/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_35/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_42/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_45/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_65/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7144_68/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7164/frame_3/PlaceObject2_7155_23/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7165_M3-1CloseBG/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7184_M3-2CloseBG/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7184_M3-2CloseBG/frame_2/PlaceObject2_7164_3/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7197/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7201/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7228_PendulumArrow/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject2_2363_BulletBillLauncher_66/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_68/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_70/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_72/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_74/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_76/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_78/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_80/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_124/PlaceObject3_2363_BulletBillLauncher_82/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7286/frame_40/PlaceObject2_977_MovingGreenPlatform_1729/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7447/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7524/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7524/frame_159/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7556_SaveMessage/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7662_LDSBItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_20/PlaceObject2_3205_PendulumCode_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_21/PlaceObject2_3205_PendulumCode_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_22/PlaceObject2_7228_PendulumArrow_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_23/PlaceObject2_7228_PendulumArrow_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_25/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_26/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_27/PlaceObject2_7717_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_5/PlaceObject3_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_6/PlaceObject2_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_6/PlaceObject2_275_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7748_LDItem/frame_75/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_7777/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8213/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8419/frame_62/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8419/frame_62/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8446/frame_76/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8446/frame_76/PlaceObject2_596_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8446/frame_76/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8446/frame_76/PlaceObject2_596_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8517_LDSBTile/frame_61/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8517_LDSBTile/frame_61/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8576/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_8589/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9133_LDTile/frame_161/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9133_LDTile/frame_161/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9294/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9303/frame_1/PlaceObject2_2201_48/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9303/frame_1/PlaceObject2_2201_50/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_1011_CodedSign_29/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_827_110/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_827_112/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9307/frame_1/PlaceObject2_827_125/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9318/frame_1/PlaceObject2_3708_231/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9318/frame_1/PlaceObject2_3709_233/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9334/frame_1/PlaceObject2_1011_CodedSign_223/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9334/frame_1/PlaceObject2_1011_CodedSign_233/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9339/frame_1036/PlaceObject2_275_190/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9339/frame_1036/PlaceObject2_275_192/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9350/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9351/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9372/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9377/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9380/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9383/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9404/frame_2/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9404/frame_35/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9415/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9418/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9421/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9422/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9427/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9430/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9433/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9434/frame_23/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9470/frame_1/PlaceObject2_9469_13/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9487/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9497/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9517/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9517/frame_23/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9526/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9526/frame_1/PlaceObject2_9525_10/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9542/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9544/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9547/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9548/frame_3/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9623/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9624/frame_16/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9624/frame_31/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9644/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9645/frame_3/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9722/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9722/frame_20/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9750/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9780/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_10/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_12/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_14/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_16/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_18/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_20/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_22/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_24/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_26/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_28/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_3/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_30/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_32/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_34/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_36/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_38/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_40/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_42/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_44/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9783/frame_1/PlaceObject2_9780_8/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9792/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9811/frame_1/PlaceObject2_1011_CodedSign_29/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9811/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9811/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9816/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9816/frame_31/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9820/frame_1/PlaceObject2_827_17/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9820/frame_1/PlaceObject2_827_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9820/frame_1/PlaceObject2_827_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9821/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9822/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9822/frame_60/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9823/frame_117/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9927/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9976/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9978/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9980/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9982/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9984/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9986/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9989/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9991/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9993/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9995/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9997/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_9999/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10001/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10003/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10005/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10018/frame_1/PlaceObject2_1011_CodedSign_29/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10018/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10018/frame_1/PlaceObject2_2276_CannonClip_8/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10021/frame_1/PlaceObject2_827_17/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10021/frame_1/PlaceObject2_827_2/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10021/frame_1/PlaceObject2_827_4/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10093/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10093/frame_80/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10104/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10104/frame_25/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10104/frame_46/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10105/frame_1/PlaceObject2_10090_87/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10105/frame_158/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10105/frame_76/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10106/frame_1/PlaceObject3_5969_39/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10115/frame_1/PlaceObject2_275_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10125/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10219/frame_16/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10229/frame_57/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10236/frame_1/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10241/frame_64/DoAction.as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10252/frame_1/PlaceObject2_827_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10257/frame_1/PlaceObject2_9807_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10257/frame_1/PlaceObject2_9807_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10258/frame_1/PlaceObject2_9809_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10258/frame_1/PlaceObject2_9809_1/CLIPACTIONRECORD onClipEvent(load).as,documented,misc,docs/engine/misc-b.md
+DefineSprite_10293/frame_39/DoAction.as,documented,misc,docs/engine/misc-b.md

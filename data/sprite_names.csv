@@ -324,3 +324,103 @@ char_id,name,confidence,evidence
 6999,BC3FallingDebrisA,high,"docs/levels/notes/instance-scripts.md: BC-3 fall0 twins: start on landing, -0.1 °/f, 1 px/f"
 7001,BC3FallingDebrisB,high,"docs/levels/notes/instance-scripts.md: BC-3 fall1 twins: start on landing, -0.05 °/f, 1 px/f"
 7003,BC3FallingDebrisC,high,"docs/levels/notes/instance-scripts.md: BC-3 fall2 twins: start on landing, -0.05 °/f, 1 px/f"
+4820,VolcanoRockArt,high,docs/engine/misc-b.md: #4820/frame_1: gotoAndStop(random(6)+1) inside 5-4VolFire4
+4833,QualityDetailStrip,high,"docs/engine/misc-b.md: #4833/frame_1: _quality HIGH/BEST frame 1 (4831), else frame 2 (4832) and stop checking"
+5274,RockingTowerPair8_1Close,high,"docs/engine/misc-b.md: 8-1CloseBG child; two RockingTowerArt 5273 with rotspeed 0.08, N 250"
+5655,SmokePuffFX,high,"docs/engine/misc-b.md: #5655: grow+fade-in 5 f, slow fade-out, removeMovieClip at f19; RobotDefeatSequence, LifeLost"
+5672,SparkBurstFX,high,"docs/engine/misc-b.md: #5672: fast grow/fade burst; meteor 5719, castle explosions, cutscene meteors"
+5702,FireballFlicker,high,"docs/engine/misc-b.md: 8-frame pause-aware loop inside 5703, the BowserFire1 frame-1 clip"
+5704,FireBurstSmall,high,docs/engine/misc-b.md: BowserFire1 label small and KamekTriangleAttack f3; body hitbox; stops at f15
+5705,FireBurstGround,high,docs/engine/misc-b.md: BowserFire1 label ground and KamekTriangleAttack f5; stops at f13
+5719,FallingMeteorHazard,high,"docs/engine/misc-b.md: #5719/frame_3: aims at Mario, MarioHit(1), Explode() with Explode9 and 3 MiniMiniMeteor, respawns at f52"
+5780,ExplosionHazardBomb,high,"docs/engine/misc-b.md: instance bomb of ExplosionHazard 5781; idle bob, Explode() fade, regrow at f29"
+5814,BowserDizzyLoop,low,docs/engine/misc-b.md: 12-frame pause-aware 3-pose loop in BowserRecoverDefeat/BowserAnim (hypothesis)
+5894,OrbGlowPulse,high,"docs/engine/misc-b.md: #5894: scale 120 ± 10 % sine, inside Orb of Power 5902"
+5899,OrbRingSpin,high,"docs/engine/misc-b.md: #5899: +1 °/f, inside 5901/5902"
+5917,MeteorDebris,high,"docs/engine/misc-b.md: #5917: spawns at _parent.rex/rey, falls ±45°, 1/3 burst into MiniMiniMeteor, respawn"
+5918,MeteorDebrisSpawn8_13,high,"docs/engine/misc-b.md: 8-13BG child; rex 0, rey -300; 16 × 5917"
+5922,MeteorDebrisSpawn8_14,high,docs/engine/misc-b.md: 8-14BG/8-15BG child; rex = rey = 0; 5917 + MiniMeteor without a Meteor
+5969,MeteorCore,high,docs/engine/misc-b.md: instance Meteor; spins 0.3 °/f unless nospin; publishes _parent.rex/rey
+6088,BCCollapseAnim,high,"docs/engine/misc-b.md: BC-2/BC-3CloseBG; random flip, waits num frames or a Mario-x trigger, 326-frame pause-aware play"
+6231,BCCollapseAnimB,high,"docs/engine/misc-b.md: BC-3CloseBG; 371 frames, frame-2 pause loop, d32 triggered at x < -2400"
+6232,BCCollapseAnimC,high,"docs/engine/misc-b.md: BC-3CloseBG; 693 frames, triggered at x < -1600"
+6236,RockingTowerGroup8_2Mid,high,docs/engine/misc-b.md: 8-2MidBG/8-7MidBG holder of rocking 5273/5285 and static 5280
+6272,QualityArt8E1_1,high,docs/engine/misc-b.md: art in StarTintArt8E1_1Back; BGquality HIGH/MEDIUM frame 1 else 2
+6338,StarTintArt8E1_2_2Back,high,docs/engine/misc-b.md: identical to 6300; 8-E1-2-2BackGFX
+6342,StarTintArt8E1_2_2Front,high,docs/engine/misc-b.md: identical to 6300; 8-E1-2-2FrontGFX
+6549,DecoJitterArtPick,high,docs/engine/misc-b.md: DecoLoopJitter child; gotoAndStop(random(4)+1)
+6604,DecoLoopRandomStartWide,high,docs/engine/misc-b.md: DecoClusterSky; like 5002 with 51/100 frames and 70–129 % scale
+6671,KamekFXLoop,high,docs/engine/misc-b.md: 12-frame pause-aware loop in Kamek wave/pipe clips 6677/6687/6691/6707/6775
+6753,RockingBlock9_08Art,high,"docs/engine/misc-b.md: 9-08BackGFX and scene 10263; RockingBlock 0.03 °/f, N 260, art 6752"
+6790,CutLift9_09,high,docs/engine/misc-b.md: 7286 frame 9-09; plays when landedon and yspeed >= -3; never instantiated
+6791,Cut9_09StarRoom,high,"docs/engine/misc-b.md: 7286 frame 9-09; Starnamenum 52, ""Castle Secret Star"", ShineSprite starnum 52"
+7142,ClockGearInner,high,docs/engine/misc-b.md: #7142: rotates by _parent.speed; frame 3 of 7144
+7144,ClockPart,high,"docs/engine/misc-b.md: M3 close-BG gear/bar; speed × BackGFX.clockspeed; frames 1/2/4 rotate the whole clip, 3 rotates 7142"
+7155,ClockPistonPingPong,high,"docs/engine/misc-b.md: #7155: nextFrame to 60, prevFrame back to 1, forever"
+7164,ClockCloseAssembly,high,"docs/engine/misc-b.md: M3-1/M3-2/M3-3 close-BG content; frame per course; pendulums, gears, pistons"
+7286,CourseArtLibrary,high,docs/engine/misc-b.md: root frame 2 for one frame; frames labelled with course ids place each course's layers
+7777,LDTabIcon,high,docs/engine/misc-b.md: #7777: gotoAndStop(_parent._currentframe) inside tab button 7795
+8213,LDLavaTileBubble,high,"docs/engine/misc-b.md: LDTile 536 ""Lava""; random start and flip once"
+8419,LDTileNameReadout,high,docs/engine/misc-b.md: gotoAndStop(Selected + Tab*50 + 1); txt = TileNameArray<Tab>[Selected]
+8446,LDItemNameReadout,high,docs/engine/misc-b.md: gotoAndStop(Selected + 1); txt = ItemNameArray[Selected]
+8576,LDMovingCloudsPreview,high,"docs/engine/misc-b.md: background preview 8586 frame 5; bg1/bg2 scroll 1 px/f, wrap 450"
+8589,LDGridSizeGfx,high,"docs/engine/misc-b.md: gfx of 8596; one frame, gotoAndStop(gridframe) has no effect"
+9294,TitleSpinner,high,docs/engine/misc-b.md: +3 °/f inside 9295 on Title frames 44/1105
+9303,CastleTwinkleGroupCopy,high,docs/engine/misc-b.md: cutscene castle copies; two 2201 with random start
+9307,CinemaCastleGrounds,high,"docs/engine/misc-b.md: Title/Intro copy of the castle exterior; sign, 50-star cannon, moat water"
+9318,TitleArt1_4,high,docs/engine/misc-b.md: Title f1174; 1-4 art with RollingBallPath starts 200/300
+9334,TitleArt3_2,high,docs/engine/misc-b.md: Title f1220; 3-2 art with the Cave-in signs
+9339,Title,high,docs/engine/misc-b.md: root frame 7 instance name Title; 2387-frame title sequence
+9350,MenuScrollStrip,high,docs/engine/misc-b.md: Start backdrop 9374; 75 %/0.375 px or (mid) 100 %/0.75 px scrolling
+9351,MenuScrollStripWide,high,"docs/engine/misc-b.md: 9374; 0.75 px/f, wrap 1000"
+9372,MenuScrollTile,high,"docs/engine/misc-b.md: 9374; RMP() frame, 2 px/f, wrap 345 → +675"
+9377,MenuStoryButton,high,"docs/engine/misc-b.md: Start page; TransitionF(""Story"")"
+9380,MenuOptionsButton,high,"docs/engine/misc-b.md: Start page; TransitionF(""Options"")"
+9383,MenuExtrasButton,high,"docs/engine/misc-b.md: Start page; TransitionF(""Extras"")"
+9404,FileSlotOverlay,high,"docs/engine/misc-b.md: instance em of slot 9415; delete animation sets Mode deleting, f34 DeleteFile"
+9415,FileSlot,high,docs/engine/misc-b.md: four in filem 9434 with file A–D
+9418,FileBackButton,high,"docs/engine/misc-b.md: instance bach; TransitionF(""Start"")"
+9422,FilePlayButton,high,"docs/engine/misc-b.md: File=HL; LoadFile(); TransitionF(""Play"")"
+9427,FileCopyButton,high,docs/engine/misc-b.md: Mode copying
+9430,FileDeleteButton,high,"docs/engine/misc-b.md: Mode deleting; TransitionF(""Delete"")"
+9433,FileCloseButton,high,docs/engine/misc-b.md: HL = undefined
+9434,FileSelectPanel,high,docs/engine/misc-b.md: instance filem; 23-frame open animation; f23 Move = null
+9470,Jukebox,high,docs/engine/misc-b.md: Extras page; 27 songs
+9487,ExtrasCaptionWobble,high,"docs/engine/misc-b.md: Extras page decoration; y bob ±6, rotation ±5"
+9497,QualityChooserButton,high,docs/engine/misc-b.md: Options; opens 9517
+9517,QualityChooserPanel,high,docs/engine/misc-b.md: Move next/prev by HL; f23 Move = null
+9547,CourseStarIcon,high,docs/engine/misc-b.md: frame 2 if _parent.gotstar == false else 1; inside 9548/9645
+9548,CourseSelectStar,high,docs/engine/misc-b.md: root frame 11 star1..star5
+9623,CourseStarNames,high,docs/engine/misc-b.md: root frame 11 instance Starnames; empty frame-1 DoAction
+9624,CourseRunIn,high,"docs/engine/misc-b.md: root frame 11; labels Mario/Luigi, stops at 16/31"
+9644,MiniCourseStarNames,high,docs/engine/misc-b.md: root frame 12 instance Starnames; empty frame-1 DoAction
+9645,MiniCourseSelectStar,high,docs/engine/misc-b.md: root frame 12 star1..star3
+9722,LDMenuWipe,high,"docs/engine/misc-b.md: instance trans of 9749; starts at end, played from 2 by N()"
+9750,CinemaSkipButton,high,docs/engine/misc-b.md: fades to 10 % after 64 f; hover 120 %; click calls _parent.Skip()
+9780,AirshipRotor,high,"docs/engine/misc-b.md: 3-frame rotating part, speed default -3"
+9783,AirshipRotorRig,high,docs/engine/misc-b.md: 21 × 9780 with speed/frame load handlers; inside airship 9785
+9792,CinemaKoopaPacing,high,docs/engine/misc-b.md: Koopa walk art on a 102-frame tween; random start once
+9811,CinemaCastleGroundsB,high,docs/engine/misc-b.md: Intro2/credits copy of the castle exterior (same handlers as 9307)
+9816,CinemaIdleLoopB,high,"docs/engine/misc-b.md: 2-pose loop with random restarts, 9938/10626"
+9820,CinemaMoatWater,high,"docs/engine/misc-b.md: three WaterSurface (800/88, 220/25, 100/11)"
+9821,CinemaCamera,high,"docs/engine/misc-b.md: vCam-style camControl: pan/zoom/rotate Course, parallax BG, quake from RumbleNum"
+9822,CinemaToadIdleLoop,high,docs/engine/misc-b.md: 2-pose Toad loop with random start/skip
+9823,CinemaToadWalkIn,high,docs/engine/misc-b.md: Toad art 2561 tween; stop at 117
+9927,SpellBurstParticle,high,"docs/engine/misc-b.md: 12 in 9931; collapses to (0,0), random rotation each loop"
+9976,OrbShard,high,docs/engine/misc-b.md: one of 15 shards (9976–10005) driven by _parent.I/OEF in 10006
+10018,CinemaCastleGroundsC,high,docs/engine/misc-b.md: Intro2 scene 4 / BowserBattle2 copy of the castle exterior
+10021,CinemaMoatWaterB,high,docs/engine/misc-b.md: same water handlers as 9820
+10093,CinemaMeteorFall,high,docs/engine/misc-b.md: meteor 5718 falls and bursts; Re() random x/flip; random skip at f80
+10104,CinemaMeteorFallB,high,docs/engine/misc-b.md: 110-frame variant with skips at f25/f46
+10105,CinemaMeteorImpactScene,high,docs/engine/misc-b.md: 4 × 10104; QuakeX 10 / QuakeY -5 at f76; stop at f158
+10106,CinemaMeteorSummon,high,docs/engine/misc-b.md: Meteor drifting down-left to x 30 with debris and MiniMeteors
+10115,CinemaOrbGlow,high,docs/engine/misc-b.md: Orb of Power with glow and +5 °/f sparkle
+10125,CinemaFallingRubble,high,docs/engine/misc-b.md: random art frame 2–10; falls 6–8 px/f; respawns above at y > 300
+10219,CinemaOneShotMorph,high,"docs/engine/misc-b.md: 16-frame morph, stops (unidentified)"
+10229,CinemaToadRunIn,high,docs/engine/misc-b.md: Toad tween; sets _parent.toadrun = true at f57
+10236,CinemaToadIdleRandom,high,docs/engine/misc-b.md: wraps Toad art 2553 with a random start
+10241,CinemaToadRunOff,high,docs/engine/misc-b.md: Toad tween; stop at f64
+10252,CinemaMoatClouds,high,docs/engine/misc-b.md: Stuff of 10253; WaterSurface 210/13 and clouds
+10257,CinemaFarBGTint,high,docs/engine/misc-b.md: 10259 farBG; warm star tint on 9807
+10258,CinemaBGTint,high,docs/engine/misc-b.md: 10259 BG; warm star tint on 9809
+10293,KamekFlashbackLoop,high,docs/engine/misc-b.md: intro then loop to repeat (f13) in flashback 10358

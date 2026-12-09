@@ -206,6 +206,12 @@ so the per-subsystem byte totals in the README overlap slightly.
   was renamed from `DecoLoop` to `CapBox`; no sound is exported as `BowserLaugh` (the only
   laugh sound is "Bowser - Laugh Muffled"), so the two doors that attach it are silent.
 
+- Long tail, part B (388 scripts) is in `docs/engine/misc-b.md`. Sprite 7286 is a
+  160-frame holder whose frames are labelled by course; it sits on root frame 3 and is shown
+  for only one frame, so clips placed on its later frames never load (dead placements).
+  Checked by me: 8-E1-1CloseBG (6264) tests `HIGH || MEDIUM` and then `else if MEDIUM`, so
+  its medium-quality frame is unreachable.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
