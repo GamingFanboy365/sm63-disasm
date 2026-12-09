@@ -868,7 +868,7 @@ At f102 it calls `_parent._parent.play()`.
 
 1. **`SecretEnding` (frame 25)** is empty with no caller. It is perhaps a cut feature or a placeholder for a later
    version (hypothesis).
-2. **8-16 bomb damage.** On difficulty 3, a bomb only damages Bowser if `gettingbackoncourse == false`. The flag is
+2. **8-16 bomb damage.** *Resolved (session 3): the flag is reset from Mario's side. The JumpSpin throw (sprite 1637, `frame_24/DoAction.as:26-28`) sets Bowser's `attackFrame = "tossed"` and `gettingbackoncourse = false`. So a throw arms him, and he is hurt only if he meets a bomb before he lands; landing disarms him again. In Ruffle a toss into `bomb1` takes HP 3 → 2 and switches `bombgfx1` to frame 2 (`tools/research/ingame-probe`, bowser-8-16-bombhit). The original text below was wrong about "never reset".* On difficulty 3, a bomb only damages Bowser if `gettingbackoncourse == false`. The flag is
    set to true at every landing (`DefineSprite_5910/frame_4/DoAction.as:69`) and on fall-off (`:383`), and is never
    reset. The P-code confirms the only `false` push is in frame 1. If Bowser ever stands on a platform in 8-16, he
    would become immune. Possibly his own `BowserGround` never registers under his probe there, so he counts as

@@ -40,3 +40,29 @@ Result (`results-cannon-9-03-2-ruffle-0.8.0.txt`):
   `_parent.play()` (hooked and logged), and the cannon reaches its active frame 3.
 
 So the cannon works as designed; frame 2 is the "closed, waiting" state.
+
+## bowser-8-16 and bowser-8-16-bombhit (True Bowser)
+
+Background: TASVideos says the unmodified game cannot be completed in Ruffle because of a
+soft-lock in True Bowser (8-16), and that a fan-modified SWF fixes it. It does not say why.
+
+- `bowser-8-16`: start the fight as `BowserBattle3` does and log Bowser. On his first AI tick
+  he stands on the arena floor, so `gettingbackoncourse` becomes `true` (as designed: it
+  disarms him until thrown). HP stays 3 with no throws, as expected.
+- `bowser-8-16-bombhit`: put Bowser in the thrown state (`attackFrame = "tossed"`,
+  `gettingbackoncourse = false`, `xspeed = 10`, `yspeed = -3`) 80 px short of `bomb1`.
+  Ruffle 0.8.0 log:
+
+  ```
+  t=103 HP=3 tossed air=true gb=false bodyHitsBomb1=true  bombgfx1=1
+  t=104 HP=2 hurt   air=true gb=false bodyHitsBomb1=false bombgfx1=2
+  ```
+
+  The bomb hit works, so the soft-lock is not in bomb damage. Still to probe: the tail grab
+  (`Dive` into `tail`, `Char.air == false`), the JumpSpin sprite 1637 (frames 1-24), and the
+  `HP <= 0` → `defeated` → `endcount` → root `Ending` hand-off
+  (`DefineSprite_5782_8-16BackGFX/frame_3/DoAction.as:31-40`).
+
+A first try placed Bowser on the bomb with zero speed; Bowser's own "slow on the ground"
+rule (`air == false && (|yspeed| < 3 || |xspeed| < 3)` → `attack = false`) cancelled the toss
+before the bomb check. Give a probe realistic speeds.
