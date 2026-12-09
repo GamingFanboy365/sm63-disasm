@@ -239,3 +239,10 @@ On three timeline-placed objects of 1-1's BackGFX (depths -15768 .. -15772). Ruf
 - `_X = undefined` and `_X = NaN` (set with `tellTarget`, as the object's own code would): ignored,
   `_x` stays 501.1; `_X = 506.1` moves it.
 
+## flying-koopa
+
+Starts 1-3, puts Mario 120 px from the first `State == "Flying"` Koopa (enemy AI only runs near
+the camera) and logs it every 8 frames for 300 frames. Ruffle 0.8.0: `_x = -1996.3`,
+`_y = -1189.6`, `xspeed = 0` throughout, clip on frame 3 (`Flying`); the body hit-box only moves on
+screen while the camera settles, then stays at the same point. Flying Koopas hover in place.
+
