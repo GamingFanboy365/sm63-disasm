@@ -365,8 +365,10 @@ and normal rules are exclusive.
 the top speed is 7.2 px/f at the moment of moving (6.0 after the next friction). Walk-cycle playback
 is driven by speed: `frame += xspeed` (sub-clip frames 1..80, two footsteps at 10-20 and 50-60), and
 after 92 frames with `|xspeed| < 1` the `Idle` (or `Idle2` if `CharHP <= 3`) loop plays
-(`src/as/DefineSprite_1093/frame_1/DoAction.as`); `Idle` repeats 12 times and then enters `Sleep`
-(`src/as/DefineSprite_1092/frame_37/DoAction.as:1-11`). Sleep snores and ends on any key; its frame 31
+(`src/as/DefineSprite_1093/frame_1/DoAction.as`). Inside 1093, label `Idle` (frame 81) places the
+978-frame clip 1075, and `Idle2` (frame 82) places 1092. **`Idle2`** repeats 12 times and then enters
+`Sleep` (`src/as/DefineSprite_1092/frame_37/DoAction.as:1-11`). *(Corrected in review. The
+previous text attributed this loop to `Idle`; see luigi.md.)* Sleep snores and ends on any key; its frame 31
 clears `attack` (`src/as/DefineSprite_1475/frame_11/DoAction.as`, `frame_31`).
 
 ### 6.5 Run (`attackFrame = "Run"`, sprite 1478)
