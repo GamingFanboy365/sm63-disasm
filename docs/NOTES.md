@@ -135,6 +135,19 @@ so the per-subsystem byte totals in the README overlap slightly.
 - FFDec rewrites 183 `PlaceObject` tags with equal values but different bit-packing. A
   byte-identical *file* needs an own action injector.
 
+### Session 2: 100% matching
+
+- `tools/avm1.py` is a project-owned AVM1 disassembler and assembler. It keeps unreachable code,
+  push types, `-0.0` and body sizes. It also has an injector that writes only action bytes into
+  the original tags and keeps header forms.
+- `src/asm/` holds 8,882 listings with the same paths as `src/as`. No `.raw` fallbacks were
+  needed. Built from these listings, the SWF is **byte-identical**: the deflate stream is
+  reproduced by zlib level 6. Negative control: changing one string changes the hash.
+- Bosses and cutscenes note added
+  ([bosses-cutscenes.md](engine/bosses-cutscenes.md)). Root frame 25 `SecretEnding` places
+  nothing and is never jumped to. The review also resolved input note Q6: the `8-12-Warp` and
+  `C-13-Warp` doors exist as InvisibleDoor parameters.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
