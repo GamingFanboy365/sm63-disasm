@@ -2,17 +2,31 @@ char_id,name,confidence,evidence
 864,TriggerBox,high,"1-frame invisible clip holding shape 84; level onClipEvent handlers on it drive camera zoom zones (_root.Zoom*), checkpoints (StartClip) and messages"
 2307,CameraOffsetTrigger,high,"DefineSprite_2307/frame_1: _visible=false; params t(X|Y), amount, speed; hitTest vs Char body sets _root.CamXchangeVar/CamYchangeVar"
 2543,ToadNPC,high,"DefineSprite_2543/frame_1: default M1Txt 'Hello, I am a Toad.'; dialogue params M<n>Txt/M<n>Moo, staramount gate; labels idle/walk"
-2841,StarCoin,high,"DefineSprite_2841/frame_1: reads _root.StarCoin[StarCoinNum]; collect on hitTest; label End"
-827,WaterSurface,high,"DefineSprite_827/frame_1: spring-wave polygon (makeWave) sized by WaterLength/polygons/WaterDeepness"
+2841,StarCoin,high,DefineSprite_2841/frame_1: reads _root.StarCoin[StarCoinNum]; collect on hitTest; label End
+827,WaterSurface,high,DefineSprite_827/frame_1: spring-wave polygon (makeWave) sized by WaterLength/polygons/WaterDeepness
 5323,DoorWarp,medium,"DefineSprite_5323: pulls Char toward the door x, plays 'Door - Creak'; placed with doorplace param (DoorTrasition key)"
 2480,LockableDoor,high,"DefineSprite_2480/frame_1: Up at door box -> doorlockfunction(); params doorplace, locked, keytype, dooropenarray"
-5190,FallingBlockSpawner,high,"DefineSprite_5190: attaches FallingblockCode into Course.Platforms with fallspeed/fallamount/fallwait/quakeamount"
+5190,FallingBlockSpawner,high,DefineSprite_5190: attaches FallingblockCode into Course.Platforms with fallspeed/fallamount/fallwait/quakeamount
 2281,AmbientSoundEmitter,high,"DefineSprite_2281: volume from camera distance * range, capped by maxvolume; param sound"
 5781,ExplosionHazard,medium,"DefineSprite_5781: bomb.Explode(), 'Explosion' sound, MarioHit(2,...) on body hitTest"
-7201,FrameSpinner32,medium,"DefineSprite_7201: steps a 32-frame cycle by speed*4 per frame (decoration/rotating prop)"
-7197,FrameSpinner32,medium,"DefineSprite_7197: same code as 7201"
-5002,DecoLoopRandomStart,medium,"DefineSprite_5002: pause-aware looping animation starting at a random frame"
-2301,DecoLoop,medium,"DefineSprite_2301: pause-aware looping animation"
-6551,DecoLoopJitter,medium,"DefineSprite_6551: random start frame and +/-5 px y jitter"
-5084,DecoRandomScale,medium,"DefineSprite_5084: random 80-120% uniform scale"
-4959,DecoLoopRandomStart,medium,"DefineSprite_4959: gotoAndPlay(random(15)+32)"
+7201,FrameSpinner32,medium,DefineSprite_7201: steps a 32-frame cycle by speed*4 per frame (decoration/rotating prop)
+7197,FrameSpinner32,medium,DefineSprite_7197: same code as 7201
+5002,DecoLoopRandomStart,medium,DefineSprite_5002: pause-aware looping animation starting at a random frame
+2301,DecoLoop,medium,DefineSprite_2301: pause-aware looping animation
+6551,DecoLoopJitter,medium,DefineSprite_6551: random start frame and +/-5 px y jitter
+5084,DecoRandomScale,medium,DefineSprite_5084: random 80-120% uniform scale
+4959,DecoLoopRandomStart,medium,DefineSprite_4959: gotoAndPlay(random(15)+32)
+2427,SwingingShip,high,"docs/engine/level-objects.md: #2427/frame_1/DoAction.as:38 attaches ""SwingingShipGround"" into BPlatforms"
+4622,SinkingLavaPlatform,high,"docs/engine/level-objects.md: #4622/frame_3/DoAction.as:4 attaches ""SinkingLavaGround"""
+5405,DippingTrianglePlatform,high,"docs/engine/level-objects.md: #5405/frame_2/DoAction.as:29 attaches ""TriangleDippingPLGround"""
+4426,BooKeyPickup,high,"docs/engine/level-objects.md: #4426/frame_1/DoAction.as: key lvl4keyA/B, ""You got Boo's Key…"", sets _root[key]"
+5377,Lvl8KeyPickup,high,"docs/engine/level-objects.md: #5377/frame_1/DoAction.as: keys lvl8keyA..D (also its frame labels), ""You have N Bowser Keys"" messages"
+2938,BowserKeyPickup,high,"docs/engine/level-objects.md: #2938/frame_1/DoAction.as: key BowserKeyA/B → BowserKey1/2, LastItemGot"
+1001,ShineAppearAnim,high,"docs/engine/level-objects.md: child ""star"" of ShineSpriteClip frame 3"
+186,ToadMessageBox,high,"docs/engine/level-objects.md: instance ""tm"" in Stats Clip (825)"
+243,RedSilverCounterHUD,high,docs/engine/level-objects.md: in Stats Clip
+955,DoorArt,high,docs/engine/level-objects.md: child of MainDoorClip/LDItem
+964,DoorLockIcon,high,docs/engine/level-objects.md: child of MainDoorClip frame 2
+2832,BreakableBoxArt,high,docs/engine/level-objects.md: child of BreakableBox
+2661,BoxContentsIcon,high,"docs/engine/level-objects.md: instance ""stuff"" in BreakableBox"
+2275,CannonBarrel,high,docs/engine/level-objects.md: child of CannonClip

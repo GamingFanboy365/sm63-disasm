@@ -8,8 +8,6 @@ DefineSprite_2226/frame_2/PlaceObject2_2201_2/CLIPACTIONRECORD onClipEvent(load)
 DefineSprite_2226/frame_2/PlaceObject2_2201_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_2226/frame_2/PlaceObject2_2201_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_2226/frame_2/PlaceObject2_2201_8/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
-DefineSprite_2426/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_2427/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2430/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2431/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2431/frame_146/DoAction.as,identified,course-props,docs/levels/props.md
@@ -44,10 +42,6 @@ DefineSprite_2929/frame_2/DoAction.as,identified,course-props,docs/levels/props.
 DefineSprite_2929/frame_57/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2929/frame_59/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2936/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_2938/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_2938/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_2938/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_2938/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_2950/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2950/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_2950/frame_36/DoAction.as,identified,course-props,docs/levels/props.md
@@ -146,10 +140,6 @@ DefineSprite_4318/frame_2/PlaceObject2_827_11/CLIPACTIONRECORD onClipEvent(load)
 DefineSprite_4318/frame_2/PlaceObject2_827_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_4318/frame_2/PlaceObject2_827_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_4318/frame_2/PlaceObject2_827_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
-DefineSprite_4426/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_4426/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_4426/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_4426/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_4518/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4518/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4518/frame_21/DoAction.as,identified,course-props,docs/levels/props.md
@@ -162,8 +152,6 @@ DefineSprite_4528/frame_11/DoAction.as,identified,course-props,docs/levels/props
 DefineSprite_4570/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4570/frame_167/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4590/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_4622/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_4622/frame_3/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4664/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4664/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_4664/frame_72/DoAction.as,identified,course-props,docs/levels/props.md
@@ -221,11 +209,6 @@ DefineSprite_5226/frame_1284/DoAction.as,identified,course-props,docs/levels/pro
 DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
 DefineSprite_5297/frame_1/PlaceObject2_5280_66/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
 DefineSprite_5359/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_5377/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
-DefineSprite_5377/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_5377/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,course-props,docs/levels/props.md
-DefineSprite_5377/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/props.md
-DefineSprite_5405/frame_2/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_5525/frame_1/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_5525/frame_32/DoAction.as,identified,course-props,docs/levels/props.md
 DefineSprite_5528/frame_2/DoAction.as,identified,course-props,docs/levels/props.md

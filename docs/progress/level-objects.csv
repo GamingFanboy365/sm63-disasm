@@ -1,0 +1,212 @@
+script,status,subsystem,doc
+DefineSprite_1001/frame_1/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_107/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_127/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_140/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_141/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_150/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_160/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_30/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1001/frame_89/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_1/PlaceObject2_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_1/PlaceObject2_275_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_2/PlaceObject2_275_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1002_ShineSpriteClip/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1011_CodedSign/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1011_CodedSign/frame_1/PlaceObject2_864_1/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1011_CodedSign/frame_10/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1011_CodedSign/frame_16/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_1011_CodedSign/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_186/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2128_GreenPLcode/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_10/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_16/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_25/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_3/PlaceObject2_864_9/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_30/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2187_SlingStarBackGFX/frame_8/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_3/PlaceObject2_864_7/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_42/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_43/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_53/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_53/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_53/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_54/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_54/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_55/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_55/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_56/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_57/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_58/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_59/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_60/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_66/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_66/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_78/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_78/PlaceObject2_2275_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2276_CannonClip/frame_89/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_1/PlaceObject2_864_1/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_5/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2282_InvisibleDoor/frame_52/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2307/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2338_TurboNozzleBox/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2338_TurboNozzleBox/frame_1/PlaceObject2_864_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2338_TurboNozzleBox/frame_11/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2338_TurboNozzleBox/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2344_RocketNozzleBox/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2344_RocketNozzleBox/frame_1/PlaceObject2_864_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2344_RocketNozzleBox/frame_11/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2344_RocketNozzleBox/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2363_BulletBillLauncher/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2363_BulletBillLauncher/frame_22/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2418_GoldBill/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2427/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_243/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2440_SlingStarFrontGFX/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2440_SlingStarFrontGFX/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_2/PlaceObject2_864_7/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2480/frame_5/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2543/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_51/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_51/PlaceObject3_2718_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_54/PlaceObject2_2718_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_74/PlaceObject2_2718_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_2832/frame_74/PlaceObject2_2718_1/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_2834_BreakableBox/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2834_BreakableBox/frame_25/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2834_BreakableBox/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2834_BreakableBox/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2834_BreakableBox/frame_5/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2841/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2841/frame_1/PlaceObject2_275_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2841/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_2841/frame_47/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3089_RotatingBlockPlat/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3104_WaterPLclip/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3104_WaterPLclip/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3104_WaterPLclip/frame_3/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_12/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_21/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_22/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_23/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_27/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3114_SwitchClip/frame_3/PlaceObject2_864_2/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3338_TouchMovingGreenPlatform/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3341_GreenCirclePlatform/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3343_FallingLog/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3502_TippingLog/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3521_BlueCoin/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3521_BlueCoin/frame_1/DoAction_2.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3521_BlueCoin/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3521_BlueCoin/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3521_BlueCoin/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3528_FlippingPL/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_1/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_1/PlaceObject2_596_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_1/PlaceObject2_596_1/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_1/PlaceObject2_596_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_1/PlaceObject2_596_3/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3586_SmallWaterBottle/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_49/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3607_RedCoin/frame_5/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3669_SilverStar/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3669_SilverStar/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3669_SilverStar/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_3669_SilverStar/frame_49/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_1/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_1/PlaceObject2_596_1/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_1/PlaceObject2_596_1/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_1/PlaceObject2_596_3/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_1/PlaceObject2_596_3/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4021_WaterBottle/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4426/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4426/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4426/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4426/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4622/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_4622/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5156_RotatingTriangle/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5190/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5323/frame_20/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5323/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5323/frame_3/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5323/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5323/frame_79/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5377/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5377/frame_1/PlaceObject2_275_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5377/frame_1/PlaceObject2_275_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5377/frame_1/PlaceObject2_864_6/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_5405/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_1/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_24/PlaceObject2_441_12/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_25/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_33/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_34/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_34/PlaceObject2_596_11/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_34/PlaceObject2_596_11/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_34/PlaceObject2_596_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_638_PictureClip/frame_34/PlaceObject2_596_9/CLIPACTIONRECORD onClipEvent(load).as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_639/frame_1/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_639/frame_11/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_639/frame_2/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_639/frame_6/DoAction.as,identified,level-objects,docs/engine/level-objects.md
+DefineSprite_7529/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_7532/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_7555_StarcoinMessage/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_7555_StarcoinMessage/frame_20/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_81_Rotating Triangle Ice/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_827/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_827/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_955/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_964/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_14/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_2/PlaceObject2_864_8/CLIPACTIONRECORD onClipEvent(load).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_35/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_46/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_966_MainDoorClip/frame_5/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_977_MovingGreenPlatform/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_988_GoldCoin/frame_1/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_988_GoldCoin/frame_1/DoAction_2.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_988_GoldCoin/frame_18/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_988_GoldCoin/frame_3/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_988_GoldCoin/frame_4/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_997_HoverFluddBox/frame_1/PlaceObject2_864_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_997_HoverFluddBox/frame_12/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_997_HoverFluddBox/frame_2/DoAction.as,documented,level-objects,docs/engine/level-objects.md
+DefineSprite_997_HoverFluddBox/frame_2/PlaceObject2_864_5/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,level-objects,docs/engine/level-objects.md

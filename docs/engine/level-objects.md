@@ -535,8 +535,11 @@ Scripts: `DefineSprite_2276_CannonClip/frame_1`, `frame_3`, `frame_3/PlaceObject
 * **Launch** (`frame_54/DoAction.as:1-23`): `xspeed = sin(rot)*Xpower`, `yspeed =
   -cos(rot)*Ypower`; Mario is placed 20 px up plus 30 px along the barrel, `air = true`,
   `attackFrame = "Dive"`; facing from `side` (not for Both); zoom restored. Frame 55 plays
-  `Cannon Shot`. At the default 45° Right: (24.7, −17.7) px/frame. Frames 56–78 animate the
-  barrel; frame 89 returns to frame 3.
+  `Cannon Shot`. At the default 45° Right: (24.7, −17.7) px/frame. The barrel's per-frame
+  `load` events on frames 54–60 set `_rotation = rotdirection` and squash it (`_yscale`
+  90/80/90/100/110/105/100, recoil); frame 66 eases `rotdirection` back toward 0
+  (`groundFriction(rotdirection,3,1.2)`); frame 78 slides it down 3 px and shrinks `_yscale`
+  by 10 per frame (retract); frame 89 returns to frame 3.
 * **Gating in levels**: Castle opens when `TotalStars >= 63`; 8-2 when ≥ 2 of `lvl8keyA..D`
   (and remembers it via its own `coindata` slot); 9-03-2 when a switch sets
   `BackGFX.Cannonvar`; M2-1 follows the water level
@@ -932,6 +935,10 @@ coin→HP/lives). Fixed:
    default), not 88 level definitions.
 4. §5.3 GoldBill: body contact that hurts Mario also destroys the bill; the `Ground` FLUDD
    kill bounces Mario (`yspeed = -10`) (added precision).
+5. Open question 7: proxy sprite 81 (`Rotating Triangle Ice`) does have a script, a bare
+   `stop();` (`DefineSprite_81_Rotating Triangle Ice/frame_1/DoAction.as`).
+6. §5.1 CannonClip: the barrel clip events after the shot (frames 54–78) are now described
+   instead of "animate the barrel" (added precision).
 
 ## 10. Open questions
 
@@ -952,7 +959,7 @@ coin→HP/lives). Fixed:
 6. SwingingShip (#2427) uses `this.diffY` (undefined) for the vertical carry; how much does
    this show in play?
 7. Who drives `Rotating Triangle Ice` / `Rotating Block Plat Code` beyond their initial
-   position (proxy symbols 81/83/7558 have no scripts of their own)? Only the parent's
+   position (proxy symbols 83/7558 have no scripts; 81 only has `stop();`)? Only the parent's
    `tellTarget` writes were found.
 8. The `stuffinside` value `"50coins"` (one box) and `"bluecoin"`/`"mushroom"` branches give
    nothing. Placeholder content?
