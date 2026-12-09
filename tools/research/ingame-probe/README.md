@@ -93,5 +93,17 @@ t=182 Mario JumpSpin                 Bowser tossed gb=false (throw works, flag r
 t=200                                Bowser tossed gb=true  (landed: missed every bomb)
 ```
 
-Grab, spin and throw all work in Ruffle. Whether some release angle reaches a bomb before
-Bowser lands is the next question (release-timing sweep).
+Grab, spin and throw all work in Ruffle.
+
+Release-timing sweep (same script, Space held for 3 ticks from tick r, 8 runs):
+
+| release tick r | 176 | 182 | 188 | 194 | 200 | 206 | 212 | 218 |
+|---|---|---|---|---|---|---|---|---|
+| lowest Bowser HP | 3 | **2** | 3 | **2** | 3 | 3 | **2** | 3 |
+
+So a thrown Bowser does hit a bomb in Ruffle (`tossed` -> `hurt`, HP 3 -> 2, the bomb's
+`bombgfx` goes to frame 2), then `recover`, then idle again.
+
+Caveat: Bowser picks moves with `random()`, which a script cannot seed, so a fixed key table
+does not replay the same fight twice (a long rerun of r=182 diverged before the grab). The
+reactive bot below was written for that reason.

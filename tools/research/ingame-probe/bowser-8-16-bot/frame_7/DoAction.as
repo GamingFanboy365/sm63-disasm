@@ -1,0 +1,140 @@
+stop();
+_root.Invincible = false;
+_root.Metal = false;
+_root.Invisible = false;
+_root.PowerTimer = 0;
+_root.CharLives = 4;
+_root.bgsong.stop();
+_root.PauseGame = false;
+_root.playpause = false;
+trace("TEST: jumping to 8-16 (reactive bot)");
+_root.testtick = 0;
+_root.File = "A";
+_root.LoadFile();
+_root.CurrentPlayer = "Mario";
+_root.PlayingLevelDesigner = false;
+_root.Fluddpow = "";
+_root.CharHP = 8;
+gotoAndStop("Courseframe");
+StartChar("8-16",0,-250,0,-350,100,"Mario","","Fromwhite");
+// Reactive bot. Cheats (documented): Mario's HP is refilled every tick, Mario is placed
+// 200 px behind Bowser's tail at the start of each attempt, and Bowser's idle timer is held
+// at 0 while he is idle so he never starts a fire/jump attack. Grab, spin, throw, bomb hits,
+// hurt/recover and the defeat hand-off are all the game's own code.
+_root.bot = {phase:"wait", t0:0, dir:"", spinfor:0, attempts:0, hits:0};
+_root.keys = {};
+_root.KeyLEFT = function() { return _root.keys.L == true; };
+_root.KeyRIGHT = function() { return _root.keys.R == true; };
+_root.KeyUP = function() { return false; };
+_root.KeyDOWN = function() { return _root.keys.D == true; };
+_root.KeyZ = function() { return false; };
+_root.KeySPACE = function() { return _root.keys.S == true; };
+_root.botstep = function()
+{
+   var b = _root.bot;
+   var B = _root.Course.FrontGFX.Bowser;
+   var C = _root.Course.Char;
+   var t = _root.testtick;
+   _root.keys = {};
+   _root.CharHP = 8;
+   if(B.attack != true)
+   {
+      B.idlecount = 0;
+      B.idlecounts = 0;
+   }
+   if(t < 100)
+   {
+      return undefined;
+   }
+   if(b.phase == "wait")
+   {
+      if(B.attack != true && B.air == false && C.attack != true && C.air == false && B.HP > 0)
+      {
+         var s = B._xscale / 100;
+         C._x = _root.Course.FrontGFX._x + B._x + s * 200;
+         C._y = _root.Course.FrontGFX._y + B._y;
+         C.xspeed = 0;
+         C.yspeed = 0;
+         b.dir = s > 0 ? "L" : "R";
+         b.phase = "run";
+         b.t0 = t;
+         b.attempts++;
+         trace("TEST t=" + t + " attempt " + b.attempts + " from " + (s > 0 ? "right" : "left") + " of Bowser HP=" + B.HP);
+      }
+   }
+   else if(b.phase == "run")
+   {
+      _root.keys[b.dir] = true;
+      if(b.attempts <= 2 && (t - b.t0) % 3 == 0)
+      {
+         trace("TEST t=" + t + "   run: Mario " + C.attackFrame + " air=" + C.air + " x=" + Math.round(C._x - _root.Course.FrontGFX._x) + " y=" + Math.round(C._y - _root.Course.FrontGFX._y) + " xs=" + C._xscale + " xspeed=" + Math.round(C.xspeed * 10) / 10 + " | Bowser x=" + Math.round(B._x) + " y=" + Math.round(B._y) + " xs=" + B._xscale + " blink=" + B.blink + " tailhit=" + B.tail.hitTest(C.charClip.body));
+      }
+      if(Math.abs(C._x - _root.Course.FrontGFX._x - B._x) < 80)
+      {
+         _root.keys.D = true;
+      }
+      if(B.attackFrame == "spin" && B.attack == true)
+      {
+         b.phase = "spin";
+         b.t0 = t;
+         b.spinfor = 20 + random(60);
+         trace("TEST t=" + t + " grabbed; throwing after " + b.spinfor);
+      }
+      else if(t - b.t0 > 45)
+      {
+         b.phase = "wait";
+         trace("TEST t=" + t + " grab failed (Mario " + C.attackFrame + ", Bowser " + B.attackFrame + ")");
+      }
+   }
+   else if(b.phase == "spin")
+   {
+      if(Math.floor((t - b.t0) / 4) % 2 == 0)
+      {
+         _root.keys.L = true;
+      }
+      else
+      {
+         _root.keys.R = true;
+      }
+      if(t - b.t0 >= b.spinfor)
+      {
+         _root.keys = {S:true};
+      }
+      if(B.attackFrame == "tossed")
+      {
+         b.phase = "flight";
+         b.t0 = t;
+      }
+      else if(t - b.t0 > 200)
+      {
+         b.phase = "wait";
+         trace("TEST t=" + t + " spin did not end in a throw (Bowser " + B.attack + "/" + B.attackFrame + ")");
+      }
+   }
+   else if(b.phase == "flight")
+   {
+      if(B.attack != true && B.air == false)
+      {
+         b.phase = "wait";
+      }
+   }
+   return undefined;
+};
+onEnterFrame = function()
+{
+   _root.testtick++;
+   if(_root.Course.FrontGFX.Bowser != undefined)
+   {
+      _root.botstep();
+   }
+   CharCode();
+   var B = _root.Course.FrontGFX.Bowser;
+   var G = _root.Course.BackGFX;
+   var bombs = "" + G.bombgfx1._currentframe + G.bombgfx2._currentframe + G.bombgfx3._currentframe + G.bombgfx4._currentframe + G.bombgfx5._currentframe;
+   var sig = B.attack + "/" + B.attackFrame + " HP=" + B.HP + " gb=" + B.gettingbackoncourse + " bombs=" + bombs + " root=" + _root._currentframe + " Mario=" + _root.Course.Char.attackFrame;
+   if(sig != _root.lastsig || _root.testtick % 320 == 0)
+   {
+      trace("TEST t=" + _root.testtick + " Bowser " + sig + " at (" + Math.round(B._x) + "," + Math.round(B._y) + ")");
+      _root.lastsig = sig;
+   }
+};
