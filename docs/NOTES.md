@@ -182,6 +182,11 @@ so the per-subsystem byte totals in the README overlap slightly.
   Checked by me: #4318 slows Mario through `_root.Coure.Char` (typo for `Course`), so the
   slowdown never happens.
 
+- NPC dialogue for all 87 Toad/NPC placements is in `docs/levels/notes/npc-dialogue.md`.
+  Checked by me: the C-12 fake Mewtwo sets `sped = 8` but reads `speed`, so its knock-back
+  slide never runs; M1-1's Toad at depth 426 tests `random(false)`, always 0, so its 50 %
+  hide never happens. The 8-6 captive-Toad soft-lock is still a hypothesis.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
