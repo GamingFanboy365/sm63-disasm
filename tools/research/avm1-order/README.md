@@ -40,6 +40,18 @@ The timestamps (`@Nms`) show where each frame starts.
 | `false == ""`, `0 == ""` | `false`, `false` (`Number("")` is `NaN` in SWF 8) |
 | `!"Hover" == ""`, `!"" == ""` | `false`, `false` |
 
+| `onClipEvent(load)` vs the clip's frame-1 script | Parent frame-1 script, then the child's `load`, then the child's frame-1 script. First `enterFrame` comes on the next frame, before that frame's script (`mkloadorder.py`, `results-loadorder-ruffle-0.8.0.txt`). |
+
+The load-order test needs no FFDec: `mkloadorder.py` assembles its actions with `tools/avm1.py`.
+
+```bash
+python3 -I mkloadorder.py /tmp/loadorder.swf
+```
+
+```bash
+NODE_PATH=$(npm root -g) node run_ruffle.js /path/to/ruffle-package /tmp/loadorder.swf 2
+```
+
 What this means for SM63 is written up in
 [`docs/engine/player.md` §2.3](../../../docs/engine/player.md).
 

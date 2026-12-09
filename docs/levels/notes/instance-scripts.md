@@ -1476,7 +1476,7 @@ Checked and **not** bugs:
 
 ## 12. Open questions
 
-1. **Load vs frame-1 order.** Several results depend on whether a placement's
+1. **Load vs frame-1 order.** *Resolved: `load` runs first and the parent's frame-1 script runs before both* (see [level-objects §10 Q1](../../engine/level-objects.md#10-open-questions)). B6 is therefore a real bug (`ThwompClip/frame_1/DoAction.as:41-42` reset the values), and Q2 below is answered. Original text: several results depend on whether a placement's
    `onClipEvent(load)` runs before the sprite's frame-1 `DoAction`:
    * the Thwomp `risespeed` override (B6)
    * whether the BooKeyPickup's `gotoAndStop(2/3/4)` skips the sprite's frame-1
@@ -1485,7 +1485,7 @@ Checked and **not** bugs:
 
    [level-objects §10](../../engine/level-objects.md#10-open-questions) Q1 asks the same
    question. A test in a Flash Player 8 runtime would settle it.
-2. **`_parent.clockspeed`.** The clock objects (§7.2) need the parent's frame-1 action to
+2. **`_parent.clockspeed`.** *Resolved: the parent's frame-1 script runs before the children's `load` (measured).* The clock objects (§7.2) need the parent's frame-1 action to
    have run before their own load. If load ran first, every speed would be NaN. That the
    clocks visibly work suggests the parent timeline's frame-1 script runs before the
    children's load events. This needs confirming together with Q1.

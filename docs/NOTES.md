@@ -219,6 +219,23 @@ so the per-subsystem byte totals in the README overlap slightly.
   named. Not every claim has been re-checked: bugs and statements marked "(hypothesis)" or
   reported by agents without a "checked by me" line here still need checking, ideally at runtime in Ruffle.
 
+### Session 3: load-order measurement
+
+- `tools/research/avm1-order/mkloadorder.py` (actions built with `tools/avm1.py`, no FFDec).
+  Ruffle 0.8.0: parent frame-1 script → child `onClipEvent(load)` → child frame-1 script; the
+  first `enterFrame` fires on the next frame, before that frame's script. Same for a clip
+  placed directly on the root and inside a layer sprite. This agrees with O'Reilly,
+  *ActionScript: The Definitive Guide*, ch. 10 "Order of Execution"
+  (<https://www.oreilly.com/library/view/actionscript-the-definitive/1565928520/ch10s12.html>).
+- Resolves the load-order question in level-objects, enemies-objects, instance-scripts and
+  npc-dialogue. Consequences: instance parameters survive `== undefined` defaults; the Thwomp
+  `riseaccel`/`risespeed` overrides are lost (frame 1 resets them unconditionally); the
+  9-03-2 and 8-2 cannons are predicted to stay shut once `load` sets `cannonsetup = false`
+  (CannonClip frame 2 has no way out). The cannon prediction has not been seen in play.
+- Ruffle caveat: TASVideos notes the game cannot be completed in Ruffle (a True Bowser
+  soft-lock), so Ruffle is not a perfect reference for this game
+  (<https://tasvideos.org/GameResources/Flash/SuperMario63>).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.

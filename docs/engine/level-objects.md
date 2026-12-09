@@ -958,6 +958,19 @@ coin→HP/lives). Fixed:
    runs before `load` (so `cannonsetup` is still undefined there). Other objects (BreakableBox
    `stuff` icon, `blocknum` art) read parameters in frame 1 and suggest the opposite.
    Measure with the AVM1 harness (`tools/research/avm1-order`).
+
+   **Resolved (measured, session 3):** `tools/research/avm1-order/mkloadorder.py` in Ruffle 0.8.0
+   gives, for both a root-placed clip and a clip placed inside a layer sprite: parent timeline's
+   frame-1 script → the clip's `onClipEvent(load)` → the clip's own frame-1 script; the first
+   `onClipEvent(enterFrame)` fires on the next frame, before that frame's script. This matches
+   O'Reilly, *ActionScript: The Definitive Guide*, ch. 10 "Order of Execution". So per-instance
+   parameters set in `load` are visible to frame 1 and survive `if (x == undefined)` defaults.
+
+   Consequence: CannonClip instances whose `load` sets `cannonsetup = false` (9-03-2, and 8-2
+   before its keys are saved) go to frame 2 and stop there. Frame 2 has no script and no child
+   clip, and the instance `enterFrame` handlers only set `cannonsetup = true`, so nothing plays
+   the clip on to the active frame 3. Predicted original bug: those cannons stay shut until the
+   area is reloaded (8-2 then reads `coindata` and opens). Not yet seen in play.
 2. (Resolved: placed BlueCoins do write `coindata`, see Review corrections.)
 3. Why do 13 ShineSpriteClip level handlers write `coindata[coinnum]` when the shine never
    sets `coinnum`?

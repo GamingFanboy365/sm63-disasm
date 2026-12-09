@@ -514,7 +514,7 @@ follows him up the Sling Star.
 
 ## 5. Open questions
 
-1. Load vs. frame-1 order (level-objects.md §10 Q1). The star gate (`T:217`) and the defaults
+1. *Resolved: `load` runs before frame 1, so the star gate and the defaults work as intended (level-objects.md §10 Q1).* Load vs. frame-1 order (level-objects.md §10 Q1). The star gate (`T:217`) and the defaults
    (`T:1-59`, `if(… == undefined)`) only work as intended if the placement's `onClipEvent(load)` runs
    before the sprite's frame-1 script. Confirm with the AVM1 harness, using a placed clip with a
    clip action.

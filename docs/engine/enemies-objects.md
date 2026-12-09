@@ -780,7 +780,7 @@ The "pause-aware" helper is
 
 ## 4. Open questions
 
-1. **Load order.** Does `onClipEvent(load)` run before or after frame-1 `DoAction` for timeline-placed instances in FP8? This matters for computed values: Thwomp `ycutoff` with overridden `riseaccel`/`risespeed`, Pendulum `offstart`, and Goonie `speedX` passed to `GooniePL`.
+1. **Load order.** *Resolved: `load` runs first (Ruffle measurement + O'Reilly; see level-objects.md §10 Q1). The Thwomp's frame 1 then resets `riseaccel = 0.1` / `risespeed = 3` unconditionally (`DefineSprite_5383_ThwompClip/frame_1/DoAction.as:41-42`), so instance overrides of those two are lost.* Original question: does `onClipEvent(load)` run before or after frame-1 `DoAction` for timeline-placed instances in FP8? This matters for computed values: Thwomp `ycutoff` with overridden `riseaccel`/`risespeed`, Pendulum `offstart`, and Goonie `speedX` passed to `GooniePL`.
 2. **Big Bully `startX/startY`.** Where are these set for `restart == false` bosses? The 2-4 and 9-10 load events do not set them. Who spawns the Shine Sprite after the 2-4 Big Bully dies?
 3. **Bully `saveX/saveY`.** These are undefined, so what does `_X = undefined` do on respawn? Hypothesis: it is ignored or the position becomes 0.
 4. **`removeMovieClip` on timeline instances.** Are Bob-ombs, and battle-arena Goombas, ever really removed? Is the `deadcount` reset what actually respawns exploded Bob-ombs in normal levels?
