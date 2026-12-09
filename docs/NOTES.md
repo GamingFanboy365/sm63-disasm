@@ -194,6 +194,12 @@ so the per-subsystem byte totals in the README overlap slightly.
   `CamYchange = (80 - CamYchange)/10`, an assignment, so it settles near 7.3/4.5 px instead of
   80/50 (`input-flow-audio.md` corrected).
 
+- Course-layer frame scripts (262) are in `docs/levels/notes/layer-scripts.md`. 82 use one
+  edge-warp template (TriggerBox `warpN` hit → out-wipe → `warpframe` handshake →
+  `changecourse`); the note has a full warp table (wipes, destinations, conditions).
+  Checked by me: the 6-1-2 → 6-1 exit reads `_root.Course.Cha._x` (typo, gives NaN);
+  the 6-2 → 6-3 up-exit puts Mario's x offset into the y argument.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
