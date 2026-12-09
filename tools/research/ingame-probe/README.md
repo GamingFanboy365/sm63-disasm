@@ -71,3 +71,27 @@ keyboard (Playwright can send key presses) or call the grab code directly.
 A first try placed Bowser on the bomb with zero speed; Bowser's own "slow on the ground"
 rule (`air == false && (|yspeed| < 3 || |xspeed| < 3)` → `attack = false`) cancelled the toss
 before the bomb check. Give a probe realistic speeds.
+
+## bowser-8-16-throw (forced grab, inconclusive)
+
+Sets Mario's and Bowser's grab state directly from the root handler. Not faithful: on the
+next tick a body hitbox hurt Mario (`hurt1`) and he fell off the planet. Kept as a warning:
+faking the state of two interacting objects from outside skips the order the game relies on.
+Use scripted input instead.
+
+## bowser-8-16-input (scripted input)
+
+Replaces the key wrappers (`KeyLEFT/RIGHT/UP/DOWN/Z/SPACE`) with a table of
+`[first tick, last tick, key]`, so the game's own input path runs, deterministically.
+Script: run right, jump over Bowser, land behind him, run left and press Down to ground-dive
+into his tail, then Space to throw. Ruffle 0.8.0:
+
+```
+t=126 Mario Dive (ground)            Bowser idle
+t=136 Mario JumpSpin                 Bowser spin          (tail grab works)
+t=182 Mario JumpSpin                 Bowser tossed gb=false (throw works, flag reset)
+t=200                                Bowser tossed gb=true  (landed: missed every bomb)
+```
+
+Grab, spin and throw all work in Ruffle. Whether some release angle reaches a bomb before
+Bowser lands is the next question (release-timing sweep).
