@@ -11,6 +11,9 @@ DefineSprite, and writes machine-readable indexes:
   data/tag_stats.csv      - tag type histogram
   data/sounds.csv         - DefineSound metadata (format, rate, samples, duration)
   data/bitmaps.csv        - bitmap metadata (format, width, height)
+  data/fonts.csv          - DefineFont2/3 metadata (name, style, glyph count, code range)
+  data/texts.csv          - DefineEditText / DefineText: bounds, font, variable, text
+  data/shapes.csv         - DefineShape*/MorphShape: bounds, style counts, bitmap fills
 
 Usage: python3 -I tools/swfindex.py <game.swf> <outdir>
 
@@ -150,6 +153,178 @@ def _place_name(b, pos, flags):
         return None
 
 
+class BitReader:
+    """MSB-first bit reader over a bytes object (SWF bit-packed records)."""
+
+    def __init__(self, b, pos=0):
+        self.b, self.bp = b, pos * 8
+
+    def u(self, n):
+        v, self.bp = _bits(self.b, self.bp, n)
+        return v
+
+    def s(self, n):
+        v = self.u(n)
+        return v - (1 << n) if n and v & (1 << (n - 1)) else v
+
+    def align(self):
+        self.bp = (self.bp + 7) // 8 * 8
+        return self.bp // 8
+
+
+def read_rect(b, pos):
+    """Return ((xmin, xmax, ymin, ymax) in twips, next byte position)."""
+    r = BitReader(b, pos)
+    n = r.u(5)
+    v = tuple(r.s(n) for _ in range(4))
+    return v, r.align()
+
+
+def fmt_rect(v):
+    """Bounds as 'x,y,w,h' in pixels (twips / 20)."""
+    x0, x1, y0, y1 = v
+    return f"{x0 / 20:g},{y0 / 20:g},{(x1 - x0) / 20:g},{(y1 - y0) / 20:g}"
+
+
+def parse_font(body):
+    """DefineFont2/3 -> dict(name, flags, glyphs, codes)."""
+    cid, fl, _lang, nlen = struct.unpack_from("<HBBB", body, 0)
+    name = body[5:5 + nlen].rstrip(b"\0").decode("latin-1")
+    pos = 5 + nlen
+    (n,) = struct.unpack_from("<H", body, pos)
+    pos += 2
+    wide_off, wide_codes = fl & 0x08, fl & 0x04
+    otab = pos
+    codes = []
+    if n:
+        osz = 4 if wide_off else 2
+        (ct,) = struct.unpack_from("<I" if wide_off else "<H", body, otab + n * osz)
+        cpos = otab + ct
+        for i in range(n):
+            if wide_codes:
+                codes.append(struct.unpack_from("<H", body, cpos + 2 * i)[0])
+            else:
+                codes.append(body[cpos + i])
+    style = "+".join(s for bit, s in ((0x01, "bold"), (0x02, "italic"), (0x80, "layout"),
+                                       (0x20, "smalltext")) if fl & bit) or "regular"
+    return {"id": cid, "name": name, "style": style, "glyphs": n, "codes": codes,
+            "outlines": n and len(body) > pos + n * (4 if wide_off else 2) + 8}
+
+
+def parse_edit_text(body):
+    cid = struct.unpack_from("<H", body, 0)[0]
+    rect, pos = read_rect(body, 2)
+    f1, f2 = body[pos], body[pos + 1]
+    pos += 2
+    d = {"id": cid, "bounds": fmt_rect(rect), "font": "", "height": "", "var": "",
+         "text": "", "flags": []}
+    for bit, s in ((0x40, "wordwrap"), (0x20, "multiline"), (0x10, "password"),
+                   (0x08, "readonly")):
+        if f1 & bit:
+            d["flags"].append(s)
+    for bit, s in ((0x40, "autosize"), (0x10, "noselect"), (0x08, "border"),
+                   (0x04, "wasstatic"), (0x02, "html"), (0x01, "outlines")):
+        if f2 & bit:
+            d["flags"].append(s)
+    if f1 & 0x01:
+        d["font"] = struct.unpack_from("<H", body, pos)[0]
+        pos += 2
+    if f2 & 0x80:
+        _, pos = cstr(body, pos)
+    if f1 & 0x01:
+        d["height"] = struct.unpack_from("<H", body, pos)[0] / 20
+        pos += 2
+    if f1 & 0x04:
+        pos += 4
+    if f1 & 0x02:
+        pos += 2
+    if f2 & 0x20:
+        pos += 9
+    d["var"], pos = cstr(body, pos)
+    if f1 & 0x80:
+        d["text"], pos = cstr(body, pos)
+    return d
+
+
+def parse_static_text(body, rgba, fonts):
+    """DefineText/DefineText2 -> dict(id, bounds, fonts used, decoded text)."""
+    cid = struct.unpack_from("<H", body, 0)[0]
+    rect, pos = read_rect(body, 2)
+    pos = _skip_matrix(body, pos)
+    gbits, abits = body[pos], body[pos + 1]
+    pos += 2
+    font, used, lines = None, [], []
+    while pos < len(body) and body[pos]:
+        fl = body[pos]
+        pos += 1
+        if fl & 0x08:
+            font = struct.unpack_from("<H", body, pos)[0]
+            pos += 2
+            if font not in used:
+                used.append(font)
+        if fl & 0x04:
+            pos += 4 if rgba else 3
+        if fl & 0x01:
+            pos += 2
+        new_line = bool(fl & 0x02)
+        if fl & 0x02:
+            pos += 2
+        if fl & 0x08:
+            pos += 2
+        cnt = body[pos]
+        pos += 1
+        r = BitReader(body, pos)
+        codes = fonts.get(font, {}).get("codes", [])
+        s = ""
+        for _ in range(cnt):
+            gi = r.u(gbits)
+            r.u(abits)
+            s += chr(codes[gi]) if gi < len(codes) else "\ufffd"
+        pos = r.align()
+        if new_line or not lines:
+            lines.append(s)
+        else:
+            lines[-1] += s
+    return {"id": cid, "bounds": fmt_rect(rect), "fonts": used, "text": "\n".join(lines)}
+
+
+def parse_shape(code, body):
+    """DefineShape1-4 -> (bounds, fill count, line count, bitmap ids in fills)."""
+    rect, pos = read_rect(body, 2)
+    if code == 83:
+        _, pos = read_rect(body, pos)
+        pos += 1
+    rgba = code in (32, 83)
+    n = body[pos]
+    pos += 1
+    if n == 0xFF and code != 2:
+        n = struct.unpack_from("<H", body, pos)[0]
+        pos += 2
+    bms = []
+    for _ in range(n):
+        ft = body[pos]
+        pos += 1
+        if ft == 0x00:
+            pos += 4 if rgba else 3
+        elif ft in (0x10, 0x12, 0x13):
+            pos = _skip_matrix(body, pos)
+            ng = body[pos] & 0x0F
+            pos += 1 + ng * (5 if rgba else 4)
+            if ft == 0x13:
+                pos += 2
+        elif 0x40 <= ft <= 0x43:
+            bid = struct.unpack_from("<H", body, pos)[0]
+            if bid != 0xFFFF and bid not in bms:
+                bms.append(bid)
+            pos = _skip_matrix(body, pos + 2)
+        else:
+            raise ValueError(f"fill type {ft:#x}")
+    nl = body[pos]
+    if nl == 0xFF and code != 2:
+        nl = struct.unpack_from("<H", body, pos + 1)[0]
+    return fmt_rect(rect), n, nl, bms
+
+
 class Timeline:
     def __init__(self, tags):
         self.frames = []  # list of dicts
@@ -204,6 +379,10 @@ def main():
     labels = []
     sounds = []   # (cid, format, rate, bits, channels, samples, seconds, bytes)
     bitmaps = []  # (cid, tag, width, height, bytes)
+    fonts = {}    # cid -> parse_font dict
+    edits = []    # parse_edit_text dicts
+    statics = []  # (code, body) for DefineText/2, decoded after all fonts are known
+    shapes = []   # (cid, tag, bounds, fills, lines, bitmap ids, bytes)
     SND_FMT = {0: "PCM-native", 1: "ADPCM", 2: "MP3", 3: "PCM-LE", 4: "Nellymoser16k",
                5: "Nellymoser8k", 6: "Nellymoser", 11: "Speex"}
     SND_RATE = [5512, 11025, 22050, 44100]
@@ -226,6 +405,18 @@ def main():
                     bitmaps.append((cid, t.name, w_, h_, len(t.body)))
                 elif t.code in (6, 21, 35):
                     bitmaps.append((cid, t.name, "", "", len(t.body)))
+                elif t.code in (48, 75):
+                    fonts[cid] = parse_font(t.body)
+                elif t.code == 37:
+                    edits.append(parse_edit_text(t.body))
+                elif t.code in (11, 33):
+                    statics.append((t.code, t.body))
+                elif t.code in (2, 22, 32, 83):
+                    shapes.append((cid, t.name, *parse_shape(t.code, t.body),
+                                   len(t.body)))
+                elif t.code in (46, 84):
+                    shapes.append((cid, t.name, fmt_rect(read_rect(t.body, 2)[0]),
+                                   "", "", [], len(t.body)))
                 if t.code == 39:
                     sub = read_tags(t.body, 4, len(t.body))
                     walk(sub, cid)
@@ -293,6 +484,37 @@ def main():
         w = csv.writer(f)
         w.writerow(["char_id", "tag", "width", "height", "tag_bytes"])
         w.writerows(bitmaps)
+
+    with open(os.path.join(out, "fonts.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["char_id", "tag", "name", "style", "glyphs", "has_outlines",
+                    "code_min", "code_max"])
+        for cid in sorted(fonts):
+            d = fonts[cid]
+            c = d["codes"]
+            w.writerow([cid, symbols[cid][0], d["name"], d["style"], d["glyphs"],
+                        int(bool(d["outlines"])), f"U+{min(c):04X}" if c else "",
+                        f"U+{max(c):04X}" if c else ""])
+
+    texts = [("DefineEditText", e["id"], e["bounds"], e["font"], e["height"], e["var"],
+              " ".join(e["flags"]), e["text"]) for e in edits]
+    for code, body in statics:
+        d = parse_static_text(body, code == 33, fonts)
+        texts.append((TAG_NAMES[code], d["id"], d["bounds"],
+                      " ".join(map(str, d["fonts"])), "", "", "", d["text"]))
+    with open(os.path.join(out, "texts.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["char_id", "tag", "bounds_px", "font_ids", "height_px", "variable",
+                    "flags", "text"])
+        for r in sorted(texts, key=lambda r: r[1]):
+            w.writerow([r[1], r[0], *r[2:]])
+
+    with open(os.path.join(out, "shapes.csv"), "w", newline="") as f:
+        w = csv.writer(f)
+        w.writerow(["char_id", "tag", "bounds_px", "fill_styles", "line_styles",
+                    "bitmap_fills", "tag_bytes"])
+        for s in sorted(shapes):
+            w.writerow([*s[:5], " ".join(map(str, s[5])), s[6]])
 
     with open(os.path.join(out, "tag_stats.csv"), "w", newline="") as f:
         w = csv.writer(f)

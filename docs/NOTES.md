@@ -62,6 +62,16 @@ FFDec exports all 8,882 script blocks in about 10 s, with no decompilation error
 - Asset manifest: 182 `DefineSound` (178 MP3, 4 ADPCM, about 38 min in total; e.g.
   `TitleScreenTheme` is 44.1 kHz stereo MP3) and 1,236 bitmaps. See `data/sounds.csv` and
   `data/bitmaps.csv`.
+- Fonts, text and shapes (`data/fonts.csv`, `data/texts.csv`, `data/shapes.csv`):
+  - 15 `DefineFont3` fonts (Arial variants, Arial Black, Lucida Console, Comic Sans MS,
+    Verdana). Five are device-font stubs with no glyphs.
+  - 307 `DefineEditText` fields (188 bound to a variable such as `_root.Coins`) and 239
+    static `DefineText` records. Static text is stored as glyph indices; it is decoded
+    through each font's code table, with no unknown glyphs. Course titles and menu
+    labels are there, as data, not as code strings.
+  - 6,403 shapes (6,177 `DefineShape1–4`, 226 morph shapes). 4,294 use bitmap fills, so
+    most art is bitmaps placed in shape frames rather than vector drawing. Only the
+    initial fill-style array is scanned for bitmap ids.
 - Course art is split into `<area>BackGFX`, `<area>FrontGFX` and `<area>Platforms`
   (collision) clips per area. That split is useful for a future port, because collision is
   already its own layer.

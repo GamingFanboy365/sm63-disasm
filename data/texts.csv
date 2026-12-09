@@ -1,0 +1,621 @@
+char_id,tag,bounds_px,font_ids,height_px,variable,flags,text
+156,DefineEditText,"-2,-2,41,20.8",155,15.0,_parent.percentnum,readonly noselect html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""1""><b>100</b></font></p>"
+157,DefineEditText,"-2,-2,41,20.8",155,15.0,_parent.percentnum,readonly noselect html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>100</b></font></p>"
+158,DefineEditText,"-2,-2,41,20.8",155,15.0,_parent.percentnum,readonly noselect html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""1""><b>100</b></font></p>"
+185,DefineEditText,"-2,-2,290.9,61.85",155,15.0,txt2,wordwrap multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""15"" color=""#ffffb3"" letterSpacing=""-1.000000"" kerning=""1""><b>Toad</b></font></p><p align=""left""><font face=""Arial"" size=""15"" color=""#ffffb3"" letterSpacing=""-1.000000"" kerning=""1""><b>Message</b></font></p><p align=""left""><font face=""Arial"" size=""15"" color=""#ffffb3"" letterSpacing=""-1.000000"" kerning=""1""><b>3rd Line!!!</b></font></p>"
+187,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.Coins,readonly noselect,0
+188,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+189,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStars,readonly noselect,0
+190,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+191,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.Coins,readonly noselect,0
+192,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+193,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStars,readonly noselect,0
+194,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+198,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+199,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+200,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+201,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+202,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.RedCoins,readonly noselect,0
+203,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+204,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.RedCoins,readonly noselect,0
+205,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+215,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.SilverStars,readonly noselect,0
+216,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+217,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.SilverStars,readonly noselect,0
+218,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+235,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.SilverStars,readonly noselect,0
+236,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+237,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.SilverStars,readonly noselect,0
+238,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+239,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.RedCoins,readonly noselect,0
+240,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+241,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.RedCoins,readonly noselect,0
+242,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+244,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.CharLives,readonly noselect,0
+245,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+246,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.CharLives,readonly noselect,0
+247,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+251,DefineText,"14.25,1.4,128,19.7",155,,,,Message Text
+264,DefineEditText,"54.5,-2,346.85,215.25",155,17.0,mtext,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p><p align=""center""><font face=""Arial"" size=""17"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Text</b></font></p>"
+267,DefineText,"23.3,1.2,109.95,19.65",155,,,,Picture Clip
+278,DefineEditText,"-8.85,-2,188.75,29.6",155,20.0,,multiline readonly noselect wasstatic,"Red Coin Map"
+287,DefineText,"-9.1,1.55,181.95,46.1",155,,,,"Snowman's Land:
+(Top View)"
+288,DefineText,"-4.15,0.65,74.4,30.8",155,,,,"The
+Snowman"
+289,DefineText,"-5.55,0.65,77.75,30.75",155,,,,"More
+Mountains"
+290,DefineText,"-5.55,0.65,77.75,13.15",155,,,,Mountains
+291,DefineText,"0.55,0.65,65.45,13.15",155,,,,Ice Maze
+293,DefineText,"-9.45,0.45,85.15,16.15",155,,,,Chief Chilly
+294,DefineText,"8.1,0.65,50.5,13.15",155,,,,Forest
+296,DefineText,"-6.1,1.4,80.3,38.2",155,,,,"You Are
+Here"
+301,DefineEditText,"-8.85,-2,188.75,29.6",155,20.0,,multiline readonly noselect wasstatic,"Red Coin Map"
+305,DefineEditText,"-8.85,-2,188.75,29.6",155,20.0,,multiline readonly noselect wasstatic,"Red Coin Map"
+308,DefineText,"29.25,2.05,96.75,56.6",155,,,,"Lethal Lava
+Land
+(Top View)"
+322,DefineText,"41.15,2.05,72.85,33.55",155,,,,"Toad's
+Fortress"
+323,DefineText,"47.25,2.05,60.65,33.55",155,,,,"Bully's
+Tower"
+324,DefineText,"48.5,2.15,57.05,33.45",155,,,,"Lava
+Wheel"
+325,DefineText,"50.8,1.85,52.95,16.8",155,,,,Steps
+326,DefineText,"25.45,2.05,103.45,13.65",155,,,,The Volcano
+329,DefineEditText,"-8.85,-2,188.75,29.6",155,20.0,,multiline readonly noselect wasstatic,"Red Coin Map"
+337,DefineText,"-13.5,3.95,179.25,18",336,,,,Zooming In and Out
+339,DefineText,"41.15,5.7,73.05,17.55",336,,,,Minus
+340,DefineText,"50.1,5.7,55.2,17.55",336,,,,Plus
+342,DefineText,"3.45,-0.5,155.35,28.85",341,,,,Controls
+344,DefineText,"13.3,5.05,137.35,25.3",155,,,,Actions
+380,DefineText,"34.45,4.3,93.25,23.95",341,,,,Move
+432,DefineText,"0.05,1.55,282.4,60.4",431 155,,,,"You Can Stomp by pressing
+in the air.  Try it to break open these
+blocks over here."
+454,DefineEditText,"2.85,-2,138.3,84.4",155,20.0,,multiline readonly noselect wasstatic,"BEWAREOF FALLINGOBJECTS"
+456,DefineEditText,"2.85,-2,138.3,84.4",155,20.0,,multiline readonly noselect wasstatic,"BEWAREOF FALLINGOBJECTS"
+458,DefineEditText,"2.85,-2,138.3,84.4",155,20.0,,multiline readonly noselect wasstatic,"BEWAREOF FALLINGOBJECTS"
+462,DefineText,"71.5,2.95,146.5,29.3",155,,,,Wing Cap
+464,DefineText,"73.65,3.3,158.45,30.75",155,,,,Metal Cap
+583,DefineText,"11.45,1.05,143.4,34.55",431,,,,"Jump on the Box to 
+Reveal F.L.U.D.D."
+585,DefineText,"14.95,0.8,17.1,14",155,,,,0
+587,DefineText,"-31.65,1.55,221.6,21.75",431,,,,If you Run out of Water:
+611,DefineText,"16.15,1.55,230.75,66.5",155,,,,"Break these Orange
+Boxes by Spin Attacking 
+Them with"
+613,DefineText,"24,1,214,65",612,,,,"Break these Orange
+Boxes by Spin 
+Attacking Them."
+621,DefineEditText,"-56.1,-2,256.2,42.15",155,30.0,,multiline readonly noselect wasstatic,"You Have all 5!!"
+624,DefineEditText,"13.35,-2,117.3,42.15",155,30.0,,multiline readonly noselect wasstatic,"1 Left!!"
+625,DefineEditText,"-87.95,-2,319.9,42.15",155,30.0,,multiline readonly noselect wasstatic,"2 More Silver Stars!"
+626,DefineEditText,"-39.2,-2,222.4,42.15",155,30.0,,multiline readonly noselect wasstatic,"3 More to Go!"
+627,DefineEditText,"-92.95,-2,329.9,42.15",155,30.0,,multiline readonly noselect wasstatic,"Good! You've Got 1!"
+628,DefineEditText,"-128.6,-2,401.2,38.4",155,27.0,,multiline readonly noselect wasstatic,"Collect 5 for a Shine Sprite!"
+630,DefineEditText,"-55.8,-2,255.6,42.15",629,30.0,,multiline readonly noselect wasstatic,"You Have all 5!!"
+631,DefineEditText,"13.4,-2,117.2,42.15",629,30.0,,multiline readonly noselect wasstatic,"1 Left!!"
+632,DefineEditText,"-88.4,-2,320.8,42.15",629,30.0,,multiline readonly noselect wasstatic,"2 More Silver Stars!"
+633,DefineEditText,"-38.35,-2,220.7,42.15",629,30.0,,multiline readonly noselect wasstatic,"3 More to Go!"
+634,DefineEditText,"-91.2,-2,326.4,42.15",629,30.0,,multiline readonly noselect wasstatic,"Good! You've Got 1!"
+636,DefineEditText,"-133.4,-2,410.8,38.4",635,27.0,,multiline readonly noselect wasstatic,"Collect 5 for a Shine Sprite!"
+640,DefineEditText,"-2,-2,365.85,52.5",431,11.0,_root.TextHint,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""11"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""1"">(Hint: Try pressing Left and Right Rapidly)</font></p><p align=""left""></p>"
+642,DefineEditText,"-2,-2,290.9,61.85",155,15.0,txt2,wordwrap multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""-1.000000"" kerning=""1""><b>Cinema</b></font></p><p align=""left""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""-1.000000"" kerning=""1""><b>Message</b></font></p><p align=""left""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""-1.000000"" kerning=""1""><b>3rd Line!!!</b></font></p>"
+647,DefineText,"44.5,3.6,68.85,19.45",155,,,,pause
+667,DefineEditText,"48.9,-2,272,24.1",155,18.0,level,readonly noselect,Bomb-omb Battle Field
+669,DefineEditText,"-58.05,-2,272.9,23.55",668,14.0,star,readonly noselect html,"<p align=""center""><font face=""Comic Sans MS"" size=""14"" color=""#ffcc00"" letterSpacing=""0.000000"" kerning=""0""><b>-Star Name-</b></font></p>"
+670,DefineEditText,"-73.45,-2,448.95,63.4",431,12.0,desc,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""12"" color=""#ffff7d"" letterSpacing=""0.000000"" kerning=""0"">Star Description</font></p><p align=""center""><font face=""Arial"" size=""12"" color=""#ffff7d"" letterSpacing=""0.000000"" kerning=""0"">Star Description</font></p><p align=""center""><font face=""Arial"" size=""12"" color=""#ffff7d"" letterSpacing=""0.000000"" kerning=""0"">Star Description</font></p><p align=""center""><font face=""Arial"" size=""12"" color=""#ffff7d"" letterSpacing=""0.000000"" kerning=""0"">Star Description</font></p>"
+671,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.Coins,readonly noselect,0
+672,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+673,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStars,readonly noselect,0
+674,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+675,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.Coins,readonly noselect,0
+676,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+677,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStars,readonly noselect,0
+678,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+679,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+680,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+681,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+682,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+745,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs1,readonly noselect,####
+746,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs2,readonly noselect,####
+747,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs3,readonly noselect,####
+748,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs4,readonly noselect,####
+749,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs5,readonly noselect,####
+750,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs6,readonly noselect,####
+751,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs7,readonly noselect,####
+752,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs8,readonly noselect,####
+753,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs9,readonly noselect,####
+754,DefineEditText,"-2,-2,55.5,17.7",155,12.0,hs10,readonly noselect,####
+821,DefineEditText,"-2,-2,77,17",155,11.0,frtxt,readonly noselect,fps: unknown
+826,DefineEditText,"35.3,-2,73.4,32.1",155,22.0,,multiline readonly noselect wasstatic,"Water"
+968,DefineText,"127,3,111,74",967,,,,"10
+6  7     8  9
+ 2  3  1  4  5"
+2094,DefineText,"-6.15,3.05,172.45,23.6",155,,,,Loading Game
+2095,DefineEditText,"53.3,-2,69.65,29.65",155,23.0,_root.TotalCoins,readonly noselect,0
+2109,DefineText,"-3.05,3.35,166.1,23.3",155,,,,Done Loading
+2125,DefineEditText,"-2,-2,446.5,68.3",431,12.0,passed,wordwrap multiline readonly,"123"
+2148,DefineEditText,"-2,-2,307.95,203.4",155,40.0,_parent.txtt,wordwrap multiline readonly noselect,"Are you sureyou want toDelete file ##?-extraline-"
+2155,DefineEditText,"-2,-2,286,73",431,18.0,txt,wordwrap multiline readonly noselect,
+2156,DefineEditText,"-2,-2,286,73",431,18.0,txt,wordwrap multiline readonly noselect,
+2280,DefineText,"35.35,0.85,83.9,14.85",2279,,,,Sound FX
+2428,DefineText,"0.55,1,86.9,13.3",431,,,,Sling Star Path
+2433,DefineText,"-31.25,10.5,216.5,51",431,,,,Water
+2865,DefineText,"-25.6,0.7,205.65,17.05",2279,,,,M1 Now Shifting Sand Land
+2878,DefineText,"6,0.8,141.7,14",2279,,,,2 secret stars here
+2879,DefineText,"57.45,0.8,38.95,14",2279,,,,9-02
+3124,DefineText,"0.1,2.75,85.05,21.2",155,,,,Water
+3194,DefineEditText,"38.5,-2,67,19.9",155,12.0,,multiline readonly noselect wasstatic,"FrontGFX"
+3207,DefineEditText,"62.2,-2,19.6,19.9",155,12.0,,multiline readonly noselect wasstatic,"12"
+3208,DefineEditText,"65.95,-2,12.1,19.9",155,12.0,,multiline readonly noselect wasstatic,"3"
+3209,DefineEditText,"65.95,-2,12.1,19.9",155,12.0,,multiline readonly noselect wasstatic,"6"
+3210,DefineEditText,"65.95,-2,12.1,19.9",155,12.0,,multiline readonly noselect wasstatic,"9"
+3496,DefineText,"1.05,0.45,70,13.35",155,,,,BackGFX
+3530,DefineText,"0.95,2.7,28.6,21.25",155,,,,3
+3532,DefineText,"1.05,0.45,72.25,13.35",155,,,,FrontGFX
+3590,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3593,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3605,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3606,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3653,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3667,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+3668,DefineEditText,"-2,-2,66,23.8",155,16.0,cointext,readonly,1
+4052,DefineText,"24.6,1.55,108.75,17.8",155,,,,Front GFX
+4067,DefineText,"26.25,1.55,105.45,17.8",155,,,,Back GFX
+4114,DefineText,"32.8,1.55,92.2,21.75",155,,,,back gfx
+4122,DefineText,"31.75,1.55,93.25,21.75",155,,,,front gfx
+4663,DefineText,"0.55,1,86.9,13.3",431,,,,Sling Star Path
+4686,DefineText,"1.25,2.25,103.9,14.35",431,,,,Lava Bubble
+4700,DefineText,"1.25,2,298.3,18",431,,,,Bomb-omb  (from Cannon) Code Here
+4743,DefineText,"16.3,3.7,88.3,60.3",155,,,,"Back
+GFX"
+4760,DefineText,"-10.35,4.4,189.85,29.65",155,,,,Back GFX
+4887,DefineText,"1.45,3.7,79,60.3",155,,,,"Back 
+GFX"
+4900,DefineText,"2.3,3.85,84.9,24.65",155,,,,Lava
+5496,DefineText,"0.95,0.3,62.8,12.6",431,,,,BackGFX
+5512,DefineText,"0.95,0.3,62.8,12.6",431,,,,BackGFX
+5536,DefineText,"1.05,0.3,64.2,12.6",431,,,,FrontGFX
+5574,DefineText,"1.05,0.3,64.2,12.6",431,,,,FrontGFX
+5582,DefineText,"18.75,0.45,72.3,13.35",155,,,,BacKGFX
+5723,DefineText,"1.05,0.45,67.65,13.35",431,,,,BackGFX
+5735,DefineText,"41.9,0.45,70,13.35",155,,,,BackGFX
+5741,DefineText,"40.75,0.45,72.25,13.35",155,,,,FrontGFX
+6361,DefineEditText,"-2,-2,64.65,19.9",155,12.0,,multiline readonly noselect wasstatic,"BackGFX"
+6366,DefineEditText,"-2,-2,67.05,19.9",155,12.0,,multiline readonly noselect wasstatic,"FrontGFX"
+6428,DefineText,"14.8,2.45,131.85,21.5",155,,,,Back GFX
+6441,DefineText,"18.3,2.45,124.9,21.5",155,,,,BackGFX
+6457,DefineEditText,"-2,-2,104,20.8",155,15.0,,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#333333"" letterSpacing=""-1.000000"" kerning=""1""><b>BackGFX</b></font></p>"
+6558,DefineEditText,"-2,-2,64.65,19.9",155,12.0,,multiline readonly noselect wasstatic,"BackGFX"
+6570,DefineEditText,"-2,-2,42.15,19.9",155,12.0,,multiline readonly noselect wasstatic,"Water"
+6756,DefineText,"1.25,2,86.85,14.6",431,,,,Back GFX
+6877,DefineText,"0.9,0.4,62,11.9",155,,,,FrontGFX
+6880,DefineText,"0.9,0.4,59.9,11.9",155,,,,BackGFX
+6929,DefineText,"20.4,2.3,119.95,20.75",155,,,,BackGFX
+7112,DefineText,"1.75,2.4,100.2,16.95",7111,,,,Back GFX
+7123,DefineText,"1.75,2.6,104.45,16.75",7111,,,,Front GFX
+7280,DefineEditText,"-2,-2,295.4,67.3",431,50.0,,multiline readonly noselect wasstatic,"Game Over"
+7281,DefineEditText,"-2,-2,81.25,25.85",431,17.0,,multiline readonly noselect wasstatic,"Continue"
+7282,DefineEditText,"-2,-2,39.75,25.85",431,17.0,,multiline readonly noselect wasstatic,"Quit"
+7495,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+7496,DefineEditText,"-2,-2,41.1,43.6",155,32.0,lives,readonly noselect,0
+7497,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+7503,DefineEditText,"-2,-2,364.4,73",155,21.0,cou,readonly noselect,"Course ##Course-Course-Course-Course"
+7504,DefineEditText,"-2,-2,364.95,24.1",155,18.0,sta,readonly noselect,StarName-StarName-StarName-Namey
+7505,DefineEditText,"-2,-2,53,24.1",155,18.0,n,readonly noselect,x ###
+7506,DefineEditText,"-2,-2,177.95,24.1",155,18.0,hi,readonly noselect,High Score:  ###
+7507,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7508,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7509,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7510,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7511,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7512,DefineEditText,"-2,-2,264.95,30.85",155,24.0,,readonly noselect,New Highscore!
+7513,DefineEditText,"-2,-2,53,24.1",155,18.0,n,readonly noselect,x ###
+7515,DefineEditText,"-2,-2,364.4,73",155,21.0,cou,readonly noselect,"Course ##Course-Course-Course-Course"
+7516,DefineEditText,"-2,-2,365.4,59",155,18.0,sta,multiline readonly noselect,StarName-StarName-StarName-Namey *secondline*
+7539,DefineEditText,"-2,-2,287.9,75.05",431,20.0,_parent.txt,multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Castle Secret Star:</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">The Secret of the Mushroom</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Third line for no reason...</font></p>"
+7540,DefineEditText,"-2,-2,287.9,75.05",431,20.0,_parent.txt,multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Castle Secret Star:</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">The Secret of the Mushroom</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Third line for no reason...</font></p>"
+7541,DefineEditText,"-2,-2,287.9,75.05",431,20.0,_parent.txt,multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Castle Secret Star:</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">The Secret of the Mushroom</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Third line for no reason...</font></p>"
+7542,DefineEditText,"-2,-2,287.9,75.05",431,20.0,_parent.txt,multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Castle Secret Star:</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">The Secret of the Mushroom</font></p><p align=""center""><font face=""Arial"" size=""20"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Third line for no reason...</font></p>"
+7546,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+7547,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+7548,DefineEditText,"-2,-2,41.1,23.8",155,16.0,_root.TotalStarCoins,readonly noselect,0
+7549,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+7551,DefineEditText,"-2,-2,420.75,144",155,18.0,mess,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""18"" color=""#ffff00"" letterSpacing=""0.000000"" kerning=""0""><b>Collect ## more to unlock something new for the level designer.</b></font></p><p align=""center""></p><p align=""center""></p><p align=""center""></p>"
+7552,DefineText,"79.1,1.7,215.25,22.7",155,,,,You got a Star Coin!
+7554,DefineEditText,"-2,-2,420.75,144",155,18.0,mess,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""18"" color=""#ffff00"" letterSpacing=""0.000000"" kerning=""0""><b>Collect ## more to unlock something new for the level designer.</b></font></p><p align=""center""></p><p align=""center""></p><p align=""center""></p>"
+7560,DefineText,"46.25,0.4,59.9,11.9",155,,,,BackGFX
+7562,DefineText,"45.2,0.4,62,11.9",155,,,,FrontGFX
+7567,DefineText,"0.1,2.75,85.05,21.2",155,,,,Water
+7570,DefineText,"1.1,0.85,40.85,13.95",431,,,,Lava
+7573,DefineText,"58.85,0.3,35,12.6",431,,,,Start
+7666,DefineText,"1.3,1.05,34.45,14.65",431,,,,File
+7668,DefineText,"0.6,0,68.85,11.9",431,,,,Course Info
+7669,DefineText,"0.95,0,79.8,11.9",431,,,,Reset Course
+7670,DefineText,"0.55,0,76.2,11.9",431,,,,Save Course
+7671,DefineText,"0.9,0,75.15,11.9",431,,,,Load Course
+7672,DefineText,"0.95,0.15,26.55,11.7",431,,,,Exit
+7675,DefineText,"0.3,0,72.5,11.9",431,,,,Test Course
+7677,DefineText,"0.9,0,109.2,14.3",431,,,,Movement Settings
+7678,DefineText,"0.3,0.15,93.05,14.15",431,,,,Toggle Layering
+7679,DefineText,"0.95,0,107.75,11.9",431,,,,Re-Center Camera
+7680,DefineText,"0.6,0,89.45,11.9",431,,,,Close Windows
+7682,DefineText,"0.95,0.15,65.15,11.75",431,,,,Place Tiles
+7683,DefineText,"0.95,0.15,41.85,11.75",431,,,,Eraser
+7684,DefineText,"0.6,0,101.45,14.3",431,,,,Change Grid Size
+7686,DefineText,"0.95,0.15,69.2,11.75",431,,,,Place Items
+7687,DefineText,"0.55,0,72.95,11.9",431,,,,Select Items
+7688,DefineText,"0.95,0.15,71.75,11.75",431,,,,Unlockables
+7689,DefineText,"0.6,0,51.5,11.9",431,,,,Controls
+7690,DefineText,"1.1,0.15,67.7,11.75",431,,,,Instructions
+7693,DefineText,"0.4,1.05,43.35,14.65",431,,,,Tiles
+7695,DefineText,"1.5,1.05,47.65,14.65",431,,,,Items
+7697,DefineText,"0.05,1.05,44.6,14.65",431,,,,View
+7699,DefineText,"1.3,1.05,41.6,17.65",431,,,,Help
+7754,DefineText,"1.1,0.85,85.8,13.95",155,,,,Place Tiles
+7804,DefineEditText,"-2,-2,98,54",431,13.0,txt,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">hgfd lo</font></p><p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">htuyeg</font></p><p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">uyeg</font></p>"
+8430,DefineText,"1.1,0.85,90.85,13.95",155,,,,Place Items
+8431,DefineEditText,"-2,-2,98,51.5",431,13.0,txt,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">hgfd</font></p><p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">bhfusg</font></p><p align=""center""><font face=""Arial"" size=""13"" color=""#cccccc"" letterSpacing=""0.000000"" kerning=""0"">bhsug</font></p>"
+8529,DefineText,"1.05,0.85,98.1,14.85",155,,,,Course Info
+8530,DefineText,"1.25,0.65,50.5,13.15",155,,,,Name:
+8531,DefineEditText,"-2,-2,135.95,19.6",431,14.0,na,border,[insert name here]
+8532,DefineText,"-11.1,0.65,94.05,15.95",155,,,,Background:
+8533,DefineText,"30.85,0.65,52.1,13.15",155,,,,Music:
+8538,DefineText,"82.5,0.65,143.85,15.95",155,,,,Mushroom Kingdom
+8539,DefineText,"82.55,0.45,143.05,13.35",155,,,,Bob-Omb Battlefield
+8540,DefineText,"82,0.45,122.75,13.4",155,,,,Secret Course #1
+8541,DefineText,"82,0.45,122.75,13.4",155,,,,Secret Course #2
+8542,DefineText,"82.55,0.65,100.3,13.15",155,,,,Rainbow Ride
+8543,DefineText,"82.55,0.65,106.75,13.15",155,,,,Boo's Mansion
+8544,DefineText,"82.55,0.45,115.95,16.15",155,,,,Hazy Maze Cave
+8545,DefineText,"82,0.45,122.9,13.4",155,,,,Snowman's Land
+8546,DefineText,"82.55,0.65,122.15,13.15",155,,,,Lethal Lava Land
+8547,DefineText,"82,0.45,135.85,16.15",155,,,,Shifting Sand Land
+8548,DefineText,"82.55,0.45,115.4,13.35",155,,,,Bowser's Castle
+8549,DefineText,"1.05,0.6,91.75,16",155,,,,Boss Fight 1
+8550,DefineText,"1.05,0.6,91.75,16",155,,,,Boss Fight 2
+8551,DefineText,"1.05,0.65,91.75,13.15",155,,,,Floater Land
+8552,DefineText,"0.3,0.65,98.75,13.15",155,,,,Terror Theme
+8553,DefineText,"0.3,0.65,112.75,13.15",155,,,,The Final Battle
+8554,DefineText,"0.3,0.65,83.15,13.15",155,,,,The Meteor
+8555,DefineText,"82.45,0.45,119.15,13.35",155,,,,Inside the Castle
+8557,DefineText,"82.55,0.45,117.45,13.35",155,,,,Hills and Clouds
+8558,DefineText,"82.55,0.45,112.85,13.35",155,,,,Hills and Ocean
+8559,DefineText,"82,0.45,103.25,13.4",155,,,,Secret Course
+8560,DefineText,"82,0.45,33.2,16.15",155,,,,Sky
+8561,DefineText,"82.5,0.65,96.4,15.95",155,,,,Underground
+8562,DefineText,"82,0.45,45.6,13.4",155,,,,Snow
+8563,DefineText,"82.55,0.65,70,13.15",155,,,,Fire Field
+8564,DefineText,"81.5,0.65,63.25,13.15",155,,,,Volcano
+8565,DefineText,"82.5,0.65,113.65,13.15",155,,,,Desert and Hills
+8566,DefineText,"82.5,0.65,51.35,13.15",155,,,,Desert
+8567,DefineText,"82.55,0.45,79.35,13.35",155,,,,Fire Castle
+8568,DefineText,"82.55,0.45,144.7,16.15",155,,,,Fire Castle (Outside)
+8569,DefineText,"82,0.45,49.55,15.95",155,,,,Space
+8570,DefineText,"82.55,0.65,45.1,13.15",155,,,,Black
+8594,DefineEditText,"133.55,-2,49.6,21.9",155,16.0,yy,readonly noselect,y: ###
+8595,DefineEditText,"133.55,-2,49.6,21.9",155,16.0,xx,readonly noselect,x: ###
+8597,DefineText,"94.65,0.45,58.1,33.75",155,,,,"Sample
+Song:"
+8599,DefineText,"32.65,0.65,150.1,51.15",155,,,,"Are you sure you want 
+to Reset the Level 
+Designer?!?"
+8600,DefineText,"-37.85,0.45,141.2,31",155,,,,"ANY UNSAVED DATA 
+WILL BE LOST..."
+8611,DefineText,"37.9,0.85,78.75,14.85",155,,,,Save File
+8612,DefineText,"-19.55,0.45,114,30.95",155,,,,"Save to your 
+Browser's cookies"
+8613,DefineText,"44.4,0.45,64.5,30.95",155,,,,"Output as
+Code"
+8616,DefineEditText,"66.9,-2,114.95,98.4",8615,3.0,coursetext,wordwrap multiline readonly border,text-text-text-text-text-text-text-text-text-tet-tet-text-text-text-tet-tex-text-text-text-text-text-text-tet-text-text-text-tet-text-text-text-text-text-text-text-texext-textext-text-xt-text-tet-text-text-xt-text-tet-
+8617,DefineText,"3.65,0.4,119.75,45.7",155,,,,"Wordpad/Notepad 
+can be used for extra 
+storage space."
+8623,DefineEditText,"-9.65,-2,138.3,55.2",155,12.0,,multiline readonly noselect wasstatic html outlines,"<p align=""center""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""0.000000"" kerning=""0""><a href=""http://runouw.freeforums.org""><b>Visit these forums to <sbr />share your level and <sbr />play others.</b></a></font></p>"
+8628,DefineText,"1.3,1,45.25,14.7",431,,,,File 1:
+8629,DefineText,"1.3,1,45.25,14.7",431,,,,File 3:
+8630,DefineText,"1.3,1,45.25,14.7",431,,,,File 2:
+8632,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file1,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8633,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file2,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8634,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file3,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8648,DefineText,"1.05,0.45,75.15,13.35",155,,,,REPLACE?
+8649,DefineText,"0.5,0.45,54.1,13.4",155,,,,SAVED!
+8651,DefineText,"-102.65,0.4,148,30",155,,,,"If Saving doesn't work, try 
+changing the Settings:"
+8652,DefineText,"38.15,1.05,78.9,14.65",155,,,,Load File
+8653,DefineText,"57.15,0.65,41.1,30.75",155,,,,"Input 
+Code"
+8655,DefineText,"-19.55,0.65,114,30.75",155,,,,"Load From your 
+Browser's cookies"
+8656,DefineEditText,"66.9,-2,114.95,98.4",8615,3.0,coursetext,wordwrap multiline border,text-text-text-text-text-text-text-text-text-tet-tet-text-text-text-tet-tex-text-text-text-text-text-text-tet-text-text-text-tet-text-text-text-text-text-text-text-texext-textext-text-xt-text-tet-text-text-xt-text-tet-
+8657,DefineText,"0.7,0.55,125.3,105.95",155,,,,"You can paste in the 
+Code of someone 
+else's Course to be 
+able to play it.  
+However, just know 
+that any unsaved data 
+will be lost."
+8658,DefineText,"57.15,0.65,39.1,30.75",155,,,,"Input
+Code"
+8665,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file1,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8666,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file2,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8667,DefineEditText,"-2,-2,178.25,36.75",431,12.0,file3,multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">abcdefghijklmnopqrstuvwxyz1234567</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""1"">y: ### </font></p>"
+8673,DefineText,"1.05,0.45,91,13.35",155,,,,LOAD FROM?
+8674,DefineText,"1.05,0.45,64.45,13.35",155,,,,LOADED!
+8676,DefineText,"32.65,0.65,150.1,51.15",155,,,,"Are you sure you want 
+to Exit the Level 
+Designer?!?"
+8684,DefineEditText,"-2,-2,130.9,20.8",155,15.0,,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Tile: _x_</b></font></p>"
+8685,DefineEditText,"-2,-2,130.9,20.8",155,15.0,,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Name</b></font></p>"
+8691,DefineEditText,"-2,-2,139.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8692,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8693,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8695,DefineEditText,"-2,-2,137.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8696,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8697,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8704,DefineEditText,"-2,-2,37,20.8",155,15.0,rot,readonly noselect,0
+8708,DefineEditText,"-2,-2,136.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8709,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8710,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8711,DefineEditText,"-2,-2,141.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8712,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8713,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8714,DefineEditText,"-2,-2,37,20.8",155,15.0,rot,readonly noselect,0
+8715,DefineEditText,"-2,-2,30.05,20.8",155,15.0,speed,border outlines,###
+8718,DefineEditText,"-2,-2,37,20.8",155,15.0,rot,readonly noselect,0
+8719,DefineText,"48.45,0.85,50.5,13.95",155,,,,Water
+8720,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8721,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8723,DefineEditText,"-2,-2,45,39.6",155,15.0,len,border outlines,#####
+8724,DefineEditText,"-2,-2,45,39.6",155,15.0,dep,border outlines,#####
+8730,DefineText,"52.55,0.85,43.3,13.95",155,,,,Door
+8731,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly,.
+8732,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly,.
+8733,DefineEditText,"-2,-2,30.05,20.8",155,15.0,fra,border outlines,###
+8735,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xtarget,border,.
+8736,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ytarget,border,.
+8737,DefineEditText,"-2,-2,42,20.8",155,15.0,timer,border outlines,####
+8739,DefineEditText,"-2,-2,136.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8740,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8741,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8742,DefineText,"0.45,0.4,57.05,11.9",155,,,,Seconds
+8743,DefineText,"32.65,0.85,82.1,16.7",155,,,,Warp Pipe
+8744,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly,.
+8745,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly,.
+8746,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xtarget,border,.
+8747,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ytarget,border,.
+8749,DefineEditText,"-2,-2,141.95,20.8",155,15.0,itemname,readonly html,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1""><b>Item Name</b></font></p>"
+8750,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8751,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8752,DefineEditText,"-2,-2,229,96",155,15.0,mess,wordwrap multiline border,Message
+8754,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly border,.
+8755,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly border,.
+8757,DefineEditText,"-2,-2,20.4,20.8",155,15.0,speed,border outlines,#
+8759,DefineEditText,"-2,-2,38.8,20.8",155,15.0,waittime,border outlines,###
+8760,DefineEditText,"-2,-2,38.8,20.8",155,15.0,offset,border outlines,###
+8775,DefineEditText,"-2,-2,37,20.8",155,15.0,rot,readonly noselect,0
+8776,DefineText,"3.6,0.7,128.75,17.05",155,,,,Starting Position
+8777,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly,.
+8778,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly,.
+8779,DefineEditText,"-2,-2,31.15,19.6",155,14.0,xspeed,border outlines,0
+8780,DefineEditText,"-2,-2,31.15,19.6",155,14.0,yspeed,border outlines,0
+8781,DefineText,"0,0.65,58.6,15.75",155,,,,Xspeed
+8782,DefineText,"0,0.65,58.6,15.75",155,,,,Yspeed
+8783,DefineText,"1,0.65,73.1,13.15",155,,,,Direction:
+8787,DefineEditText,"-2,-2,37.55,19.6",155,14.0,xnum,readonly noselect outlines,0123
+8788,DefineEditText,"-2,-2,38.05,20.8",155,14.0,ynum,readonly noselect outlines,0123
+8792,DefineEditText,"-2,-2,31.15,19.6",155,14.0,accel,border outlines,0.5
+8799,DefineEditText,"-2,-2,13.1,19.6",155,14.0,_parent.yspeednum,border outlines,0
+8800,DefineEditText,"-2,-2,31.6,19.6",155,14.0,_parent.ylengthnum,border outlines,0
+8801,DefineEditText,"-2,-2,31.6,19.6",155,14.0,_parent.yoffsetnum,border outlines,0
+8806,DefineEditText,"-2,-2,13.1,19.6",155,14.0,_parent.xspeednum,border outlines,2
+8808,DefineEditText,"-2,-2,31.6,19.6",155,14.0,_parent.xlengthnum,border outlines,100
+8809,DefineEditText,"-2,-2,31.6,19.6",155,14.0,_parent.xoffsetnum,border outlines,0
+8819,DefineEditText,"-2,-2,27.6,19.6",155,14.0,_parent.disapearcount,border outlines,100
+8833,DefineEditText,"-2,-2,37.55,19.6",155,14.0,xnum,readonly noselect outlines,0123
+8834,DefineEditText,"-2,-2,38.05,20.8",155,14.0,ynum,readonly noselect outlines,0123
+8836,DefineEditText,"-2,-2,34.5,19.6",155,14.0,speed,border outlines,2
+8840,DefineEditText,"-2,-2,19.05,19.6",155,14.0,plcount,border outlines,2
+8841,DefineEditText,"-2,-2,29.05,19.6",155,14.0,radius,border outlines,50
+8842,DefineEditText,"-2,-2,31.55,19.6",155,14.0,offset,border outlines,0
+8851,DefineEditText,"-2,-2,37.55,19.6",155,14.0,xnum,readonly noselect outlines,0123
+8852,DefineEditText,"-2,-2,38.05,20.8",155,14.0,ynum,readonly noselect outlines,0123
+8854,DefineEditText,"-2,-2,31.15,19.6",155,14.0,accel,border outlines,0.5
+8856,DefineEditText,"-2,-2,12.2,19.6",155,14.0,rotspeed,border outlines,2
+8858,DefineEditText,"-2,-2,30.1,19.6",155,14.0,rotwait,border outlines,32
+8862,DefineEditText,"-2,-2,29.7,19.6",155,14.0,sizevar,border outlines,100
+8863,DefineEditText,"-2,-2,25.2,19.6",155,14.0,_parent.blocktype,readonly noselect outlines,23
+8865,DefineText,"32.5,0.85,70.7,16.7",155,,,,Thwomp
+8866,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly,.
+8867,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly,.
+8868,DefineEditText,"-2,-2,31.15,19.6",155,14.0,count,border outlines,0
+8869,DefineText,"0.55,0.45,46.3,13.35",155,,,,offset
+8871,DefineEditText,"-2,-2,31.15,19.6",155,14.0,waittime,border outlines,0
+8872,DefineText,"0.05,0.65,64.75,13.15",155,,,,waittime
+8873,DefineEditText,"-2,-2,31.15,19.6",155,14.0,fallspeed,border outlines,0
+8874,DefineText,"0.15,0.45,69.35,15.95",155,,,,fallspeed
+8875,DefineEditText,"-2,-2,31.15,19.6",155,14.0,fallaccel,border outlines,0
+8876,DefineText,"0.15,0.45,63.95,13.35",155,,,,fallaccel
+8877,DefineEditText,"-2,-2,31.15,19.6",155,14.0,risespeed,border outlines,0
+8878,DefineText,"0.9,0.65,73.3,15.75",155,,,,risespeed
+8879,DefineEditText,"-2,-2,31.15,19.6",155,14.0,riseaccel,border outlines,0
+8880,DefineText,"0.9,0.65,67.9,13.15",155,,,,riseaccel
+8881,DefineEditText,"-2,-2,31.15,19.6",155,14.0,Xrange,border outlines,0
+8882,DefineText,"0.95,1.9,46,14.7",155,,,,range
+8883,DefineEditText,"-2,-2,31.15,19.6",155,14.0,groundwaittime,border outlines,0
+8884,DefineText,"0.55,0.65,112.45,15.95",155,,,,groundwaittime
+8885,DefineText,"18.8,0.85,98.85,13.95",155,,,,Flame Tower
+8886,DefineEditText,"-2,-2,46.05,20.8",155,15.0,xnum,readonly,.
+8887,DefineEditText,"-2,-2,45.55,20.8",155,15.0,ynum,readonly,.
+8888,DefineEditText,"-2,-2,31.15,19.6",155,14.0,OnWait,border outlines,0
+8889,DefineText,"0.55,0.65,56.45,13.15",155,,,,on wait
+8891,DefineEditText,"-2,-2,37,20.8",155,15.0,rot,readonly noselect,0
+8892,DefineEditText,"-2,-2,31.15,19.6",155,14.0,OffWait,border outlines,0
+8893,DefineText,"0.55,0.45,57.2,13.35",155,,,,off wait
+8897,DefineEditText,"-2,-2,31.15,19.6",155,14.0,scaX,border outlines,0
+8898,DefineText,"0.35,0.65,55.2,13.15",155,,,,scale x
+8899,DefineEditText,"-2,-2,31.15,19.6",155,14.0,scaY,border outlines,0
+8900,DefineText,"0.35,0.65,55.2,15.95",155,,,,scale y
+8901,DefineText,"0.4,-0.4,77.25,10.5",155,,,,(-1 to go endlessly)
+8902,DefineEditText,"-2,-2,31.15,19.6",155,14.0,offstart,border outlines,0
+8906,DefineText,"1.15,0.85,138.55,18",155,,,,Movement Settings
+8911,DefineEditText,"-2,-2,161.75,19.6",155,14.0,_parent.ss,readonly noselect html,"<p align=""center""><font face=""Arial"" size=""14"" color=""#ffffff"" letterSpacing=""2.000000"" kerning=""1""><b>Scroll Speed: 17</b></font></p>"
+8912,DefineText,"0.55,0.55,20.25,11.75",155,,,,50
+8913,DefineText,"0.95,0.55,26.5,11.75",155,,,,100
+8914,DefineText,"0.95,0.55,13.2,11.6",155,,,,1
+8917,DefineText,"49.8,1.2,105.4,42",155,,,,"Controls in
+Designer:"
+8918,DefineText,"-5.25,-0.05,177,117.5",155,,,,"+ Arrow Keys - Move Camera
++ Delete - Delete Selected Item
++ Hold Backpsace with Eraser Tool - 
+Multiple Item Deletion
++ Page Up/ Page Down - Zoom
++ Backspace while testing - Return to 
+Designer"
+8919,DefineText,"1.45,1.8,128.7,17.55",155,,,,Unlockables
+8925,DefineText,"1.35,1.8,132.1,17.55",155,,,,Instructions:
+8927,DefineText,"0.6,0,58.1,14.3",431,,,,Changing
+8931,DefineText,"0.45,1.8,57.55,17.55",155,,,,Tiles
+8932,DefineText,"1.35,1.8,63.35,17.55",155,,,,Items
+8933,DefineText,"0.3,0.4,259.35,92.25",431 155,,,,"Course Info, such as Name, Background, size, 
+and song, can be changed.  It is under File --> 
+Course Info.  Under File, you can also Reset, 
+Test, Save and Load Courses, and Exit the Level 
+Designer.  While Testing a Level, press 
+Backspace to return to the Designer."
+8939,DefineText,"9.7,0.4,281.45,89.7",431 155,,,,"Placing Items can be found under Items --> Place 
+Items.  Click on an Item and then click where you 
+want to place it.  There, you can drag the Item 
+around or click on it to open it's window. "
+8942,DefineText,"0.5,0.45,298.6,118.8",155,,,,"Item Controls
+Click     --- view Window for customizing
+Shift      --- place mutliple items at once
+Control --- locks item onto an 8x8 grid
+Delete   --- removes selected item (no undo)"
+8943,DefineEditText,"-9.65,-2,138.3,57.9",155,13.0,,multiline readonly noselect wasstatic html outlines,"<p align=""center""><font face=""Arial"" size=""13"" color=""#000066"" letterSpacing=""0.000000"" kerning=""0""><a href=""http://www.runouw.com/"" target = ""_blank""><b>Visit this site to <sbr />share your level <sbr />and play others.</b></a></font></p>"
+8944,DefineText,"8.45,0.15,243,60.2",431,,,,"You can save and load levels onto your 
+computers cookies, or by exporting as a code.  
+You can share this code with other people so 
+that they can play your levels."
+8945,DefineEditText,"-13.8,-2,213.05,20.8",155,13.0,,multiline readonly wasstatic html outlines,"<p align=""center""><font face=""Arial"" size=""13"" color=""#000000"" letterSpacing=""0.000000"" kerning=""0""><a href=""http://runouw.freeforums.org""><b>http://www.runouw.com/</b></a></font></p>"
+8959,DefineText,"0,1.4,201.25,19.7",155,,,,Viewing another level:
+8960,DefineText,"2.35,0,110.85,27.25",431,,,,"Or you could press 
+File-Exit"
+8961,DefineText,"-21.3,0,107.25,29.65",431,,,,"Be sure to vote after 
+your done."
+8962,DefineText,"-44.05,0.15,214.95,42.6",431,,,,"You may also close this window and edit 
+the level freely.
+But you cannot claim it as your own."
+9343,DefineText,"0.85,0.45,141.05,16.15",9342,,,,(Use the Mouse only)
+9344,DefineText,"0.85,0.45,159.75,16.15",9342,,,,(Arrow Keys and Space)
+9347,DefineText,"0.05,0.85,331.25,16.9",431,,,,You can change the controls in the pause menu.
+9348,DefineText,"0.9,0.7,131.05,17.05",431,,,,(Press p to pause)
+9403,DefineText,"34.25,3.7,96.45,24.45",155,,,,NEW!
+9442,DefineEditText,"-2,-2,172.75,19.6",155,13.0,Songname,readonly noselect,Song Name Song Name
+9465,DefineEditText,"-2,-2,220.35,19",9464,12.0,Songinfo,readonly noselect,Super Mario Something
+9489,DefineEditText,"-16.4,-2,259.2,23.4",155,15.0,,multiline readonly noselect wasstatic html outlines,"<p align=""center""><font face=""Arial"" size=""15"" color=""#000000"" letterSpacing=""0.000000"" kerning=""0""><a href=""http://www.runouw.com/"" target = ""_blank""><b>http://www.runouw.com/</b></a></font></p>"
+9521,DefineEditText,"-329.6,-2,312.8,1164.45",155,12.0,,multiline readonly wasstatic html outlines,"<p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Credits to Super Mario 63:</b></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Content Ripped from Super Mario World 2: <sbr />Yoshi&apos;s Island:</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">A.J Nitro: <i>Shy-Guys</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">anthony cv: <i>Meadow &amp; Jungle Tileset</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Cheeseman: <i>Goonies &amp; Skelgonies</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">EdpR: <i>Vegetation</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Raccoon Sam: <i>Bullet Bills</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Sonik: <i>Kamek</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Tonberry2k: &nbsp;<i>Various Stuff (Platforms, Enemies, <sbr />Doors, etc.)</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Touch Fuzzy Get Dizzy: <i>Various Rocks</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">YI Fanatic: <i>Snow &amp; Cave Tilesets</i></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Content Ripped from Super Princess Peach:</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Jackster:<i> Princess Peach</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Ragey: <i>Bowser, King Boo, Various Enemies, <sbr />Toads,</i></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Content Ripped from Super Mario 64:</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Raccoon Sam: <i>Various Textures</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Trasher: <i>Sound Effects</i></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Other Rips:</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Bacon/Rogulgot/A.J. Nitro: <i>Mario and Luigi from <sbr />Mario &amp; Luigi Superstar Saga</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Geo Prower: <i>Thwomp from Mario Party Advance</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Viper: <i>Explosions from Sega&apos;s Sonic Advance 3</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">(no credit needed): <i>Explosions &amp; Effects from <sbr />Namco&apos;s Tales of the World 3</i></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Custom Fan Content:</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Anthiflo: <i>Bullies</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">ZinDinTimeYUM: <i>Various Items</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Flare: <i>Fludd</i></font></p><p align=""left""></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Music (Rips):</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Ripped from Super Mario 64: <i>Introduction, Bob-<sbr />Omb Battlefield, Snowman&apos;s Land, Hazy Maze <sbr />Cave, Koopa&apos;s Theme, Invisibility Cap, Metal Cap, <sbr />Classic Boss Encounter, Credits Music</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Ripped from Super Smash Bros. Series: <i>Rainbow <sbr />Ride, Mushroom Kingdom, Terror Theme</i></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">Ripped from Super Mario Galaxy: <i>Secret Course <sbr />Theme #2, Boo&apos;s Mansion, Lethal Lava Land, <sbr />Bowser&apos;s Trap, Boss Encounter, Floater Land, <sbr />Bowser Battle, Final Escape.</i></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Music (Remixes):</b></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">mariomusicmaker1: Title Screen remix <sbr /><a href=""http://www.newgrounds.com/audio/listen/86833"" target = ""_blank"">http://www.newgrounds.com/audio/listen/86833</a></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">HouseMasta: File Select Remix &nbsp;<sbr /><a href=""http://www.newgrounds.com/audio/listen/9409"" target = ""_blank"">http://www.newgrounds.com/audio/listen/9409</a></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">m477zorz: Secret Course Theme #1 <sbr /><a href=""http://www.newgrounds.com/audio/listen/29483"" target = ""_blank"">http://www.newgrounds.com/audio/listen/29483</a></font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">ParagonX9: Bowser&apos;s Castle Remix <sbr /><a href=""http://www.newgrounds.com/audio/listen/11245"" target = ""_blank"">http://www.newgrounds.com/audio/listen/11245</a></font></p><p align=""left""></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><b>Characters, Sprites, Music, and certain content <sbr />copyright of Nintendo... &nbsp;big thanks to them.</b></font></p><p align=""left""></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0"">The Fan-game was created by <b>Runouw</b>:</font></p><p align=""left""><font face=""Arial"" size=""12"" color=""#ffffff"" letterSpacing=""0.000000"" kerning=""0""><a href=""http://www.runouw.com/"" target = ""_blank"">http://www.runouw.com/</a></font></p><p align=""left""></p>"
+9528,DefineText,"25.15,2.95,112.55,23.75",155,,,,Credits
+9565,DefineText,"-72.3,0.85,298.65,16.9",9564,,,,"""The King awaits you atop Mount Bob-omb"""
+9567,DefineText,"-77.3,0.7,308.7,17.05",9564,,,,"""So high, you might need a Cannon to reach"""
+9569,DefineText,"12.4,0.7,129.3,14.1",9564,,,,"""Get all 5 of them"""
+9570,DefineEditText,"-43.25,-2,230.5,39.7",431,28.0,,multiline readonly noselect wasstatic,"The SIlver Stars"
+9571,DefineText,"-87.7,0.7,329.5,14.1",9564,,,,"""The Red-Coins scattered across the Battlefield"""
+9572,DefineEditText,"-87.8,-2,319.6,39.7",431,28.0,,multiline readonly noselect wasstatic,"Collect All 8 Red coins"
+9573,DefineText,"-74.35,0.7,302.75,16",9564,,,,"""Mount Bob-omb has a Secret;  where is it?"""
+9575,DefineEditText,"-154.7,-2,453.4,39.7",431,28.0,,multiline readonly noselect wasstatic,"The top of the Snowman's Head"
+9576,DefineEditText,"-62.4,-2,268.8,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Iceblock Maze"
+9577,DefineEditText,"-9.9,-2,163.8,39.7",431,28.0,,multiline readonly noselect wasstatic,"Chief Chilly"
+9578,DefineText,"12.4,0.7,129.3,14.1",9564,,,,"""Get all 8 of them"""
+9579,DefineEditText,"-101.8,-2,347.6,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Frozen 8 Red Coins"
+9580,DefineEditText,"-89.65,-2,323.3,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Secret of the Igloo"
+9581,DefineText,"-76.05,0.7,306.15,17.05",9564,,,,"""The Long Lost, Underground Pool of Water"""
+9583,DefineText,"-70.65,0.85,295.4,16.9",9564,,,,"""Navigate through the Poisonous Labrynth"""
+9585,DefineText,"-52.95,0.85,260,16.9",9564,,,,"""It lost it's way; or maybe it's trapped!"""
+9587,DefineText,"-73.15,0.7,300.4,17.05",9564,,,,"""Search High and Low for these Red-Coins"""
+9589,DefineText,"-52.65,0.7,259.35,17.05",9564,,,,"""The Mysterious Lake has a Secret..."""
+9592,DefineText,"-48.1,0.7,250.25,14.1",9564,,,,"""The Star must be here somewhere"""
+9594,DefineText,"-95.2,0.85,344.45,16.9",9564,,,,"""Theres something strange about the Basement..."""
+9596,DefineText,"-90.4,0.7,334.9,17.05",9564,,,,"""Big Boo's Red-Coins are scattered everywhere."""
+9598,DefineText,"-59.05,0.7,272.2,17.05",9564,,,,"""The Ghost's Library has a big secret..."""
+9600,DefineEditText,"-69.45,-2,282.9,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Bully Toad War"
+9601,DefineEditText,"-44.15,-2,232.3,39.7",431,28.0,,multiline readonly noselect wasstatic,"Into the Volcano"
+9602,DefineEditText,"-44.9,-2,233.8,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Lava Wheel"
+9603,DefineEditText,"-99.1,-2,342.2,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Red-Hot Red-Coins"
+9604,DefineEditText,"-113.2,-2,370.4,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Secret of the Fortress"
+9605,DefineText,"-176.6,0.7,388.2,35.7",9564,,,,"""Get to the Star on the top. It should really be called To the 
+top of the World"""
+9606,DefineEditText,"-119.35,-2,382.7,39.7",431,28.0,,multiline readonly noselect wasstatic,"To the Top of the Mountain"
+9607,DefineEditText,"-116.75,-2,377.5,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Silver Stars of the Sky"
+9608,DefineEditText,"-80.75,-2,305.5,39.7",431,28.0,,multiline readonly noselect wasstatic,"the lonely Mushrroms"
+9609,DefineText,"-50.45,0.7,146,14.1",9564,,,,"""Get the 8 red coins"""
+9610,DefineEditText,"-155.15,-2,454.3,39.7",431,28.0,,multiline readonly noselect wasstatic,"8 Red coins of the mountainside"
+9611,DefineText,"-96.3,0.85,237.65,13.95",9564,,,,"""The Mountain has a secret to it..."""
+9612,DefineEditText,"-152.6,-2,449.2,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Secret Of the Mountainside"
+9613,DefineText,"-99,0.85,243.1,16.9",9564,,,,"""It's cruising somewhere in the sky"""
+9614,DefineEditText,"-131.6,-2,407.2,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Cruising Ship in the SKy"
+9615,DefineText,"-70.9,0.85,186.9,16.9",9564,,,,"""Those triangles are tricky"""
+9616,DefineEditText,"-41.4,-2,226.8,39.7",431,28.0,,multiline readonly noselect wasstatic,"Tricky Triangles"
+9617,DefineText,"-116.15,0.7,196.85,17.05",9564,,,,"""A Mansion? Must be big...."""
+9618,DefineEditText,"-70.7,-2,285.4,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Mansion's STar"
+9619,DefineText,"-77.55,0.85,119.65,16.9",9564,,,,"""It's a big Maze!"""
+9620,DefineEditText,"-60.65,-2,265.3,39.7",431,28.0,,multiline readonly noselect wasstatic,"The red coin maze"
+9621,DefineText,"-147.45,0.85,259.45,16.9",9564,,,,"""The Rainbows are hiding a secret...."""
+9622,DefineEditText,"-116.7,-2,377.4,39.7",431,28.0,,multiline readonly noselect wasstatic,"The Secret of the Rainbow"
+9625,DefineEditText,"-2,-2,26.25,23.8",155,16.0,sta,readonly noselect,0
+9626,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9627,DefineEditText,"-2,-2,25.25,23.8",155,16.0,sta,readonly noselect,0
+9628,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9629,DefineEditText,"59.35,-2,25.3,32.1",155,22.0,,multiline readonly noselect wasstatic,"/6"
+9630,DefineEditText,"59.35,-2,25.3,32.1",155,22.0,,multiline readonly noselect wasstatic,"/6"
+9631,DefineEditText,"-2,-2,41.1,23.8",155,16.0,coi,readonly noselect,0
+9632,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9633,DefineEditText,"-2,-2,41.1,23.8",155,16.0,coi,readonly noselect,0
+9634,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9635,DefineEditText,"-58.05,-2,406.85,31.9",668,20.0,starname,readonly noselect html,"<p align=""center""><font face=""Comic Sans MS"" size=""20"" color=""#ffcc00"" letterSpacing=""0.000000"" kerning=""0""><b>-Star Name-</b></font></p>"
+9636,DefineEditText,"-73.45,-2,422.45,90",155,14.0,stardescription,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p>"
+9642,DefineEditText,"-58.05,-2,406.85,44.6",431,28.0,,readonly,Into the Ancient Pyramid
+9643,DefineEditText,"-73.45,-2,422.45,59.95",9564,15.0,,readonly,"""Navigate through the Poisonous Labrynth"""
+9653,DefineEditText,"-58.05,-2,406.85,31.9",668,20.0,starname,readonly noselect html,"<p align=""center""><font face=""Comic Sans MS"" size=""20"" color=""#ffcc00"" letterSpacing=""0.000000"" kerning=""0""><b>-Star Name-</b></font></p>"
+9654,DefineEditText,"-73.45,-2,422.45,90",155,14.0,stardescription,wordwrap multiline readonly noselect html,"<p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p><p align=""center""><font face=""Arial"" size=""14"" color=""#916a44"" letterSpacing=""0.000000"" kerning=""0""><b>Star Description</b></font></p>"
+9656,DefineEditText,"-2,-2,26.25,23.8",155,16.0,sta,readonly noselect,0
+9657,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9658,DefineEditText,"-2,-2,25.25,23.8",155,16.0,sta,readonly noselect,0
+9659,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9660,DefineEditText,"59.35,-2,25.3,32.1",155,22.0,,multiline readonly noselect wasstatic,"/3"
+9661,DefineEditText,"59.35,-2,25.3,32.1",155,22.0,,multiline readonly noselect wasstatic,"/3"
+9662,DefineEditText,"-2,-2,41.1,23.8",155,16.0,coi,readonly noselect,0
+9663,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9664,DefineEditText,"-2,-2,41.1,23.8",155,16.0,coi,readonly noselect,0
+9665,DefineEditText,"62.45,-2,19.1,32.1",155,22.0,,multiline readonly noselect wasstatic,"="
+9681,DefineEditText,"-2,-2,44.2,20.8",155,12.0,,readonly noselect,4.44/5  
+9682,DefineEditText,"-2,-2,226.5,21.6",431,12.0,,readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""0"">Name</font></p>"
+9683,DefineEditText,"-2,-2,119.6,20.9",431,12.0,,readonly noselect,Author
+9684,DefineEditText,"-2,-2,43.35,20.8",431,12.0,,readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""0"">999999</font></p>"
+9688,DefineText,"1.1,0.7,154.2,17.05",431,,,,Loading from server...
+9695,DefineText,"1.15,0.85,47.45,16.9",431,,,,Page:
+9696,DefineEditText,"-2,-2,74.95,20.8",431,15.0,,readonly noselect,999/999
+9728,DefineEditText,"-2,-2,314.9,75.05",155,20.0,,readonly noselect html,"<p align=""center""><font face=""Arial"" size=""20"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""0""><b>N a m e- - - - - - - N a m e - - - - - - -</b></font></p><p align=""center""></p>"
+9729,DefineEditText,"-2,-2,222,32.7",431,12.0,,readonly noselect,"By:  Author"
+9730,DefineEditText,"-2,-2,68.75,21.15",431,12.0,,readonly noselect html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""-1.000000"" kerning=""0"">99999:</font></p>"
+9731,DefineEditText,"-2,-2,411.4,112.95",431,12.0,,wordwrap multiline readonly html,"<p align=""left""><font face=""Arial"" size=""12"" color=""#000000"" letterSpacing=""0.000000"" kerning=""1"">Description</font></p><p align=""left""></p><p align=""left""></p>"
+9740,DefineText,"1.1,0.85,95.8,16.7",155,,,,Description:
+9741,DefineEditText,"-2,-2,91.6,21.05",155,12.0,,readonly noselect,4.4444/5  
+9742,DefineText,"0.45,0.4,44.35,11.9",155,,,,Score:
+9744,DefineText,"0.2,0,195.2,29.65",431,,,,"To vote for this level, you must to go 
+the site and vote with your account."
+9746,DefineText,"1.1,0.85,61.75,16.9",431,,,,Loading
+9747,DefineEditText,"-19.65,-2,318.25,151.4",431,18.0,,multiline readonly noselect wasstatic html outlines,"<p align=""center""><font face=""Arial"" size=""18"" color=""#000033"" letterSpacing=""0.000000"" kerning=""0"">To share your level, go to <sbr /><font color=""#000066""><a href=""http://www.runouw.com"" target = ""_blank"">www.runouw.com</a></font>, sign up and <sbr />submit your level using the form <sbr />on that site. It will automatically be <sbr />added into the game for scoring by <sbr />other people. </font></p>"
+9751,DefineText,"1.45,3.7,324.45,30.75",155,,,,Mushroom Kingdom
+9754,DefineEditText,"-2,-2,290.9,61.85",155,15.0,txt2,wordwrap multiline readonly noselect html,"<p align=""left""><font face=""Arial"" size=""15"" color=""#ffffff"" letterSpacing=""-1.000000"" kerning=""1""><b>Toad: &nbsp;&nbsp;</b><font letterSpacing=""0.000000"">Mario should be arriving any minute now for his Surprise Party!</font></font></p>"
+10650,DefineText,"-48.4,1.55,130.75,185.85",155,,,,"Rips from 
+Super Mario 
+64:
+Various Textures - 
+Raccoon Sam
+Sound Effects - 
+The Trasher"
+10698,DefineText,"3.7,4.65,159.25,28.45",155,,,,The End

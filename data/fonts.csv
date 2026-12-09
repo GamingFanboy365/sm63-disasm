@@ -1,0 +1,16 @@
+char_id,tag,name,style,glyphs,has_outlines,code_min,code_max
+155,DefineFont3,Arial,bold+layout,73,1,U+0020,U+007A
+336,DefineFont3,Arial Black,bold,17,1,U+0020,U+0075
+341,DefineFont3,Lucida Console,bold,10,1,U+0043,U+0076
+431,DefineFont3,Arial,layout,69,1,U+0020,U+007A
+612,DefineFont3,Lucida Console_20pt_st,bold+smalltext,24,1,U+0020,U+0079
+629,DefineFont3,Arial,bold,0,0,,
+635,DefineFont3,Arial,bold,0,0,,
+668,DefineFont3,Comic Sans MS,bold,0,0,,
+967,DefineFont3,Arial_23pt_st,bold+smalltext,11,1,U+0020,U+0039
+2279,DefineFont3,Arial Baltic,bold,27,1,U+0020,U+0077
+7111,DefineFont3,Verdana,regular,12,1,U+0020,U+0074
+8615,DefineFont3,Arial,regular,0,0,,
+9342,DefineFont3,Arial TUR,regular,23,1,U+0020,U+0079
+9464,DefineFont3,Arial,italic+layout,56,1,U+0020,U+007A
+9564,DefineFont3,Arial Baltic,regular,50,1,U+0020,U+007A
