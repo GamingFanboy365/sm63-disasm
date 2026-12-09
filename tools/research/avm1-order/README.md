@@ -27,7 +27,10 @@ NODE_PATH=$(npm root -g) node run_ruffle.js /path/to/ruffle-package /tmp/order.s
 - `mkshell.py` writes a minimal SWF 8 with empty script slots.
 - FFDec compiles `scripts/**/*.as` into those slots.
 - `run_ruffle.js` serves Ruffle's web build (`npm pack @ruffle-rs/ruffle`), runs it in headless
-  Chromium through Playwright, and prints the `trace()` output.
+  Chromium through Playwright, and prints the `trace()` output. With `RUFFLE_ALL=1` it also
+  prints Ruffle's own warnings, errors and page errors (lines start with `RUFFLE `). Older builds
+  work too, e.g. `npm pack @ruffle-rs/ruffle@0.1.0-nightly.2023.7.16`; the load-order results are
+  the same in that build, the 2024-06-13 nightly and 0.8.0.
 
 ## Results (Ruffle 0.8.0, see `results-ruffle-0.8.0.txt`)
 
