@@ -98,6 +98,21 @@ artifact:
 subsystem. `tools/progress.py` keeps the highest status and the first subsystem it finds,
 so the per-subsystem byte totals in the README overlap slightly.
 
+### Session 2: course object manifests
+
+- `tools/levelobjects.py` walks every `<course><Layer>` sprite's display list and finds
+  each placement that has clip actions. It pairs each one with its FFDec handler folder.
+  FFDec names these folders `PlaceObjectN_<char>[_<linkage>]_<depth>`; the linkage part is
+  included whenever the placed character has one.
+- Result: 5,271 scripted placements in 128 courses, covering all 6,001 scripts inside
+  course layers. 4,670 handlers are pure literal-assignment parameter blocks and are now
+  fully represented in the manifests (`documented`). 1,331 contain logic (`identified`).
+- Hand-curated names for the most common unnamed objects are in `data/sprite_names.csv`,
+  each with evidence. Unresolved placements dropped from 1,365 to 160. Highlights:
+  `#864` TriggerBox (hidden box behind camera-zoom zones and checkpoints, 506 uses),
+  `#2307` CameraOffsetTrigger, `#2543` ToadNPC (all Toad dialogue lives in its `M<n>Txt`
+  params), `#2841` StarCoin (`StarCoinNum`), `#827` WaterSurface (spring-wave polygon).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
