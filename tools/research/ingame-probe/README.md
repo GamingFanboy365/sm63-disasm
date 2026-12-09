@@ -58,10 +58,15 @@ soft-lock in True Bowser (8-16), and that a fan-modified SWF fixes it. It does n
   t=104 HP=2 hurt   air=true gb=false bodyHitsBomb1=false bombgfx1=2
   ```
 
-  The bomb hit works, so the soft-lock is not in bomb damage. Still to probe: the tail grab
-  (`Dive` into `tail`, `Char.air == false`), the JumpSpin sprite 1637 (frames 1-24), and the
-  `HP <= 0` → `defeated` → `endcount` → root `Ending` hand-off
-  (`DefineSprite_5782_8-16BackGFX/frame_3/DoAction.as:31-40`).
+  The bomb hit works, so the soft-lock is not in bomb damage.
+- `bowser-8-16-defeat`: the same toss with `HP = 1`. HP reaches 0 at t=104, the arena's
+  `endcount` counts up, and after `endcount > 11` the game leaves for root `Ending` (the log
+  stops at about t=115 because `RemoveCourse` clears the probe's handler). The hand-off works.
+
+Still to probe for the Ruffle soft-lock: the tail grab (`Dive` into `tail` with
+`Char.air == false`), the JumpSpin throw sprite 1637 (frames 1-24) on the 8-16 planet, and
+the `Ending` sequence itself. These need Mario's input, so the next probe has to drive the
+keyboard (Playwright can send key presses) or call the grab code directly.
 
 A first try placed Bowser on the bomb with zero speed; Bowser's own "slow on the ground"
 rule (`air == false && (|yspeed| < 3 || |xspeed| < 3)` → `attack = false`) cancelled the toss
