@@ -1,0 +1,150 @@
+script,status,subsystem,doc
+DefineButton2_2117/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_2122/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_9239/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_9340/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_9341/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_9435/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineButton2_9436/BUTTONCONDACTION on(release).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_24_PreloaderCoin/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_24_PreloaderCoin/frame_8/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_787/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_791/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_794/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_798/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_808/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_809/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2093/frame_17/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2093/frame_31/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2102/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2102/frame_10/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2102/frame_15/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2107/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2093_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_9/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_9/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_12/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_12/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_15/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_1/PlaceObject2_2102_15/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2111/frame_49/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2124/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2126/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2133_MenuTransition/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2152_MenuRedTrans/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2152_MenuRedTrans/frame_10/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2152_MenuRedTrans/frame_30/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2152_MenuRedTrans/frame_51/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2153_MenuBlackTrans/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2154_MenuGreenTrans/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2157_MenuMessage/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2162_TitleScreenTransition/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2162_TitleScreenTransition/frame_20/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_2162_TitleScreenTransition/frame_40/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9280/frame_64/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9280/frame_341/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9298/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9309/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_2/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_341/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_584/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_844/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_884/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_915/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_944/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_973/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1002/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1022/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1036/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1036/PlaceObject2_275_190/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1036/PlaceObject2_275_192/CLIPACTIONRECORD onClipEvent(enterFrame).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1105/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1174/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_1174/DoAction_2.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9339/frame_2387/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9350/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9351/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9372/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9374/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9377/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9377/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9380/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9380/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9383/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9383/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9384/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9404/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9404/frame_2/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9404/frame_34/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9404/frame_35/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9415/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9415/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9418/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9418/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9422/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9422/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9427/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9427/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9430/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9430/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9433/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9433/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_1/PlaceObject2_9415_23/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_1/PlaceObject2_9415_48/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_1/PlaceObject2_9415_73/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_1/PlaceObject2_9415_98/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9434/frame_23/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9459/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9463/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9469/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9470/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9470/frame_1/PlaceObject2_9469_13/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9479/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9482/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9487/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9497/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9497/frame_1/PlaceObject3_2141_1/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9516/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9517/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9517/frame_23/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9526/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9526/frame_1/PlaceObject2_9525_10/CLIPACTIONRECORD onClipEvent(load).as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9532/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9535/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9536/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9546/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9547/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9548/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9548/frame_3/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9623/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9624/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9624/frame_16/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9624/frame_31/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9644/frame_1/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9645/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9645/frame_3/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9749/frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9749/frame_2/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+DefineSprite_9749/frame_3/DoAction.as,identified,boot-save-menus,docs/engine/boot-save-menus.md
+frame_1/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_1/DoAction_2.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_1/DoAction_3.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_2/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_6/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_7/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_8/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_9/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_10/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_11/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_11/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(mouseDown).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_11/PlaceObject2_9563_51/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_11/PlaceObject2_9623_53/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_12/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_12/PlaceObject2_864_56/CLIPACTIONRECORD onClipEvent(mouseDown).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_12/PlaceObject2_9644_41/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_12/PlaceObject2_9652_46/CLIPACTIONRECORD onClipEvent(load).as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_15/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_16/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
+frame_17/DoAction.as,documented,boot-save-menus,docs/engine/boot-save-menus.md
