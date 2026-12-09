@@ -178,6 +178,9 @@ so the per-subsystem byte totals in the README overlap slightly.
   the 9-08 Goomba pipes never stop spawning; `_root.Stats.Pause` has no target, so two
   save prompts' reset does nothing; the FLUDD tank bubbles read `WaterPercent` while the
   engine writes `Waterpercent` (SWF 7+ is case-sensitive, so they never move).
+- Worlds 1–7, castle and mini-course props are in `docs/levels/notes/worlds-1-7-castle-mini.md`.
+  Checked by me: #4318 slows Mario through `_root.Coure.Char` (typo for `Course`), so the
+  slowdown never happens.
 
 ## Open questions (global)
 

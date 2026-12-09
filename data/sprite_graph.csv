@@ -36,7 +36,7 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 357,,DefineSprite_357,1,30,#358 #1851 #1854 #1857,,C-13BG Char Mario PictureClip root,,
 358,,DefineSprite_358,1,73,#373 #1139 #1238 #1240 #1436 #1447 #1455 #1466 #1470 #1478 #1480 #1485 #1498 #1499 #1500 #1501 #1506 #1509 #1510 #1528 #1529 #1657 #1717 #1783 #1792 #1811 #1818 #1821 #1826 #1858 #1859 #1860 #1862 #1863 #1874 #1883 #1892 #1895 #1903 #1932 #1934 #1957 #1966 #1967 #1968 #1969 #1970 #1971 #1979 #1980 #1998 #2018 #2020 #2021 #2022 #2026 #9938,,C-13BG Char Mario PictureClip root,,
 418,PicturePlayerVariant (curated),DefineSprite_418,1,94,PictureClip,,PictureClip,,
-573,HeatShimmer (curated),DefineSprite_573,1,210,#574 #3240 #4094 5-1FrontGFX 5-2FrontGFX 5-3FrontGFX 5-4FrontGFX 5-5FrontGFX #4862 5-8FrontGFX 8-1FrontGFX 8-2FrontGFX 8-3FrontGFX 8-4FrontGFX 8-5FrontGFX 8-8FrontGFX 8-9FrontGFX 8-10FrontGFX 8-10-bFrontGFX LD-CastleLavaCloseBG BC-3CloseBG 8-7MidBG 8-2CloseBG 8-2MidBG 8-E5-1FrontGFX 8-E5-2FrontGFX 8-E5-3FrontGFX 8-E5-4CloseBG 9-08FrontGFX 9-10FrontGFX 9-10-2FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3FrontGFX #10069 #10249 #10263 #10626,,2-4FrontGFX 5-1FrontGFX 5-2FrontGFX 5-3FrontGFX 5-4FrontGFX 5-5FrontGFX 5-6FrontGFX 5-8FrontGFX 8-10-bFrontGFX 8-10FrontGFX 8-1FrontGFX 8-2CloseBG 8-2FrontGFX 8-2MidBG 8-3FrontGFX 8-4FrontGFX 8-5FrontGFX 8-7MidBG 8-8FrontGFX 8-9FrontGFX 8-E5-1FrontGFX 8-E5-2FrontGFX 8-E5-3FrontGFX 8-E5-4CloseBG 9-08CinemaClip 9-08FrontGFX 9-10-2FrontGFX 9-10FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3CloseBG BC-3FrontGFX C-13BG LD-CastleLavaCloseBG PictureClip root,2-4 5-1 5-2 5-3 5-4 5-5 5-6 5-8 8-1 8-10 8-10-b 8-2 …,
+573,HeatShimmer (curated),DefineSprite_573,1,210,#574 #3240 #4094 5-1FrontGFX 5-2FrontGFX 5-3FrontGFX 5-4FrontGFX 5-5FrontGFX RisingLava(#4862) 5-8FrontGFX 8-1FrontGFX 8-2FrontGFX 8-3FrontGFX 8-4FrontGFX 8-5FrontGFX 8-8FrontGFX 8-9FrontGFX 8-10FrontGFX 8-10-bFrontGFX LD-CastleLavaCloseBG BC-3CloseBG 8-7MidBG 8-2CloseBG 8-2MidBG 8-E5-1FrontGFX 8-E5-2FrontGFX 8-E5-3FrontGFX 8-E5-4CloseBG 9-08FrontGFX 9-10FrontGFX 9-10-2FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3FrontGFX #10069 #10249 #10263 #10626,,2-4FrontGFX 5-1FrontGFX 5-2FrontGFX 5-3FrontGFX 5-4FrontGFX 5-5FrontGFX 5-8FrontGFX 8-10-bFrontGFX 8-10FrontGFX 8-1FrontGFX 8-2CloseBG 8-2FrontGFX 8-2MidBG 8-3FrontGFX 8-4FrontGFX 8-5FrontGFX 8-7MidBG 8-8FrontGFX 8-9FrontGFX 8-E5-1FrontGFX 8-E5-2FrontGFX 8-E5-3FrontGFX 8-E5-4CloseBG 9-08CinemaClip 9-08FrontGFX 9-10-2FrontGFX 9-10FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3CloseBG BC-3FrontGFX C-13BG LD-CastleLavaCloseBG PictureClip RisingLava(#4862) root,2-4 5-1 5-2 5-3 5-4 5-5 5-8 8-1 8-10 8-10-b 8-2 8-3 …,
 614,PictureBreakBoxArt (curated),DefineSprite_614,1,85,PictureClip,,PictureClip,,
 637,PictureSilverStarsLeft (curated),DefineSprite_637,9,664,PictureClip,,PictureClip,,
 638,PictureClip,DefineSprite_638_PictureClip,9,869,HUDPictureBox(#639),DefineSprite_1009,HUDPictureBox(#639),,ContinuePrompt(#263) PicturePlayerVariant(#418) PictureBreakBoxArt(#614) PictureSilverStarsLeft(#637) HeatShimmer(#573)
@@ -81,22 +81,22 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 820,PauseMenuSlider (curated),DefineSprite_820,2,666,Stats Clip,,Stats Clip,,PauseMenu(#819)
 822,FPSCounterAutoQuality (curated),DefineSprite_822,1,2183,Stats Clip,,Stats Clip,,
 825,Stats Clip,DefineSprite_825_Stats Clip,1,9,root,frame_3,root,,HUDFluddMeter(#160) CinemaMessageBox(#646) HUDLivesCounter(#250) HUDMessageBox(#266) HUDHealthBreathMeter(#114) RedSilverCounterHUD(#243)
-827,WaterSurface (curated),DefineSprite_827,2,6487,8-E1-2-2CloseBG 4-10FrontGFX CastleWater C-7FrontGFX C-8Water C-4HFrontGFX 2-5Water 3-5FrontGFX 3-3Water #4318 3-8FrontGFX 4-10Water 5-7Water 6-1Water 6-1-2Water 8-E1-1Water 8-E1-1-2Water 8-E1-2CloseBG 8-E1-2Water 8-E3-1Water TropicalIslandWater(#6529) 9-03Water 9-03-DWater 9-04Water 9-10-2FrontGFX 9-03-2Water 9-11Water M1-1FrontGFX M2-1Water M2-2Water M2-3Water #9307 #9820 #10021 #10252,,2-5Water 3-3Water 3-5FrontGFX 3-6FrontGFX 3-8FrontGFX 4-10FrontGFX 4-10Water 5-7Water 6-1-2Water 6-1Water 8-E1-1-2Water 8-E1-1Water 8-E1-2-2CloseBG 8-E1-2CloseBG 8-E1-2Water 8-E3-1Water 9-03-2Water 9-03-DWater 9-03Water 9-04Water 9-10-2FrontGFX 9-11Water C-4HFrontGFX C-7FrontGFX C-8Water CastleWater M1-1FrontGFX M2-1Water M2-2Water M2-3Water TropicalIslandWater(#6529) root,2-5 3-3 3-5 3-6 3-8 4-10 5-7 6-1 6-1-2 8-E1-1 8-E1-1-2 8-E1-2 …,
+827,WaterSurface (curated),DefineSprite_827,2,6487,8-E1-2-2CloseBG 4-10FrontGFX CastleWater C-7FrontGFX C-8Water C-4HFrontGFX 2-5Water 3-5FrontGFX 3-3Water ToxicHazeZone(#4318) 3-8FrontGFX 4-10Water 5-7Water 6-1Water 6-1-2Water 8-E1-1Water 8-E1-1-2Water 8-E1-2CloseBG 8-E1-2Water 8-E3-1Water TropicalIslandWater(#6529) 9-03Water 9-03-DWater 9-04Water 9-10-2FrontGFX 9-03-2Water 9-11Water M1-1FrontGFX M2-1Water M2-2Water M2-3Water #9307 #9820 #10021 #10252,,2-5Water 3-3Water 3-5FrontGFX 3-8FrontGFX 4-10FrontGFX 4-10Water 5-7Water 6-1-2Water 6-1Water 8-E1-1-2Water 8-E1-1Water 8-E1-2-2CloseBG 8-E1-2CloseBG 8-E1-2Water 8-E3-1Water 9-03-2Water 9-03-DWater 9-03Water 9-04Water 9-10-2FrontGFX 9-11Water C-4HFrontGFX C-7FrontGFX C-8Water CastleWater M1-1FrontGFX M2-1Water M2-2Water M2-3Water ToxicHazeZone(#4318) TropicalIslandWater(#6529) root,2-5 3-3 3-5 3-8 4-10 5-7 6-1 6-1-2 8-E1-1 8-E1-1-2 8-E1-2 8-E3-1 …,
 833,,DefineSprite_833,1,869,8-E1-2-2CloseBG,,8-E1-2-2CloseBG,,
 844,8-E1-2-2CloseBG,DefineSprite_844_8-E1-2-2CloseBG,1,86,#7286 #9773,,root,,WaterSurface(#827)
-903,,DefineSprite_903,15,2459,#932,,4-10FrontGFX,4-10,TriggerBox(#864)
-908,,DefineSprite_908,9,1790,#932,,4-10FrontGFX,4-10,
-910,,DefineSprite_910,8,1192,#932,,4-10FrontGFX,4-10,
-915,,DefineSprite_915,2,202,#920,,4-10FrontGFX,4-10,
-918,,DefineSprite_918,2,204,#920,,4-10FrontGFX,4-10,
-919,,DefineSprite_919,2,204,#920,,4-10FrontGFX,4-10,
-920,,DefineSprite_920,1,39,#932,,4-10FrontGFX,4-10,
-931,,DefineSprite_931,1,119,#932,,4-10FrontGFX,4-10,
-932,,DefineSprite_932,1,9,#933,,4-10FrontGFX,4-10,TriggerBox(#864)
-933,,DefineSprite_933,2,3982,4-10FrontGFX,,4-10FrontGFX,4-10,TriggerBox(#864)
+903,KingBooIntroAnim (curated),DefineSprite_903,15,2459,KingBooClip(#932),,KingBooClip(#932),,TriggerBox(#864)
+908,KingBooHurtAnim (curated),DefineSprite_908,9,1790,KingBooClip(#932),,KingBooClip(#932),,
+910,KingBooDefeatAnim (curated),DefineSprite_910,8,1192,KingBooClip(#932),,KingBooClip(#932),,
+915,KingBooMoveUpAnim (curated),DefineSprite_915,2,202,KingBooMoveAnim(#920),,KingBooMoveAnim(#920),,
+918,KingBooMoveDownAnim (curated),DefineSprite_918,2,204,KingBooMoveAnim(#920),,KingBooMoveAnim(#920),,
+919,KingBooMoveNoneAnim (curated),DefineSprite_919,2,204,KingBooMoveAnim(#920),,KingBooMoveAnim(#920),,
+920,KingBooMoveAnim (curated),DefineSprite_920,1,39,KingBooClip(#932),,KingBooClip(#932),,KingBooMoveUpAnim(#915) KingBooMoveDownAnim(#918) KingBooMoveNoneAnim(#919)
+931,KingBooTurnAnim (curated),DefineSprite_931,1,119,KingBooClip(#932),,KingBooClip(#932),,
+932,KingBooClip (curated),DefineSprite_932,1,9,KingBooCode(#933),,KingBooCode(#933),,KingBooTurnAnim(#931) KingBooIntroAnim(#903) KingBooHurtAnim(#908) KingBooDefeatAnim(#910) KingBooMoveAnim(#920)
+933,KingBooCode (curated),DefineSprite_933,2,3982,4-10FrontGFX,,4-10FrontGFX,4-10,KingBooClip(#932)
 938,,DefineSprite_938,1,9,GhostCode,,GhostCode,,
 939,GhostCode,DefineSprite_939_GhostCode,1,6054,4-10FrontGFX 4-1FrontGFX 4-2FrontGFX 4-3FrontGFX 4-4FrontGFX 4-5FrontGFX 4-6FrontGFX 4-7FrontGFX 4-8FrontGFX 4-9FrontGFX 4-11FrontGFX 8-4FrontGFX 8-6FrontGFX,frame_5,4-10FrontGFX 4-11FrontGFX 4-1FrontGFX 4-2FrontGFX 4-3FrontGFX 4-4FrontGFX 4-5FrontGFX 4-6FrontGFX 4-7FrontGFX 4-8FrontGFX 4-9FrontGFX 8-4FrontGFX 8-6FrontGFX,4-1 4-10 4-11 4-2 4-3 4-4 4-5 4-6 4-7 4-8 4-9 8-4 …,
-940,4-10FrontGFX,DefineSprite_940_4-10FrontGFX,11,654,#7286,,root,,GhostCode WaterSurface(#827) TriggerBox(#864)
+940,4-10FrontGFX,DefineSprite_940_4-10FrontGFX,11,654,#7286,,root,,GhostCode WaterSurface(#827) KingBooCode(#933)
 955,DoorArt (curated),DefineSprite_955,1,41,MainDoorClip LDItem,,LDItem MainDoorClip,,
 964,DoorLockIcon (curated),DefineSprite_964,1,31,MainDoorClip,,MainDoorClip,,
 966,MainDoorClip,DefineSprite_966_MainDoorClip,10,6295,4-2BackGFX CastleBackGFX C-1BackGFX C-1FrontGFX C-2BackGFX C-2-2BackGFX C-3BackGFX C-3-2BackGFX C-4BackGFX C-6BackGFX C-OBackGFX C-7BackGFX C-8BackGFX C-4HBackGFX C-9BackGFX C-10BackGFX C-4-SC1BackGFX 2-2ABackGFX 4-1BackGFX 4-2FrontGFX 4-3BackGFX 4-4BackGFX 4-5BackGFX 4-6BackGFX 4-7BackGFX 4-8BackGFX 4-9BackGFX 4-10BackGFX 5-1BackGFX 5-7BackGFX 5-8BackGFX,frame_5,2-2ABackGFX 4-10BackGFX 4-1BackGFX 4-2BackGFX 4-2FrontGFX 4-3BackGFX 4-4BackGFX 4-5BackGFX 4-6BackGFX 4-7BackGFX 4-8BackGFX 4-9BackGFX 5-1BackGFX 5-7BackGFX 5-8BackGFX C-10BackGFX C-1BackGFX C-1FrontGFX C-2-2BackGFX C-2BackGFX C-3-2BackGFX C-3BackGFX C-4-SC1BackGFX C-4BackGFX C-4HBackGFX C-6BackGFX C-7BackGFX C-8BackGFX C-9BackGFX C-OBackGFX CastleBackGFX,2-2A 4-1 4-10 4-2 4-3 4-4 4-5 4-6 4-7 4-8 4-9 5-1 …,TriggerBox(#864) DoorArt(#955) DoorLockIcon(#964)
@@ -118,7 +118,7 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 1109,,DefineSprite_1109,2,165,Mario,,Mario,,
 1113,,DefineSprite_1113,4,2759,Mario,,Mario,,
 1118,,DefineSprite_1118,4,2361,Mario,,Mario,,
-1129,,DefineSprite_1129,1,226,#1139 #1498 #1499 #1501 #1509 #1566 #1567 #1571 #1585 #1647 #1648 #1657 #1726 MarioDeathGFX #1811 #1826 #1966 #1967 #1969 #1970 #2017 #2018 #2021 #2046 #2047 #9624,,1-4FrontGFX C-13BG Char Mario MarioDeathGFX root,1-4,
+1129,,DefineSprite_1129,1,226,#1139 #1498 #1499 #1501 #1509 #1566 #1567 #1571 #1585 #1647 #1648 #1657 #1726 MarioDeathGFX #1811 #1826 #1966 #1967 #1969 #1970 #2017 #2018 #2021 #2046 #2047 #9624,,C-13BG Char KingBobombGrabAnim(#3811) Mario MarioDeathGFX root,,
 1139,,DefineSprite_1139,1,2838,Mario,,Mario,,
 1144,,DefineSprite_1144,1,140,#1259 #1330 #1416 Mario,,Mario,,
 1149,,DefineSprite_1149,1,142,#1262 #1332 #1418 Mario,,Mario,,
@@ -178,7 +178,7 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 1572,,DefineSprite_1572,4,263,Mario,,Mario,,
 1579,,DefineSprite_1579,6,792,Mario,,Mario,,
 1580,,DefineSprite_1580,3,472,Mario #2085,,Char Mario,,
-1585,,DefineSprite_1585,1,68,Mario #2085 #3811,,1-4FrontGFX Char Mario,1-4,
+1585,,DefineSprite_1585,1,68,Mario #2085 KingBobombGrabAnim(#3811),,Char KingBobombGrabAnim(#3811) Mario,,
 1614,,DefineSprite_1614,4,2969,Mario #7286,,Mario root,,
 1637,,DefineSprite_1637,5,3220,Mario #2085 #7286,,Char Mario root,,
 1646,,DefineSprite_1646,3,160,#1647 #1648 #1657 #2046 #2047,,Char Mario,,
@@ -258,10 +258,10 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 2169,CastleColoredFarBG,DefineSprite_2169_CastleColoredFarBG,1,1057,#7286,,root,,
 2175,CastleColoredBG,DefineSprite_2175_CastleColoredBG,3,1031,#7286,,root,,GrassandHillsBG
 2187,SlingStarBackGFX,DefineSprite_2187_SlingStarBackGFX,10,7505,CastleBackGFX C-7BackGFX C-4HBackGFX C-10BackGFX C-11BackGFX C-12BackGFX C-13BackGFX 1-2BackGFX 2-2BackGFX 2-3BackGFX 2-5BackGFX 3-3BackGFX 4-10BackGFX 5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-6BackGFX 5-7BackGFX 6-3BackGFX 6-5BackGFX 8-9BackGFX 8-10BackGFX 8-10-bBackGFX 8-12BackGFX 8-13BackGFX 8-14BackGFX 8-15BackGFX 8-E5-2BackGFX 9-11BackGFX BC-3BackGFX M1-1BackGFX M3-1BackGFX M3-2BackGFX,frame_5,1-2BackGFX 2-2BackGFX 2-3BackGFX 2-5BackGFX 3-3BackGFX 4-10BackGFX 5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-6BackGFX 5-7BackGFX 6-3BackGFX 6-5BackGFX 8-10-bBackGFX 8-10BackGFX 8-12BackGFX 8-13BackGFX 8-14BackGFX 8-15BackGFX 8-9BackGFX 8-E5-2BackGFX 9-11BackGFX BC-3BackGFX C-10BackGFX C-11BackGFX C-12BackGFX C-13BackGFX C-4HBackGFX C-7BackGFX CastleBackGFX M1-1BackGFX M3-1BackGFX M3-2BackGFX,1-2 2-2 2-3 2-5 3-3 4-10 5-1 5-2 5-3 5-4 5-5 5-6 …,TriggerBox(#864)
-2203,,DefineSprite_2203,2,110,#2223 #9303,,CastleBackGFX root,Castle,
-2222,,DefineSprite_2222,1,678,#2223,,CastleBackGFX,Castle,
-2223,,DefineSprite_2223,2,110,#2226,,CastleBackGFX,Castle,
-2226,,DefineSprite_2226,6,292,CastleBackGFX,,CastleBackGFX,Castle,
+2203,,DefineSprite_2203,2,110,CastleTwinkleGroup(#2223) #9303,,CastleTwinkleGroup(#2223) root,,
+2222,CastleStarGlow (curated),DefineSprite_2222,1,678,CastleTwinkleGroup(#2223),,CastleTwinkleGroup(#2223),,
+2223,CastleTwinkleGroup (curated),DefineSprite_2223,2,110,CastleTwinkleField(#2226),,CastleTwinkleField(#2226),,CastleStarGlow(#2222)
+2226,CastleTwinkleField (curated),DefineSprite_2226,6,292,CastleBackGFX,,CastleBackGFX,Castle,CastleTwinkleGroup(#2223)
 2232,,DefineSprite_2232,1,281,1UpCode 1UpBG,,1UpBG 1UpCode,,
 2234,1UpCode,DefineSprite_2234_1UpCode,5,1300,CastleBackGFX C-3-2BackGFX C-4-SC1BackGFX K-1BackGFX 4-5BackGFX 4-9BackGFX 4-11BackGFX 5-9BackGFX 6-1-2BackGFX 6-3BackGFX 6-6BackGFX 8-2BackGFX 8-3BackGFX 8-4BackGFX 8-8BackGFX 8-9BackGFX 8-10-bBackGFX 8-11BackGFX 8-15BackGFX 8-E2-1BackGFX 8-E5-3BackGFX 9-01BackGFX 9-07BackGFX BC-2BackGFX M2-1BackGFX,frame_5,4-11BackGFX 4-5BackGFX 4-9BackGFX 5-9BackGFX 6-1-2BackGFX 6-3BackGFX 6-6BackGFX 8-10-bBackGFX 8-11BackGFX 8-15BackGFX 8-2BackGFX 8-3BackGFX 8-4BackGFX 8-8BackGFX 8-9BackGFX 8-E2-1BackGFX 8-E5-3BackGFX 9-01BackGFX 9-07BackGFX BC-2BackGFX C-3-2BackGFX C-4-SC1BackGFX CastleBackGFX K-1BackGFX M2-1BackGFX,4-11 4-5 4-9 5-9 6-1-2 6-3 6-6 8-10-b 8-11 8-15 8-2 8-3 …,TriggerBox(#864)
 2241,,DefineSprite_2241,1,130,#2258,,CheepCheepCode,,
@@ -302,18 +302,18 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 2418,GoldBill,DefineSprite_2418_GoldBill,1,5278,CastleBackGFX #7286,DefineSprite_2363_BulletBillLauncher,CastleBackGFX root,Castle,
 2426,SwingAnchorPoint (curated),DefineSprite_2426,1,19,SwingingShip(#2427),,SwingingShip(#2427),,
 2427,SwingingShip (curated),DefineSprite_2427,1,5586,CastleBackGFX K-2BackGFX 7-1BackGFX 7-2BackGFX 7-6BackGFX,,7-1BackGFX 7-2BackGFX 7-6BackGFX CastleBackGFX K-2BackGFX,7-1 7-2 7-6 Castle K-2,SwingAnchorPoint(#2426)
-2430,SlingPathNode (curated),DefineSprite_2430,1,1197,#2431 #3251 #4290 #4664 #5106 SlingStarEntry(#5724) KamekCastleSlingIntro(#6758) SlingPathBC3(#6995),,3-3BackGFX 5-1BackGFX 6-5BackGFX C-13BackGFX CastleBackGFX KamekCastleSlingIntro(#6758) SlingPathBC3(#6995) SlingStarEntry(#5724),3-3 5-1 6-5 C-13 Castle,
-2431,,DefineSprite_2431,3,180,CastleBackGFX,,CastleBackGFX,Castle,SlingPathNode(#2430)
+2430,SlingPathNode (curated),DefineSprite_2430,1,1197,SlingStarTrack(#2431) StaircaseLaunchTrack(#3251) SlingStarTrack(#4290) SlingStarTrack(#4664) SlingStarTrack(#5106) SlingStarEntry(#5724) KamekCastleSlingIntro(#6758) SlingPathBC3(#6995),,KamekCastleSlingIntro(#6758) SlingPathBC3(#6995) SlingStarEntry(#5724) SlingStarTrack(#2431) SlingStarTrack(#4290) SlingStarTrack(#4664) SlingStarTrack(#5106) StaircaseLaunchTrack(#3251),,
+2431,SlingStarTrack (curated),DefineSprite_2431,3,180,CastleBackGFX,,CastleBackGFX,Castle,SlingPathNode(#2430)
 2432,CastleBackGFX,DefineSprite_2432_CastleBackGFX,45,9830,#7286,,root,,CapStarmanCode CapInvisCode CameraOffsetTrigger(#2307) SlingStarBackGFX GoonieCode TurboNozzleBox
 2434,CastleWater,DefineSprite_2434_CastleWater,5,225,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 2440,SlingStarFrontGFX,DefineSprite_2440_SlingStarFrontGFX,2,161,CastleFrontGFX C-7FrontGFX C-4HFrontGFX C-10FrontGFX C-13FrontGFX 1-2FrontGFX 6-3FrontGFX 8-E5-2FrontGFX BC-3FrontGFX,DefineSprite_2187_SlingStarBackGFX,1-2FrontGFX 6-3FrontGFX 8-E5-2FrontGFX BC-3FrontGFX C-10FrontGFX C-13FrontGFX C-4HFrontGFX C-7FrontGFX CastleFrontGFX,1-2 6-3 8-E5-2 BC-3 C-10 C-13 C-4H C-7 Castle,
-2446,,DefineSprite_2446,2,55,CastleFrontGFX 7-2FrontGFX,,7-2FrontGFX CastleFrontGFX,7-2 Castle,
-2448,CastleFrontGFX,DefineSprite_2448_CastleFrontGFX,1,878,#7286,,root,,SlingStarFrontGFX
-2453,,DefineSprite_2453,2,55,CastlePlatforms,,CastlePlatforms,Castle,
-2454,CastlePlatforms,DefineSprite_2454_CastlePlatforms,1,109,#7286,,root,,
+2446,Star41GateGFX (curated),DefineSprite_2446,2,55,CastleFrontGFX 7-2FrontGFX,,7-2FrontGFX CastleFrontGFX,7-2 Castle,
+2448,CastleFrontGFX,DefineSprite_2448_CastleFrontGFX,1,878,#7286,,root,,SlingStarFrontGFX Star41GateGFX(#2446)
+2453,Star41GatePL (curated),DefineSprite_2453,2,55,CastlePlatforms,,CastlePlatforms,Castle,
+2454,CastlePlatforms,DefineSprite_2454_CastlePlatforms,1,109,#7286,,root,,Star41GatePL(#2453)
 2457,CastleColoredBGHigh,DefineSprite_2457_CastleColoredBGHigh,3,1031,#7286,,root,,GrassandHillsBG
 2480,LockableDoor (curated),DefineSprite_2480,7,5438,C-1BackGFX C-4BackGFX C-5BackGFX C-7BackGFX C-8BackGFX C-4HBackGFX C-10BackGFX C-11BackGFX C-12BackGFX C-12FrontGFX C-13BackGFX,,C-10BackGFX C-11BackGFX C-12BackGFX C-12FrontGFX C-13BackGFX C-1BackGFX C-4BackGFX C-4HBackGFX C-5BackGFX C-7BackGFX C-8BackGFX,C-1 C-10 C-11 C-12 C-13 C-4 C-4H C-5 C-7 C-8,TriggerBox(#864)
-2484,,DefineSprite_2484,3,540,C-1BackGFX,,C-1BackGFX,C-1,TriggerBox(#864)
+2484,PaintingSecretMushroom (curated),DefineSprite_2484,3,540,C-1BackGFX,,C-1BackGFX,C-1,TriggerBox(#864)
 2497,,DefineSprite_2497,3,64,#2524 #2544,,C-1BackGFX ToadNPC(#2543) root,C-1,
 2524,,DefineSprite_2524,19,752,#2527 #2542,,ToadNPC(#2543) root,,
 2527,,DefineSprite_2527,2,84,ToadNPC(#2543) #9773,,ToadNPC(#2543) root,,
@@ -324,18 +324,18 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 2547,,DefineSprite_2547,2,84,root C-1BackGFX #9938 #10065 #10249 #10626,,C-1BackGFX root,C-1,
 2553,,DefineSprite_2553,2,84,root C-1BackGFX #9938 #10065 #10236 #10249 #10626,,C-1BackGFX root,C-1,
 2556,,DefineSprite_2556,2,84,root C-1BackGFX #9938 #10065 #10229 #10249 #10626,,C-1BackGFX root,C-1,
-2565,C-1BackGFX,DefineSprite_2565_C-1BackGFX,44,33704,#7286,,root,,TriggerBox(#864) MainDoorClip ToadNPC(#2543) LockableDoor(#2480) GoldCoin
+2565,C-1BackGFX,DefineSprite_2565_C-1BackGFX,44,33704,#7286,,root,,TriggerBox(#864) MainDoorClip ToadNPC(#2543) LockableDoor(#2480) PaintingSecretMushroom(#2484) GoldCoin
 2569,C-1Platforms,DefineSprite_2569_C-1Platforms,1,85,#7286,,root,,
 2571,C-1BPlatforms,DefineSprite_2571_C-1BPlatforms,1,142,#7286,,root,,
-2578,,DefineSprite_2578,1,116,#2584,,C-1FrontGFX,C-1,
-2584,,DefineSprite_2584,1,604,C-1FrontGFX,,C-1FrontGFX,C-1,
-2587,C-1FrontGFX,DefineSprite_2587_C-1FrontGFX,3,768,#7286,,root,,MainDoorClip
+2578,StarCoinDoorOverlay (curated),DefineSprite_2578,1,116,MainHallProgressOverlay(#2584),,MainHallProgressOverlay(#2584),,
+2584,MainHallProgressOverlay (curated),DefineSprite_2584,1,604,C-1FrontGFX,,C-1FrontGFX,C-1,StarCoinDoorOverlay(#2578)
+2587,C-1FrontGFX,DefineSprite_2587_C-1FrontGFX,3,768,#7286,,root,,MainHallProgressOverlay(#2584) MainDoorClip
 2605,Run-Splash1,DefineSprite_2605_Run-Splash1,1,33,#7286,,root,,
 2613,Run-Splash2,DefineSprite_2613_Run-Splash2,1,33,SmallWaterBottle WaterBottle #7286,,SmallWaterBottle WaterBottle root,,
 2615,WaterBubble,DefineSprite_2615_WaterBubble,2,80,#7286,frame_4,root,,
 2635,Med-Splash,DefineSprite_2635_Med-Splash,3,76,WaterBottle #7286,frame_4,WaterBottle root,,
-2645,,DefineSprite_2645,3,545,C-2BackGFX,,C-2BackGFX,C-2,TriggerBox(#864)
-2653,C-2BackGFX,DefineSprite_2653_C-2BackGFX,9,4805,#7286,,root,,TriggerBox(#864) HoverFluddBox MainDoorClip ToadNPC(#2543) CodedSign
+2645,PaintingCourse1 (curated),DefineSprite_2645,3,545,C-2BackGFX,,C-2BackGFX,C-2,TriggerBox(#864)
+2653,C-2BackGFX,DefineSprite_2653_C-2BackGFX,9,4805,#7286,,root,,TriggerBox(#864) HoverFluddBox MainDoorClip ToadNPC(#2543) CodedSign PaintingCourse1(#2645)
 2656,C-2Platforms,DefineSprite_2656_C-2Platforms,1,115,#7286,,root,,
 2682,,DefineSprite_2682,2,161,BreakableBoxArt(#2832),,BreakableBoxArt(#2832),,
 2691,,DefineSprite_2691,2,527,BreakableBoxArt(#2832) KamekExitTrapGoomba(#6707) KamekTriangleAttack KamekExitTrapBully(#6775) #10249,,BreakableBoxArt(#2832) KamekExitTrapBully(#6775) KamekExitTrapGoomba(#6707) KamekTriangleAttack root,,
@@ -346,41 +346,41 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 2831,,DefineSprite_2831,1,9,BreakableBoxArt(#2832),,BreakableBoxArt(#2832),,
 2832,BreakableBoxArt (curated),DefineSprite_2832,6,469,BreakableBox,,BreakableBox,,
 2834,BreakableBox,DefineSprite_2834_BreakableBox,5,9058,C-2-2BackGFX C-10BackGFX C-4-SC1BackGFX K-1BackGFX 1-1BackGFX 1-2BackGFX 1-4BackGFX 2-1BackGFX 2-2ABackGFX 2-4BackGFX 3-3BackGFX 5-1BackGFX 5-7FrontGFX 6-2BackGFX 6-5BackGFX 7-5BackGFX 7-3BackGFX 7-4BackGFX 8-3BackGFX 8-14BackGFX 8-E1-1-2BackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-01BackGFX 9-04BackGFX 9-07BackGFX 9-08BackGFX 9-10BackGFX 9-03-2BackGFX M1-1BackGFX M1-2BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX,frame_5,1-1BackGFX 1-2BackGFX 1-4BackGFX 2-1BackGFX 2-2ABackGFX 2-4BackGFX 3-3BackGFX 5-1BackGFX 5-7FrontGFX 6-2BackGFX 6-5BackGFX 7-3BackGFX 7-4BackGFX 7-5BackGFX 8-14BackGFX 8-3BackGFX 8-E1-1-2BackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-01BackGFX 9-03-2BackGFX 9-04BackGFX 9-07BackGFX 9-08BackGFX 9-10BackGFX C-10BackGFX C-2-2BackGFX C-4-SC1BackGFX K-1BackGFX M1-1BackGFX M1-2BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX,1-1 1-2 1-4 2-1 2-2A 2-4 3-3 5-1 5-7 6-2 6-5 7-3 …,BreakableBoxArt(#2832) OrangeBlockPL TriggerBox(#864) BoxContentsIcon(#2661)
-2839,,DefineSprite_2839,3,545,C-2-2BackGFX,,C-2-2BackGFX,C-2-2,TriggerBox(#864)
+2839,PaintingCourse2 (curated),DefineSprite_2839,3,545,C-2-2BackGFX,,C-2-2BackGFX,C-2-2,TriggerBox(#864)
 2841,StarCoin (curated),DefineSprite_2841,4,1402,C-2-2BackGFX C-4BackGFX K-1BackGFX 1-1BackGFX 1-3BackGFX 1-2BackGFX 1-4BackGFX 1-5BackGFX 2-1BackGFX 2-2BackGFX 2-2ABackGFX 2-3BackGFX 2-4BackGFX 3-1BackGFX 3-2BackGFX 3-4BackGFX 3-5BackGFX 3-3BackGFX 3-6BackGFX 4-1BackGFX 4-3BackGFX 4-4BackGFX 4-7BackGFX 4-8BackGFX 4-11BackGFX 5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-6BackGFX 5-9BackGFX 6-2BackGFX 6-1BackGFX 6-4BackGFX 6-3BackGFX 6-6BackGFX 7-1BackGFX 7-5BackGFX 7-3BackGFX 7-4BackGFX 7-6BackGFX 8-2BackGFX 8-6BackGFX 8-15BackGFX 8-E2-1BackGFX 8-E5-2BackGFX 9-01BackGFX 9-02BackGFX 9-04BackGFX 9-05BackGFX 9-10BackGFX M1-1BackGFX M1-2BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX M3-1BackGFX M3-2BackGFX M3-3BackGFX,,1-1BackGFX 1-2BackGFX 1-3BackGFX 1-4BackGFX 1-5BackGFX 2-1BackGFX 2-2ABackGFX 2-2BackGFX 2-3BackGFX 2-4BackGFX 3-1BackGFX 3-2BackGFX 3-3BackGFX 3-4BackGFX 3-5BackGFX 3-6BackGFX 4-11BackGFX 4-1BackGFX 4-3BackGFX 4-4BackGFX 4-7BackGFX 4-8BackGFX 5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-6BackGFX 5-9BackGFX 6-1BackGFX 6-2BackGFX 6-3BackGFX 6-4BackGFX 6-6BackGFX 7-1BackGFX 7-3BackGFX 7-4BackGFX 7-5BackGFX 7-6BackGFX 8-15BackGFX 8-2BackGFX 8-6BackGFX 8-E2-1BackGFX 8-E5-2BackGFX 9-01BackGFX 9-02BackGFX 9-04BackGFX 9-05BackGFX 9-10BackGFX C-2-2BackGFX C-4BackGFX K-1BackGFX M1-1BackGFX M1-2BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX M3-1BackGFX M3-2BackGFX M3-3BackGFX,1-1 1-2 1-3 1-4 1-5 2-1 2-2 2-2A 2-3 2-4 3-1 3-2 …,TriggerBox(#864)
-2844,C-2-2BackGFX,DefineSprite_2844_C-2-2BackGFX,9,7497,#7286,,root,,MainDoorClip ToadNPC(#2543) BreakableBox StarCoin(#2841) TriggerBox(#864)
-2855,,DefineSprite_2855,3,549,C-3BackGFX,,C-3BackGFX,C-3,TriggerBox(#864)
-2859,C-3BackGFX,DefineSprite_2859_C-3BackGFX,9,3096,#7286,,root,,TriggerBox(#864) MainDoorClip ToadNPC(#2543) CodedSign
+2844,C-2-2BackGFX,DefineSprite_2844_C-2-2BackGFX,9,7497,#7286,,root,,MainDoorClip ToadNPC(#2543) BreakableBox PaintingCourse2(#2839) StarCoin(#2841)
+2855,PaintingMini1 (curated),DefineSprite_2855,3,549,C-3BackGFX,,C-3BackGFX,C-3,TriggerBox(#864)
+2859,C-3BackGFX,DefineSprite_2859_C-3BackGFX,9,3096,#7286,,root,,TriggerBox(#864) MainDoorClip PaintingMini1(#2855) ToadNPC(#2543) CodedSign
 2864,C-3Platforms,DefineSprite_2864_C-3Platforms,1,141,#7286,,root,,
-2873,,DefineSprite_2873,3,635,C-3-2BackGFX,,C-3-2BackGFX,C-3-2,TriggerBox(#864)
-2875,C-3-2BackGFX,DefineSprite_2875_C-3-2BackGFX,4,741,#7286,,root,,MainDoorClip InvisibleDoor ToadNPC(#2543) 1UpCode TriggerBox(#864)
+2873,PaintingTropicalIsland (curated),DefineSprite_2873,3,635,C-3-2BackGFX,,C-3-2BackGFX,C-3-2,TriggerBox(#864)
+2875,C-3-2BackGFX,DefineSprite_2875_C-3-2BackGFX,4,741,#7286,,root,,MainDoorClip InvisibleDoor ToadNPC(#2543) PaintingTropicalIsland(#2873) 1UpCode
 2881,C-4CamEdge,DefineSprite_2881_C-4CamEdge,1,116,#7286,,root,,
 2886,,DefineSprite_2886,1,80,C-4BackGFX #9773 #10014,,C-4BackGFX root,C-4,
-2890,,DefineSprite_2890,3,549,C-4BackGFX,,C-4BackGFX,C-4,TriggerBox(#864)
-2894,C-4BackGFX,DefineSprite_2894_C-4BackGFX,20,14986,#7286,,root,,MainDoorClip ToadNPC(#2543) LockableDoor(#2480) CodedSign StarCoin(#2841) TriggerBox(#864)
+2890,PaintingLevelDesigner (curated),DefineSprite_2890,3,549,C-4BackGFX,,C-4BackGFX,C-4,TriggerBox(#864)
+2894,C-4BackGFX,DefineSprite_2894_C-4BackGFX,20,14986,#7286,,root,,MainDoorClip PaintingLevelDesigner(#2890) ToadNPC(#2543) LockableDoor(#2480) CodedSign StarCoin(#2841)
 2896,C-4Platforms,DefineSprite_2896_C-4Platforms,1,128,#7286,,root,,
-2898,,DefineSprite_2898,1,309,C-4FrontGFX,,C-4FrontGFX,C-4,
+2898,TutorialGateCover (curated),DefineSprite_2898,1,309,C-4FrontGFX,,C-4FrontGFX,C-4,
 2901,,DefineSprite_2901,1,82,C-4FrontGFX #10014,,C-4FrontGFX root,C-4,
-2902,C-4FrontGFX,DefineSprite_2902_C-4FrontGFX,1,298,#7286,,root,,
-2929,,DefineSprite_2929,4,264,C-5BackGFX,,C-5BackGFX,C-5,
-2936,,DefineSprite_2936,1,243,C-5BackGFX C-13BackGFX,,C-13BackGFX C-5BackGFX,C-13 C-5,
+2902,C-4FrontGFX,DefineSprite_2902_C-4FrontGFX,1,298,#7286,,root,,TutorialGateCover(#2898)
+2929,TrapdoorGFX (curated),DefineSprite_2929,4,264,C-5BackGFX,,C-5BackGFX,C-5,
+2936,PeachBowserPortrait (curated),DefineSprite_2936,1,243,C-5BackGFX C-13BackGFX,,C-13BackGFX C-5BackGFX,C-13 C-5,
 2938,BowserKeyPickup (curated),DefineSprite_2938,4,1524,C-5BackGFX 8-E2-2BackGFX 8-E5-4BackGFX,,8-E2-2BackGFX 8-E5-4BackGFX C-5BackGFX,8-E2-2 8-E5-4 C-5,TriggerBox(#864)
-2939,C-5BackGFX,DefineSprite_2939_C-5BackGFX,7,1906,#7286,,root,,TriggerBox(#864) LockableDoor(#2480) BowserKeyPickup(#2938)
-2950,,DefineSprite_2950,4,264,C-5Platforms,,C-5Platforms,C-5,
+2939,C-5BackGFX,DefineSprite_2939_C-5BackGFX,7,1906,#7286,,root,,TriggerBox(#864) LockableDoor(#2480) TrapdoorGFX(#2929) PeachBowserPortrait(#2936) BowserKeyPickup(#2938)
+2950,TrapdoorPL (curated),DefineSprite_2950,4,264,C-5Platforms,,C-5Platforms,C-5,
 2961,C-6BackGFX,DefineSprite_2961_C-6BackGFX,10,5222,#7286,,root,,TriggerBox(#864) MainDoorClip InvisibleDoor
-2971,,DefineSprite_2971,2,110,#2973,,C-OBackGFX,C-O,
-2973,,DefineSprite_2973,2,110,C-OBackGFX,,C-OBackGFX,C-O,
-2975,C-OBackGFX,DefineSprite_2975_C-OBackGFX,6,2041,#7286,,root,,TriggerBox(#864) MainDoorClip
-3003,,DefineSprite_3003,3,545,C-7BackGFX,,C-7BackGFX,C-7,TriggerBox(#864)
-3007,C-7BackGFX,DefineSprite_3007_C-7BackGFX,23,16249,#7286,,root,,TriggerBox(#864) MainDoorClip SlingStarBackGFX ToadNPC(#2543) LockableDoor(#2480)
+2971,TwinkleGroup (curated),DefineSprite_2971,2,110,TwinkleGroup(#2973),,TwinkleGroup(#2973),,
+2973,TwinkleGroup (curated),DefineSprite_2973,2,110,C-OBackGFX,,C-OBackGFX,C-O,TwinkleGroup(#2971)
+2975,C-OBackGFX,DefineSprite_2975_C-OBackGFX,6,2041,#7286,,root,,TriggerBox(#864) TwinkleGroup(#2973) MainDoorClip
+3003,PaintingCourse3 (curated),DefineSprite_3003,3,545,C-7BackGFX,,C-7BackGFX,C-7,TriggerBox(#864)
+3007,C-7BackGFX,DefineSprite_3007_C-7BackGFX,23,16249,#7286,,root,,TriggerBox(#864) MainDoorClip SlingStarBackGFX ToadNPC(#2543) LockableDoor(#2480) PaintingCourse3(#3003)
 3011,C-7Ice,DefineSprite_3011_C-7Ice,1,13,#7286,,root,,
 3016,C-7FrontGFX,DefineSprite_3016_C-7FrontGFX,5,283,#7286,,root,,SlingStarFrontGFX WaterSurface(#827)
 3018,C-7Platforms,DefineSprite_3018_C-7Platforms,1,86,#7286,,root,,
 3020,C-7Water,DefineSprite_3020_C-7Water,1,13,#7286,,root,,
-3030,,DefineSprite_3030,3,545,C-8BackGFX,,C-8BackGFX,C-8,TriggerBox(#864)
+3030,PaintingCourse4 (curated),DefineSprite_3030,3,545,C-8BackGFX,,C-8BackGFX,C-8,TriggerBox(#864)
 3056,,DefineSprite_3056,1,74,RotatingBlockPlat 4-9BackGFX #4545 4-11BackGFX #7714 #8849,,4-11BG 4-11BackGFX 4-9BackGFX LDItem LDMenu RotatingBlockPlat,4-11 4-9,
 3089,RotatingBlockPlat,DefineSprite_3089_RotatingBlockPlat,1,5939,C-8BackGFX 1-5BackGFX 2-2BackGFX 2-4BackGFX 3-4BackGFX 3-5BackGFX 3-3BackGFX 3-7BackGFX 3-8FrontGFX 4-1BackGFX 4-3BackGFX 4-4BackGFX 4-5BackGFX 4-6BackGFX 4-7BackGFX 4-8BackGFX 4-10BackGFX 4-11BackGFX 5-1BackGFX 5-4BackGFX 6-1-2BackGFX 6-4BackGFX 6-3BackGFX 6-5BackGFX 6-6BackGFX 7-3BackGFX 8-1BackGFX 8-3BackGFX 8-5BackGFX 8-8BackGFX 8-10BackGFX 8-14BackGFX 8-E1-2-2BackGFX 8-E2-1BackGFX 9-01BackGFX 9-08BackGFX M1-2BackGFX M2-3BackGFX M3-1BackGFX M3-2BackGFX M3-3BackGFX,frame_5,1-5BackGFX 2-2BackGFX 2-4BackGFX 3-3BackGFX 3-4BackGFX 3-5BackGFX 3-7BackGFX 3-8FrontGFX 4-10BackGFX 4-11BackGFX 4-1BackGFX 4-3BackGFX 4-4BackGFX 4-5BackGFX 4-6BackGFX 4-7BackGFX 4-8BackGFX 5-1BackGFX 5-4BackGFX 6-1-2BackGFX 6-3BackGFX 6-4BackGFX 6-5BackGFX 6-6BackGFX 7-3BackGFX 8-10BackGFX 8-14BackGFX 8-1BackGFX 8-3BackGFX 8-5BackGFX 8-8BackGFX 8-E1-2-2BackGFX 8-E2-1BackGFX 9-01BackGFX 9-08BackGFX C-8BackGFX M1-2BackGFX M2-3BackGFX M3-1BackGFX M3-2BackGFX M3-3BackGFX,1-5 2-2 2-4 3-3 3-4 3-5 3-7 3-8 4-1 4-10 4-11 4-3 …,
-3098,,DefineSprite_3098,3,549,C-8BackGFX,,C-8BackGFX,C-8,TriggerBox(#864)
+3098,PaintingMini2 (curated),DefineSprite_3098,3,549,C-8BackGFX,,C-8BackGFX,C-8,TriggerBox(#864)
 3101,,DefineSprite_3101,1,9,WaterPLclip,,WaterPLclip,,
 3104,WaterPLclip,DefineSprite_3104_WaterPLclip,3,4374,C-8BackGFX 3-3FrontGFX 6-1-2BackGFX 9-03-2BackGFX M2-1BackGFX M2-2BackGFX,frame_5,3-3FrontGFX 6-1-2BackGFX 9-03-2BackGFX C-8BackGFX M2-1BackGFX M2-2BackGFX,3-3 6-1-2 9-03-2 C-8 M2-1 M2-2,WaterPLGround
 3114,SwitchClip,DefineSprite_3114_SwitchClip,8,1088,C-8BackGFX 2-2ABackGFX 4-5BackGFX 4-7BackGFX 4-10BackGFX 5-5BackGFX 7-2BackGFX 8-E3-1BackGFX 9-03BackGFX 9-03-2BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX,frame_5,2-2ABackGFX 4-10BackGFX 4-5BackGFX 4-7BackGFX 5-5BackGFX 7-2BackGFX 8-E3-1BackGFX 9-03-2BackGFX 9-03BackGFX C-8BackGFX M2-1BackGFX M2-2BackGFX M2-3BackGFX,2-2A 4-10 4-5 4-7 5-5 7-2 8-E3-1 9-03 9-03-2 C-8 M2-1 M2-2 …,TriggerBox(#864)
@@ -388,36 +388,36 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 3123,C-8Water,DefineSprite_3123_C-8Water,3,409,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 3125,LDWater,DefineSprite_3125_LDWater,2,5285,#7286 LDItem,frame_5,LDItem root,,
 3131,C-4HBackGFX,DefineSprite_3131_C-4HBackGFX,22,23922,#7286,,root,,TriggerBox(#864) MainDoorClip SlingStarBackGFX ToadNPC(#2543) LockableDoor(#2480) MovingGreenPlatform
-3135,,DefineSprite_3135,2,65,C-4HFrontGFX,,C-4HFrontGFX,C-4H,
-3136,C-4HFrontGFX,DefineSprite_3136_C-4HFrontGFX,1,79,#7286,,root,,SlingStarFrontGFX WaterSurface(#827)
+3135,TutorialGateCoverC4H (curated),DefineSprite_3135,2,65,C-4HFrontGFX,,C-4HFrontGFX,C-4H,
+3136,C-4HFrontGFX,DefineSprite_3136_C-4HFrontGFX,1,79,#7286,,root,,SlingStarFrontGFX WaterSurface(#827) TutorialGateCoverC4H(#3135)
 3143,C-9BackGFX,DefineSprite_3143_C-9BackGFX,7,4033,#7286,,root,,TriggerBox(#864) MainDoorClip ToadNPC(#2543)
-3158,,DefineSprite_3158,3,545,C-10BackGFX,,C-10BackGFX,C-10,TriggerBox(#864)
-3163,,DefineSprite_3163,3,545,C-10BackGFX,,C-10BackGFX,C-10,TriggerBox(#864)
+3158,PaintingCourse5 (curated),DefineSprite_3158,3,545,C-10BackGFX,,C-10BackGFX,C-10,TriggerBox(#864)
+3163,PaintingCourse6 (curated),DefineSprite_3163,3,545,C-10BackGFX,,C-10BackGFX,C-10,TriggerBox(#864)
 3171,C-10BackGFX,DefineSprite_3171_C-10BackGFX,30,20945,#7286,,root,,TriggerBox(#864) TurboNozzleBox MainDoorClip RocketNozzleBox SlingStarBackGFX ToadNPC(#2543)
 3190,C-11BackGFX,DefineSprite_3190_C-11BackGFX,6,7128,#7286,,root,,TriggerBox(#864) SlingStarBackGFX ToadNPC(#2543) LockableDoor(#2480)
 3205,PendulumCode,DefineSprite_3205_PendulumCode,1,3102,C-12BackGFX #7164 M3-1BackGFX M3-2BackGFX M3-3BackGFX LDItem,frame_5,C-12BackGFX LDItem M3-1BackGFX M3-1CloseBG M3-2BackGFX M3-2CloseBG M3-3BackGFX,C-12 M3-1 M3-2 M3-3,
-3213,,DefineSprite_3213,1,9,#3214,,C-12BackGFX,C-12,
-3214,,DefineSprite_3214,3,549,C-12BackGFX,,C-12BackGFX,C-12,TriggerBox(#864)
-3218,,DefineSprite_3218,3,545,C-12BackGFX,,C-12BackGFX,C-12,TriggerBox(#864)
-3221,C-12BackGFX,DefineSprite_3221_C-12BackGFX,17,31226,#7286,,root,,TriggerBox(#864) PendulumCode SlingStarBackGFX ToadNPC(#2543) LockableDoor(#2480)
+3213,PaintingWrapper (curated),DefineSprite_3213,1,9,PaintingMini3(#3214),,PaintingMini3(#3214),,
+3214,PaintingMini3 (curated),DefineSprite_3214,3,549,C-12BackGFX,,C-12BackGFX,C-12,TriggerBox(#864) PaintingWrapper(#3213)
+3218,PaintingCourse7 (curated),DefineSprite_3218,3,545,C-12BackGFX,,C-12BackGFX,C-12,TriggerBox(#864)
+3221,C-12BackGFX,DefineSprite_3221_C-12BackGFX,17,31226,#7286,,root,,TriggerBox(#864) PendulumCode SlingStarBackGFX PaintingMini3(#3214) ToadNPC(#2543) LockableDoor(#2480)
 3227,C-12FrontGFX,DefineSprite_3227_C-12FrontGFX,1,69,#7286,,root,,LockableDoor(#2480)
 3229,C-12BPlatforms,DefineSprite_3229_C-12BPlatforms,1,145,#7286,,root,,
 3236,C-13FarBG,DefineSprite_3236_C-13FarBG,2,18,#7286,,root,,
 3247,C-13BG,DefineSprite_3247_C-13BG,6,1052,#7286,,root,,HeatShimmer(#573)
-3251,,DefineSprite_3251,7,1102,C-13BackGFX,,C-13BackGFX,C-13,SlingPathNode(#2430)
-3253,C-13BackGFX,DefineSprite_3253_C-13BackGFX,23,3186,#7286,,root,,TriggerBox(#864) CameraOffsetTrigger(#2307) SlingStarBackGFX LockableDoor(#2480) SlingPathNode(#2430)
-3255,,DefineSprite_3255,1,63,C-13Platforms,,C-13Platforms,C-13,
-3257,C-13Platforms,DefineSprite_3257_C-13Platforms,1,9,#7286,,root,,
-3258,,DefineSprite_3258,1,63,C-13FrontGFX,,C-13FrontGFX,C-13,
-3260,,DefineSprite_3260,1,1019,C-13FrontGFX,,C-13FrontGFX,C-13,
-3261,C-13FrontGFX,DefineSprite_3261_C-13FrontGFX,2,137,#7286,,root,,SlingStarFrontGFX InvisibleDoor
+3251,StaircaseLaunchTrack (curated),DefineSprite_3251,7,1102,C-13BackGFX,,C-13BackGFX,C-13,SlingPathNode(#2430)
+3253,C-13BackGFX,DefineSprite_3253_C-13BackGFX,23,3186,#7286,,root,,TriggerBox(#864) CameraOffsetTrigger(#2307) SlingStarBackGFX LockableDoor(#2480) StaircaseLaunchTrack(#3251) PeachBowserPortrait(#2936)
+3255,BowserKey3GatePL (curated),DefineSprite_3255,1,63,C-13Platforms,,C-13Platforms,C-13,
+3257,C-13Platforms,DefineSprite_3257_C-13Platforms,1,9,#7286,,root,,BowserKey3GatePL(#3255)
+3258,BowserKey3GateGFX (curated),DefineSprite_3258,1,63,C-13FrontGFX,,C-13FrontGFX,C-13,
+3260,BowserPlanRoomCover (curated),DefineSprite_3260,1,1019,C-13FrontGFX,,C-13FrontGFX,C-13,
+3261,C-13FrontGFX,DefineSprite_3261_C-13FrontGFX,2,137,#7286,,root,,SlingStarFrontGFX BowserKey3GateGFX(#3258) BowserPlanRoomCover(#3260) InvisibleDoor
 3265,C-4-SC1BackGFX,DefineSprite_3265_C-4-SC1BackGFX,29,3804,#7286,,root,,TriggerBox(#864) MainDoorClip ShineSpriteClip BreakableBox CodedSign 1UpCode
 3268,C-4-SC1Platforms,DefineSprite_3268_C-4-SC1Platforms,1,150,#7286,,root,,
 3273,C-4-SC1FrontGFX,DefineSprite_3273_C-4-SC1FrontGFX,2,176,#7286,,root,,
 3276,K-1FarBG,DefineSprite_3276_K-1FarBG,1,213,#7286,,root,,4-farBG
-3282,,DefineSprite_3282,1,270,#3306 #3308,,1-4FrontGFX BombombCode ExplodeBomb-ombCode,1-4,
-3288,,DefineSprite_3288,1,158,#3291,,1-4FrontGFX BombombCode ExplodeBomb-ombCode,1-4,
-3291,,DefineSprite_3291,1,115,#3306 #3308,,1-4FrontGFX BombombCode ExplodeBomb-ombCode,1-4,
+3282,,DefineSprite_3282,1,270,#3306 #3308,,BombombCode ExplodeBomb-ombCode KingBobombThrowAnim(#3767),,
+3288,,DefineSprite_3288,1,158,#3291,,BombombCode ExplodeBomb-ombCode KingBobombThrowAnim(#3767),,
+3291,,DefineSprite_3291,1,115,#3306 #3308,,BombombCode ExplodeBomb-ombCode KingBobombThrowAnim(#3767),,
 3306,,DefineSprite_3306,3,294,#3336,,BombombCode,,
 3320,,DefineSprite_3320,2,212,#3336 #4698,,BombombCode ExplodeBomb-ombCode,,
 3335,,DefineSprite_3335,2,212,#3336,,BombombCode,,
@@ -461,33 +461,33 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 3609,1-1BackGFX,DefineSprite_3609_1-1BackGFX,18,4081,#7286 #9339 #10706,,root,,SmallWaterBottle CameraOffsetTrigger(#2307) BombombCode BreakableBox RedCoin StarCoin(#2841)
 3616,1-1FrontGFX,DefineSprite_3616_1-1FrontGFX,4,170,#7286 #9339 #10706,,root,,GoonieCode ButterflyCode
 3619,1-3BackGFX,DefineSprite_3619_1-3BackGFX,44,7302,#7286,,root,,SmallWaterBottle CameraOffsetTrigger(#2307) TouchMovingGreenPlatform RedCoin StarCoin(#2841) GoonieCode
-3628,,DefineSprite_3628,1,29,#3629 DecoLoopRandomStart(#4959) DecoLoopRandomStart(#5002) #5083 DecoRandomScale(#5084) 9-04FrontGFX #6604,,1-3FrontGFX 6-3FrontGFX 9-04FrontGFX DecoClusterSky(#6605) DecoLoopRandomStart(#4959) DecoLoopRandomStart(#5002) DecoRandomScale(#5084) root,1-3 6-3 9-04,
-3629,,DefineSprite_3629,1,130,1-3FrontGFX,,1-3FrontGFX,1-3,
-3633,1-3FrontGFX,DefineSprite_3633_1-3FrontGFX,16,684,#7286,,root,,GoonieCode
+3628,,DefineSprite_3628,1,29,DecoLoopPaused(#3629) DecoLoopRandomStart(#4959) DecoLoopRandomStart(#5002) DecoRandomScaleStart(#5083) DecoRandomScale(#5084) 9-04FrontGFX #6604,,9-04FrontGFX DecoClusterSky(#6605) DecoLoopPaused(#3629) DecoLoopRandomStart(#4959) DecoLoopRandomStart(#5002) DecoRandomScale(#5084) DecoRandomScaleStart(#5083) root,9-04,
+3629,DecoLoopPaused (curated),DefineSprite_3629,1,130,1-3FrontGFX,,1-3FrontGFX,1-3,
+3633,1-3FrontGFX,DefineSprite_3633_1-3FrontGFX,16,684,#7286,,root,,GoonieCode DecoLoopPaused(#3629)
 3638,1-3CamEdge,DefineSprite_3638_1-3CamEdge,1,161,#7286,,root,,
 3651,,DefineSprite_3651,2,341,SilverStar,,SilverStar,,
 3669,SilverStar,DefineSprite_3669_SilverStar,4,1629,1-2BackGFX 3-8BackGFX 5-2BackGFX 6-3BackGFX 6-5BackGFX 9-02BackGFX 9-11BackGFX M2-1BackGFX M2-2BackGFX,frame_5,1-2BackGFX 3-8BackGFX 5-2BackGFX 6-3BackGFX 6-5BackGFX 9-02BackGFX 9-11BackGFX M2-1BackGFX M2-2BackGFX,1-2 3-8 5-2 6-3 6-5 9-02 9-11 M2-1 M2-2,TriggerBox(#864)
 3674,1-2BackGFX,DefineSprite_3674_1-2BackGFX,35,7636,#7286,,root,,SmallWaterBottle CameraOffsetTrigger(#2307) BombombCode SlingStarBackGFX GreenCirclePlatform FallingLog
 3679,1-2FrontGFX,DefineSprite_3679_1-2FrontGFX,1,56,#7286,,root,,SlingStarFrontGFX
-3707,,DefineSprite_3707,2,1131,#3708 #3709 #3710 #4184 #4941,,1-4BackGFX 3-2BackGFX 6-1-2BackGFX root,1-4 3-2 6-1-2,
+3707,,DefineSprite_3707,2,1131,#3708 #3709 #3710 DecoIntroLoop(#4184) DecoIntroLoop(#4941),,1-4BackGFX DecoIntroLoop(#4184) DecoIntroLoop(#4941) root,1-4,
 3708,,DefineSprite_3708,1,158,1-4BackGFX #9318,,1-4BackGFX root,1-4,
 3709,,DefineSprite_3709,1,158,1-4BackGFX #9318,,1-4BackGFX root,1-4,
 3710,,DefineSprite_3710,1,158,1-4BackGFX #9318,,1-4BackGFX root,1-4,
 3711,1-4BackGFX,DefineSprite_3711_1-4BackGFX,34,6381,#7286,,root,,SmallWaterBottle CameraOffsetTrigger(#2307) BombombCode BreakableBox RedCoin StarCoin(#2841)
-3723,,DefineSprite_3723,1,46,#3727 #3742 #3767 #3811 #3822 #3839 #3911,,1-4FrontGFX,1-4,
-3742,,DefineSprite_3742,1,130,#3912,,1-4FrontGFX,1-4,
-3767,,DefineSprite_3767,3,526,#3912,,1-4FrontGFX,1-4,
-3811,,DefineSprite_3811,8,1251,#3912,,1-4FrontGFX,1-4,
-3822,,DefineSprite_3822,2,220,#3912,,1-4FrontGFX,1-4,
-3839,,DefineSprite_3839,6,1621,#3912,,1-4FrontGFX,1-4,
-3879,,DefineSprite_3879,3,714,#3911 RobotDefeatSequence(#5687) #5719 BC-1BG BC-2BG #6088 BC-3BG #6231 #6232 CastleExplosionAnimA(#6972) CastleExplosionAnimB(#6993) LifeLost #10093 #10105 #10249 #10446 #10626,,1-4FrontGFX 8-13FrontGFX 8-14FrontGFX 8-15FrontGFX 8-16FrontGFX BC-1BG BC-1FrontGFX BC-2BG BC-2CloseBG BC-2FrontGFX BC-3BG BC-3CloseBG BC-3FrontGFX CastleExplosionAnimA(#6972) CastleExplosionAnimB(#6993) LifeLost RobotDefeatSequence(#5687) root,1-4 8-13 8-14 8-15 8-16 BC-1 BC-2 BC-3,
-3886,,DefineSprite_3886,3,709,#3911 RobotDefeatSequence(#5687) #5719 LifeLost #10093 #10105 #10249 #10446,,1-4FrontGFX 8-13FrontGFX 8-14FrontGFX 8-15FrontGFX 8-16FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3FrontGFX LifeLost RobotDefeatSequence(#5687) root,1-4 8-13 8-14 8-15 8-16 BC-1 BC-2 BC-3,
-3893,,DefineSprite_3893,3,669,#3911 RobotHurtAnim(#5653) RobotDefeatSequence(#5687) #10249,,1-4FrontGFX RobotDefeatSequence(#5687) RobotHurtAnim(#5653) root,1-4,
-3910,,DefineSprite_3910,2,161,#3911 RobotDefeatSequence(#5687) BowserFire1 ExplosionHazard(#5781) KamekTriangleAttack LifeLost,,1-4FrontGFX BowserFire1 ExplosionHazard(#5781) KamekTriangleAttack LifeLost RobotDefeatSequence(#5687),1-4,
-3911,,DefineSprite_3911,6,2347,#3912,,1-4FrontGFX,1-4,
-3912,,DefineSprite_3912,1,9,#3913,,1-4FrontGFX,1-4,
-3913,,DefineSprite_3913,6,11787,1-4FrontGFX,,1-4FrontGFX,1-4,KingBombombGround
-3914,1-4FrontGFX,DefineSprite_3914_1-4FrontGFX,3,200,#7286,,root,,KingBombombGround
+3723,KingBobombAntiMirror (curated),DefineSprite_3723,1,46,#3727 KingBobombIdleAnim(#3742) KingBobombThrowAnim(#3767) KingBobombGrabAnim(#3811) KingBobombTurnAnim(#3822) KingBobombJumpAnim(#3839) KingBobombHurtAnim(#3911),,KingBobombClip(#3912) KingBobombGrabAnim(#3811) KingBobombHurtAnim(#3911) KingBobombIdleAnim(#3742) KingBobombJumpAnim(#3839) KingBobombThrowAnim(#3767) KingBobombTurnAnim(#3822),,
+3742,KingBobombIdleAnim (curated),DefineSprite_3742,1,130,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3767,KingBobombThrowAnim (curated),DefineSprite_3767,3,526,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3811,KingBobombGrabAnim (curated),DefineSprite_3811,8,1251,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3822,KingBobombTurnAnim (curated),DefineSprite_3822,2,220,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3839,KingBobombJumpAnim (curated),DefineSprite_3839,6,1621,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3879,,DefineSprite_3879,3,714,KingBobombHurtAnim(#3911) RobotDefeatSequence(#5687) #5719 BC-1BG BC-2BG #6088 BC-3BG #6231 #6232 CastleExplosionAnimA(#6972) CastleExplosionAnimB(#6993) LifeLost #10093 #10105 #10249 #10446 #10626,,8-13FrontGFX 8-14FrontGFX 8-15FrontGFX 8-16FrontGFX BC-1BG BC-1FrontGFX BC-2BG BC-2CloseBG BC-2FrontGFX BC-3BG BC-3CloseBG BC-3FrontGFX CastleExplosionAnimA(#6972) CastleExplosionAnimB(#6993) KingBobombHurtAnim(#3911) LifeLost RobotDefeatSequence(#5687) root,8-13 8-14 8-15 8-16 BC-1 BC-2 BC-3,
+3886,,DefineSprite_3886,3,709,KingBobombHurtAnim(#3911) RobotDefeatSequence(#5687) #5719 LifeLost #10093 #10105 #10249 #10446,,8-13FrontGFX 8-14FrontGFX 8-15FrontGFX 8-16FrontGFX BC-1FrontGFX BC-2FrontGFX BC-3FrontGFX KingBobombHurtAnim(#3911) LifeLost RobotDefeatSequence(#5687) root,8-13 8-14 8-15 8-16 BC-1 BC-2 BC-3,
+3893,,DefineSprite_3893,3,669,KingBobombHurtAnim(#3911) RobotHurtAnim(#5653) RobotDefeatSequence(#5687) #10249,,KingBobombHurtAnim(#3911) RobotDefeatSequence(#5687) RobotHurtAnim(#5653) root,,
+3910,,DefineSprite_3910,2,161,KingBobombHurtAnim(#3911) RobotDefeatSequence(#5687) BowserFire1 ExplosionHazard(#5781) KamekTriangleAttack LifeLost,,BowserFire1 ExplosionHazard(#5781) KamekTriangleAttack KingBobombHurtAnim(#3911) LifeLost RobotDefeatSequence(#5687),,
+3911,KingBobombHurtAnim (curated),DefineSprite_3911,6,2347,KingBobombClip(#3912),,KingBobombClip(#3912),,KingBobombAntiMirror(#3723)
+3912,KingBobombClip (curated),DefineSprite_3912,1,9,KingBobomb(#3913),,KingBobomb(#3913),,KingBobombGrabAnim(#3811) KingBobombHurtAnim(#3911) KingBobombTurnAnim(#3822) KingBobombThrowAnim(#3767) KingBobombIdleAnim(#3742) KingBobombJumpAnim(#3839)
+3913,KingBobomb (curated),DefineSprite_3913,6,11787,1-4FrontGFX,,1-4FrontGFX,1-4,KingBobombClip(#3912) KingBombombGround
+3914,1-4FrontGFX,DefineSprite_3914_1-4FrontGFX,3,200,#7286,,root,,KingBobomb(#3913)
 3916,1-4CamEdge,DefineSprite_3916_1-4CamEdge,1,9,#7286,,root,,
 3921,1-4Edge,DefineSprite_3921_1-4Edge,1,9,#7286,,root,,
 3928,1-5BackGFX,DefineSprite_3928_1-5BackGFX,43,10617,#7286,,root,,TriggerBox(#864) SmallWaterBottle HoverFluddBox ShineSpriteClip TippingLog RotatingBlockPlat
@@ -500,10 +500,10 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 4021,WaterBottle,DefineSprite_4021_WaterBottle,8,1858,2-2ABackGFX 3-5BackGFX 4-3BackGFX 4-4BackGFX 4-7BackGFX 4-11BackGFX 6-3BackGFX 7-3BackGFX 8-E1-2-2BackGFX,frame_5,2-2ABackGFX 3-5BackGFX 4-11BackGFX 4-3BackGFX 4-4BackGFX 4-7BackGFX 6-3BackGFX 7-3BackGFX 8-E1-2-2BackGFX,2-2A 3-5 4-11 4-3 4-4 4-7 6-3 7-3 8-E1-2-2,Med-Splash Run-Splash2
 4024,2-2ABackGFX,DefineSprite_4024_2-2ABackGFX,41,7412,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode TouchMovingGreenPlatform BreakableBox PenguinCode StarCoin(#2841)
 4038,2-2AIce,DefineSprite_4038_2-2AIce,1,19,#7286,,root,,
-4044,,DefineSprite_4044,1,508,2-3BackGFX 2-3Platforms,,2-3BackGFX 2-3Platforms,2-3,
+4044,SlideBrakeBlock (curated),DefineSprite_4044,1,508,2-3BackGFX 2-3Platforms,,2-3BackGFX 2-3Platforms,2-3,
 4050,2-3BackGFX,DefineSprite_4050_2-3BackGFX,48,6134,#7286,,root,,TriggerBox(#864) HoverFluddBox KoopaCode FlippingPL TouchMovingGreenPlatform SlingStarBackGFX
 4058,2-3Ice,DefineSprite_4058_2-3Ice,1,19,#7286,,root,,
-4063,2-3Platforms,DefineSprite_4063_2-3Platforms,3,244,#7286,,root,,
+4063,2-3Platforms,DefineSprite_4063_2-3Platforms,3,244,#7286,,root,,SlideBrakeBlock(#4044)
 4088,,DefineSprite_4088,1,9,#4089,,BigBullyCode,,
 4089,,DefineSprite_4089,1,9,BigBullyCode,,BigBullyCode,,
 4090,BigBullyCode,DefineSprite_4090_BigBullyCode,4,22969,2-4BackGFX 5-8BackGFX 8-10-bBackGFX 9-08BackGFX 9-10BackGFX BC-1BackGFX BC-3BackGFX,frame_5,2-4BackGFX 5-8BackGFX 8-10-bBackGFX 9-08BackGFX 9-10BackGFX BC-1BackGFX BC-3BackGFX,2-4 5-8 8-10-b 9-08 9-10 BC-1 BC-3,
@@ -520,22 +520,22 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 4169,,DefineSprite_4169,1,9,BullyCode,,BullyCode,,
 4170,BullyCode,DefineSprite_4170_BullyCode,3,20035,3-1BackGFX 3-2BackGFX 3-5BackGFX 5-1BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-8BackGFX 8-1BackGFX 8-2BackGFX 8-3BackGFX 8-9BackGFX 8-10BackGFX 8-10-bBackGFX 8-E2-1BackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-08BackGFX 9-10BackGFX BC-1BackGFX BC-2BackGFX BC-3BackGFX M2-1BackGFX M2-2BackGFX,frame_5,3-1BackGFX 3-2BackGFX 3-5BackGFX 5-1BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-8BackGFX 8-10-bBackGFX 8-10BackGFX 8-1BackGFX 8-2BackGFX 8-3BackGFX 8-9BackGFX 8-E2-1BackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-08BackGFX 9-10BackGFX BC-1BackGFX BC-2BackGFX BC-3BackGFX M2-1BackGFX M2-2BackGFX,3-1 3-2 3-5 5-1 5-3 5-4 5-5 5-8 8-1 8-10 8-10-b 8-2 …,
 4171,3-1BackGFX,DefineSprite_4171_3-1BackGFX,33,5117,#7286 #9339,,root,,TriggerBox(#864) BlueCoin SmallWaterBottle KoopaCode HoverFluddBox RocketNozzleBox
-4184,,DefineSprite_4184,2,191,3-2BackGFX,,3-2BackGFX,3-2,
+4184,DecoIntroLoop (curated),DefineSprite_4184,2,191,3-2BackGFX,,3-2BackGFX,3-2,
 4200,,DefineSprite_4200,1,56,3-2BackGFX #9334,,3-2BackGFX root,3-2,
 4205,3-2BackGFX,DefineSprite_4205_3-2BackGFX,44,9964,#7286,,root,,TriggerBox(#864) SmallWaterBottle CameraOffsetTrigger(#2307) KoopaCode BombombCode BullyCode
-4208,,DefineSprite_4208,1,56,3-2Platforms,,3-2Platforms,3-2,
+4208,StarnumTerrainSwitch (curated),DefineSprite_4208,1,56,3-2Platforms,,3-2Platforms,3-2,
 4222,3-4BackGFX,DefineSprite_4222_3-4BackGFX,29,4572,#7286,,root,,TriggerBox(#864) KoopaCode GoombaCode TippingLog RotatingBlockPlat MovingGreenPlatform
-4249,,DefineSprite_4249,1,2549,#4250 #5146 #5148 #5213 #5216 #5226 #6790,,3-5BackGFX 7-1BackGFX 7-3BackGFX 7-4BackGFX root,3-5 7-1 7-3 7-4,
-4250,,DefineSprite_4250,1,321,3-5BackGFX,,3-5BackGFX,3-5,
-4262,3-5BackGFX,DefineSprite_4262_3-5BackGFX,37,5486,#7286,,root,,BombombCode RotatingBlockPlat RedCoin StarCoin(#2841) TippingLog ShyGuyCode
+4249,,DefineSprite_4249,1,2549,RainbowCarpetTrack(#4250) RainbowCarpetTrack(#5146) RainbowCarpetTrack(#5148) RainbowCarpetTrack(#5213) RainbowCarpetTrackOnce(#5216) RainbowCarpetTrack(#5226) #6790,,RainbowCarpetTrack(#4250) RainbowCarpetTrack(#5146) RainbowCarpetTrack(#5148) RainbowCarpetTrack(#5213) RainbowCarpetTrack(#5226) RainbowCarpetTrackOnce(#5216) root,,
+4250,RainbowCarpetTrack (curated),DefineSprite_4250,1,321,3-5BackGFX,,3-5BackGFX,3-5,
+4262,3-5BackGFX,DefineSprite_4262_3-5BackGFX,37,5486,#7286,,root,,BombombCode RotatingBlockPlat RedCoin StarCoin(#2841) RainbowCarpetTrack(#4250) TippingLog
 4270,3-5FrontGFX,DefineSprite_4270_3-5FrontGFX,1,89,#7286,,root,,WaterSurface(#827)
-4290,,DefineSprite_4290,3,180,3-3BackGFX,,3-3BackGFX,3-3,SlingPathNode(#2430)
+4290,SlingStarTrack (curated),DefineSprite_4290,3,180,3-3BackGFX,,3-3BackGFX,3-3,SlingPathNode(#2430)
 4292,3-3BackGFX,DefineSprite_4292_3-3BackGFX,34,5799,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode SlingStarBackGFX RotatingBlockPlat BreakableBox RedCoin
 4294,3-3Platforms,DefineSprite_4294_3-3Platforms,2,620,#7286,,root,,TriggerBox(#864)
 4301,3-3Water,DefineSprite_4301_3-3Water,2,67,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 4311,3-6BackGFX,DefineSprite_4311_3-6BackGFX,22,2382,#7286,,root,,TriggerBox(#864) BlueCoin SpinningHeart(#3524) KoopaCode BombombCode ShineSpriteClip
-4318,,DefineSprite_4318,8,2207,3-6FrontGFX,,3-6FrontGFX,3-6,WaterSurface(#827)
-4322,3-6FrontGFX,DefineSprite_4322_3-6FrontGFX,1,177,#7286,,root,,MovingGreenPlatform WaterSurface(#827)
+4318,ToxicHazeZone (curated),DefineSprite_4318,8,2207,3-6FrontGFX,,3-6FrontGFX,3-6,WaterSurface(#827)
+4322,3-6FrontGFX,DefineSprite_4322_3-6FrontGFX,1,177,#7286,,root,,MovingGreenPlatform ToxicHazeZone(#4318)
 4331,3-7BackGFX,DefineSprite_4331_3-7BackGFX,35,6060,#7286,,root,,TriggerBox(#864) BlueCoin SmallWaterBottle KoopaCode RocketNozzleBox BombombCode
 4345,3-5Water,DefineSprite_4345_3-5Water,1,19,#7286,,root,,
 4353,3-8BackGFX,DefineSprite_4353_3-8BackGFX,20,2285,#7286,,root,,BlueCoin TurboNozzleBox KoopaCode BombombCode ShineSpriteClip CheepCheepCode
@@ -564,17 +564,17 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 4490,,DefineSprite_4490,1,74,4-9BackGFX #4545 4-11BackGFX,,4-11BG 4-11BackGFX 4-9BackGFX,4-11 4-9,
 4496,,DefineSprite_4496,1,74,4-9BackGFX #4545 4-11BackGFX,,4-11BG 4-11BackGFX 4-9BackGFX,4-11 4-9,
 4498,4-9BackGFX,DefineSprite_4498_4-9BackGFX,15,990,#7286,,root,,TriggerBox(#864) MainDoorClip 1UpCode
-4518,,DefineSprite_4518,7,540,4-9FrontGFX,,4-9FrontGFX,4-9,
-4519,4-9FrontGFX,DefineSprite_4519_4-9FrontGFX,16,673,#7286,,root,,GhostCode
-4528,,DefineSprite_4528,2,18,4-10BackGFX,,4-10BackGFX,4-10,
+4518,LibraryBookTrapdoor (curated),DefineSprite_4518,7,540,4-9FrontGFX,,4-9FrontGFX,4-9,
+4519,4-9FrontGFX,DefineSprite_4519_4-9FrontGFX,16,673,#7286,,root,,GhostCode LibraryBookTrapdoor(#4518)
+4528,KingBooWindow (curated),DefineSprite_4528,2,18,4-10BackGFX,,4-10BackGFX,4-10,
 4531,4-10BackGFX,DefineSprite_4531_4-10BackGFX,51,7888,#7286,,root,,TriggerBox(#864) TurboNozzleBox MainDoorClip FlippingPL ShineSpriteClip SlingStarBackGFX
 4532,4-10Water,DefineSprite_4532_4-10Water,2,93,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 4537,4-10Puddle,DefineSprite_4537_4-10Puddle,1,19,#7286,,root,,
 4546,4-11BG,DefineSprite_4546_4-11BG,3,666,#7286,,root,,
-4570,,DefineSprite_4570,2,2271,4-11BackGFX,,4-11BackGFX,4-11,TriggerBox(#864)
+4570,FlippingBookPlatform (curated),DefineSprite_4570,2,2271,4-11BackGFX,,4-11BackGFX,4-11,TriggerBox(#864)
 4574,4-11BackGFX,DefineSprite_4574_4-11BackGFX,47,9210,#7286,,root,,SmallWaterBottle CameraOffsetTrigger(#2307) RotatingBlockPlat StarCoin(#2841) RocketNozzleBox TippingLog
 4582,4-11FrontGFX,DefineSprite_4582_4-11FrontGFX,7,299,#7286,,root,,GhostCode
-4590,,DefineSprite_4590,1,9,5-1BackGFX,,5-1BackGFX,5-1,
+4590,StopClip (curated),DefineSprite_4590,1,9,5-1BackGFX,,5-1BackGFX,5-1,
 4622,SinkingLavaPlatform (curated),DefineSprite_4622,2,3057,5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-8BackGFX 7-5BackGFX 8-1BackGFX 8-3BackGFX 8-4BackGFX 8-9BackGFX 8-10BackGFX 8-10-bBackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-08BackGFX 9-10BackGFX 9-10-2BackGFX,,5-1BackGFX 5-2BackGFX 5-3BackGFX 5-4BackGFX 5-5BackGFX 5-8BackGFX 7-5BackGFX 8-10-bBackGFX 8-10BackGFX 8-1BackGFX 8-3BackGFX 8-4BackGFX 8-9BackGFX 8-E5-1BackGFX 8-E5-2BackGFX 8-E5-3BackGFX 9-08BackGFX 9-10-2BackGFX 9-10BackGFX,5-1 5-2 5-3 5-4 5-5 5-8 7-5 8-1 8-10 8-10-b 8-3 8-4 …,SinkingLavaGround
 4642,,DefineSprite_4642,1,130,#4657,,SkeletonGoonieCode,,
 4651,,DefineSprite_4651,3,262,#4657,,SkeletonGoonieCode,,
@@ -582,24 +582,24 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 4656,SkeletonGoonieBone,DefineSprite_4656_SkeletonGoonieBone,1,699,#4657,DefineSprite_4653 DefineSprite_4658_SkeletonGoonieCode,SkeletonGoonieCode,,
 4657,,DefineSprite_4657,1,9,SkeletonGoonieCode,,SkeletonGoonieCode,,SkeletonGoonieBone
 4658,SkeletonGoonieCode,DefineSprite_4658_SkeletonGoonieCode,2,13489,5-1BackGFX 5-3BackGFX 8-1BackGFX 8-5BackGFX 9-08BackGFX BC-1FrontGFX BC-2BackGFX BC-3FrontGFX,frame_5,5-1BackGFX 5-3BackGFX 8-1BackGFX 8-5BackGFX 9-08BackGFX BC-1FrontGFX BC-2BackGFX BC-3FrontGFX,5-1 5-3 8-1 8-5 9-08 BC-1 BC-2 BC-3,SkeletonGoonieBone
-4664,,DefineSprite_4664,3,197,5-1BackGFX,,5-1BackGFX,5-1,SlingPathNode(#2430)
-4677,,DefineSprite_4677,2,721,5-1BackGFX,,5-1BackGFX,5-1,
+4664,SlingStarTrack (curated),DefineSprite_4664,3,197,5-1BackGFX,,5-1BackGFX,5-1,SlingPathNode(#2430)
+4677,BobombCannonEmitter (curated),DefineSprite_4677,2,721,5-1BackGFX,,5-1BackGFX,5-1,
 4678,5-1BackGFX,DefineSprite_4678_5-1BackGFX,82,15206,#7286 #9339,,root,,CameraOffsetTrigger(#2307) TouchMovingGreenPlatform SlingStarBackGFX GreenCirclePlatform SinkingLavaPlatform(#4622) RotatingBlockPlat
-4684,,DefineSprite_4684,1,135,5-1FrontGFX,,5-1FrontGFX,5-1,
-4689,LavaBubble,DefineSprite_4689_LavaBubble,2,580,#4690,DefineSprite_4690,5-1FrontGFX,5-1,
-4690,,DefineSprite_4690,2,735,5-1FrontGFX,,5-1FrontGFX,5-1,LavaBubble
-4691,5-1FrontGFX,DefineSprite_4691_5-1FrontGFX,4,407,#7286,,root,,BulletBillLauncher HeatShimmer(#573) LavaBubble
+4684,GearSpinnerDeco (curated),DefineSprite_4684,1,135,5-1FrontGFX,,5-1FrontGFX,5-1,
+4689,LavaBubble,DefineSprite_4689_LavaBubble,2,580,LavaBubbleEmitter(#4690),DefineSprite_4690,LavaBubbleEmitter(#4690),,
+4690,LavaBubbleEmitter (curated),DefineSprite_4690,2,735,5-1FrontGFX,,5-1FrontGFX,5-1,LavaBubble
+4691,5-1FrontGFX,DefineSprite_4691_5-1FrontGFX,4,407,#7286,,root,,GearSpinnerDeco(#4684) LavaBubbleEmitter(#4690) BulletBillLauncher HeatShimmer(#573)
 4697,5-1Lava,DefineSprite_4697_5-1Lava,1,19,#7286,,root,,
 4699,ExplodeBomb-ombCode,DefineSprite_4699_ExplodeBomb-ombCode,1,10720,#7286,DefineSprite_4677 DefineSprite_6687,root,,
-4713,,DefineSprite_4713,2,276,5-2BackGFX,,5-2BackGFX,5-2,
-4717,5-2BackGFX,DefineSprite_4717_5-2BackGFX,47,10716,#7286,,root,,BlueCoin TriggerBox(#864) CameraOffsetTrigger(#2307) KoopaCode ShineSpriteClip SlingStarBackGFX
+4713,WheelGFX (curated),DefineSprite_4713,2,276,5-2BackGFX,,5-2BackGFX,5-2,
+4717,5-2BackGFX,DefineSprite_4717_5-2BackGFX,47,10716,#7286,,root,,BlueCoin TriggerBox(#864) CameraOffsetTrigger(#2307) KoopaCode WheelGFX(#4713) ShineSpriteClip
 4719,5-2FrontGFX,DefineSprite_4719_5-2FrontGFX,1,9,#7286,,root,,HeatShimmer(#573)
-4722,,DefineSprite_4722,1,1250,5-2Platforms,,5-2Platforms,5-2,
+4722,RotatingWheelPL (curated),DefineSprite_4722,1,1250,5-2Platforms,,5-2Platforms,5-2,
 4728,5-2Lava,DefineSprite_4728_5-2Lava,1,19,#7286,,root,,
 4733,5-3MidBG,DefineSprite_4733_5-3MidBG,1,138,#7286,,root,,
 4749,5-3BackGFX,DefineSprite_4749_5-3BackGFX,42,6658,#7286,,root,,BombombCode TouchMovingGreenPlatform SlingStarBackGFX GreenCirclePlatform SinkingLavaPlatform(#4622) FallingLog
-4774,,DefineSprite_4774,3,2017,5-4BackGFX,,5-4BackGFX,5-4,
-4786,,DefineSprite_4786,4,1530,5-4BackGFX,,5-4BackGFX,5-4,
+4774,LavaPopUpHazard (curated),DefineSprite_4774,3,2017,5-4BackGFX,,5-4BackGFX,5-4,
+4786,VolcanoEruptionCutscene (curated),DefineSprite_4786,4,1530,5-4BackGFX,,5-4BackGFX,5-4,
 4789,5-4BackGFX,DefineSprite_4789_5-4BackGFX,34,6651,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode TouchMovingGreenPlatform SlingStarBackGFX GreenCirclePlatform SinkingLavaPlatform(#4622)
 4793,5-4FrontGFX,DefineSprite_4793_5-4FrontGFX,7,515,#7286,,root,,FlameTowerClip AmbientSoundEmitter(#2281) HeatShimmer(#573)
 4803,5-4VolFire1,DefineSprite_4803_5-4VolFire1,2,329,#7286,,root,,
@@ -609,72 +609,72 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 4821,5-4VolFire4,DefineSprite_4821_5-4VolFire4,2,402,#7286,,root,,
 4825,5-5BG,DefineSprite_4825_5-5BG,1,223,#7286,,root,,
 4833,,DefineSprite_4833,1,202,5-5BackGFX #7164 M3-1BackGFX M3-2BackGFX,,5-5BackGFX M3-1BackGFX M3-1CloseBG M3-2BackGFX M3-2CloseBG,5-5 M3-1 M3-2,
-4837,,DefineSprite_4837,2,1415,5-5BackGFX,,5-5BackGFX,5-5,
+4837,SwitchPlatformTimer (curated),DefineSprite_4837,2,1415,5-5BackGFX,,5-5BackGFX,5-5,
 4838,5-5BackGFX,DefineSprite_4838_5-5BackGFX,45,7409,#7286 #9339,,root,,BombombCode TouchMovingGreenPlatform SlingStarBackGFX GreenCirclePlatform SinkingLavaPlatform(#4622) SwitchClip
 4840,5-5FrontGFX,DefineSprite_4840_5-5FrontGFX,27,2280,#7286 #9339,,root,,FlameTowerClip HeatShimmer(#573)
-4842,,DefineSprite_4842,1,168,5-5Platforms,,5-5Platforms,5-5,
+4842,SwitchPlatformPL (curated),DefineSprite_4842,1,168,5-5Platforms,,5-5Platforms,5-5,
 4851,5-5FarBG,DefineSprite_4851_5-5FarBG,1,223,#7286,,root,,
 4857,5-6BackGFX,DefineSprite_4857_5-6BackGFX,35,5508,#7286,,root,,TriggerBox(#864) BlueCoin KoopaCode TouchMovingGreenPlatform SlingStarBackGFX GoombaCode
-4859,,DefineSprite_4859,1,74,5-6CamEdge,,5-6CamEdge,5-6,
-4862,,DefineSprite_4862,1,1275,5-6FrontGFX,,5-6FrontGFX,5-6,HeatShimmer(#573)
-4864,5-6FrontGFX,DefineSprite_4864_5-6FrontGFX,24,1844,#7286,,root,,FlameTowerClip HeatShimmer(#573)
-4867,,DefineSprite_4867,1,74,5-6Platforms,,5-6Platforms,5-6,
-4871,,DefineSprite_4871,1,74,5-6Lava,,5-6Lava,5-6,
-4872,5-6Lava,DefineSprite_4872_5-6Lava,1,19,#7286,,root,,
+4859,LavaLevelFollower (curated),DefineSprite_4859,1,74,5-6CamEdge,,5-6CamEdge,5-6,
+4862,RisingLava (curated),DefineSprite_4862,1,1275,5-6FrontGFX,,5-6FrontGFX,5-6,HeatShimmer(#573)
+4864,5-6FrontGFX,DefineSprite_4864_5-6FrontGFX,24,1844,#7286,,root,,FlameTowerClip RisingLava(#4862)
+4867,LavaLevelFollower (curated),DefineSprite_4867,1,74,5-6Platforms,,5-6Platforms,5-6,
+4871,LavaLevelFollower (curated),DefineSprite_4871,1,74,5-6Lava,,5-6Lava,5-6,
+4872,5-6Lava,DefineSprite_4872_5-6Lava,1,19,#7286,,root,,LavaLevelFollower(#4871)
 4875,5-7BackGFX,DefineSprite_4875_5-7BackGFX,11,10540,#7286,,root,,TriggerBox(#864) SpinningHeart(#3524) MainDoorClip SlingStarBackGFX ToadNPC(#2543) CodedSign
 4877,5-7FrontGFX,DefineSprite_4877_5-7FrontGFX,1,69,#7286,,root,,BreakableBox
 4884,5-7Water,DefineSprite_4884_5-7Water,2,159,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 4891,5-8BackGFX,DefineSprite_4891_5-8BackGFX,19,3287,#7286,,root,,HoverFluddBox MainDoorClip TouchMovingGreenPlatform BullyCode GoombaCode ShineSpriteClip
 4895,5-8FrontGFX,DefineSprite_4895_5-8FrontGFX,5,384,#7286,,root,,FlameTowerClip HeatShimmer(#573)
 4916,5-9BackGFX,DefineSprite_4916_5-9BackGFX,137,23740,#7286,,root,,TriggerBox(#864) TouchMovingGreenPlatform ShineSpriteClip GoombaCode GreenCirclePlatform TippingLog
-4941,,DefineSprite_4941,2,191,6-1-2BackGFX,,6-1-2BackGFX,6-1-2,
+4941,DecoIntroLoop (curated),DefineSprite_4941,2,191,6-1-2BackGFX,,6-1-2BackGFX,6-1-2,
 4947,6-1-2BackGFX,DefineSprite_4947_6-1-2BackGFX,38,7847,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode TouchMovingGreenPlatform FallingLog RotatingBlockPlat WaterPLclip
-4955,,DefineSprite_4955,1,544,6-1-2FrontGFX 6-1FrontGFX 6-4FrontGFX,,6-1-2FrontGFX 6-1FrontGFX 6-4FrontGFX,6-1 6-1-2 6-4,
+4955,WaterRefillZone (curated),DefineSprite_4955,1,544,6-1-2FrontGFX 6-1FrontGFX 6-4FrontGFX,,6-1-2FrontGFX 6-1FrontGFX 6-4FrontGFX,6-1 6-1-2 6-4,
 4959,DecoLoopRandomStart (curated),DefineSprite_4959,2,96,6-1-2FrontGFX 6-1FrontGFX,,6-1-2FrontGFX 6-1FrontGFX,6-1 6-1-2,
-4962,,DefineSprite_4962,1,544,6-1-2FrontGFX,,6-1-2FrontGFX,6-1-2,
-4964,6-1-2FrontGFX,DefineSprite_4964_6-1-2FrontGFX,11,939,#7286,,root,,ButterflyCode GoonieCode DecoLoopRandomStart(#4959)
+4962,WaterRefillZone (curated),DefineSprite_4962,1,544,6-1-2FrontGFX,,6-1-2FrontGFX,6-1-2,
+4964,6-1-2FrontGFX,DefineSprite_4964_6-1-2FrontGFX,11,939,#7286,,root,,WaterRefillZone(#4962) ButterflyCode GoonieCode WaterRefillZone(#4955) DecoLoopRandomStart(#4959)
 4979,6-2BackGFX,DefineSprite_4979_6-2BackGFX,38,7076,#7286,,root,,TriggerBox(#864) CannonClip KoopaCode BombombCode ShineSpriteClip GoombaCode
 4983,6-2FrontGFX,DefineSprite_4983_6-2FrontGFX,10,426,#7286,,root,,GoonieCode
 4999,6-1BackGFX,DefineSprite_4999_6-1BackGFX,26,4868,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode GreenCirclePlatform RedCoin StarCoin(#2841) ButterflyCode
 5002,DecoLoopRandomStart (curated),DefineSprite_5002,2,308,6-1FrontGFX 6-3FrontGFX DecoClusterSky(#6605),,6-1FrontGFX 6-3FrontGFX DecoClusterSky(#6605),6-1 6-3,
-5003,6-1FrontGFX,DefineSprite_5003_6-1FrontGFX,15,1381,#7286,,root,,DecoLoopRandomStart(#5002) ButterflyCode GoonieCode DecoLoopRandomStart(#4959)
+5003,6-1FrontGFX,DefineSprite_5003_6-1FrontGFX,15,1381,#7286,,root,,WaterRefillZone(#4955) DecoLoopRandomStart(#5002) ButterflyCode GoonieCode DecoLoopRandomStart(#4959)
 5008,6-1Water,DefineSprite_5008_6-1Water,1,65,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 5019,6-1-2Water,DefineSprite_5019_6-1-2Water,1,89,#7286,,root,,GiantWaterBlock WaterSurface(#827)
-5040,,DefineSprite_5040,1,544,6-4BackGFX,,6-4BackGFX,6-4,
+5040,WaterRefillZone (curated),DefineSprite_5040,1,544,6-4BackGFX,,6-4BackGFX,6-4,
 5045,6-4BackGFX,DefineSprite_5045_6-4BackGFX,34,5607,#7286,,root,,CameraOffsetTrigger(#2307) BombombCode GreenCirclePlatform FallingLog RotatingBlockPlat StarCoin(#2841)
-5049,6-4FrontGFX,DefineSprite_5049_6-4FrontGFX,15,637,#7286,,root,,GoonieCode ButterflyCode
+5049,6-4FrontGFX,DefineSprite_5049_6-4FrontGFX,15,637,#7286,,root,,GoonieCode WaterRefillZone(#4955) ButterflyCode
 5080,6-3BackGFX,DefineSprite_5080_6-3BackGFX,63,10108,#7286,,root,,CameraOffsetTrigger(#2307) SlingStarBackGFX GreenCirclePlatform FallingLog RotatingBlockPlat StarCoin(#2841)
-5083,,DefineSprite_5083,2,340,6-3FrontGFX,,6-3FrontGFX,6-3,
+5083,DecoRandomScaleStart (curated),DefineSprite_5083,2,340,6-3FrontGFX,,6-3FrontGFX,6-3,
 5084,DecoRandomScale (curated),DefineSprite_5084,2,340,6-3FrontGFX,,6-3FrontGFX,6-3,
-5085,6-3FrontGFX,DefineSprite_5085_6-3FrontGFX,73,7421,#7286,,root,,SlingStarFrontGFX DecoLoopRandomStart(#5002) ButterflyCode GoonieCode DecoRandomScale(#5084)
-5106,,DefineSprite_5106,3,203,6-5BackGFX,,6-5BackGFX,6-5,SlingPathNode(#2430)
+5085,6-3FrontGFX,DefineSprite_5085_6-3FrontGFX,73,7421,#7286,,root,,SlingStarFrontGFX DecoLoopRandomStart(#5002) ButterflyCode GoonieCode DecoRandomScaleStart(#5083) DecoRandomScale(#5084)
+5106,SlingStarTrack (curated),DefineSprite_5106,3,203,6-5BackGFX,,6-5BackGFX,6-5,SlingPathNode(#2430)
 5108,6-5BackGFX,DefineSprite_5108_6-5BackGFX,60,8632,#7286,,root,,TriggerBox(#864) KoopaCode ShineSpriteClip SlingStarBackGFX GreenCirclePlatform GoombaCode
-5110,,DefineSprite_5110,1,141,6-5FrontGFX,,6-5FrontGFX,6-5,
-5113,6-5FrontGFX,DefineSprite_5113_6-5FrontGFX,3,246,#7286,,root,,FlameTowerClip VanishCapReveal(#3437)
-5115,,DefineSprite_5115,1,1248,6-5Platforms,,6-5Platforms,6-5,
+5110,RotatingDiskGFX (curated),DefineSprite_5110,1,141,6-5FrontGFX,,6-5FrontGFX,6-5,
+5113,6-5FrontGFX,DefineSprite_5113_6-5FrontGFX,3,246,#7286,,root,,FlameTowerClip VanishCapReveal(#3437) RotatingDiskGFX(#5110)
+5115,RotatingDiskPL (curated),DefineSprite_5115,1,1248,6-5Platforms,,6-5Platforms,6-5,
 5128,6-6BackGFX,DefineSprite_5128_6-6BackGFX,63,10238,#7286 #9339,,root,,TriggerBox(#864) CameraOffsetTrigger(#2307) KoopaCode RocketNozzleBox ShineSpriteClip TouchMovingGreenPlatform
 5141,MovingCloudsBackground,DefineSprite_5141_MovingCloudsBackground,1,136,#7286,,root,,CloudBackground
-5146,,DefineSprite_5146,2,372,7-1BackGFX,,7-1BackGFX,7-1,
-5148,,DefineSprite_5148,2,372,7-1BackGFX,,7-1BackGFX,7-1,
+5146,RainbowCarpetTrack (curated),DefineSprite_5146,2,372,7-1BackGFX,,7-1BackGFX,7-1,
+5148,RainbowCarpetTrack (curated),DefineSprite_5148,2,372,7-1BackGFX,,7-1BackGFX,7-1,
 5156,RotatingTriangle,DefineSprite_5156_RotatingTriangle,1,6286,7-1BackGFX 7-2BackGFX 7-6BackGFX M3-3BackGFX,frame_5,7-1BackGFX 7-2BackGFX 7-6BackGFX M3-3BackGFX,7-1 7-2 7-6 M3-3,
 5161,7-1BackGFX,DefineSprite_5161_7-1BackGFX,36,5335,#7286,,root,,TriggerBox(#864) BlueCoin RotatingTriangle HoverFluddBox KoopaCode GoldCoin
 5164,7-1FrontGFX,DefineSprite_5164_7-1FrontGFX,10,1111,#7286,,root,,GoonieCode BulletBillLauncher
 5174,7-5BackGFX,DefineSprite_5174_7-5BackGFX,51,6898,#7286,,root,,TriggerBox(#864) BlueCoin HoverFluddBox KoopaCode BombombCode ShineSpriteClip
 5177,7-5FrontGFX,DefineSprite_5177_7-5FrontGFX,1,42,#7286,,root,,GoonieCode
 5179,7-5Ice,DefineSprite_5179_7-5Ice,1,19,#7286,,root,,
-5182,,DefineSprite_5182,1,2542,#5183,,7-2BackGFX,7-2,
-5183,,DefineSprite_5183,2,372,7-2BackGFX,,7-2BackGFX,7-2,
+5182,CustomCarpetDriver (curated),DefineSprite_5182,1,2542,CustomCarpetTrack(#5183),,CustomCarpetTrack(#5183),,
+5183,CustomCarpetTrack (curated),DefineSprite_5183,2,372,7-2BackGFX,,7-2BackGFX,7-2,CustomCarpetDriver(#5182)
 5190,FallingBlockSpawner (curated),DefineSprite_5190,1,2926,7-2BackGFX,,7-2BackGFX,7-2,
-5196,,DefineSprite_5196,4,1155,7-2BackGFX 7-2Platforms,,7-2BackGFX 7-2Platforms,7-2,
+5196,TriangleSwitchPlatforms (curated),DefineSprite_5196,4,1155,7-2BackGFX 7-2Platforms,,7-2BackGFX 7-2Platforms,7-2,
 5199,7-2BackGFX,DefineSprite_5199_7-2BackGFX,63,6118,#7286,,root,,SmallWaterBottle FallingLog PenguinCode RotatingTriangle SwitchClip TippingLog
-5205,7-2FrontGFX,DefineSprite_5205_7-2FrontGFX,8,872,#7286,,root,,GoonieCode BulletBillLauncher
-5209,7-2Platforms,DefineSprite_5209_7-2Platforms,1,41,#7286,,root,,
+5205,7-2FrontGFX,DefineSprite_5205_7-2FrontGFX,8,872,#7286,,root,,GoonieCode BulletBillLauncher Star41GateGFX(#2446)
+5209,7-2Platforms,DefineSprite_5209_7-2Platforms,1,41,#7286,,root,,TriangleSwitchPlatforms(#5196)
 5212,7-2Ice,DefineSprite_5212_7-2Ice,1,19,#7286,,root,,
-5213,,DefineSprite_5213,2,372,7-3BackGFX,,7-3BackGFX,7-3,
-5216,,DefineSprite_5216,2,386,7-3BackGFX,,7-3BackGFX,7-3,
+5213,RainbowCarpetTrack (curated),DefineSprite_5213,2,372,7-3BackGFX,,7-3BackGFX,7-3,
+5216,RainbowCarpetTrackOnce (curated),DefineSprite_5216,2,386,7-3BackGFX,,7-3BackGFX,7-3,
 5217,7-3BackGFX,DefineSprite_5217_7-3BackGFX,50,6808,#7286,,root,,BombombCode GreenCirclePlatform RotatingBlockPlat BreakableBox StarCoin(#2841) ShyGuyCode
 5224,7-3FrontGFX,DefineSprite_5224_7-3FrontGFX,6,255,#7286,,root,,GoonieCode
-5226,,DefineSprite_5226,2,372,7-4BackGFX,,7-4BackGFX,7-4,
+5226,RainbowCarpetTrack (curated),DefineSprite_5226,2,372,7-4BackGFX,,7-4BackGFX,7-4,
 5227,7-4BackGFX,DefineSprite_5227_7-4BackGFX,43,3703,#7286,,root,,TriggerBox(#864) TurboNozzleBox CameraOffsetTrigger(#2307) KoopaCode RocketNozzleBox BombombCode
 5229,7-4FrontGFX,DefineSprite_5229_7-4FrontGFX,8,842,#7286,,root,,TriggerBox(#864) GoonieCode
 5258,7-6BackGFX,DefineSprite_5258_7-6BackGFX,66,5955,#7286,,root,,RotatingTriangle KoopaCode BombombCode TouchMovingGreenPlatform ShineSpriteClip GoombaCode
@@ -933,12 +933,12 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 7028,M1-1FrontGFX,DefineSprite_7028_M1-1FrontGFX,1,90,#7286 #9339,,root,,WaterSurface(#827)
 7036,M1-1Puddle,DefineSprite_7036_M1-1Puddle,1,19,#7286,,root,,
 7043,M1-2BackGFX,DefineSprite_7043_M1-2BackGFX,53,9207,#7286,,root,,TriggerBox(#864) BlueCoin HoverFluddBox FlippingPL RocketNozzleBox ShineSpriteClip
-7045,,DefineSprite_7045,1,389,M1-2FrontGFX,,M1-2FrontGFX,M1-2,
-7047,,DefineSprite_7047,1,152,M1-2FrontGFX,,M1-2FrontGFX,M1-2,
-7052,M1-2FrontGFX,DefineSprite_7052_M1-2FrontGFX,2,70,#7286,,root,,
+7045,ScrollingSandStrip (curated),DefineSprite_7045,1,389,M1-2FrontGFX,,M1-2FrontGFX,M1-2,
+7047,ScrollingSandStrip32 (curated),DefineSprite_7047,1,152,M1-2FrontGFX,,M1-2FrontGFX,M1-2,
+7052,M1-2FrontGFX,DefineSprite_7052_M1-2FrontGFX,2,70,#7286,,root,,ScrollingSandStrip(#7045) ScrollingSandStrip32(#7047)
 7060,M1-2Ice,DefineSprite_7060_M1-2Ice,1,19,#7286,,root,,
 7065,M2-1Water,DefineSprite_7065_M2-1Water,3,426,#7286,,root,,GiantWaterBlock WaterSurface(#827)
-7071,,DefineSprite_7071,2,1333,M2-1BackGFX,,M2-1BackGFX,M2-1,
+7071,SwitchPlatformSpawner (curated),DefineSprite_7071,2,1333,M2-1BackGFX,,M2-1BackGFX,M2-1,
 7072,M2-1BackGFX,DefineSprite_7072_M2-1BackGFX,31,5675,#7286,,root,,WaterPLclip TriggerBox(#864) CannonClip KoopaCode SwitchClip BullyCode
 7078,M2-1Platforms,DefineSprite_7078_M2-1Platforms,1,9,#7286,,root,,M2-1-SPL1 FloatingCannonSolid(#6847)
 7081,M2-1Puddle,DefineSprite_7081_M2-1Puddle,1,19,#7286,,root,,
@@ -946,10 +946,10 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 7095,M2-2Water,DefineSprite_7095_M2-2Water,3,426,#7286,,root,,GiantWaterBlock WaterSurface(#827)
 7099,M2-2Puddle,DefineSprite_7099_M2-2Puddle,1,19,#7286,,root,,
 7107,M2-3Water,DefineSprite_7107_M2-3Water,2,472,#7286,,root,,GiantWaterBlock WaterSurface(#827)
-7116,,DefineSprite_7116,2,1423,M2-3BackGFX,,M2-3BackGFX,M2-3,
+7116,SwitchPlatformTimer (curated),DefineSprite_7116,2,1423,M2-3BackGFX,,M2-3BackGFX,M2-3,
 7117,M2-3BackGFX,DefineSprite_7117_M2-3BackGFX,97,12062,#7286,,root,,CameraOffsetTrigger(#2307) TouchMovingGreenPlatform GreenCirclePlatform RotatingBlockPlat BreakableBox RedCoin
 7125,M2-3FrontGFX,DefineSprite_7125_M2-3FrontGFX,7,1293,#7286,,root,,
-7130,,DefineSprite_7130,1,168,M2-3Platforms,,M2-3Platforms,M2-3,
+7130,SwitchPlatformPL (curated),DefineSprite_7130,1,168,M2-3Platforms,,M2-3Platforms,M2-3,
 7134,M2-3Ice,DefineSprite_7134_M2-3Ice,1,19,#7286,,root,,
 7142,,DefineSprite_7142,1,77,#7144,,M3-1CloseBG M3-2CloseBG,,
 7144,,DefineSprite_7144,1,258,#7164,,M3-1CloseBG M3-2CloseBG,,
@@ -958,8 +958,8 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 7165,M3-1CloseBG,DefineSprite_7165_M3-1CloseBG,1,9,#7286,,root,,PendulumCode
 7176,M3-1BackGFX,DefineSprite_7176_M3-1BackGFX,50,9723,#7286,,root,,TurboNozzleBox SpinningHeart(#3524) PendulumCode TriggerBox(#864) CameraOffsetTrigger(#2307) FlippingPL
 7184,M3-2CloseBG,DefineSprite_7184_M3-2CloseBG,2,149,#7286,,root,,PendulumCode
-7190,,DefineSprite_7190,1,2563,#7191,,M3-2BackGFX,M3-2,M3-2CarpetPLGround
-7191,,DefineSprite_7191,2,372,M3-2BackGFX,,M3-2BackGFX,M3-2,M3-2CarpetPLGround
+7190,ClockCarpetDriver (curated),DefineSprite_7190,1,2563,ClockCarpetTrack(#7191),,ClockCarpetTrack(#7191),,M3-2CarpetPLGround
+7191,ClockCarpetTrack (curated),DefineSprite_7191,2,372,M3-2BackGFX,,M3-2BackGFX,M3-2,ClockCarpetDriver(#7190)
 7197,FrameSpinner32 (curated),DefineSprite_7197,1,311,M3-2BackGFX M3-3BackGFX,,M3-2BackGFX M3-3BackGFX,M3-2 M3-3,
 7201,FrameSpinner32 (curated),DefineSprite_7201,1,311,M3-2BackGFX M3-3BackGFX,,M3-2BackGFX M3-3BackGFX,M3-2 M3-3,
 7213,M3-2BackGFX,DefineSprite_7213_M3-2BackGFX,82,12895,#7286,,root,,TriggerBox(#864) FrameSpinner32(#7201) CameraOffsetTrigger(#2307) RedCoin HoverFluddBox PendulumCode
@@ -967,7 +967,7 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 7233,M3-3BackGFX,DefineSprite_7233_M3-3BackGFX,66,8165,#7286,,root,,TriggerBox(#864) FrameSpinner32(#7201) RotatingTriangle PendulumCode FlippingPL RocketNozzleBox
 7246,Level1FrontGFX,DefineSprite_7246_Level1FrontGFX,3,189,#7286,,root,,ShineSpriteClip
 7265,Level1BackGFX,DefineSprite_7265_Level1BackGFX,38,2104,#7286,,root,,TurboNozzleBox HoverFluddBox RocketNozzleBox GoombaCode MovingGreenPlatform RedCoin
-7279,,DefineSprite_7279,3,259,GameOverFrontGFX,,GameOverFrontGFX,GameOver,
+7279,GameOverContinueBlock (curated),DefineSprite_7279,3,259,GameOverFrontGFX,,GameOverFrontGFX,GameOver,
 7286,,DefineSprite_7286,10,1315,root,,root,,2-4FrontGFX 2-4CamEdge 2-4Platforms 2-4BPlatforms 2-4Ice 2-4Lava
 7447,SoundExportHolder (curated),DefineSprite_7447,1,9,root,,root,,
 7449,Fromwhite,DefineSprite_7449_Fromwhite,1,38,root,frame_3,root,,
@@ -1091,7 +1091,7 @@ char_id,name,script_dir,scripts,bytes,placed_by,attached_from,named_ancestors,co
 8972,LDMenu,DefineSprite_8972_LDMenu,1,23903,root,frame_5,root,,LDItem LDWResetScreenFilter LDSBItem LDSBTile SpaceFarBG 8-InsideCloseBG
 8996,,DefineSprite_8996,1,458,LDTile,,LDTile,,
 9133,LDTile,DefineSprite_9133_LDTile,2,215,root,frame_5,root,,
-9158,,DefineSprite_9158,1,160,LDTilePlatforms,,LDTilePlatforms,LDTile,
+9158,LDOrangeSwitchBlockPL (curated),DefineSprite_9158,1,160,LDTilePlatforms,,LDTilePlatforms,LDTile,
 9280,,DefineSprite_9280,2,202,root,,root,,
 9294,,DefineSprite_9294,1,65,#9295,,root,,
 9298,,DefineSprite_9298,1,1109,#9339,,root,,

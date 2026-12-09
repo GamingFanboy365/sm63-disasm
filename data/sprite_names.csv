@@ -195,3 +195,105 @@ char_id,name,confidence,evidence
 9526,CreditsScrollText,high,docs/engine/hud-ui.md: eases txt._y toward num
 9542,MenuCloudLarge,high,docs/engine/hud-ui.md: drifting cloud in 9546
 9544,MenuCloudSmall,high,docs/engine/hud-ui.md: drifting cloud in 9546
+903,KingBooIntroAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: label shine of 932; Mario knock-back + windows w1/w2 opening + StartBossMusic (#903/frame_1:3-16, frame_200:3)"
+908,KingBooHurtAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: label hurt; windows gotoAndPlay(12), FrontGFX frame per HP (#908/frame_45:1-2, frame_60:14-25)"
+910,KingBooDefeatAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: label defeated; 4-1 music, kingBoodefeated = true (#910/frame_77, frame_80:1)"
+915,KingBooMoveUpAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: waits for movedir !== ""up"", then sets 920 to movedir (frame_1:4, frame_5:1)"
+918,KingBooMoveDownAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: same for ""down"" (#918/frame_1:4)"
+919,KingBooMoveNoneAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: same for ""none"" (#919/frame_1:4)"
+920,KingBooMoveAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: label move of 932; gotoAndStop(_parent._parent.movedir), labels up/down/none"
+931,KingBooTurnAnim,high,docs/levels/notes/worlds-1-7-castle-mini.md: label turn; flips _xscale at f15
+932,KingBooClip,high,docs/levels/notes/worlds-1-7-castle-mini.md: art clip with labels shine/hurt/defeated/move/turn/none; stop()
+933,KingBooCode,high,"docs/levels/notes/worlds-1-7-castle-mini.md: boss controller, HP=3, window/ram logic (#933/frame_3)"
+2222,CastleStarGlow,high,"docs/levels/notes/worlds-1-7-castle-mini.md: s/st children scaled by TotalStars, frame by BGquality (#2222/frame_1:3-26)"
+2223,CastleTwinkleGroup,high,docs/levels/notes/worlds-1-7-castle-mini.md: two 2201 sparkles with random start + 2222
+2226,CastleTwinkleField,high,"docs/levels/notes/worlds-1-7-castle-mini.md: 2-frame wrapper, five random-start sparkles on f2"
+2431,SlingStarTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: trackclip ""sst1"" of Castle SlingStar; hidden f1, pause-aware play"
+2446,Star41GateGFX,high,"docs/levels/notes/worlds-1-7-castle-mini.md: stop on f1 if Star[41], else f2 (FrontGFX)"
+2453,Star41GatePL,high,"docs/levels/notes/worlds-1-7-castle-mini.md: identical to 2446, CastlePlatforms"
+2484,PaintingSecretMushroom,high,"docs/levels/notes/worlds-1-7-castle-mini.md: StartNewCourse(""9-01""), Starnamenum 44, needs TotalStars >= 1"
+2578,StarCoinDoorOverlay,high,docs/levels/notes/worlds-1-7-castle-mini.md: f2 when TotalStarCoins >= 5 or CheatCastleUnlock
+2584,MainHallProgressOverlay,high,docs/levels/notes/worlds-1-7-castle-mini.md: frame 1-8 from TotalStars 1/2/3/5/8 and BowserKey1/2
+2645,PaintingCourse1,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(1) at f100
+2839,PaintingCourse2,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(2)
+2855,PaintingMini1,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoMiniCourseSelect(1)
+2873,PaintingTropicalIsland,high,"docs/levels/notes/worlds-1-7-castle-mini.md: StartNewCourse(""9-02""), Starnamenum 45"
+2890,PaintingLevelDesigner,high,docs/levels/notes/worlds-1-7-castle-mini.md: StartLevelDesigner(num) at f100
+2898,TutorialGateCover,high,docs/levels/notes/worlds-1-7-castle-mini.md: fades out when Star[39] becomes true (C-4 FrontGFX)
+2929,TrapdoorGFX,high,docs/levels/notes/worlds-1-7-castle-mini.md: instance trapdoorgfx played by C-5BackGFX box; newstar → open frame 58
+2936,PeachBowserPortrait,high,"docs/levels/notes/worlds-1-7-castle-mini.md: child peach alpha = clamp(2|dx|-70, 0, 100) (C-5, C-13)"
+2950,TrapdoorPL,high,docs/levels/notes/worlds-1-7-castle-mini.md: Platforms trapdoor twin of 2929 (open f37)
+2971,TwinkleGroup,high,docs/levels/notes/worlds-1-7-castle-mini.md: two random-start 2201 sparkles (C-O)
+2973,TwinkleGroup,high,"docs/levels/notes/worlds-1-7-castle-mini.md: identical to 2971, holds it"
+3003,PaintingCourse3,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(3)
+3030,PaintingCourse4,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(4)
+3098,PaintingMini2,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoMiniCourseSelect(2)
+3135,TutorialGateCoverC4H,high,docs/levels/notes/worlds-1-7-castle-mini.md: invisible when Star[39] (C-4H FrontGFX)
+3158,PaintingCourse5,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(5)
+3163,PaintingCourse6,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(6)
+3213,PaintingWrapper,high,docs/levels/notes/worlds-1-7-castle-mini.md: stop() clip holding painting 3214
+3214,PaintingMini3,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoMiniCourseSelect(3)
+3218,PaintingCourse7,high,docs/levels/notes/worlds-1-7-castle-mini.md: gotoCourseSelect(7)
+3251,StaircaseLaunchTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: C-13 sst1 track: zoom 250 on target1, plays C-13BG which loads 8-1"
+3255,BowserKey3GatePL,high,docs/levels/notes/worlds-1-7-castle-mini.md: f2 unless BowserKey3 (C-13 Platforms)
+3258,BowserKey3GateGFX,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical to 3255 (C-13 FrontGFX)
+3260,BowserPlanRoomCover,high,"docs/levels/notes/worlds-1-7-castle-mini.md: fades on BackGFX.inroom, BowserPlan music, Platforms frame swap"
+3629,DecoLoopPaused,high,docs/levels/notes/worlds-1-7-castle-mini.md: pause-aware endless loop (identical to 3742)
+3723,KingBobombAntiMirror,high,docs/levels/notes/worlds-1-7-castle-mini.md: _xscale = -_parent._parent._parent._xscale in all KB sub-clips
+3742,KingBobombIdleAnim,low,docs/levels/notes/worlds-1-7-castle-mini.md: pause-aware loop inside 3912 (hypothesis idle)
+3767,KingBobombThrowAnim,high,docs/levels/notes/worlds-1-7-castle-mini.md: f26 attaches exploding BombombCode
+3811,KingBobombGrabAnim,high,docs/levels/notes/worlds-1-7-castle-mini.md: grabbed → Dive toss at f63
+3822,KingBobombTurnAnim,high,docs/levels/notes/worlds-1-7-castle-mini.md: flips boss _xscale at f9
+3839,KingBobombJumpAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: yspeed -6, GroundShockwave + BowserStep on landing"
+3911,KingBobombHurtAnim,high,"docs/levels/notes/worlds-1-7-castle-mini.md: HP--, fall/defeat speech, kingBombdefeated"
+3912,KingBobombClip,high,docs/levels/notes/worlds-1-7-castle-mini.md: art clip labels idle..defeated; stop()
+3913,KingBobomb,high,"docs/levels/notes/worlds-1-7-castle-mini.md: boss controller, KingBombombGround proxy"
+4044,SlideBrakeBlock,high,docs/levels/notes/worlds-1-7-castle-mini.md: brakes/pushes a belly-sliding Mario (Dive on ground) left (2-3)
+4184,DecoIntroLoop,high,"docs/levels/notes/worlds-1-7-castle-mini.md: pause/playpause-aware, loops to label repeat"
+4208,StarnumTerrainSwitch,high,docs/levels/notes/worlds-1-7-castle-mini.md: Platforms f2 when Starnum >= 3 (3-2)
+4250,RainbowCarpetTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: host of 4249, plays once landedon (3-5)"
+4290,SlingStarTrack,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical to 2431 (3-3)
+4318,ToxicHazeZone,high,"docs/levels/notes/worlds-1-7-castle-mini.md: -1 HP / 49 f in box unless Metal, green WaterSurfaces (3-6)"
+4518,LibraryBookTrapdoor,high,"docs/levels/notes/worlds-1-7-castle-mini.md: FrontGFX ""book"": pulls Mario, Blackout, changecourse 4-11 with Fluddpow R"
+4528,KingBooWindow,high,"docs/levels/notes/worlds-1-7-castle-mini.md: w1/w2: f2-11 open, f11 stop, f12+ close"
+4570,FlippingBookPlatform,high,"docs/levels/notes/worlds-1-7-castle-mini.md: BookGround proxy, box2 pushes Mario during page frames (4-11)"
+4590,StopClip,high,docs/levels/notes/worlds-1-7-castle-mini.md: stop() only
+4664,SlingStarTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: 5-1 sst1 track, 72 f"
+4677,BobombCannonEmitter,high,docs/levels/notes/worlds-1-7-castle-mini.md: attaches ExplodeBomb-ombCode at f51/f145 near camera (5-1)
+4684,GearSpinnerDeco,high,docs/levels/notes/worlds-1-7-castle-mini.md: rotates children a-d ±~1°/f
+4690,LavaBubbleEmitter,high,docs/levels/notes/worlds-1-7-castle-mini.md: attaches LavaBubble every rate+1 frames over size px
+4713,WheelGFX,high,docs/levels/notes/worlds-1-7-castle-mini.md: copies Platforms.Wheel rotation; children -0.2/-0.1°/f
+4722,RotatingWheelPL,high,"docs/levels/notes/worlds-1-7-castle-mini.md: Platforms.Wheel, -0.5°/f, carries Mario"
+4774,LavaPopUpHazard,high,"docs/levels/notes/worlds-1-7-castle-mini.md: emerges within 100 px, MarioHit(2…) + Lava launch (5-4)"
+4786,VolcanoEruptionCutscene,high,"docs/levels/notes/worlds-1-7-castle-mini.md: L5VolErupt → Mario yspeed -17, 5-4VolFire spawns, sets L5VolStar"
+4837,SwitchPlatformTimer,high,docs/levels/notes/worlds-1-7-castle-mini.md: SwitchPL fade/tick timer 640 f (5-5)
+4842,SwitchPlatformPL,high,docs/levels/notes/worlds-1-7-castle-mini.md: frame 1/2 from BackGFX.SwitchPL
+4859,LavaLevelFollower,high,docs/levels/notes/worlds-1-7-castle-mini.md: _Y = FrontGFX.lava._y (CamEdge)
+4862,RisingLava,high,"docs/levels/notes/worlds-1-7-castle-mini.md: 5-6 FrontGFX ""lava"": shake, boss music, rises 0.3-10.3 px/f"
+4867,LavaLevelFollower,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical (Platforms)
+4871,LavaLevelFollower,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical (Lava)
+4941,DecoIntroLoop,high,docs/levels/notes/worlds-1-7-castle-mini.md: same code as 4184 (6-1-2)
+4955,WaterRefillZone,high,docs/levels/notes/worlds-1-7-castle-mini.md: WaterAmount += 50/f on contact
+4962,WaterRefillZone,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical to 4955
+5040,WaterRefillZone,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical to 4955
+5083,DecoRandomScaleStart,high,"docs/levels/notes/worlds-1-7-castle-mini.md: random start + random 80-119 % scale each loop, freezes on Star"
+5106,SlingStarTrack,high,docs/levels/notes/worlds-1-7-castle-mini.md: 6-5 track; last frame PowerTimer = 1 (ends wing cap)
+5110,RotatingDiskGFX,high,docs/levels/notes/worlds-1-7-castle-mini.md: -1°/f pause-aware (6-5)
+5115,RotatingDiskPL,high,"docs/levels/notes/worlds-1-7-castle-mini.md: -1°/f, carries Mario (6-5 Platforms)"
+5146,RainbowCarpetTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: host of 4249, 1630 f (7-1)"
+5148,RainbowCarpetTrack,high,docs/levels/notes/worlds-1-7-castle-mini.md: 889 f (7-1)
+5182,CustomCarpetDriver,high,docs/levels/notes/worlds-1-7-castle-mini.md: CustomMovingPL proxy driver with groundFriction (7-2)
+5183,CustomCarpetTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: host of 5182, 731 f (7-2)"
+5196,TriangleSwitchPlatforms,high,"docs/levels/notes/worlds-1-7-castle-mini.md: instance traingles, 800 f tick timer, extend/retract"
+5213,RainbowCarpetTrack,high,docs/levels/notes/worlds-1-7-castle-mini.md: 1429 f (7-3)
+5216,RainbowCarpetTrackOnce,high,"docs/levels/notes/worlds-1-7-castle-mini.md: 130 f, stops at end (7-3)"
+5226,RainbowCarpetTrack,high,docs/levels/notes/worlds-1-7-castle-mini.md: 1284 f (7-4)
+7045,ScrollingSandStrip,high,"docs/levels/notes/worlds-1-7-castle-mini.md: wrap 48 px, ty speeds -1.1/0.5/1"
+7047,ScrollingSandStrip32,high,"docs/levels/notes/worlds-1-7-castle-mini.md: +2 px/f, wrap 32 px"
+7071,SwitchPlatformSpawner,high,docs/levels/notes/worlds-1-7-castle-mini.md: attaches/removes M2-1-SPL1 for 320 f
+7116,SwitchPlatformTimer,high,docs/levels/notes/worlds-1-7-castle-mini.md: SwitchPL timer 1000 f (M2-3)
+7130,SwitchPlatformPL,high,docs/levels/notes/worlds-1-7-castle-mini.md: identical to 4842 (M2-3)
+7190,ClockCarpetDriver,high,docs/levels/notes/worlds-1-7-castle-mini.md: M3-2CarpetPLGround driver
+7191,ClockCarpetTrack,high,"docs/levels/notes/worlds-1-7-castle-mini.md: host of 7190, 450 f"
+7279,GameOverContinueBlock,high,"docs/levels/notes/worlds-1-7-castle-mini.md: head-hit → Blackout → CharLives 4, ReturnToCastle"
+9158,LDOrangeSwitchBlockPL,high,docs/levels/notes/worlds-1-7-castle-mini.md: solid while OrangeBlockPLCount > 0 (LDTilePlatforms)

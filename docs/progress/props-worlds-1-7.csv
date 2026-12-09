@@ -1,0 +1,266 @@
+script,status,subsystem,doc
+DefineSprite_2222/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2223/frame_1/PlaceObject2_2201_49/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2223/frame_1/PlaceObject2_2201_51/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_10/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_2/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_4/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_6/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2226/frame_2/PlaceObject2_2201_8/CLIPACTIONRECORD onClipEvent(load).as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2430/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2431/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2431/frame_146/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2431/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2446/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2446/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2453/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2453/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2484/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2484/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2484/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2578/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2584/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2645/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2645/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2645/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2839/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2839/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2839/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2855/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2855/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2855/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2873/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2873/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2873/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2890/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2890/frame_1/PlaceObject2_864_4/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2890/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2898/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2929/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2929/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2929/frame_57/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2929/frame_59/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2936/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2950/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2950/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2950/frame_36/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2950/frame_38/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2971/frame_1/PlaceObject2_2201_12/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2971/frame_1/PlaceObject2_2201_14/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2973/frame_1/PlaceObject2_2201_12/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_2973/frame_1/PlaceObject2_2201_14/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3003/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3003/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3003/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3030/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3030/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3030/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3098/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3098/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3098/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3135/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3135/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3158/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3158/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3158/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3163/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3163/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3163/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3213/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3214/frame_1/PlaceObject2_864_10/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3214/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3214/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3218/frame_1/PlaceObject2_864_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3218/frame_100/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3218/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_107/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_31/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_35/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_60/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3251/frame_65/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3255/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3258/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3260/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3437/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3524/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3524/frame_92/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3629/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3723/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3742/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3767/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3767/frame_26/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3767/frame_45/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_10/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_13/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_15/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_5/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_63/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_85/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3811/frame_91/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3822/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3822/frame_9/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_14/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_4/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_6/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_7/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3839/frame_9/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_27/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_39/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_67/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_7/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3911/frame_9/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3912/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_2/PlaceObject2_1018_KingBombombGround_3/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_3/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_4/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_3913/frame_5/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4044/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4118/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4184/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4184/frame_271/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4208/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4250/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4290/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4290/frame_146/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4290/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_1/PlaceObject2_4315_1/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/PlaceObject2_4315_9/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/PlaceObject2_827_11/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/PlaceObject2_827_2/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/PlaceObject2_827_4/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4318/frame_2/PlaceObject2_827_6/CLIPACTIONRECORD onClipEvent(load).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_21/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_22/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_36/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_48/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4518/frame_9/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4528/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4528/frame_11/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4570/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4570/frame_167/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4590/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4664/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4664/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4664/frame_72/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4677/frame_145/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4677/frame_51/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4684/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4690/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4690/frame_3/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4713/frame_1/PlaceObject2_4708_2/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4713/frame_1/PlaceObject2_4710_4/CLIPACTIONRECORD onClipEvent(enterFrame).as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4722/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4774/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4774/frame_15/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4774/frame_32/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4786/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4786/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4786/frame_97/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4786/frame_98/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4837/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4837/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4842/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4859/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4862/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4867/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4871/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4941/frame_1/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4941/frame_221/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4955/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_4962/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5040/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5083/frame_17/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5083/frame_66/DoAction.as,identified,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5106/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5106/frame_116/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5106/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5110/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5115/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5146/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5146/frame_1630/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5148/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5148/frame_889/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5182/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5183/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5183/frame_731/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5196/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5196/frame_10/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5196/frame_11/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5196/frame_14/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5213/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5213/frame_1429/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5216/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5216/frame_130/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5226/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_5226/frame_1284/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_6834/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_6847/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7045/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7047/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7071/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7071/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7116/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7116/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7130/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7190/frame_2/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7191/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7191/frame_450/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7279/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7279/frame_10/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_7279/frame_30/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_101/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_116/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_145/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_151/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_165/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_190/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_200/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_210/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_29/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_44/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_50/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_60/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_70/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_903/frame_96/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_12/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_21/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_38/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_45/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_55/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_60/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_77/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_908/frame_80/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_11/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_24/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_46/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_48/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_52/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_77/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_910/frame_80/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_915/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_915/frame_5/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_9158/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_918/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_918/frame_5/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_919/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_919/frame_3/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_920/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_931/frame_15/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_932/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_933/frame_1/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md
+DefineSprite_933/frame_3/DoAction.as,documented,course-props,docs/levels/notes/worlds-1-7-castle-mini.md

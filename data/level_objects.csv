@@ -82,8 +82,8 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 1-3,BackGFX,3619,4,528,864,TriggerBox (#864),,-355.75,-22.5,374.4,799.3,180.0,enterFrame load,_visible=false,DefineSprite_3619_1-3BackGFX/frame_4/PlaceObject2_864_528
 1-3,BackGFX,3619,4,530,864,TriggerBox (#864),,-2099.55,-1237.55,2602.2,3327.7,180.0,enterFrame load,_visible=false,DefineSprite_3619_1-3BackGFX/frame_4/PlaceObject2_864_530
 1-3,BackGFX,3619,4,532,2307,CameraOffsetTrigger (#2307),,-2384.9,-792.0,250.0,156.0,0.0,load,t=Y; amount=-50; speed=10,DefineSprite_3619_1-3BackGFX/frame_4/PlaceObject2_2307_532
-1-3,FrontGFX,3633,1,73,3629,#3629,,-1410.4,-312.15,100.0,100.0,0.0,load,,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_3629_73
-1-3,FrontGFX,3633,1,97,3629,#3629,,-2409.55,-765.5,100.0,100.0,0.0,load,,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_3629_97
+1-3,FrontGFX,3633,1,73,3629,DecoLoopPaused (#3629),,-1410.4,-312.15,100.0,100.0,0.0,load,,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_3629_73
+1-3,FrontGFX,3633,1,97,3629,DecoLoopPaused (#3629),,-2409.55,-765.5,100.0,100.0,0.0,load,,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_3629_97
 1-3,FrontGFX,3633,1,111,2331,GoonieCode,,-1070.95,54.25,100.0,100.0,0.0,load,_xscale=100,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_111
 1-3,FrontGFX,3633,1,113,2331,GoonieCode,,-385.2,111.9,100.0,100.0,0.0,load,_xscale=100,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_113
 1-3,FrontGFX,3633,1,115,2331,GoonieCode,,-514.15,34.5,100.0,100.0,0.0,load,_xscale=-100,DefineSprite_3633_1-3FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_115
@@ -124,7 +124,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 1-4,BackGFX,3711,3,869,864,TriggerBox (#864),,813.05,-857.7,728.1,1448.8,180.0,enterFrame load,_visible=false,DefineSprite_3711_1-4BackGFX/frame_3/PlaceObject2_864_869
 1-4,BackGFX,3711,3,871,2307,CameraOffsetTrigger (#2307),,163.95,-9.85,407.8,184.4,0.0,load,t=X; amount=80; speed=20,DefineSprite_3711_1-4BackGFX/frame_3/PlaceObject2_2307_871
 1-4,FrontGFX,3914,1,25,3714,#3714,,2088.85,-97.55,100.0,100.0,0.0,load,,DefineSprite_3914_1-4FrontGFX/frame_1/PlaceObject2_3714_25
-1-4,FrontGFX,3914,3,40,3913,~KingBombombGround,boss,795.95,-1335.65,100.0,100.0,0.0,load,,DefineSprite_3914_1-4FrontGFX/frame_3/PlaceObject2_3913_40
+1-4,FrontGFX,3914,3,40,3913,KingBobomb (#3913),boss,795.95,-1335.65,100.0,100.0,0.0,load,,DefineSprite_3914_1-4FrontGFX/frame_3/PlaceObject2_3913_40
 1-5,BackGFX,3928,1,7,1002,ShineSpriteClip,secretstar,2524.75,-853.05,100.1,100.1,0.0,load,starnum=5,DefineSprite_3928_1-5BackGFX/frame_1/PlaceObject2_1002_ShineSpriteClip_7
 1-5,BackGFX,3928,1,15,3502,TippingLog,,590.45,236.95,100.0,100.0,0.0,load,scale=3,DefineSprite_3928_1-5BackGFX/frame_1/PlaceObject2_3502_TippingLog_15
 1-5,BackGFX,3928,1,20,3089,RotatingBlockPlat,,826.4,-90.5,90.0,90.0,0.0,load,rotwait=30; rotdirection=Left; scale=90,DefineSprite_3928_1-5BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_20
@@ -280,9 +280,9 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 2-2A,BackGFX,4024,4,507,3429,KoopaCode,,560.9,-206.65,100.0,100.0,0.0,load,State=Flying,DefineSprite_4024_2-2ABackGFX/frame_4/PlaceObject2_3429_KoopaCode_507
 2-2A,BackGFX,4024,4,513,3429,KoopaCode,,518.5,-333.05,100.0,100.0,0.0,load,State=Flying,DefineSprite_4024_2-2ABackGFX/frame_4/PlaceObject2_3429_KoopaCode_513
 2-2A,BackGFX,4024,4,525,2412,GoombaCode,,482.9,110.45,100.0,100.0,0.0,load,scale=2,DefineSprite_4024_2-2ABackGFX/frame_4/PlaceObject3_2412_GoombaCode_525
-2-3,BackGFX,4050,1,3,4044,#4044,,950.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_3
-2-3,BackGFX,4050,1,8,4044,#4044,,900.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_8
-2-3,BackGFX,4050,1,13,4044,#4044,,850.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_13
+2-3,BackGFX,4050,1,3,4044,SlideBrakeBlock (#4044),,950.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_3
+2-3,BackGFX,4050,1,8,4044,SlideBrakeBlock (#4044),,900.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_8
+2-3,BackGFX,4050,1,13,4044,SlideBrakeBlock (#4044),,850.3,-222.2,100.0,100.0,0.0,load,,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_4044_13
 2-3,BackGFX,4050,1,64,3338,TouchMovingGreenPlatform,,234.5,-212.95,100.0,100.0,0.0,load,DirectionX=Right; DirectionY=Up; distanceX=66.66666666666667; distanceY=0; accelX=0.25; accelY=0; speedX=3; speedY=0; scale=1; disapearcount=66.66666666666667,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_3338_TouchMovingGreenPlatform_64
 2-3,BackGFX,4050,1,217,3341,GreenCirclePlatform,,630.45,-990.0,100.0,100.0,0.0,load,scale=1; distance=50; speed=3; angle=90; dotdistance=370,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_217
 2-3,BackGFX,4050,1,221,3341,GreenCirclePlatform,,630.45,-990.0,100.0,100.0,0.0,load,scale=1; distance=50; speed=3; angle=270; dotdistance=370,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_221
@@ -326,9 +326,9 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 2-3,BackGFX,4050,1,686,3341,GreenCirclePlatform,,1141.4,-640.0,100.0,100.0,0.0,load,distance=50; speed=3; scale=1; angle=360; dotdistance=370,DefineSprite_4050_2-3BackGFX/frame_1/PlaceObject3_3341_GreenCirclePlatform_686
 2-3,BackGFX,4050,3,690,864,TriggerBox (#864),warp1,-109.9,-507.45,200.4,6736.6,0.0,load,_visible=false,DefineSprite_4050_2-3BackGFX/frame_3/PlaceObject2_864_690
 2-3,BackGFX,4050,3,692,864,TriggerBox (#864),warp2,2028.75,-508.75,200.4,6136.3,0.0,load,_visible=false,DefineSprite_4050_2-3BackGFX/frame_3/PlaceObject2_864_692
-2-3,Platforms,4063,1,2,4044,#4044,,953.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_2
-2-3,Platforms,4063,1,7,4044,#4044,,903.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_7
-2-3,Platforms,4063,1,12,4044,#4044,,853.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_12
+2-3,Platforms,4063,1,2,4044,SlideBrakeBlock (#4044),,953.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_2
+2-3,Platforms,4063,1,7,4044,SlideBrakeBlock (#4044),,903.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_7
+2-3,Platforms,4063,1,12,4044,SlideBrakeBlock (#4044),,853.3,-219.2,100.0,100.0,0.0,load,ground=true,DefineSprite_4063_2-3Platforms/frame_1/PlaceObject2_4044_12
 2-4,BackGFX,4093,1,112,3479,PenguinCode,,-267.5,-374.0,100.0,100.0,0.0,load,walkspeed=0,DefineSprite_4093_2-4BackGFX/frame_1/PlaceObject2_3479_PenguinCode_112
 2-4,BackGFX,4093,1,118,1002,ShineSpriteClip,,-1707.4,-161.85,100.0,100.0,0.0,enterFrame load,invis=true; starnum=8; timecount=0,DefineSprite_4093_2-4BackGFX/frame_1/PlaceObject2_1002_ShineSpriteClip_118
 2-4,BackGFX,4093,1,126,2841,StarCoin (#2841),,-1252.9,24.75,100.0,100.0,0.0,load,StarCoinNum=10,DefineSprite_4093_2-4BackGFX/frame_1/PlaceObject2_2841_126
@@ -442,7 +442,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 3-1,BackGFX,4171,3,687,864,TriggerBox (#864),warp3,1868.4,1353.0,200.4,2134.4,0.0,load,_visible=false,DefineSprite_4171_3-1BackGFX/frame_3/PlaceObject2_864_687
 3-2,BackGFX,4205,1,1,977,MovingGreenPlatform,,1134.35,-122.05,100.0,100.0,0.0,load,DirectionX=Right; DirectionY=Down; distanceX=60; distanceY=0; accelX=0.3; accelY=0; speedX=2; speedY=0,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_977_MovingGreenPlatform_1
 3-2,BackGFX,4205,1,3,977,MovingGreenPlatform,,1323.45,-161.8,100.0,100.0,0.0,load,DirectionX=Right; DirectionY=Down; distanceX=70; distanceY=0; accelX=0.3; accelY=0; speedX=2; speedY=0,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_977_MovingGreenPlatform_3
-3-2,BackGFX,4205,1,7,4184,#4184,,2197.35,-544.95,100.0,100.0,0.0,load,,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_4184_7
+3-2,BackGFX,4205,1,7,4184,DecoIntroLoop (#4184),,2197.35,-544.95,100.0,100.0,0.0,load,,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_4184_7
 3-2,BackGFX,4205,1,9,2841,StarCoin (#2841),,2354.15,-441.15,100.0,100.0,0.0,load,StarCoinNum=17,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_2841_9
 3-2,BackGFX,4205,1,37,977,MovingGreenPlatform,,346.65,243.45,100.0,100.0,0.0,load,DirectionX=Right; DirectionY=Down; distanceX=0; distanceY=125; accelX=0; accelY=0.5; speedX=0; speedY=3,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_977_MovingGreenPlatform_37
 3-2,BackGFX,4205,1,116,977,MovingGreenPlatform,,1485.65,-104.05,100.0,100.0,0.0,load,DirectionX=Right; DirectionY=Down; distanceX=0; distanceY=78; accelX=0; accelY=0.5; speedX=0; speedY=3,DefineSprite_4205_3-2BackGFX/frame_1/PlaceObject2_977_MovingGreenPlatform_116
@@ -672,8 +672,8 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 4-1,FrontGFX,4373,1,13,939,GhostCode,,973.45,-63.05,100.0,100.0,0.0,load,_xscale=-100,DefineSprite_4373_4-1FrontGFX/frame_1/PlaceObject2_939_GhostCode_13
 4-1,FrontGFX,4373,1,19,939,GhostCode,,397.5,-887.95,100.0,100.0,0.0,load,_xscale=100,DefineSprite_4373_4-1FrontGFX/frame_1/PlaceObject2_939_GhostCode_19
 4-1,FrontGFX,4373,1,25,939,GhostCode,,1101.45,-1036.9,100.0,100.0,0.0,load,_xscale=-100,DefineSprite_4373_4-1FrontGFX/frame_1/PlaceObject2_939_GhostCode_25
-4-10,BackGFX,4531,1,125,4528,#4528,w1,-1538.4,-308.05,100.0,100.0,0.0,load,,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_4528_125
-4-10,BackGFX,4531,1,131,4528,#4528,w2,461.6,-308.95,100.0,100.0,0.0,load,,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_4528_131
+4-10,BackGFX,4531,1,125,4528,KingBooWindow (#4528),w1,-1538.4,-308.05,100.0,100.0,0.0,load,,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_4528_125
+4-10,BackGFX,4531,1,131,4528,KingBooWindow (#4528),w2,461.6,-308.95,100.0,100.0,0.0,load,,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_4528_131
 4-10,BackGFX,4531,1,161,3528,FlippingPL,,-2200.0,729.15,100.0,100.0,135.0,load,scale=2; speed=2,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_3528_FlippingPL_161
 4-10,BackGFX,4531,1,163,3528,FlippingPL,,-1861.95,729.15,100.0,100.0,135.0,load,scale=2; speed=-2,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_3528_FlippingPL_163
 4-10,BackGFX,4531,1,175,966,MainDoorClip,,-3101.95,-652.8,150.0,150.0,180.0,load,doorplace=4-1-2; doortype=5,DefineSprite_4531_4-10BackGFX/frame_1/PlaceObject2_966_MainDoorClip_175
@@ -733,11 +733,11 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 4-11,BackGFX,4574,1,72,3089,RotatingBlockPlat,,-311.5,-273.4,64.0,64.0,180.0,load,rotwait=none; rotspeed=3; rotdirection=Left; DirectionX=Left; DirectionY=Up; distanceX=0; distanceY=100; accelX=0; accelY=0.5; speedX=0; speedY=2; Xoffstart=0; Yoffstart=0; blocktype=9; scale=64,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_72
 4-11,BackGFX,4574,1,102,3089,RotatingBlockPlat,,444.6,-596.6,150.0,150.0,0.0,load,rotwait=0; rotspeed=3; rotdirection=Left; DirectionX=Right; DirectionY=Up; distanceX=0; distanceY=0; accelX=0; accelY=0; speedX=0; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=150,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_102
 4-11,BackGFX,4574,1,124,1011,CodedSign,,749.7,-670.95,100.0,100.0,0.0,load,signmessage=RUN!!!!,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_1011_CodedSign_124
-4-11,BackGFX,4574,1,158,4570,#4570,,854.85,-1177.2,100.0,100.0,180.0,load,Xscale=-100,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_4570_158
+4-11,BackGFX,4574,1,158,4570,FlippingBookPlatform (#4570),,854.85,-1177.2,100.0,100.0,180.0,load,Xscale=-100,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_4570_158
 4-11,BackGFX,4574,1,167,3089,RotatingBlockPlat,,1197.4,-929.0,64.0,64.0,180.0,load,rotwait=none; rotspeed=3; rotdirection=Left; DirectionX=Left; DirectionY=Up; distanceX=0; distanceY=150; accelX=0; accelY=0.5; speedX=0; speedY=2; Xoffstart=0; Yoffstart=0; blocktype=9; scale=64,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_167
 4-11,BackGFX,4574,1,198,3089,RotatingBlockPlat,,611.5,-1166.0,90.0,90.0,180.0,load,rotwait=0; rotspeed=3; rotdirection=Right; DirectionX=Right; DirectionY=Up; distanceX=0; distanceY=0; accelX=0; accelY=0; speedX=0; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=90,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_198
 4-11,BackGFX,4574,1,209,3089,RotatingBlockPlat,,356.0,-1200.0,32.0,32.0,180.0,load,rotwait=none; rotspeed=3; rotdirection=Left; DirectionX=Left; DirectionY=Up; distanceX=45; distanceY=0; accelX=0.5; accelY=0; speedX=2; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=32,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_209
-4-11,BackGFX,4574,1,220,4570,#4570,,167.5,-1241.2,100.0,100.0,180.0,load,Xscale=-100,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_4570_220
+4-11,BackGFX,4574,1,220,4570,FlippingBookPlatform (#4570),,167.5,-1241.2,100.0,100.0,180.0,load,Xscale=-100,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_4570_220
 4-11,BackGFX,4574,1,229,3089,RotatingBlockPlat,,-84.3,-1254.0,64.0,64.0,180.0,load,rotwait=none; rotspeed=3; rotdirection=Left; DirectionX=Left; DirectionY=Up; distanceX=75; distanceY=0; accelX=0.5; accelY=0; speedX=2; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=64,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_229
 4-11,BackGFX,4574,1,246,3089,RotatingBlockPlat,,-311.6,-1288.95,80.0,80.0,0.0,load,rotwait=0; rotspeed=6; rotdirection=Left; DirectionX=Right; DirectionY=Up; distanceX=0; distanceY=0; accelX=0; accelY=0; speedX=0; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=80,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_246
 4-11,BackGFX,4574,1,264,3089,RotatingBlockPlat,,148.9,-1878.4,100.0,100.0,0.0,load,rotwait=0; rotspeed=1; rotdirection=Right; DirectionX=Right; DirectionY=Up; distanceX=400; distanceY=0; accelX=0.5; accelY=0; speedX=1; speedY=0; Xoffstart=0; Yoffstart=0; blocktype=9; scale=100,DefineSprite_4574_4-11BackGFX/frame_1/PlaceObject2_3089_RotatingBlockPlat_264
@@ -1174,9 +1174,9 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 5-1,BackGFX,4678,1,1224,2841,StarCoin (#2841),,2004.7,-155.15,100.0,100.0,0.0,load,StarCoinNum=25,DefineSprite_4678_5-1BackGFX/frame_1/PlaceObject2_2841_1224
 5-1,BackGFX,4678,1,1230,966,MainDoorClip,,633.5,140.9,130.0,130.0,0.0,load,doorplace=5-7-1; doortype=4,DefineSprite_4678_5-1BackGFX/frame_1/PlaceObject2_966_MainDoorClip_1230
 5-1,BackGFX,4678,1,1239,966,MainDoorClip,,613.5,140.9,130.0,130.0,180.0,load,doorplace=5-7-1; doortype=4,DefineSprite_4678_5-1BackGFX/frame_1/PlaceObject2_966_MainDoorClip_1239
-5-1,BackGFX,4678,3,1,4677,#4677,,1045.4,68.2,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_1
-5-1,BackGFX,4678,3,3,4677,#4677,,1045.4,-164.8,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_3
-5-1,BackGFX,4678,3,5,4677,#4677,,1045.4,-51.8,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_5
+5-1,BackGFX,4678,3,1,4677,BobombCannonEmitter (#4677),,1045.4,68.2,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_1
+5-1,BackGFX,4678,3,3,4677,BobombCannonEmitter (#4677),,1045.4,-164.8,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_3
+5-1,BackGFX,4678,3,5,4677,BobombCannonEmitter (#4677),,1045.4,-51.8,100.0,100.0,0.0,load,,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_4677_5
 5-1,BackGFX,4678,3,1248,2307,CameraOffsetTrigger (#2307),,44.75,81.65,252.3,181.3,0.0,load,t=X; amount=80; speed=20,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_2307_1248
 5-1,BackGFX,4678,3,1250,2307,CameraOffsetTrigger (#2307),,825.45,85.3,252.3,181.3,0.0,load,t=X; amount=-80; speed=20,DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_2307_1250
 5-1,BackGFX,4678,3,1254,2543,ToadNPC (#2543),,303.45,148.1,100.0,100.1,0.0,load,"frame=idle; Mood=Mad; M1Moo=Talk; M1Txt=.......Right now, we're in the middle of a War;  can't you see?; M2Moo=Mad; M2Txt=.......If you need something, please talk to our General inside this Fortress.",DefineSprite_4678_5-1BackGFX/frame_3/PlaceObject2_2543_1254
@@ -1202,8 +1202,8 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 5-1,BackGFX,4678,5,1254,2543,ToadNPC (#2543),,353.45,148.1,100.0,100.1,0.0,load,"frame=idle; Mood=Mad; M1Moo=Talk; M1Txt=.......Because the Bully-Toad War ended, this place has been slowly returning to normal.",DefineSprite_4678_5-1BackGFX/frame_5/PlaceObject2_2543_1254
 5-1,FrontGFX,4691,1,36,2363,BulletBillLauncher,,2854.5,168.25,100.0,100.0,0.0,load,frame=Red; eat=false; chase=false; waittime=128; addrandomly=false; enemyhurt=false,DefineSprite_4691_5-1FrontGFX/frame_1/PlaceObject3_2363_BulletBillLauncher_36
 5-1,FrontGFX,4691,1,38,2363,BulletBillLauncher,,2854.5,144.25,100.0,100.0,0.0,load,frame=Gold; eat=false; chase=false; offset=64; waittime=128; addrandomly=false; enemyhurt=false,DefineSprite_4691_5-1FrontGFX/frame_1/PlaceObject2_2363_BulletBillLauncher_38
-5-1,FrontGFX,4691,2,58,4690,~LavaBubble,,-954.5,186.5,100.0,100.0,0.0,load,size=4568; rate=7; Yheight=100; speed=1,DefineSprite_4691_5-1FrontGFX/frame_2/PlaceObject2_4690_58
-5-2,BackGFX,4717,1,5,4713,#4713,,1350.0,30.0,100.0,100.0,0.0,enterFrame,,DefineSprite_4717_5-2BackGFX/frame_1/PlaceObject2_4713_5
+5-1,FrontGFX,4691,2,58,4690,LavaBubbleEmitter (#4690),,-954.5,186.5,100.0,100.0,0.0,load,size=4568; rate=7; Yheight=100; speed=1,DefineSprite_4691_5-1FrontGFX/frame_2/PlaceObject2_4690_58
+5-2,BackGFX,4717,1,5,4713,WheelGFX (#4713),,1350.0,30.0,100.0,100.0,0.0,enterFrame,,DefineSprite_4717_5-2BackGFX/frame_1/PlaceObject2_4713_5
 5-2,BackGFX,4717,1,15,4622,SinkingLavaPlatform (#4622),,159.45,20.0,100.0,100.0,0.0,load,frame=5; deepness=120; fallspeed1=0.2; fallspeed2=0.8,DefineSprite_4717_5-2BackGFX/frame_1/PlaceObject2_4622_15
 5-2,BackGFX,4717,1,17,4622,SinkingLavaPlatform (#4622),,191.45,20.0,100.0,100.0,0.0,load,frame=5; deepness=120; fallspeed1=0.1; fallspeed2=0.8,DefineSprite_4717_5-2BackGFX/frame_1/PlaceObject2_4622_17
 5-2,BackGFX,4717,1,19,3341,GreenCirclePlatform,,394.95,26.95,100.0,100.0,0.0,load,distance=100; speed=1.5; scale=1; angle=0; dotdistance=15,DefineSprite_4717_5-2BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_19
@@ -1798,14 +1798,14 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 6-3,FrontGFX,5085,1,59,5002,DecoLoopRandomStart (#5002),,-1060.45,-319.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_59
 6-3,FrontGFX,5085,1,61,5002,DecoLoopRandomStart (#5002),,-1003.55,-338.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_61
 6-3,FrontGFX,5085,1,63,5002,DecoLoopRandomStart (#5002),,-1027.45,-307.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_63
-6-3,FrontGFX,5085,1,65,5083,#5083,,-1271.6,-614.95,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_65
-6-3,FrontGFX,5085,1,67,5083,#5083,,-1324.45,-609.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_67
-6-3,FrontGFX,5085,1,69,5083,#5083,,-1385.45,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_69
-6-3,FrontGFX,5085,1,71,5083,#5083,,-1474.4,-612.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_71
-6-3,FrontGFX,5085,1,73,5083,#5083,,-1536.4,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_73
-6-3,FrontGFX,5085,1,75,5083,#5083,,-1564.4,-612.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_75
-6-3,FrontGFX,5085,1,77,5083,#5083,,-1602.4,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_77
-6-3,FrontGFX,5085,1,79,5083,#5083,,-1422.45,-617.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_79
+6-3,FrontGFX,5085,1,65,5083,DecoRandomScaleStart (#5083),,-1271.6,-614.95,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_65
+6-3,FrontGFX,5085,1,67,5083,DecoRandomScaleStart (#5083),,-1324.45,-609.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_67
+6-3,FrontGFX,5085,1,69,5083,DecoRandomScaleStart (#5083),,-1385.45,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_69
+6-3,FrontGFX,5085,1,71,5083,DecoRandomScaleStart (#5083),,-1474.4,-612.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_71
+6-3,FrontGFX,5085,1,73,5083,DecoRandomScaleStart (#5083),,-1536.4,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_73
+6-3,FrontGFX,5085,1,75,5083,DecoRandomScaleStart (#5083),,-1564.4,-612.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_75
+6-3,FrontGFX,5085,1,77,5083,DecoRandomScaleStart (#5083),,-1602.4,-628.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_77
+6-3,FrontGFX,5085,1,79,5083,DecoRandomScaleStart (#5083),,-1422.45,-617.0,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5083_79
 6-3,FrontGFX,5085,1,81,5002,DecoLoopRandomStart (#5002),,-789.45,-505.8,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_81
 6-3,FrontGFX,5085,1,83,5002,DecoLoopRandomStart (#5002),,-708.45,-521.8,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_83
 6-3,FrontGFX,5085,1,85,5002,DecoLoopRandomStart (#5002),,-629.45,-503.8,100.0,100.0,0.0,load,,DefineSprite_5085_6-3FrontGFX/frame_1/PlaceObject2_5002_85
@@ -2130,7 +2130,7 @@ course,layer,layer_sprite,frame,depth,char_id,type,instance,x,y,xscale,yscale,ro
 7-2,FrontGFX,5205,1,17,2331,GoonieCode,,1417.65,840.7,100.0,100.0,0.0,load,_xscale=100,DefineSprite_5205_7-2FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_17
 7-2,FrontGFX,5205,1,19,2331,GoonieCode,,1773.45,722.45,100.0,100.0,0.0,load,_xscale=100,DefineSprite_5205_7-2FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_19
 7-2,FrontGFX,5205,1,21,2331,GoonieCode,,1296.65,365.55,100.0,100.0,0.0,load,_xscale=100,DefineSprite_5205_7-2FrontGFX/frame_1/PlaceObject2_2331_GoonieCode_21
-7-2,Platforms,5209,1,6,5196,#5196,traingles,1211.45,-390.55,100.0,100.0,0.0,load,sound=true,DefineSprite_5209_7-2Platforms/frame_1/PlaceObject2_5196_6
+7-2,Platforms,5209,1,6,5196,TriangleSwitchPlatforms (#5196),traingles,1211.45,-390.55,100.0,100.0,0.0,load,sound=true,DefineSprite_5209_7-2Platforms/frame_1/PlaceObject2_5196_6
 7-3,BackGFX,5217,1,3,1011,CodedSign,,141.95,-10.9,100.0,100.0,0.0,load,"signmessage=You could go either Right ot the Cruising Ship, or Left, to the Floating Mansion in the Sky.",DefineSprite_5217_7-3BackGFX/frame_1/PlaceObject2_1011_CodedSign_3
 7-3,BackGFX,5217,1,13,2363,BulletBillLauncher,,617.45,-646.0,100.0,100.0,0.0,load,frame=White; eat=false; chase=false; onlyright=true; lockedside=true; limit=2; waittime=100; offset=0; addrandomly=false; enemyhurt=false,DefineSprite_5217_7-3BackGFX/frame_1/PlaceObject3_2363_BulletBillLauncher_13
 7-3,BackGFX,5217,1,15,2363,BulletBillLauncher,,617.45,-622.0,100.0,100.0,0.0,load,frame=White; eat=false; chase=false; onlyright=true; lockedside=true; limit=2; waittime=100; offset=50; addrandomly=false; enemyhurt=false,DefineSprite_5217_7-3BackGFX/frame_1/PlaceObject3_2363_BulletBillLauncher_15
@@ -4458,10 +4458,10 @@ C-4,BackGFX,2894,1,134,966,MainDoorClip,,1264.5,-12.3,130.0,130.0,0.0,load,doorp
 C-4,BackGFX,2894,1,143,1011,CodedSign,,114.45,12.25,100.0,100.0,0.0,load,signmessage=Level Designer Room   Jump into a painting to enter and create your very own level!,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_1011_CodedSign_143
 C-4,BackGFX,2894,1,153,2841,StarCoin (#2841),,1098.9,-456.5,100.0,100.0,0.0,load,StarCoinNum=62,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2841_153
 C-4,BackGFX,2894,1,169,966,MainDoorClip,,0.0,114.0,130.0,130.0,0.0,load,doorplace=C-1-7; doortype=2,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_966_MainDoorClip_169
-C-4,BackGFX,2894,1,178,2890,#2890,,147.8,-121.25,100.0,100.0,0.0,load,num=0,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_178
+C-4,BackGFX,2894,1,178,2890,PaintingLevelDesigner (#2890),,147.8,-121.25,100.0,100.0,0.0,load,num=0,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_178
 C-4,BackGFX,2894,1,183,2480,LockableDoor (#2480),,7.0,-10.65,75.1,75.1,0.0,load,doorplace=C-1-7,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2480_183
-C-4,BackGFX,2894,1,191,2890,#2890,,277.8,-121.25,100.0,100.0,0.0,load,num=1,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_191
-C-4,BackGFX,2894,1,196,2890,#2890,,407.8,-121.25,100.0,100.0,0.0,load,num=1,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_196
+C-4,BackGFX,2894,1,191,2890,PaintingLevelDesigner (#2890),,277.8,-121.25,100.0,100.0,0.0,load,num=1,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_191
+C-4,BackGFX,2894,1,196,2890,PaintingLevelDesigner (#2890),,407.8,-121.25,100.0,100.0,0.0,load,num=1,DefineSprite_2894_C-4BackGFX/frame_1/PlaceObject2_2890_196
 C-4-SC1,BackGFX,3265,1,16,1002,ShineSpriteClip,,225.45,-107.05,100.0,100.0,0.0,load,starnum=38,DefineSprite_3265_C-4-SC1BackGFX/frame_1/PlaceObject2_1002_ShineSpriteClip_16
 C-4-SC1,BackGFX,3265,1,24,966,MainDoorClip,,0.0,-15.5,130.0,130.0,0.0,load,doorplace=C-4-SC1-back2; doortype=2,DefineSprite_3265_C-4-SC1BackGFX/frame_1/PlaceObject2_966_MainDoorClip_24
 C-4-SC1,BackGFX,3265,1,33,966,MainDoorClip,,0.0,-278.5,130.0,130.0,0.0,load,doorplace=C-4-SC1-back; doortype=2,DefineSprite_3265_C-4-SC1BackGFX/frame_1/PlaceObject2_966_MainDoorClip_33
@@ -4525,7 +4525,7 @@ C-6,BackGFX,2961,1,53,966,MainDoorClip,,-5.0,-105.1,65.0,65.0,180.0,load,doorpla
 C-6,BackGFX,2961,1,62,966,MainDoorClip,,4.0,-105.1,65.0,65.0,0.0,load,doorplace=fromC-4,DefineSprite_2961_C-6BackGFX/frame_1/PlaceObject2_966_MainDoorClip_62
 C-6,BackGFX,2961,1,71,2282,InvisibleDoor,,-1.6,-95.5,100.0,100.0,0.0,load,doorplace=C-O-1; dooropenarray=7; walk=far; locked=true; keytype=2,DefineSprite_2961_C-6BackGFX/frame_1/PlaceObject2_2282_InvisibleDoor_71
 C-6,BackGFX,2961,3,73,864,TriggerBox (#864),warp1,561.9,-129.0,156.7,1522.5,0.0,load,_visible=false,DefineSprite_2961_C-6BackGFX/frame_3/PlaceObject2_864_73
-C-7,BackGFX,3007,1,6,3003,#3003,,-435.05,-13.45,100.0,100.0,0.0,load,level=3,DefineSprite_3007_C-7BackGFX/frame_1/PlaceObject2_3003_6
+C-7,BackGFX,3007,1,6,3003,PaintingCourse3 (#3003),,-435.05,-13.45,100.0,100.0,0.0,load,level=3,DefineSprite_3007_C-7BackGFX/frame_1/PlaceObject2_3003_6
 C-7,BackGFX,3007,1,28,966,MainDoorClip,,-9.5,-14.15,130.0,130.0,180.0,load,doorplace=C-6-4; locked=true; keytype=2; removelock=true,DefineSprite_3007_C-7BackGFX/frame_1/PlaceObject2_966_MainDoorClip_28
 C-7,BackGFX,3007,1,37,966,MainDoorClip,,10.5,-14.15,130.0,130.0,0.0,load,doorplace=C-6-4; locked=true; keytype=2; removelock=true,DefineSprite_3007_C-7BackGFX/frame_1/PlaceObject2_966_MainDoorClip_37
 C-7,BackGFX,3007,1,46,966,MainDoorClip,,-811.95,7.35,130.0,130.0,0.0,load,doorplace=C-8-1; doortype=4; locked=true; keytype=5; unlockitem=GreenStar; dooropenarray=9,DefineSprite_3007_C-7BackGFX/frame_1/PlaceObject2_966_MainDoorClip_46
@@ -4914,8 +4914,8 @@ M1-2,BackGFX,7043,3,1058,864,TriggerBox (#864),,-1200.0,-150.55,1263.9,2637.4,0.
 M1-2,BackGFX,7043,3,1060,864,TriggerBox (#864),restart2,-1319.85,-49.7,18.9,62.5,0.0,load,_visible=false,DefineSprite_7043_M1-2BackGFX/frame_3/PlaceObject2_864_1060
 M1-2,BackGFX,7043,3,1062,864,TriggerBox (#864),,-786.45,-586.95,453.1,2637.4,0.0,enterFrame load,_visible=false,DefineSprite_7043_M1-2BackGFX/frame_3/PlaceObject2_864_1062
 M1-2,BackGFX,7043,3,1064,864,TriggerBox (#864),restart3,-712.35,-432.0,18.9,62.5,0.0,load,_visible=false,DefineSprite_7043_M1-2BackGFX/frame_3/PlaceObject2_864_1064
-M1-2,FrontGFX,7052,1,1,7045,#7045,,0.05,-14.2,100.0,100.0,0.0,load,ty=3,DefineSprite_7052_M1-2FrontGFX/frame_1/PlaceObject2_7045_1
-M1-2,FrontGFX,7052,1,5,7045,#7045,,0.05,-2.2,100.0,100.0,0.0,load,ty=2,DefineSprite_7052_M1-2FrontGFX/frame_1/PlaceObject2_7045_5
+M1-2,FrontGFX,7052,1,1,7045,ScrollingSandStrip (#7045),,0.05,-14.2,100.0,100.0,0.0,load,ty=3,DefineSprite_7052_M1-2FrontGFX/frame_1/PlaceObject2_7045_1
+M1-2,FrontGFX,7052,1,5,7045,ScrollingSandStrip (#7045),,0.05,-2.2,100.0,100.0,0.0,load,ty=2,DefineSprite_7052_M1-2FrontGFX/frame_1/PlaceObject2_7045_5
 M2-1,BackGFX,7072,1,7,3114,SwitchClip,,705.35,420.3,100.0,100.0,0.0,load,,DefineSprite_7072_M2-1BackGFX/frame_1/PlaceObject3_3114_SwitchClip_7
 M2-1,BackGFX,7072,1,10,3341,GreenCirclePlatform,,882.95,336.9,100.0,100.0,0.0,load,distance=50; speed=4; scale=1; angle=0; dotdistance=15,DefineSprite_7072_M2-1BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_10
 M2-1,BackGFX,7072,1,14,3341,GreenCirclePlatform,,882.95,336.9,100.0,100.0,0.0,load,distance=50; speed=4; scale=1; angle=180; dotdistance=15,DefineSprite_7072_M2-1BackGFX/frame_1/PlaceObject2_3341_GreenCirclePlatform_14
