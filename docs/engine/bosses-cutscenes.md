@@ -241,7 +241,16 @@ Each hit does `HP -= 1`, sets `hurt`, and moves the bomb gfx to frame 2, so each
 - **Difficulty 3 (8-16).**
   - `DefineSprite_5782_8-16BackGFX/frame_2/DoAction.as` clears FLUDD (`CanSwitchFludd=false`, `SaveFludd*=false`,
     `Fluddpow=""`) and sets `Playinglevel=0`.
-  - `frame_3/DoAction.as:31-40` goes to root `Ending` once `endcount > 11` after HP reaches 0.
+  - `frame_3/DoAction.as:31-40` goes to root `Ending` once `endcount > 11` after HP reaches 0, wherever Bowser
+    is at the time.
+  - The same frame moves the five bombs round a circle of radius 450 px (`rot += 0.004` a frame), outside the
+    floor (x ≈ −236..239, measured), so a throw only scores if it carries Bowser past the edge. A spent bomb
+    (`bombgfxN` frame 2) is back on frame 1 about 31 frames later (measured in Ruffle).
+  - Bowser's body hitbox still hurts Mario while Bowser is `tossed` or `hurt`, because the guard
+    `attack == false || (… || attackFrame !== "spin")` is always true.
+  - The Ruffle soft-lock reported by TASVideos is not reproduced by a scripted bot in Ruffle 0.8.0 or in the
+    2023-07-16 and 2024-06-13 nightlies; see `tools/research/ingame-probe/README.md` (bowser-8-16-bot) for the
+    cheats the bot uses and what that leaves open.
 
 ### 3.2 8-12 "robot" boss — `DefineSprite_5689` (clip `5688`) in `DefineSprite_5691_8-12FrontGFX`
 

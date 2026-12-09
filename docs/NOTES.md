@@ -248,8 +248,20 @@ so the per-subsystem byte totals in the README overlap slightly.
   cannon waits on frame 2, and after the switch it reaches frame 3 exactly 132 frames later.
   Lesson: check child clips before calling a state a dead end.
 - Ruffle caveat: TASVideos notes the game cannot be completed in Ruffle (a True Bowser
-  soft-lock), so Ruffle is not a perfect reference for this game
+  soft-lock; not reproduced so far, see "True Bowser in Ruffle" below), so Ruffle is not a perfect reference for this game
   (<https://tasvideos.org/GameResources/Flash/SuperMario63>).
+
+### Session 3: True Bowser in Ruffle
+
+- A reactive bot (`tools/research/ingame-probe/bowser-8-16-bot`) plays the 8-16 fight from HP 3
+  to HP 0 in Ruffle 0.8.0 and in the 2023-07-16 nightly (the day TASVideos wrote its soft-lock
+  note); from HP 1 it reaches `Ending` in 0.8.0 and the 2023-07-16 and 2024-06-13 nightlies.
+  So the soft-lock is not reproduced, but the bot cheats (no damage, no Bowser attacks, places
+  Mario, replaces the key wrappers), which may hide it. Next: drive real key presses.
+- Pitfall: `RemoveCourse()` sets `_root.onEnterFrame = null`. A probe that logs from the root
+  handler goes silent when the game leaves a course; log from a separate clip.
+- `tools/research/avm1-order/run_ruffle.js` now takes `RUFFLE_ALL=1` to print Ruffle's own
+  warnings and page errors as well as `trace()` output.
 
 ## Open questions (global)
 

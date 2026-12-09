@@ -17,10 +17,16 @@ _root.Fluddpow = "";
 _root.CharHP = 8;
 gotoAndStop("Courseframe");
 StartChar("8-16",0,-250,0,-350,100,"Mario","","Fromwhite");
-// Reactive bot. Cheats (documented): Mario's HP is refilled every tick, Mario is placed
+// Reactive bot. Cheats (documented): Mario's HP is refilled every tick, MarioHit is a no-op, Mario is placed
 // 200 px behind Bowser's tail at the start of each attempt, and Bowser's idle timer is held
 // at 0 while he is idle so he never starts a fire/jump attack. Grab, spin, throw, bomb hits,
 // hurt/recover and the defeat hand-off are all the game's own code.
+// Cheat: Mario cannot be hurt or knocked back (a thrown Bowser's body still hurts Mario,
+// because of the always-true hitbox guard; the knockback sends him off the arena).
+_root.MarioHit = function(a, b, c, d, e, f)
+{
+   _root.marioHits++;
+};
 _root.bot = {phase:"wait", t0:0, dir:"", spinfor:0, attempts:0, hits:0};
 _root.keys = {};
 _root.KeyLEFT = function() { return _root.keys.L == true; };
@@ -51,7 +57,39 @@ _root.botstep = function()
       if(B.attack != true && B.air == false && C.attack != true && C.air == false && B.HP > 0)
       {
          var s = B._xscale / 100;
-         C._x = _root.Course.FrontGFX._x + B._x + s * 200;
+         if(b.lo == undefined)
+         {
+            // floor = solid Platforms pixels 4 px below Bowser's feet, scanned out from him
+            var gx = Math.round(B._x);
+            var floorat = function(x)
+            {
+               var pt = {x:x, y:B._y + 4};
+               _root.Course.FrontGFX.localToGlobal(pt);
+               return _root.Course.Platforms.hitTest(pt.x,pt.y,true);
+            };
+            var x = gx;
+            while(x > gx - 1500 && floorat(x - 5))
+            {
+               x -= 5;
+            }
+            b.lo = x + 40;
+            x = gx;
+            while(x < gx + 1500 && floorat(x + 5))
+            {
+               x += 5;
+            }
+            b.hi = x - 40;
+            trace("TEST arena floor x " + (b.lo - 40) + ".." + (b.hi + 40) + " (Bowser at " + gx + ")");
+         }
+         var tx = Math.max(b.lo, Math.min(b.hi, B._x + s * 200));
+         if(Math.abs(tx - B._x) < 110)
+         {
+            B._xscale = - B._xscale;
+            s = - s;
+            tx = Math.max(b.lo, Math.min(b.hi, B._x + s * 200));
+            trace("TEST t=" + t + " (bot turned Bowser round: too close to the edge)");
+         }
+         C._x = _root.Course.FrontGFX._x + tx;
          C._y = _root.Course.FrontGFX._y + B._y;
          C.xspeed = 0;
          C.yspeed = 0;
@@ -119,6 +157,18 @@ _root.botstep = function()
       }
    }
    return undefined;
+};
+// Watcher clip: RemoveCourse() sets _root.onEnterFrame = null, so log the root frame from here.
+_root.createEmptyMovieClip("probewatch",1048000);
+_root.probewatch.n = 0;
+_root.probewatch.onEnterFrame = function()
+{
+   this.n++;
+   if(_root._currentframe != this.lastroot || this.n % 64 == 0)
+   {
+      trace("TEST watch n=" + this.n + " root=" + _root._currentframe + " Bowser HP=" + _root.Course.FrontGFX.Bowser.HP + " CinemaMessage=" + _root.CinemaMessage.substr(0,40));
+      this.lastroot = _root._currentframe;
+   }
 };
 onEnterFrame = function()
 {

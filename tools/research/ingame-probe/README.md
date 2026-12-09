@@ -107,3 +107,46 @@ So a thrown Bowser does hit a bomb in Ruffle (`tossed` -> `hurt`, HP 3 -> 2, the
 Caveat: Bowser picks moves with `random()`, which a script cannot seed, so a fixed key table
 does not replay the same fight twice (a long rerun of r=182 diverged before the grab). The
 reactive bot below was written for that reason.
+
+## bowser-8-16-bot and bowser-8-16-bot-hp1 (reactive bot, three Ruffle builds)
+
+Because Bowser's moves are random, a fixed key table cannot play a whole fight. The bot reads
+positions every tick and picks keys: start behind Bowser's tail, run at him, dive within 80 px,
+then alternate Left/Right while spinning and press Space after 20-79 ticks (random), and repeat.
+`-hp1` is the same bot with Bowser's HP set to 1 at tick 100, to reach the end quickly.
+
+Cheats (so the bot can keep trying; all are in the script header):
+- Mario's HP is refilled every tick, and `_root.MarioHit` is a no-op (no damage, no knockback).
+  Without this a thrown Bowser knocks Mario off the arena: his body hitbox stays live in flight
+  because of the always-true guard (`attack == false || (... || attackFrame !== "spin")`).
+- Bowser's idle timer is held at 0 while he is idle, so he never starts fire/jump attacks.
+- Mario is placed behind the tail at the start of each attempt (kept 40 px inside the floor,
+  found by hit-testing; if there is no room the bot turns Bowser round).
+- `KeyLEFT/RIGHT/DOWN/SPACE` are replaced, so Ruffle's own keyboard handling is not exercised.
+
+Grab, spin, throw, bomb hits, hurt/recover, the bombs' respawn and the defeat hand-off are the
+game's own code. Logging uses a watcher clip, because `RemoveCourse()` sets
+`_root.onEnterFrame = null` (root frame 3), which silently kills a probe's root handler at the
+moment the game leaves the course. (That looked like a freeze at first; it is not.)
+
+Results:
+
+| Ruffle build | full fight from HP 3 | HP 1 -> defeat -> `Ending` |
+|---|---|---|
+| nightly 2023-07-16 (day the TASVideos note was written) | 12 attempts, HP 3->2->1->0 | yes; root frame 23, Peach "Thank You, Mario" |
+| nightly 2024-06-13 (note's last edit) | not run | yes, same |
+| 0.8.0 (2026-11-19) | 9 attempts, HP 3->2->1->0 | yes, same |
+
+Other facts measured along the way:
+- The five bombs circle the arena at radius 450 px (`rot += 0.004` a frame), outside the floor
+  (x about -236..239), so only a throw that carries Bowser past the edge can hit one.
+- A spent bomb (`bombgfxN` frame 2) is back on frame 1 about 31 frames later, so bombs do not run out.
+- After HP 0, `BackGFX` frame 3 counts 12 frames and goes to `Ending` wherever Bowser is.
+
+Conclusion: the soft-lock TASVideos reports
+(<https://tasvideos.org/GameResources/Flash/SuperMario63>, "a softlock that occurs in True
+Bowser", first written 2023-07-16, no details given) is **not reproduced** with this bot in any of
+the three builds. What the cheats hide is where it can still be: real keyboard input through
+Ruffle (the next probe should press keys with Playwright instead of replacing the wrappers),
+Mario being hit or knocked back during the fight, Bowser's fire/jump attacks, or the intro.
+

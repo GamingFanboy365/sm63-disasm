@@ -26,7 +26,10 @@ const server = http.createServer((req, res) => {
   const browser = await chromium.launch();
   const pg = await browser.newPage();
   // Ruffle routes trace() through its log adapter: "%cINFO%c web/src/log_adapter.rs:N%c <msg> <css...>"
-  pg.on('console', m => { const t = m.text(); const k = t.indexOf('log_adapter.rs:'); if (k < 0) return;
+  // RUFFLE_ALL=1 also prints Ruffle's own warnings/errors and page errors (prefixed "RUFFLE ").
+  if (process.env.RUFFLE_ALL) pg.on('pageerror', e => console.log('RUFFLE pageerror ' + e.message));
+  pg.on('console', m => { const t = m.text(); const k = t.indexOf('log_adapter.rs:');
+    if (k < 0) { if (process.env.RUFFLE_ALL) console.log('RUFFLE ' + m.type() + ' ' + t.slice(0, 400)); return; }
     const msg = t.slice(t.indexOf('%c', k) + 2).replace(/ color: whitesmoke;.*$/, '').trim(); console.log(msg); });
   await pg.goto(`http://127.0.0.1:${server.address().port}/`);
   await pg.waitForTimeout(parseFloat(secs) * 1000);
