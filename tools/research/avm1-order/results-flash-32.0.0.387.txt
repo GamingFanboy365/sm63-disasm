@@ -1,0 +1,74 @@
+spr frame1 script (tundefined)
+CMP false=="" -> false
+CMP 0=="" -> false
+CMP Number("") -> NaN
+CMP !"Hover"=="" -> false
+CMP !""=="" -> false
+SETUP done
+t0 @173ms Course.Platforms(created-last,depth0)
+t0 @174ms Course.Char.charClip.frame
+t0 @174ms Course.Char.charClip
+t0 @174ms Course.Char
+t0 @174ms Course
+t0 @174ms spr(timeline-placed)
+t1 @174ms ROOT begin
+t1 ROOT end
+t1 @206ms Course.Platforms(created-last,depth0)
+t1 @206ms Course.Char.charClip.frame
+t1 @206ms Course.Char.charClip
+t1 @206ms Course.Char
+t1 @206ms Course
+t1 @206ms spr(timeline-placed)
+t2 @206ms ROOT begin
+t2 ROOT end
+t2 @236ms Course.Platforms(created-last,depth0)
+t2 @236ms Course.Char.charClip.frame
+t2 @236ms Course.Char.charClip
+t2 @236ms Course.Char
+t2 @236ms Course
+t2 @236ms spr(timeline-placed)
+t3 @236ms ROOT begin
+t3 ROOT recreated charClip.frame
+t3 ROOT end
+t3 @268ms Course.Char.charClip.frame(recreated-t3)
+t3 @268ms Course.Platforms(created-last,depth0)
+t3 @268ms Course.Char.charClip
+t3 @268ms Course.Char
+t3 @268ms Course
+t3 @268ms spr(timeline-placed)
+t4 @268ms ROOT begin
+t4 ROOT end
+t4 @309ms Course.Char.charClip.frame(recreated-t3)
+t4 @309ms Course.Platforms(created-last,depth0)
+t4 @309ms Course.Char.charClip
+t4 @309ms Course.Char
+t4 @309ms Course
+t4 @309ms spr(timeline-placed)
+t5 @309ms ROOT begin
+t5 ROOT before spr.gotoAndStop(2)
+t5 ROOT after spr.gotoAndStop(2)
+t5 ROOT end
+t5 spr frame2 script
+t5 @339ms Course.Char.charClip.frame(recreated-t3)
+t5 @339ms Course.Platforms(created-last,depth0)
+t5 @339ms Course.Char.charClip
+t5 @339ms Course.Char
+t5 @340ms Course
+t5 @340ms spr(timeline-placed)
+t6 @340ms ROOT begin
+t6 ROOT end
+t6 @370ms Course.Char.charClip.frame(recreated-t3)
+t6 @370ms Course.Platforms(created-last,depth0)
+t6 @370ms Course.Char.charClip
+t6 @370ms Course.Char
+t6 @370ms Course
+t6 @370ms spr(timeline-placed)
+t7 @370ms ROOT begin
+t7 ROOT end
+t7 @401ms Course.Char.charClip.frame(recreated-t3)
+t7 @401ms Course.Platforms(created-last,depth0)
+t7 @401ms Course.Char.charClip
+t7 @401ms Course.Char
+t7 @401ms Course
+t7 @401ms spr(timeline-placed)
+DONE

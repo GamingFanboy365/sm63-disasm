@@ -1,0 +1,12 @@
+root frame1
+load a=undefined path=_level0.direct
+obj frame1 a=param path=_level0.direct
+obj frame1 after-default a=param path=_level0.direct
+layer frame1
+load a=undefined path=_level0.layer.inner
+obj frame1 a=param path=_level0.layer.inner
+obj frame1 after-default a=param path=_level0.layer.inner
+first enterFrame a=param path=_level0.layer.inner
+obj frame2 a=param path=_level0.layer.inner
+first enterFrame a=param path=_level0.direct
+obj frame2 a=param path=_level0.direct

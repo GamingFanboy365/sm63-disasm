@@ -58,6 +58,7 @@ NODE_PATH=$(npm root -g) node run_ruffle.js /path/to/ruffle-package /tmp/loadord
 What this means for SM63 is written up in
 [`docs/engine/player.md` §2.3](../../../docs/engine/player.md).
 
-Caveat: Ruffle is an emulator. Its AVM1 ordering follows Flash Player's documented-by-community
-"last created runs first" behaviour, but these results have not been checked in Adobe Flash
-Player itself.
+Checked in Adobe Flash Player 32.0.0.387 (see `../flashplayer/`): both this test and the load-order
+test give the same lines in the same order as Ruffle (`results-flash-32.0.0.387.txt`,
+`results-loadorder-flash-32.0.0.387.txt`). Build the load-order test for Flash Player with
+`FP_LOG=1 python3 -I mkloadorder.py out.swf`, since the release player ignores `trace()`.

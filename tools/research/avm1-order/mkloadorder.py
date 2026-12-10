@@ -37,7 +37,30 @@ def rect(xmax, ymax, nbits=16):
     return bytes(int(bits[i:i + 8], 2) for i in range(0, len(bits), 8))
 
 
+# FP_LOG=1: for Adobe Flash Player's release build, which ignores Trace. Each Trace becomes
+# code that appends "\n" + value to _global.__L, and root frame 1 starts a setInterval that
+# POSTs _global.__L to /log (see ../flashplayer/serve.py and run_flash.sh).
+FP_LOG = os.environ.get("FP_LOG") == "1"
+FP_APPEND = """  StoreRegister 0
+  Pop
+  Push "_global"
+  GetVariable
+  Push "__L"
+  Push "_global"
+  GetVariable
+  Push "__L"
+  GetMember
+  Push "\\x0a"
+  Add2
+  Push r:0
+  Add2
+  SetMember
+"""
+
+
 def asm(text):
+    if FP_LOG:
+        text = text.replace("  Trace\n", FP_APPEND)
     return avm1.assemble(text) + b"\x00"
 
 
@@ -94,7 +117,35 @@ SHOW, END = tag(1), tag(0)
 obj = struct.pack("<HH", 1, 2) + tag(12, FRAME1) + SHOW + tag(12, FRAME2) + SHOW + END
 layer = (struct.pack("<HH", 2, 1) + tag(12, asm('  Push "layer frame1"\n  Trace\n'))
          + place_with_events(1, 1, "inner") + SHOW + END)
-root_f1 = asm('  Stop\n  Push "root frame1"\n  Trace\n')
+FLUSH = """  Push 50
+  DefineFunction "" params=() end=L0fff
+  Push "v", 0, "LoadVars"
+  NewObject
+  DefineLocal
+  Push "v"
+  GetVariable
+  Push "d", "_global"
+  GetVariable
+  Push "__L"
+  GetMember
+  SetMember
+  Push "_global"
+  GetVariable
+  Push "__L", ""
+  SetMember
+  Push "POST", 0, "LoadVars"
+  NewObject
+  Push "/log", 3, "v"
+  GetVariable
+  Push "sendAndLoad"
+  CallMethod
+  Pop
+L0fff:
+  Push 2, "setInterval"
+  CallFunction
+  Pop
+""" if FP_LOG else ""
+root_f1 = asm(FLUSH + '  Stop\n  Push "root frame1"\n  Trace\n')
 body = (tag(69, b"\x00\x00\x00\x00") + tag(9, b"\xff\xff\xff") + tag(39, obj) + tag(39, layer)
         + tag(12, root_f1) + place_with_events(1, 1, "direct")
         + tag(26, bytes([0x22]) + struct.pack("<HH", 2, 2) + b"layer\0")

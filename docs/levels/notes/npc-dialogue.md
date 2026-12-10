@@ -462,7 +462,9 @@ follows him up the Sling Star.
    Toad, Ruffle runs none of the engine's remaining lines, so `playpause` and `Char.attack` stay
    `false` and Mario can move (`tools/research/ingame-probe/README.md`, toad-8-6). Ruffle stops a
    handler whose own clip was removed, but keeps running one that belongs to another clip; the
-   ad-hoc test cited below was of the second kind. Adobe Flash Player's behaviour is unknown.
+   ad-hoc test cited below was of the second kind. **Adobe Flash Player 32.0.0.387 behaves the
+   same:** the same probe run there (`tools/research/flashplayer/`) shows no writes after `M9F`, and
+   Mario walks off (x 860 → 1445). So there is no soft-lock in either player.
    Original analysis: `M9F` clears `playpause`/`Char.attack`, then removes the Toad
    (`5448/f1/d323:144-159`). The hook is called from the engine's phase-start block (`T:142-145`).
    After it returns, the same block runs `Char.attack = true`, `attackFrame = "Talk"`, zero speed and
@@ -523,7 +525,8 @@ follows him up the Sling Star.
    (`T:1-59`, `if(… == undefined)`) only work as intended if the placement's `onClipEvent(load)` runs
    before the sprite's frame-1 script. Confirm with the AVM1 harness, using a placed clip with a
    clip action.
-2. Confirm item 1 of §4 (8-6 soft-lock) in Adobe Flash Player (Ruffle: no soft-lock, see §4).
+2. *(Resolved)* Item 1 of §4 (8-6 soft-lock) in Adobe Flash Player: no soft-lock there either
+   (Flash Player 32.0.0.387, `tools/research/flashplayer/README.md`).
 3. Are Toads parked at `_y = 400/500/2000` always off-screen and out of reach? (BackGFX floor levels
    are around −30…+150 in these rooms.)
 4. 5-1 stars 3–5: does jumping from frame 3 straight to frame 5–7 really build depths 1265/1276

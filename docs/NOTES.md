@@ -290,12 +290,23 @@ so the per-subsystem byte totals in the README overlap slightly.
 - `Fluddpow` is only ever `""`, `H`, `R` or `T`, so the `"S"` nozzle branch is dead. A
   duplicated `5-5FarBackground` line leaves 5-6 without a far background.
 
+- Adobe Flash Player now runs here: the user's Flash Player 32.0.0.387 Linux NPAPI plugin inside
+  Firefox 78.15.0esr under Xvfb (`tools/research/flashplayer/`). Pitfalls: the plugin shows
+  Adobe's end-of-life block for content after 12 Jan 2021 and the `mms.cfg` allow list did not
+  lift it, so Firefox runs under libfaketime set to 2020; Firefox 78 needs an enterprise policy
+  to skip click-to-play and its sandboxes off; the release player ignores `trace()`, so probes
+  POST their lines to a local server. A Windows Flash Player 11.3 file the user also sent is
+  the browser-plugin installer (`FlashUtil.exe`), not a standalone player, so it wasn't used.
+- First Flash Player results: load order, handler order, `""` comparisons, `removeMovieClip()`
+  inside `_root`-owned handlers and the 8-6 Toad probe all match Ruffle exactly. The 8-6 Toad
+  does not soft-lock in Flash Player either.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
 - *(Done)* Byte-matching rebuild: FFDec's P-code can't, so `tools/avm1.py` does;
   `tools/verify.sh` rebuilds the identical SWF.
-- Re-check the Ruffle-measured handler order in Adobe Flash Player, if one becomes
-  available (e.g. a Flash Player projector).
+- *(Done)* Re-check the Ruffle-measured handler and load order in Adobe Flash Player: same in
+  Flash Player 32.0.0.387 (`tools/research/flashplayer/`).
 - *(Mostly done)* Unnamed scripted sprites are mapped to their owners in `data/sprite_names.csv`
   and `data/sprite_graph.csv`; about 288 stubs and child clips still have no proposed name.

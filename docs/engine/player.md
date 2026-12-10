@@ -110,8 +110,8 @@ which runs SM63's clip tree in Ruffle 0.8.0. In each frame:
 So the effective per-frame order is: **state child handlers → `Char` handler (FLUDD sound loop) →
 engine (steps A–Y above)**. Velocity that a state handler adds is therefore affected by the
 engine's friction and gravity *in the same frame*, before the sub-step integration (step R).
-*Caveat: this is Ruffle's behaviour, which follows Flash Player's "last created runs first" rule
-as described in community sources. It has not been re-measured in Adobe Flash Player.*
+*Measured in Ruffle and re-measured in Adobe Flash Player 32.0.0.387: the order test gives the
+same output line for line in both (`tools/research/avm1-order/results-flash-32.0.0.387.txt`).*
 
 ## 3. State variables
 
