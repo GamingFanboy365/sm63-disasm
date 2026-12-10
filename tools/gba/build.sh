@@ -14,7 +14,7 @@ mkdir -p "$OUT"
 CC=arm-none-eabi-gcc
 FLAGS="-mcpu=arm7tdmi -mthumb -mthumb-interwork -O2 -ffreestanding -fno-builtin -nostdlib -Wall -Wextra"
 $CC $FLAGS -T "$ROOT/gba/gba.ld" -Wl,--gc-sections -Wl,-Map,"$OUT/program.map" \
-    "$ROOT/gba/crt0.S" "$ROOT/gba/main.c" -lgcc -o "$OUT/program.elf"
+    "$ROOT/gba/crt0.S" "$ROOT/gba/main.c" "$ROOT/gba/scenery.c" -lgcc -o "$OUT/program.elf"
 arm-none-eabi-objcopy -O binary "$OUT/program.elf" "$OUT/program.bin"
 arm-none-eabi-size "$OUT/program.elf"
 python3 -I "$ROOT/tools/gba/mkcourse.py" "$SWF" "$JAR" "$COURSE" "$OUT/work-$COURSE" "$OUT/$COURSE.bin"

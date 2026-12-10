@@ -188,39 +188,24 @@ savings and most of the layer budget.
 
 ## Test build
 
-The first GBA program, [`gba/`](../../gba/README.md), shows one course's scenery at scale 1/2
-with real palettes, scrolled with the D-pad. [`tools/gba/mkcourse.py`](../../tools/gba/mkcourse.py)
-converts a course:
+The first GBA program, [`gba/`](../../gba/README.md), shows one course's scenery with real
+palettes, scrolled with the D-pad. The scale was then settled: **full size** (the owner's
+choice, so Mario matches the level as in Flash; [port spec §9](README.md#9-open-design-decisions)).
 
-- colours reduced to 128, then packed into the 16 background palettes of 15 colours, each
-  tile in the bank that already holds most of its colours;
-- tiles de-duplicated with flips into two pools: BackGFX and FrontGFX share 1024 tiles, the
-  parallax and far layers share 512;
-- if the second pool overflows, FarBackground is dropped and its main colour becomes the
-  backdrop.
-
-Results so far, all tiles loaded at once (no tile streaming yet):
-
-| Course | Pool A (≤1024) | Pool B (≤512) | Fits |
-|---|---|---|---|
-| 1-1 | 903 | 251 (FarBackground dropped) | yes |
-| M1-1 | 901 | 346 (all four layers) | yes |
-| 2-1 | 1567 | — | no |
-| 5-1 | — | 1392 after dropping FarBackground | no |
-| 9-04 | 2243 | — | no |
-| C-1 | 2077 | — | no |
-
-Colour reduction merges near-identical tiles, so these counts are below the art probe's (9-04:
-2,243 against 6,659 unique tiles at 1/2). 1-1 moves 175,757 pixels to a nearby colour, and
-some smooth gradients show visible seams where neighbouring tiles landed in different palette
-banks; a better bank packer should reduce that.
-
-In mGBA the program's screen matches the converter's own preview pixel for pixel after long
-scrolls in every direction ([gba/README.md](../../gba/README.md#tests-run)).
+- [`tools/gba/mkcourse.py`](../../tools/gba/mkcourse.py) clusters tiles into the 16 background
+  palettes by colour (weighted k-means per palette, tiles moved to their best palette over a
+  few rounds). The first, simpler packer turned 1-1's blue sky grey at full size; this one
+  keeps a mean error of 3.7 on a 0–255 scale.
+- Tiles stream through a VRAM cache, so what has to fit is the most tiles in view at once, not
+  the whole course. 1-1 at full size: foreground 2,394 tiles, at most 367 in view (640 slots);
+  background layers 1,175, at most 763 in view (768 slots), with the fixed far sky included.
+- In mGBA the program's screen matches the converter's own preview pixel for pixel over a
+  2,320-frame scroll in every direction ([gba/README.md](../../gba/README.md#tests-run)).
+- Earlier, at scale 1/2 with no tile streaming, 1-1 and M1-1 fit whole, and 2-1, 5-1, 9-04 and
+  C-1 didn't.
 
 ## Next
 
-- Tile streaming, for the courses whose tiles don't all fit at once.
-- Better palette-bank packing, to remove gradient seams.
+- Measure every course at full size with the new packer (tiles in view against the slots).
 - Run the same measurement on the enemies' animation frames, and on Mario's at 1/2.
 - Compare FFDec's renders with Flash Player screenshots for colour and edge accuracy.

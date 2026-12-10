@@ -193,16 +193,15 @@ Goomba pipes.
    second. Options: run logic every other refresh (29.9 Hz, 7 % slower than the original), or
    drive logic from a hardware timer at 32 Hz and draw at the refresh rate (exact speed; frames
    don't line up evenly with refreshes). The second keeps the reference logs valid unchanged.
-2. **Screen.** The stage is 450 × 300, the same 3:2 shape as the GBA's 240 × 160, so the whole
-   view fits at one scale factor of 0.533 (8/15) with nothing cropped. Options: draw the full view
-   at that scale (art shrinks to about half), show a 240 × 160 window at full scale (just over
-   half the width and height visible; enemy AI wakes by distance from the camera in game pixels,
-   so it is unaffected), or something in between. This decides how all art is converted.
-   Measured ([art.md](art.md#all-courses)):
-   - **Exactly 1/2** (480 × 320 game pixels on screen, 7% more than the original shows) needs
-     the fewest tiles in 125 of 130 courses, and every course stays within 1024 tiles per screen.
-   - **8/15** is worse than full size, because repeating textures fall off the 8-pixel grid.
-   - Readability at 1/2 still needs a test build.
+2. **Screen: decided, full size.** The owner chose the original scale: Mario and the level at
+   1 game pixel = 1 GBA pixel, so Mario lines up with platforms exactly as in Flash, and the
+   screen shows a 240 × 160 window of the level (just over half the width and height the
+   original shows; enemy AI wakes by distance from the camera in game pixels, so it is
+   unaffected). The alternatives measured first ([art.md](art.md#all-courses)): 1/2 needs the
+   fewest tiles; 8/15 (the whole original view) needs the most, because repeating textures fall
+   off the 8-pixel grid. Full size needs tile streaming, which the
+   [test build](../../gba/README.md) does: 1-1 keeps at most 367 + 763 of its 2,394 + 1,175
+   tiles in VRAM at once.
 3. **Art.** Bitmaps need cutting into 8 × 8 tiles with 16- or 256-colour palettes. Rotated and
    scaled sprites (Mario tilts on slopes, ±30°) need affine sprites or pre-rotated frames.
    Prototype measurements are in [art.md](art.md):

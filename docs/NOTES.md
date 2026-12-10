@@ -379,3 +379,15 @@ so the per-subsystem byte totals in the README overlap slightly.
 - Result: every emulator screenshot equals the converter's preview at the camera of the
   previous frame, including a 3,000-frame scroll. Courses whose tiles don't all fit need tile
   streaming, which is next.
+
+## Session: full-size scenery and tile streaming
+
+- The owner chose full size over 1/2: Mario should be his original size and the level should
+  match him. So the converter takes a scale (default 1), map entries widened to 32 bits, and
+  `gba/scenery.c` streams tiles through reference-counted VRAM slots.
+- The first palette packer (fill banks greedily, fall back to the nearest bank) was fine at 1/2
+  but turned 1-1's sky grey at full size. Replaced with tile clustering and per-bank k-means.
+- Better colours made the far sky's tiles more varied, so the background pool's slots were
+  moved: 640 for the foreground (1-1 needs 367 in view) and 768 for the background (763).
+  Tight; a course that needs more falls back to dropping its far background.
+- Start-up now takes about 14 frames: crt0 zeroes 133 KB of EWRAM tables with ROM code.
