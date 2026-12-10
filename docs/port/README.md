@@ -23,7 +23,7 @@ which decisions are still open. The detailed rules stay in the engine notes
 | | GBA | SM63 |
 |---|---|---|
 | CPU | ARM7TDMI, 16.78 MHz, no floating-point unit | AS2 numbers are IEEE doubles |
-| Screen | 240 × 160 | stage 550 × 400 |
+| Screen | 240 × 160 (3:2) | stage 450 × 300 (3:2; SWF header 9000 × 6000 twips) |
 | Refresh / logic rate | about 59.73 Hz (280 896 cycles per frame) | 32 frames per second |
 | Video memory | 96 KB | — |
 
@@ -115,10 +115,24 @@ Tuning constants (`src/as/frame_3/DoAction_2.as:403-426`): `gravity` 1, `walkspe
   `BPlatforms` (one-way platforms' own logic), `Water`, `Lava`, `Ice`, `Puddle`, `Edge` (pit
   trigger), `CamEdge` (camera bounds), `Enemyhurt` (explosion and shell hit boxes)
   ([player.md §5](../engine/player.md#5-collision), [input-flow-audio.md §8](../engine/input-flow-audio.md#8-open-questions)).
-- **For the port** these shapes need converting at build time into something a GBA can test
-  quickly, e.g. 1-bit masks per layer, or tiles with per-tile masks. Edges must land on the same
-  pixels as Flash's shape test, or slopes and walls will feel different. This is the riskiest
-  conversion; test it against probe logs on slopes.
+- **Flash tests the drawn image, not the exact shape.** Measured in Flash Player 32
+  ([`hittest-edge`](../../tools/research/ingame-probe/README.md#hittest-edge-how-flash-player-tests-shapes)):
+  - `hitTest(x, y, true)` answers from the shape as it was last **drawn on screen**, at screen
+    resolution. At the native 450 × 300 size the edge moves in whole-pixel steps; at 2× size in
+    half-pixel steps. The quality setting (`_quality`) shifts where the step falls by up to 1 px.
+  - Moving a layer does not change hit tests until the next frame is drawn: a test in the same
+    script still sees the old position.
+  - So the original's collision depended on the player's window size. Mario even rests at a
+    different height (192.65 at 450 × 300, 193.75 at 900 × 600). Ruffle tests the exact vector
+    shape (193.75 at any size), so it matches no real Flash window exactly.
+  - In a scripted 1-1 run at native size, Flash and Ruffle split after about 115 frames: in Flash
+    Mario is stopped by a small ledge that Ruffle lets him step over
+    ([`refruns`](../../tools/research/refruns/README.md)).
+- **For the port** this is good news: the original's collision really is a 1-pixel mask, which is
+  what a GBA can test quickly (1-bit masks per layer, or tiles with per-tile masks). Rasterise the
+  shapes at native 450 × 300 scale, the way Flash draws them at `MEDIUM` quality (the quality the
+  game sets), and test against the layer positions of the previous drawn frame. Check slopes and
+  ledges against the Flash reference runs.
 - **Objects** come from the course manifests ([`docs/levels/`](../levels), [`data/level_objects.csv`](../../data)):
   type, position, per-placement parameters and dialogue for all 5 271 scripted placements.
 - **Art and sound**: [`data/sprite_assets.csv`](../../data), [`data/bitmap_users.csv`](../../data), [`data/sounds.csv`](../../data),
@@ -130,11 +144,19 @@ Tuning constants (`src/as/frame_3/DoAction_2.as:403-426`): `gravity` 1, `walkspe
 The probes in [`tools/research/ingame-probe/`](../../tools/research/ingame-probe) already log the original's state frame by frame
 from scripted input. The plan:
 
-1. Turn the most useful probes into **reference runs**: fixed key sequences with per-frame logs of
-   position (relative to `Platforms`), speeds, state and combo counter. `physics-lab` is the first.
-2. Give the port a debug build that reads the same key sequence and prints the same log format.
-3. Diff the two. With doubles and twip truncation (§4) the player's logs should match exactly;
-   any difference points at a rule the port got wrong.
+Reference runs are in place ([`tools/research/refruns/`](../../tools/research/refruns/README.md)):
+
+1. `detbuild.py` builds a **deterministic test copy** of your SWF: all 815 `random(n)` calls and
+   `Math.random` draw from one seeded generator, so the same keys always give the same run.
+   Two Flash Player runs of the 1-1 reference are identical line for line, and so are two Ruffle
+   runs.
+2. `mkref.py` turns a spec (course, character, seed, run-length key script) into a probe that logs
+   Mario every frame and a world hash (every clip in the course layers) every 8 frames.
+3. `compare.py` diffs two logs and reports the first difference. Logs are recorded in Flash Player
+   at the native 450 × 300 size, because collision depends on window size (§6).
+4. Give the port a debug build that reads the same spec, uses the same generator
+   (`seed = seed * 16807 mod 2147483647`) and prints the same log format; then diff against the
+   committed Flash logs.
 
 ## 8. Original bugs: keep or fix
 
@@ -171,10 +193,11 @@ Goomba pipes.
    second. Options: run logic every other refresh (29.9 Hz, 7 % slower than the original), or
    drive logic from a hardware timer at 32 Hz and draw at the refresh rate (exact speed; frames
    don't line up evenly with refreshes). The second keeps the reference logs valid unchanged.
-2. **Screen.** 550 × 400 down to 240 × 160 is a factor of about 2.3 by 2.5. Options: show the
-   original area at reduced scale, show a 240 × 160 window at full scale (much less visible, and
-   enemy AI depends on camera distance), or something in between. This decides how all art is
-   converted.
+2. **Screen.** The stage is 450 × 300, the same 3:2 shape as the GBA's 240 × 160, so the whole
+   view fits at one scale factor of 0.533 (8/15) with nothing cropped. Options: draw the full view
+   at that scale (art shrinks to about half), show a 240 × 160 window at full scale (just over
+   half the width and height visible; enemy AI wakes by distance from the camera in game pixels,
+   so it is unaffected), or something in between. This decides how all art is converted.
 3. **Art.** Bitmaps need cutting into 8 × 8 tiles with 16- or 256-colour palettes. Rotated and
    scaled sprites (Mario tilts on slopes, ±30°) need affine sprites or pre-rotated frames.
 4. **Sound.** 182 sounds, about 38 minutes ([`data/sounds.csv`](../../data)). The music won't fit at

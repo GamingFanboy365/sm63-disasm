@@ -1,0 +1,138 @@
+# hittest-edge, Flash Player 32.0.0.387 (LNX), 1-1, tick 40
+## embed 450x300, quality MEDIUM (set by the game)
+EDGE char local x=0 y=192.65 Platforms at -32.1,-125.65 scale 100 stage 100
+EDGE move dy=0 same-frame edge=215.5
+EDGE      dy=0 next-frame edge=215.5
+EDGE move dy=0.300000000000011 same-frame edge=215.5
+EDGE      dy=0.300000000000011 next-frame edge=215.5
+EDGE move dy=0.600000000000009 same-frame edge=215.5
+EDGE      dy=0.600000000000009 next-frame edge=215.5
+EDGE move dy=0.900000000000006 same-frame edge=215.5
+EDGE      dy=0.900000000000006 next-frame edge=215.5
+EDGE move dy=1.2 same-frame edge=215.5
+EDGE      dy=1.2 next-frame edge=216.55
+EDGE move dy=1.5 same-frame edge=216.55
+EDGE      dy=1.5 next-frame edge=216.55
+EDGE move dy=1.80000000000001 same-frame edge=216.55
+EDGE      dy=1.80000000000001 next-frame edge=216.55
+EDGE move dy=2.10000000000001 same-frame edge=216.55
+EDGE      dy=2.10000000000001 next-frame edge=217.5
+EDGE move dy=2.40000000000001 same-frame edge=217.5
+EDGE      dy=2.40000000000001 next-frame edge=217.5
+EDGE move dy=2.7 same-frame edge=217.5
+EDGE      dy=2.7 next-frame edge=217.5
+EDGE move dy=3 same-frame edge=217.5
+EDGE      dy=3 next-frame edge=218.55
+EDGE move dy=3.30000000000001 same-frame edge=218.55
+EDGE      dy=3.30000000000001 next-frame edge=218.55
+EDGE done
+## embed 900x600, quality MEDIUM (set by the game)
+EDGE char local x=0 y=193.75 Platforms at -32.1,-126.45 scale 100 stage 100
+EDGE move dy=0 same-frame edge=214.75
+EDGE      dy=0 next-frame edge=214.75
+EDGE move dy=0.299999999999997 same-frame edge=214.75
+EDGE      dy=0.299999999999997 next-frame edge=214.75
+EDGE move dy=0.600000000000009 same-frame edge=214.75
+EDGE      dy=0.600000000000009 next-frame edge=215.3
+EDGE move dy=0.900000000000006 same-frame edge=215.3
+EDGE      dy=0.900000000000006 next-frame edge=215.75
+EDGE move dy=1.2 same-frame edge=215.75
+EDGE      dy=1.2 next-frame edge=215.75
+EDGE move dy=1.5 same-frame edge=215.75
+EDGE      dy=1.5 next-frame edge=216.3
+EDGE move dy=1.8 same-frame edge=216.3
+EDGE      dy=1.8 next-frame edge=216.3
+EDGE move dy=2.10000000000001 same-frame edge=216.3
+EDGE      dy=2.10000000000001 next-frame edge=216.75
+EDGE move dy=2.40000000000001 same-frame edge=216.75
+EDGE      dy=2.40000000000001 next-frame edge=217.3
+EDGE move dy=2.7 same-frame edge=217.3
+EDGE      dy=2.7 next-frame edge=217.3
+EDGE move dy=3 same-frame edge=217.3
+EDGE      dy=3 next-frame edge=217.75
+EDGE move dy=3.3 same-frame edge=217.75
+EDGE      dy=3.3 next-frame edge=217.75
+EDGE done
+## embed 450x300, quality LOW
+EDGE quality LOW
+EDGE char local x=0 y=192.65 Platforms at -32.1,-125.65 scale 100 stage 100
+EDGE move dy=0 same-frame edge=214.55
+EDGE      dy=0 next-frame edge=214.55
+EDGE move dy=0.300000000000011 same-frame edge=214.55
+EDGE      dy=0.300000000000011 next-frame edge=215.5
+EDGE move dy=0.600000000000009 same-frame edge=215.5
+EDGE      dy=0.600000000000009 next-frame edge=215.5
+EDGE move dy=0.900000000000006 same-frame edge=215.5
+EDGE      dy=0.900000000000006 next-frame edge=215.5
+EDGE move dy=1.2 same-frame edge=215.5
+EDGE      dy=1.2 next-frame edge=216.55
+EDGE move dy=1.5 same-frame edge=216.55
+EDGE      dy=1.5 next-frame edge=216.55
+EDGE move dy=1.80000000000001 same-frame edge=216.55
+EDGE      dy=1.80000000000001 next-frame edge=216.55
+EDGE move dy=2.10000000000001 same-frame edge=216.55
+EDGE      dy=2.10000000000001 next-frame edge=216.55
+EDGE move dy=2.40000000000001 same-frame edge=216.55
+EDGE      dy=2.40000000000001 next-frame edge=217.5
+EDGE move dy=2.7 same-frame edge=217.5
+EDGE      dy=2.7 next-frame edge=217.5
+EDGE move dy=3 same-frame edge=217.5
+EDGE      dy=3 next-frame edge=217.5
+EDGE move dy=3.30000000000001 same-frame edge=217.5
+EDGE      dy=3.30000000000001 next-frame edge=218.55
+EDGE done
+## embed 450x300, quality BEST
+EDGE quality BEST
+EDGE char local x=0 y=192.65 Platforms at -32.1,-125.65 scale 100 stage 100
+EDGE move dy=0 same-frame edge=215.5
+EDGE      dy=0 next-frame edge=215.5
+EDGE move dy=0.300000000000011 same-frame edge=215.5
+EDGE      dy=0.300000000000011 next-frame edge=215.5
+EDGE move dy=0.600000000000009 same-frame edge=215.5
+EDGE      dy=0.600000000000009 next-frame edge=216.55
+EDGE move dy=0.900000000000006 same-frame edge=216.55
+EDGE      dy=0.900000000000006 next-frame edge=216.55
+EDGE move dy=1.2 same-frame edge=216.55
+EDGE      dy=1.2 next-frame edge=216.55
+EDGE move dy=1.5 same-frame edge=216.55
+EDGE      dy=1.5 next-frame edge=216.55
+EDGE move dy=1.80000000000001 same-frame edge=216.55
+EDGE      dy=1.80000000000001 next-frame edge=217.5
+EDGE move dy=2.10000000000001 same-frame edge=217.5
+EDGE      dy=2.10000000000001 next-frame edge=217.5
+EDGE move dy=2.40000000000001 same-frame edge=217.5
+EDGE      dy=2.40000000000001 next-frame edge=217.5
+EDGE move dy=2.7 same-frame edge=217.5
+EDGE      dy=2.7 next-frame edge=218.55
+EDGE move dy=3 same-frame edge=218.55
+EDGE      dy=3 next-frame edge=218.55
+EDGE move dy=3.30000000000001 same-frame edge=218.55
+EDGE      dy=3.30000000000001 next-frame edge=218.55
+EDGE done
+## embed 550x400 (the harness default before this probe), dppx 1.0 and 2.0
+### dppx 1.0
+EDGE      dy=0 next-frame edge=214
+EDGE      dy=0.299999999999997 next-frame edge=214
+EDGE      dy=0.599999999999994 next-frame edge=214.8
+EDGE      dy=0.899999999999991 next-frame edge=214.8
+EDGE      dy=1.2 next-frame edge=215.6
+EDGE      dy=1.5 next-frame edge=215.6
+EDGE      dy=1.8 next-frame edge=215.6
+EDGE      dy=2.09999999999999 next-frame edge=216.45
+EDGE      dy=2.39999999999999 next-frame edge=216.45
+EDGE      dy=2.7 next-frame edge=216.45
+EDGE      dy=3 next-frame edge=217.25
+EDGE      dy=3.3 next-frame edge=217.25
+### dppx 2.0
+EDGE      dy=0 next-frame edge=214.6
+EDGE      dy=0.299999999999997 next-frame edge=215
+EDGE      dy=0.600000000000009 next-frame edge=215.4
+EDGE      dy=0.900000000000006 next-frame edge=215.4
+EDGE      dy=1.2 next-frame edge=215.8
+EDGE      dy=1.5 next-frame edge=216.25
+EDGE      dy=1.8 next-frame edge=216.65
+EDGE      dy=2.10000000000001 next-frame edge=216.65
+EDGE      dy=2.40000000000001 next-frame edge=217.05
+EDGE      dy=2.7 next-frame edge=217.45
+EDGE      dy=3 next-frame edge=217.45
+EDGE      dy=3.3 next-frame edge=217.85

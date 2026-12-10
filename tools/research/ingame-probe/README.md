@@ -306,3 +306,38 @@ Findings:
   runs once per frame.
 - Positions are in twips: moved distances are multiples of 0.05 px. Flash Player and Ruffle round
   some positions differently by 0.05 px, which is the whole of their disagreement here.
+
+## hittest-edge: how Flash Player tests shapes
+
+`hittest-edge/` starts 1-1 and, at tick 40, scans down a column beside Mario one twip
+(1/20 px) at a time. It reports where `Platforms.hitTest(x, y, true)` first answers true.
+It then moves the `Platforms` layer down 0.3 px at a time. After each move it scans twice:
+once in the same script and once on the next frame. Results:
+[`results-flash-32.0.0.387.txt`](hittest-edge/results-flash-32.0.0.387.txt) and
+[`results-ruffle-0.8.0.txt`](hittest-edge/results-ruffle-0.8.0.txt).
+
+| | Flash Player 32 | Ruffle 0.8.0 |
+|---|---|---|
+| Edge after a move in the same script | unchanged: the old position | moves with the layer |
+| Edge after a move, next frame | moves in steps of one screen pixel | moves smoothly with the layer |
+| Steps at 450 × 300 (native) | about 1 px (215.5, 216.55, 217.5, 218.55) | none |
+| Steps at 900 × 600 | about 0.5 px | none |
+| Steps at 550 × 400 (1.22×), pixel ratio 1 / 2 | about 0.82 px / 0.41 px | none |
+| `_quality` LOW / MEDIUM / BEST at 450 × 300 | same 1 px grid; the step falls up to 1 px earlier or later | none |
+| Mario's resting y on the 1-1 start ground | 192.65 (450 × 300), 193.75 (900 × 600) | 193.75 |
+
+So in Flash Player, a shape hit test answers from the shape as last **drawn on screen**. It
+works at screen resolution and is only updated when a frame is drawn. The original game's
+collision therefore depended on how big the window was, and Ruffle (exact vector test)
+matches no single Flash window. Forum reports describe the same "only after the next frame"
+behaviour for `shapeFlag` tests
+([FlashKit](https://board.flashkit.com/board/showthread.php?p=3703942),
+[Kirupa](https://forum.kirupa.com/t/hittestpoint-and-frame-rendering/311285)); no Adobe
+documentation of the rule was found.
+
+The game sets `_quality` to `MEDIUM` itself during these runs (the probe asked for `HIGH`
+backgrounds and turned Auto Quality off). The stage is 450 × 300 (SWF header 9000 × 6000
+twips). `run_flash.sh` used to embed it at 550 × 400; it now defaults to the native size
+(`FP_SIZE`).
+
+What this means for the port: [port spec §6](../../../docs/port/README.md#6-collision-and-course-data).

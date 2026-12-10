@@ -316,6 +316,26 @@ so the per-subsystem byte totals in the README overlap slightly.
   (`tools/research/avm1-order/twips/`).
 - Started the GBA port spec: `docs/port/README.md`.
 
+### Session 3: reference runs and Flash's shape hit test
+
+- **Correction:** the stage is **450 × 300** (SWF header 9000 × 6000 twips), not 550 × 400 as the
+  port spec said. That is the GBA's 3:2 shape, so the view scales by one factor (8/15).
+- Deterministic test builds (`tools/research/refruns/detbuild.py`): all 815 `RandomNumber` opcodes
+  and `Math.random` go through one seeded generator. Pitfall: `Math.random` is write-protected, and
+  a plain assignment is silently ignored until `ASSetPropFlags(Math, "random", 0, 7)`. Before that
+  fix, two Ruffle runs differed (1-1 Goonie platforms).
+- With the fix, a 432-tick 1-1 run is identical across repeats in Flash Player 32 and in Ruffle.
+  Flash and Ruffle differ from tick 0 (Mario rests 1.1 px apart) and split at about tick 115,
+  when Flash's Mario stops at a small ledge that Ruffle's steps over.
+- Measured cause (`hittest-edge` probe): Flash Player answers `hitTest(x, y, true)` from the
+  last drawn image at screen resolution. Same-script moves are invisible to it until the next
+  frame is drawn, and the edge moves in screen-pixel steps (1 px at 450 × 300, 0.5 px at 2×,
+  0.82 px at the old 550 × 400 embed). `_quality` shifts the step by up to 1 px. Ruffle uses exact
+  vector geometry. So the original's collision depended on window size. Reference logs are
+  recorded in Flash at the native size; `run_flash.sh` now defaults to 450 × 300.
+- Port consequence: collision as 1 px masks at native scale, tested against the previous drawn
+  frame's layer positions (port spec §6).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.

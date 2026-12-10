@@ -1,0 +1,27 @@
+# hittest-edge, Ruffle 0.8.0 (any size: exact vector test)
+EDGE char local x=0 y=193.75 Platforms at -32.05,-126.45 scale 100 stage 100
+EDGE move dy=0 same-frame edge=215.35
+EDGE      dy=0 next-frame edge=215.35
+EDGE move dy=0.299999999999997 same-frame edge=215.65
+EDGE      dy=0.299999999999997 next-frame edge=215.65
+EDGE move dy=0.600000000000009 same-frame edge=215.95
+EDGE      dy=0.600000000000009 next-frame edge=215.95
+EDGE move dy=0.900000000000006 same-frame edge=216.25
+EDGE      dy=0.900000000000006 next-frame edge=216.25
+EDGE move dy=1.2 same-frame edge=216.55
+EDGE      dy=1.2 next-frame edge=216.55
+EDGE move dy=1.5 same-frame edge=216.85
+EDGE      dy=1.5 next-frame edge=216.85
+EDGE move dy=1.8 same-frame edge=217.15
+EDGE      dy=1.8 next-frame edge=217.15
+EDGE move dy=2.10000000000001 same-frame edge=217.45
+EDGE      dy=2.10000000000001 next-frame edge=217.45
+EDGE move dy=2.40000000000001 same-frame edge=217.75
+EDGE      dy=2.40000000000001 next-frame edge=217.75
+EDGE move dy=2.7 same-frame edge=218.05
+EDGE      dy=2.7 next-frame edge=218.05
+EDGE move dy=3 same-frame edge=218.35
+EDGE      dy=3 next-frame edge=218.35
+EDGE move dy=3.3 same-frame edge=218.65
+EDGE      dy=3.3 next-frame edge=218.65
+EDGE done

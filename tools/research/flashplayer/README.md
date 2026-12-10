@@ -53,6 +53,17 @@ FP_PLUGIN=/path/to/fp32 FF_DIR=/path/to/firefox ./run_flash.sh /tmp/toad_fp.swf 
 The game runs at its real speed (32 fps) here, so a probe needs about as many seconds as its
 tick count divided by 32, plus a few seconds for loading.
 
+## Window size matters
+
+Flash Player answers shape hit tests (`hitTest(x, y, true)`) from the drawn image at screen
+resolution, so **collision results depend on the embed size**
+([hittest-edge](../ingame-probe/README.md#hittest-edge-how-flash-player-tests-shapes)).
+SM63's stage is 450 × 300. `run_flash.sh` now embeds it at that size by default
+(`FP_SIZE=WxH` to change it; `FP_DPPX` sets Firefox's device pixel ratio). The results below
+were recorded earlier at 550 × 400 (1.22×). None of their conclusions depend on a one-pixel
+collision difference, but exact positions on slopes and floors would shift slightly at the
+native size.
+
 ## Results (Flash Player 32.0.0.387)
 
 | Test | Flash Player | Same as Ruffle? |

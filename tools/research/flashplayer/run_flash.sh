@@ -7,6 +7,8 @@
 #        FF_DIR     unpacked firefox-78.15.0esr folder (the one holding ./firefox)
 #        FP_SHOT    if set, write a screenshot (PNG) there before quitting
 #        FP_KEYS=1  press keys named by logged "KEYS <letters>" lines (needs xdotool)
+#        FP_SIZE    embed size WxH in CSS pixels (default 450x300, SM63's own stage)
+#        FP_DPPX    Firefox device pixel ratio, e.g. 1.0 (default: Firefox's own choice)
 #        FP_PORT    HTTP port (default 8765); FP_DISPLAY X display (default :99)
 # Writes $FF_DIR/distribution/policies.json (Flash allowed for 127.0.0.1, no updates).
 # Needs: Xvfb, python3, libfaketime (apt: faketime). The 32.0.0.387 build shows Adobe's
@@ -21,7 +23,7 @@ cp "$SWF" "$WORK/www/game.swf"
 cp "$FP_PLUGIN/libflashplayer.so" "$WORK/plugins/"
 cat > "$WORK/www/index.html" <<HTML
 <!DOCTYPE html><html><body style="margin:0;background:#000">
-<embed src="game.swf" width="550" height="400" type="application/x-shockwave-flash"
+<embed src="game.swf" width="FPW" height="FPH" type="application/x-shockwave-flash"
  quality="high" allowScriptAccess="always" wmode="window">
 </body></html>
 HTML
@@ -50,6 +52,13 @@ user_pref("app.update.checkInstallTime", false);
 user_pref("app.update.doorhanger", false);
 JS
 sed -i "s/PORTX/$PORT/" "$PROF/user.js"
+# FP_SIZE: embed size in CSS pixels, default the SWF's own stage (450x300 for SM63). Flash's
+# shape hitTest works on the drawn image, so the size changes collision; keep it native.
+FPSZ=${FP_SIZE:-450x300}
+sed -i "s/FPW/${FPSZ%x*}/; s/FPH/${FPSZ#*x}/" "$WORK/www/index.html"
+# FP_DPPX: Firefox CSS-to-device pixel ratio (e.g. 1.0). Flash's shape hitTest works on the
+# drawn image, so this changes collision results; reference runs use 1.0.
+if [ -n "${FP_DPPX:-}" ]; then echo "user_pref(\"layout.css.devPixelsPerPx\", \"$FP_DPPX\");" >> "$PROF/user.js"; fi
 mkdir -p "$FF_DIR/distribution"
 cat > "$FF_DIR/distribution/policies.json" <<POL
 {"policies": {"DisableAppUpdate": true,

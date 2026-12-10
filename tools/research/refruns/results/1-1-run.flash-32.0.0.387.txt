@@ -1,0 +1,489 @@
+REF begin name=1-1-run course=1-1 player=Mario seed=12345 ticks=432
+REFQ quality=MEDIUM stage=450x300 player=LNX 32,0,0,387
+REF t=0 k=R x=0 y=192.65 xs=0 ys=0 air=false at=false/ dj=0 rot=2.85883099004729 hp=8 cf=2
+REFW t=0 n=81 w=5240059 seed=209567120
+REF t=1 k=R x=1.25 y=192.65 xs=1.2 ys=0 air=false at=false/ dj=0 rot=2.85883099013735 hp=8 cf=2
+REF t=2 k=R x=3.25 y=192.65 xs=1.98260869565217 ys=0 air=false at=false/ dj=0 rot=2.85883099018248 hp=8 cf=2
+REF t=3 k=R x=5.9 y=193.65 xs=2.6098752362949 ys=0 air=false at=false/ dj=0 rot=2.85883099020511 hp=8 cf=2
+REF t=4 k=R x=9.15000000000001 y=193.65 xs=3.20858716199556 ys=0 air=false at=false/ dj=0 rot=1.42941549510255 hp=8 cf=2
+REF t=5 k=R x=12.9 y=193.65 xs=3.72920622782223 ys=0 air=false at=false/ dj=0 rot=0.714707747551277 hp=8 cf=2
+REF t=6 k=R x=17.1 y=193.65 xs=4.18191845897585 ys=0 air=false at=false/ dj=0 rot=0.357353873775638 hp=8 cf=2
+REF t=7 k=R x=21.7 y=193.65 xs=4.57558126867465 ys=0 air=false at=false/ dj=0 rot=0.178676936887819 hp=8 cf=2
+REF t=8 k=R x=26.65 y=193.65 xs=4.91789675536926 ys=0 air=false at=false/ dj=0 rot=0.0893384684439096 hp=8 cf=2
+REFW t=8 n=81 w=5236835 seed=615853074
+REF t=9 k=R x=31.95 y=193.65 xs=5.21556239597327 ys=0 air=false at=false/ dj=0 rot=0.0446692342219548 hp=8 cf=2
+REF t=10 k=R x=37.45 y=193.65 xs=5.47440208345502 ys=0 air=false at=false/ dj=0 rot=0.0223346171109774 hp=8 cf=2
+REF t=11 k=R x=43.15 y=193.65 xs=5.69948007256958 ys=0 air=false at=false/ dj=0 rot=0.0111673085554887 hp=8 cf=2
+REF t=12 k=R x=49.05 y=193.65 xs=5.89520006310399 ys=0 air=false at=false/ dj=0 rot=0.00558365427774435 hp=8 cf=2
+REF t=13 k=R x=55.15 y=193.65 xs=6.06539135922086 ys=0 air=false at=false/ dj=0 rot=0.00279182713887218 hp=8 cf=2
+REF t=14 k=R x=61.4 y=193.65 xs=6.21338379062683 ys=0 air=false at=false/ dj=0 rot=0.00139591356943609 hp=8 cf=2
+REF t=15 k=R x=67.8 y=193.65 xs=6.34207286141464 ys=0 air=false at=false/ dj=0 rot=0.000697956784718044 hp=8 cf=2
+REF t=16 k=R x=74.3 y=193.65 xs=6.45397640123012 ys=0 air=false at=false/ dj=0 rot=0.000348978392359022 hp=8 cf=2
+REFW t=16 n=81 w=5234844 seed=615853074
+REF t=17 k=R x=80.9 y=193.65 xs=6.55128382715663 ys=0 air=false at=false/ dj=0 rot=0.000174489196179511 hp=8 cf=2
+REF t=18 k=R x=87.6 y=193.65 xs=6.6358989801362 ys=0 air=false at=false/ dj=0 rot=0.0000872445980897555 hp=8 cf=2
+REF t=19 k=R x=94.4 y=193.65 xs=6.70947737403148 ys=0 air=false at=false/ dj=0 rot=0.0000436222990448777 hp=8 cf=2
+REF t=20 k=R x=101.2 y=193.65 xs=6.77345858611433 ys=0 air=false at=false/ dj=0 rot=0.0000218111495224389 hp=8 cf=2
+REF t=21 k=R x=108.1 y=193.65 xs=6.82909442270811 ys=0 air=false at=false/ dj=0 rot=0.0000109055747612194 hp=8 cf=2
+REF t=22 k=R x=114.95 y=193.65 xs=6.87747341105054 ys=0 air=false at=false/ dj=0 rot=5.45278738060972e-6 hp=8 cf=2
+REF t=23 k=R x=121.9 y=193.65 xs=6.91954209656568 ys=0 air=false at=false/ dj=0 rot=2.72639369030486e-6 hp=8 cf=2
+REF t=24 k=R x=128.8 y=193.65 xs=6.95612356223103 ys=0 air=false at=false/ dj=0 rot=1.36319684515243e-6 hp=8 cf=2
+REFW t=24 n=81 w=5233508 seed=615853074
+REF t=25 k=R x=135.7 y=193.65 xs=6.98793353237481 ys=0 air=false at=false/ dj=0 rot=-2.82748243690663 hp=8 cf=2
+REF t=26 k=R x=142.4 y=192.65 xs=6.60302130191558 ys=0 air=false at=false/ dj=0 rot=-10.1699453605663 hp=8 cf=2
+REF t=27 k=R x=148.6 y=188.65 xs=6.16223845346841 ys=0 air=false at=false/ dj=0 rot=-13.9398319379931 hp=8 cf=2
+REF t=28 k=R x=154.45 y=184.65 xs=5.808704484006 ys=0 air=false at=false/ dj=0 rot=-14.901074105964 hp=8 cf=2
+REF t=29 k=R x=160.15 y=181.65 xs=5.6379074354005 ys=0 air=false at=false/ dj=0 rot=-14.2897926697684 hp=8 cf=2
+REF t=30 k=R x=165.65 y=178.65 xs=5.49812237820823 ys=0 air=false at=false/ dj=0 rot=-15.0858978354291 hp=8 cf=2
+REF t=31 k=R x=170.95 y=174.65 xs=5.27604402977631 ys=0 air=false at=false/ dj=0 rot=-15.5073190972976 hp=8 cf=2
+REF t=32 k=R x=176.15 y=171.65 xs=5.2019632978028 ys=0 air=false at=false/ dj=0 rot=-15.7309534462622 hp=8 cf=2
+REFW t=32 n=81 w=5235035 seed=1485262289
+REF t=33 k=R x=181.25 y=167.65 xs=5.03850689407122 ys=0 air=false at=false/ dj=0 rot=-13.506989478963 hp=8 cf=2
+REF t=34 k=R x=186.4 y=165.65 xs=5.10975132266609 ys=0 air=false at=false/ dj=0 rot=-8.22147306543607 hp=8 cf=2
+REF t=35 k=R x=191.7 y=165.65 xs=5.38239245449225 ys=0 air=false at=false/ dj=0 rot=-4.11073653271804 hp=8 cf=2
+REF t=36 k=R x=197.3 y=165.65 xs=5.61947169955848 ys=0 air=false at=false/ dj=0 rot=-2.05536826635902 hp=8 cf=2
+REF t=37 k=R x=203.1 y=165.65 xs=5.82562756483346 ys=0 air=false at=false/ dj=0 rot=-1.02768413317951 hp=8 cf=2
+REF t=38 k=R x=209.1 y=165.65 xs=6.00489353463779 ys=0 air=false at=false/ dj=0 rot=-0.513842066589755 hp=8 cf=2
+REF t=39 k=R x=215.2 y=165.65 xs=6.16077698664156 ys=0 air=false at=false/ dj=0 rot=-0.256921033294877 hp=8 cf=2
+REF t=40 k=RU x=221.4 y=165.65 xs=6.29632781447092 ys=0 air=false at=false/ dj=0 rot=-0.128460516647439 hp=8 cf=2
+REFW t=40 n=81 w=5241147 seed=660385909
+REF t=41 k=RU x=227.8 y=155.65 xs=6.41419809953993 ys=-10 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=42 k=R x=234.2 y=146.45 xs=6.4077903092307 ys=-9.09100899100899 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=43 k=R x=240.5 y=138.35 xs=6.40138892031039 ys=-8.08292606494405 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=44 k=R x=246.8 y=131.15 xs=6.39499392638401 ys=-7.07585021472932 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=45 k=R x=253.1 y=125 xs=6.38860532106295 ys=-6.06978043429502 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=46 k=R x=259.4 y=119.85 xs=6.38222309796498 ys=-5.06471571857645 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=47 k=R x=265.7 y=115.6 xs=6.37584725071427 ys=-4.06065506351294 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=48 k=R x=272 y=112.5 xs=6.36947777294133 ys=-3.05759746604689 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REFW t=48 n=81 w=5240130 seed=1549894482
+REF t=49 k=R x=278.3 y=110.35 xs=6.36311465828305 ys=-2.05554192412277 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=50 k=R x=284.55 y=109.2 xs=6.35675790038267 ys=-1.05448743668608 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=51 k=R x=290.85 y=109.1 xs=6.35040749288978 ys=-0.0544330036823986 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=52 k=R x=297.15 y=109.8 xs=6.34406342946032 ys=0.709354451565198 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=53 k=R x=303.45 y=111.15 xs=6.33772570375656 ys=1.43604438567642 air=true at=false/ dj=1 rot=0 hp=8 cf=3
+REF t=54 k=R x=309.75 y=113.25 xs=6.33139430944711 ys=2.12743864295363 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=55 k=R x=316 y=115.95 xs=6.32506924020691 ys=2.78525155126172 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=56 k=R x=322.3 y=119.35 xs=6.31875048971719 ys=3.41111417274318 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REFW t=56 n=81 w=5234761 seed=1549894482
+REF t=57 k=R x=328.6 y=123.25 xs=6.31243805166553 ys=4.00657834807401 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=58 k=R x=334.9 y=127.75 xs=6.30613191974578 ys=4.5731205442881 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=59 k=R x=341.05 y=132.8 xs=6.29983208765812 ys=5.11214551571105 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=60 k=R x=347.2 y=138.3 xs=6.29353854910902 ys=5.62498978708059 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=61 k=R x=353.35 y=144.3 xs=6.28725129781121 ys=6.11292496749021 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=62 k=R x=359.5 y=150.75 xs=6.28097032748372 ys=6.57716090337302 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=63 k=R x=365.65 y=157.65 xs=6.27469563185187 ys=7.01884867834358 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=64 k=R x=371.8 y=165 xs=6.26842720464723 ys=7.43908346733607 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REFW t=64 n=81 w=5220033 seed=1500446530
+REF t=65 k=R x=377.95 y=172.8 xs=6.26216503960762 ys=7.83890725211557 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=66 k=R x=384.1 y=180.9 xs=6.25590913047714 ys=8.21931140489565 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=67 k=R x=390.25 y=189.45 xs=6.24965947100614 ys=8.58123914646844 air=true at=false/ dj=1 rot=0 hp=8 cf=4
+REF t=68 k=R x=395.7 y=193.65 xs=5.53068254284248 ys=0 air=false at=false/ dj=1 rot=0 hp=8 cf=2
+REF t=69 k=R x=401.4 y=193.65 xs=5.74841960247172 ys=0 air=false at=false/ dj=1 rot=0 hp=8 cf=2
+REF t=70 k=R x=407.3 y=193.65 xs=5.93775617606237 ys=0 air=false at=false/ dj=1 rot=0 hp=8 cf=2
+REF t=71 k=R x=413.4 y=193.65 xs=6.10239667483684 ys=0 air=false at=false/ dj=1 rot=0 hp=8 cf=2
+REF t=72 k=RU x=419.6 y=193.65 xs=6.24556232594508 ys=0 air=false at=false/ dj=1 rot=0 hp=8 cf=2
+REFW t=72 n=81 w=5221363 seed=1500446530
+REF t=73 k=RU x=425.8 y=181.05 xs=6.37005419647398 ys=-12.5 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=74 k=R x=432 y=169.45 xs=6.36369050596802 ys=-11.5885114885115 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=75 k=R x=438.2 y=158.85 xs=6.35733317279522 ys=-10.5779335549565 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=76 k=R x=444.4 y=149.25 xs=6.35098219060462 ys=-9.56836518976677 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=77 k=R x=450.7 y=140.55 xs=6.34463755305157 ys=-8.55980538438239 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=78 k=R x=457 y=132.9 xs=6.33829925379777 ys=-7.55225313125114 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=79 k=R x=463.25 y=126.3 xs=6.33196728651126 ys=-6.54570742382731 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=80 k=RU x=469.55 y=120.75 xs=6.32564164486639 ys=-5.54016725657074 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REFW t=80 n=81 w=5225970 seed=2102421892
+REF t=81 k=RU x=475.8 y=116.1 xs=6.31932232254385 ys=-4.63563162494579 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=82 k=R x=482.1 y=112.35 xs=6.31300931323062 ys=-3.73199962532047 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=83 k=R x=488.4 y=109.55 xs=6.30670261062 ys=-2.72927035496551 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=84 k=R x=494.65 y=107.75 xs=6.30040220841159 ys=-1.72754281215336 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=85 k=R x=500.85 y=106.95 xs=6.29410810031128 ys=-0.726815996157198 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=86 k=R x=507.05 y=106.95 xs=6.28782028003125 ys=0.0696294218570018 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=87 k=R x=513.25 y=107.75 xs=6.28153874128996 ys=0.827391105900768 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REF t=88 k=R x=519.45 y=109.25 xs=6.27526347781215 ys=1.54834794339067 air=true at=false/ dj=2 rot=0 hp=8 cf=3
+REFW t=88 n=81 w=5225426 seed=2102421892
+REF t=89 k=R x=525.65 y=111.45 xs=6.26899448332882 ys=2.23428756328498 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=90 k=R x=531.85 y=114.25 xs=6.26273175157724 ys=2.88691076855047 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=91 k=R x=538.05 y=117.75 xs=6.25647527630094 ys=3.50783575334235 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=92 k=R x=544.2 y=121.8 xs=6.25022505124969 ys=4.09860211535355 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=93 k=R x=550.35 y=126.45 xs=6.24398107017952 ys=4.66067467328248 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=94 k=R x=556.5 y=131.55 xs=6.23774332685266 ys=5.19544709888443 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=95 k=R x=562.6 y=137.25 xs=6.23151181503763 ys=5.70424537261256 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=96 k=R x=568.7 y=143.4 xs=6.22528652850912 ys=6.18833107141673 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REFW t=96 n=81 w=5218014 seed=2102421892
+REF t=97 k=R x=574.85 y=150 xs=6.21906746104807 ys=6.64890449685242 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=98 k=R x=581 y=157.05 xs=6.21285460644163 ys=7.08710765125581 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=99 k=R x=587.15 y=164.55 xs=6.20664795848315 ys=7.50402706936474 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=100 k=R x=593.3 y=172.35 xs=6.20044751097218 ys=7.9006965124064 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=101 k=R x=599.35 y=180.6 xs=6.19425325771446 ys=8.2780995313319 air=true at=false/ dj=2 rot=0 hp=8 cf=4
+REF t=102 k=R x=604.85 y=185.45 xs=5.48165040308528 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=103 k=R x=610.5 y=185.45 xs=5.70578295920459 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=104 k=R x=616.4 y=185.45 xs=5.90068083409095 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REFW t=104 n=81 w=5202376 seed=967088002
+REF t=105 k=R x=622.4 y=185.45 xs=6.07015724703561 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=106 k=R x=628.55 y=185.45 xs=6.21752804090053 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=107 k=R x=634.8 y=185.45 xs=6.34567655730481 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=108 k=R x=641.15 y=185.45 xs=6.45711004983027 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=109 k=R x=647.65 y=185.45 xs=6.55400873898285 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=110 k=R x=654.15 y=185.45 xs=6.63826846868074 ys=0 air=false at=false/ dj=2 rot=0 hp=8 cf=2
+REF t=111 k=R x=660.75 y=185.45 xs=6.71153779885281 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=112 k=R x=664.85 y=185.45 xs=4.1665546076981 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REFW t=112 n=81 w=5187121 seed=967088002
+REF t=113 k=R x=666.75 y=185.45 xs=1.95352574582444 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=114 k=R x=667.35 y=185.45 xs=0.550891952890813 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=115 k=R x=666.7 y=185.45 xs=-0.668789606181902 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=116 k=R x=665 y=185.45 xs=-1.72938226624513 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=117 k=R x=662.3 y=185.45 xs=-2.65163675325664 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=118 k=R x=658.85 y=185.45 xs=-3.4535971767449 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=119 k=R x=657.35 y=185.45 xs=-1.54225841456079 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=120 k=R x=657.5 y=185.45 xs=0.119775291686274 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REFW t=120 n=81 w=5178273 seed=1932142987
+REF t=121 k=R x=658.7 y=185.45 xs=1.2 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=122 k= x=660.65 y=185.45 xs=1.98260869565217 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=123 k= x=662.15 y=185.45 xs=1.46313799621928 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=124 k= x=663.2 y=185.45 xs=1.01142434453851 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=125 k= x=663.85 y=185.45 xs=0.618629864816092 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=126 k= x=662.05 y=185.45 xs=-1.80988707407296 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=127 k= x=660.75 y=185.45 xs=-1.31294528180258 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=128 k= x=659.9 y=185.45 xs=-0.880821984176154 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REFW t=128 n=81 w=5176971 seed=1932142987
+REF t=129 k= x=659.4 y=185.45 xs=-0.505062594935786 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=130 k= x=659.25 y=185.45 xs=-0.178315299944162 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=131 k= x=659.25 y=185.45 xs=0 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=132 k=D x=659.25 y=185.45 xs=0 ys=0 air=false at=false/ dj=0 rot=0 hp=8 cf=2
+REF t=133 k=D x=656.95 y=185.45 xs=-2.34782608695652 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=134 k=D x=654.95 y=185.45 xs=-2.04554865424431 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=135 k=D x=653.2 y=185.45 xs=-1.75766538499458 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=136 k= x=651.75 y=185.45 xs=-1.48349084285198 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REFW t=136 n=81 w=5176329 seed=633348453
+REF t=137 k= x=650.55 y=185.45 xs=-1.2223722312876 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=138 k= x=649.6 y=185.45 xs=-0.973687839321522 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=139 k= x=648.9 y=185.45 xs=-0.736845561258593 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=140 k= x=648.4 y=185.45 xs=-0.461343869969053 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=141 k= x=648.2 y=185.45 xs=-0.248898923780051 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=142 k= x=648.2 y=185.45 xs=-0.0465704036000482 ys=0 air=false at=true/Dive dj=0 rot=0 hp=8 cf=5
+REF t=143 k= x=645.85 y=185.45 xs=-2.388322090087 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=144 k= x=644.05 y=185.45 xs=-1.81593225224956 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REFW t=144 n=81 w=5174229 seed=1758495039
+REF t=145 k= x=642.75 y=185.45 xs=-1.31820195847788 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=146 k= x=641.9 y=185.45 xs=-0.885393007372071 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=147 k= x=641.4 y=185.45 xs=-0.509037397714845 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=148 k= x=641.25 y=185.45 xs=-0.181771650186822 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=149 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=150 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=151 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=152 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REFW t=152 n=81 w=5165299 seed=482824788
+REF t=153 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=154 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=155 k= x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=156 k=R x=641.25 y=185.45 xs=0 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=157 k=R x=642.45 y=185.45 xs=1.2 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=158 k=R x=642.35 y=185.45 xs=-0.104347826086957 ys=0 air=false at=false/Dive dj=0 rot=0 hp=8 cf=2
+REF t=159 k=R x=641.05 y=185.45 xs=-1.30434782608696 ys=0 air=false at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=160 k=R x=640 y=185.45 xs=-1.07381193124368 ys=0 air=false at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REFW t=160 n=81 w=5155151 seed=1642993550
+REF t=161 k=R x=639.15 y=185.45 xs=6.14064006395937 ys=-5 air=false at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=162 k=R x=644.85 y=180.35 xs=5.57268843159011 ys=-5 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=163 k=R x=650.45 y=176.35 xs=5.56712131027983 ys=-3.996003996004 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=164 k=R x=656.05 y=173.35 xs=5.5615597505293 ys=-2.99301098501898 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=165 k=R x=661.6 y=171.35 xs=5.55600374678252 ys=-1.99101996505392 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=166 k=R x=667.2 y=170.35 xs=5.55045329348903 ys=-0.990029935118806 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=167 k=R x=672.8 y=170.35 xs=5.54490838510393 ys=0 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=168 k=R x=678.4 y=171.05 xs=5.53936901608784 ys=0.761143618286475 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REFW t=168 n=81 w=5148462 seed=1447861724
+REF t=169 k=R x=684 y=172.45 xs=5.53383518090693 ys=1.48531812785926 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=170 k=R x=689.6 y=174.55 xs=5.5283068740329 ys=2.17431913596809 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=171 k=R x=695.2 y=177.35 xs=5.52278408994296 ys=2.82985503636182 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=172 k=R x=700.45 y=186.75 xs=4.88742877845444 ys=3.45355124528978 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REF t=173 k=R x=705.35 y=188.75 xs=4.70611779121228 ys=0 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REF t=174 k=R x=710 y=190.75 xs=4.5582542434348 ys=0 air=false at=false/hurt1 dj=0 rot=7.74093913301838 hp=7 cf=2
+REF t=175 k=R x=714.6 y=193.75 xs=4.6145041633799 ys=0 air=true at=false/hurt1 dj=0 rot=3.64687625616798 hp=7 cf=2
+REF t=176 k=R x=719.1 y=196.75 xs=4.39387026589298 ys=0 air=true at=false/hurt1 dj=0 rot=0.497597120129219 hp=7 cf=2
+REFW t=176 n=81 w=5150308 seed=294686803
+REF t=177 k=R x=723.5 y=197.75 xs=4.39143749399486 ys=0 air=false at=false/hurt1 dj=0 rot=1.67650032983479 hp=7 cf=2
+REF t=178 k=R x=728.25 y=198.75 xs=4.6626162992304 ys=0 air=false at=false/hurt1 dj=0 rot=0.838250164917394 hp=7 cf=2
+REF t=179 k=R x=733.25 y=198.75 xs=4.99357939063513 ys=0 air=false at=false/hurt1 dj=0 rot=0.419125082458697 hp=7 cf=2
+REF t=180 k=R x=738.55 y=198.75 xs=5.28137338316099 ys=0 air=false at=false/hurt1 dj=0 rot=-1.21812368887264 hp=7 cf=2
+REF t=181 k=R x=744.1 y=198.75 xs=5.53162902883564 ys=0 air=false at=false/hurt1 dj=0 rot=-2.03703070378255 hp=7 cf=2
+REF t=182 k=R x=749.9 y=198.75 xs=5.74924263377012 ys=0 air=false at=false/hurt1 dj=0 rot=-2.44706041897254 hp=7 cf=2
+REF t=183 k=R x=755.8 y=197.75 xs=5.81970241834324 ys=0 air=false at=false/hurt1 dj=0 rot=-2.65247293308297 hp=7 cf=2
+REF t=184 k=R x=761.65 y=197.75 xs=5.99974123334195 ys=0 air=false at=false/hurt1 dj=0 rot=-2.75540582826709 hp=7 cf=2
+REFW t=184 n=81 w=5154493 seed=294686803
+REF t=185 k=R x=767.65 y=196.75 xs=6.03317079015227 ys=0 air=false at=false/hurt1 dj=0 rot=-2.80699273623629 hp=7 cf=2
+REF t=186 k=R x=773.75 y=196.75 xs=6.18536590448023 ys=0 air=false at=false/hurt1 dj=0 rot=-2.83284829294823 hp=7 cf=2
+REF t=187 k=R x=779.95 y=195.75 xs=6.19135529251359 ys=0 air=false at=false/hurt1 dj=0 rot=-2.84580763249786 hp=7 cf=2
+REF t=188 k=R x=786.15 y=195.75 xs=6.32291764566399 ys=0 air=false at=false/hurt1 dj=0 rot=-2.85230323070556 hp=7 cf=2
+REF t=189 k=R x=792.5 y=194.75 xs=6.3085732980441 ys=0 air=false at=false/hurt1 dj=0 rot=-2.85555904106715 hp=7 cf=2
+REF t=190 k=R x=798.9 y=194.75 xs=6.4248463461253 ys=0 air=false at=false/hurt1 dj=0 rot=-2.85719096865736 hp=7 cf=2
+REF t=191 k=R x=805.25 y=193.75 xs=6.39543427756765 ys=0 air=false at=false/hurt1 dj=0 rot=-1.42859548432868 hp=7 cf=2
+REF t=192 k=R x=811.75 y=193.75 xs=6.50037763266752 ys=0 air=false at=false/hurt1 dj=0 rot=-2.14238698301819 hp=7 cf=2
+REFW t=192 n=81 w=5158981 seed=1182423563
+REF t=193 k=R x=818.15 y=192.75 xs=6.45980006957754 ys=0 air=false at=false/hurt1 dj=0 rot=-1.07119349150909 hp=7 cf=2
+REF t=194 k=R x=824.65 y=192.75 xs=6.55634788658917 ys=0 air=false at=false/hurt1 dj=0 rot=-0.535596745754547 hp=7 cf=2
+REF t=195 k=R x=831.25 y=192.75 xs=6.64030251007754 ys=0 air=false at=false/hurt1 dj=0 rot=-0.267798372877274 hp=7 cf=2
+REF t=196 k=R x=837.95 y=192.75 xs=6.71330653050221 ys=0 air=false at=false/hurt1 dj=0 rot=-0.133899186438637 hp=7 cf=2
+REF t=197 k=R x=844.65 y=192.75 xs=6.77678828739323 ys=0 air=false at=false/hurt1 dj=0 rot=-0.0669495932193184 hp=7 cf=2
+REF t=198 k=R x=851.45 y=192.75 xs=6.83198981512454 ys=0 air=false at=false/hurt1 dj=0 rot=-1.46112404917801 hp=7 cf=2
+REF t=199 k=R x=858.25 y=192.75 xs=6.87999114358656 ys=0 air=false at=false/hurt1 dj=0 rot=-2.15867158031408 hp=7 cf=2
+REF t=200 k=R x=864.95 y=191.75 xs=6.78329680062159 ys=0 air=false at=false/hurt1 dj=0 rot=-2.50799122193052 hp=7 cf=2
+REFW t=200 n=83 w=5292533 seed=179154003
+REF t=201 k=R x=871.7 y=190.75 xs=6.70089640400797 ys=0 air=false at=false/hurt1 dj=0 rot=-2.68300365063804 hp=7 cf=2
+REF t=202 k=R x=878.35 y=189.75 xs=6.6306769355894 ys=0 air=false at=false/hurt1 dj=0 rot=-2.77070643645432 hp=7 cf=2
+REF t=203 k=R x=885.05 y=189.75 xs=6.70493646572991 ys=0 air=false at=false/hurt1 dj=0 rot=-1.38535321822716 hp=7 cf=2
+REF t=204 k=R x=891.75 y=189.75 xs=6.76950997019992 ys=0 air=false at=false/hurt1 dj=0 rot=-2.12073955295884 hp=7 cf=2
+REF t=205 k=R x=898.55 y=189.75 xs=6.82566084365211 ys=0 air=false at=false/hurt1 dj=0 rot=-2.48899010438392 hp=7 cf=2
+REF t=206 k=R x=905.25 y=188.75 xs=6.73699793632962 ys=0 air=false at=false/hurt1 dj=0 rot=-2.67348255031754 hp=7 cf=2
+REF t=207 k=R x=911.9 y=187.75 xs=6.66144171965481 ys=0 air=false at=false/hurt1 dj=0 rot=-1.33674127515877 hp=7 cf=2
+REF t=208 k=R x=918.55 y=187.75 xs=6.73168845187375 ys=0 air=false at=false/hurt1 dj=0 rot=-2.09640498484664 hp=7 cf=2
+REFW t=208 n=82 w=5211086 seed=675220175
+REF t=209 k=R x=925.15 y=186.75 xs=6.6569171155098 ys=0 air=false at=false/hurt1 dj=0 rot=-1.04820249242332 hp=7 cf=2
+REF t=210 k=R x=931.85 y=186.75 xs=6.72775401348679 ys=0 air=false at=false/hurt1 dj=0 rot=-0.524101246211659 hp=7 cf=2
+REF t=211 k=R x=938.55 y=186.75 xs=6.78935131607547 ys=0 air=false at=false/hurt1 dj=0 rot=-0.26205062310583 hp=7 cf=2
+REF t=212 k=R x=945.35 y=186.75 xs=6.84291418789171 ys=0 air=false at=false/hurt1 dj=0 rot=-0.131025311552915 hp=7 cf=2
+REF t=213 k=R x=952.15 y=186.75 xs=6.88949059816671 ys=0 air=false at=false/hurt1 dj=0 rot=-0.0655126557764574 hp=7 cf=2
+REF t=214 k=R x=959.05 y=186.75 xs=6.92999182449279 ys=0 air=false at=false/hurt1 dj=0 rot=-0.0327563278882287 hp=7 cf=2
+REF t=215 k=R x=965.95 y=186.75 xs=6.96521028216764 ys=0 air=false at=false/hurt1 dj=0 rot=-0.0163781639441144 hp=7 cf=2
+REF t=216 k=RU x=972.85 y=186.75 xs=6.99583502797186 ys=0 air=false at=false/hurt1 dj=0 rot=-0.00818908197205718 hp=7 cf=2
+REFW t=216 n=82 w=5201350 seed=675220175
+REF t=217 k=RU x=979.85 y=176.75 xs=7.02246524171467 ys=-10 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=218 k=R x=986.85 y=167.5 xs=7.01544979192274 ys=-9.09100899100899 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=219 k=R x=993.85 y=159.3 xs=7.00844135057217 ys=-8.08292606494405 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=220 k=R x=1000.75 y=152.1 xs=7.00143991066151 ys=-7.07585021472932 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=221 k=R x=1007.6 y=145.9 xs=6.99444546519632 ys=-6.06978043429502 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=222 k=R x=1014.45 y=140.8 xs=6.98745800718913 ys=-5.06471571857645 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=223 k=R x=1021.35 y=136.6 xs=6.98047752965947 ys=-4.06065506351294 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=224 k=R x=1028.2 y=133.45 xs=6.97350402563384 ys=-3.05759746604689 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REFW t=224 n=82 w=5198497 seed=1986748306
+REF t=225 k=R x=1035.05 y=131.35 xs=6.96653748814569 ys=-2.05554192412277 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=226 k=R x=1041.95 y=130.25 xs=6.95957791023546 ys=-1.05448743668608 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=227 k=R x=1048.8 y=130.15 xs=6.95262528495051 ys=-0.0544330036823986 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=228 k=R x=1055.7 y=130.8 xs=6.94567960534516 ys=0.709354451565198 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=229 k=R x=1062.6 y=132.2 xs=6.93874086448068 ys=1.43604438567642 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=230 k=R x=1069.5 y=134.3 xs=6.93180905542526 ys=2.12743864295363 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=231 k=R x=1076.4 y=137 xs=6.92488417125401 ys=2.78525155126172 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=232 k=RU x=1083.25 y=140.3 xs=6.91796620504896 ys=3.41111417274318 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REFW t=232 n=82 w=5196671 seed=1986748306
+REF t=233 k=RU x=1090.1 y=144.2 xs=6.91105514989906 ys=3.90657834807401 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=234 k=R x=1096.95 y=148.55 xs=6.90415099890016 ys=4.37797759200229 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=235 k=R x=1103.65 y=153.35 xs=6.89725374515501 ys=4.92648074972864 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=236 k=R x=1101.45 y=158.75 xs=0 ys=5.44834284737038 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=237 k=R x=1101.8 y=164.65 xs=0 ys=5.94485785392739 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=238 k=R x=1102.15 y=171.05 xs=0 ys=6.41725688970781 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=239 k=R x=1102.15 y=177.85 xs=0 ys=6.86671127891899 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=240 k=RU x=1102.1 y=189.05 xs=0 ys=7.29433545399267 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REFW t=240 n=82 w=5193354 seed=1986748306
+REF t=241 k=RU x=1102.1 y=186.05 xs=0 ys=0 air=false at=false/land dj=1 rot=0 hp=7 cf=64
+REF t=242 k=R x=1102.05 y=173.45 xs=0 ys=-12.5 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=243 k=R x=1102.05 y=161.9 xs=0 ys=-11.4885114885115 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=244 k=R x=1102.25 y=151.4 xs=0 ys=-10.4780334550564 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=245 k=R x=1102.25 y=141.8 xs=0 ys=-9.46856489016627 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=246 k=R x=1102.25 y=133.3 xs=0 ys=-8.46010478538089 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=247 k=R x=1102.9 y=125.8 xs=0.75 ys=-7.45265213324764 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=248 k=RU x=1104.2 y=119.3 xs=1.38686313686314 ys=-6.44620592732032 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REFW t=248 n=82 w=5186858 seed=518192746
+REF t=249 k=RU x=1106.1 y=113.7 xs=1.92765601032334 ys=-5.54076516215817 air=true at=false/land dj=2 rot=0 hp=7 cf=3
+REF t=250 k=R x=1108.4 y=109 xs=2.38687073803681 ys=-4.63622893322494 air=false at=false/land dj=2 rot=13.1078519927931 hp=7 cf=3
+REF t=251 k=R x=1111.4 y=104.3 xs=3.01467020698853 ys=-4.63622893322494 air=false at=false/land dj=2 rot=6.55392599639656 hp=7 cf=2
+REF t=252 k=R x=1114.9 y=99.55 xs=3.56058278868568 ys=-4.63622893322494 air=true at=false/land dj=2 rot=2.73378922799736 hp=7 cf=2
+REF t=253 k=R x=1118.6 y=95.85 xs=3.77347189848434 ys=-3.63259633688805 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=254 k=R x=1122.5 y=93.15 xs=3.95424686684484 ys=-2.62996637051754 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=255 k=R x=1126.6 y=91.45 xs=4.10775208473339 ys=-1.62833803248505 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=256 k=R x=1130.8 y=90.8 xs=4.23810117085253 ys=-0.627710322162889 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REFW t=256 n=82 w=5525571 seed=1219293437
+REF t=257 k=R x=1135.1 y=90.95 xs=4.34878720801663 ys=0.163921485977938 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=258 k=R x=1139.5 y=91.85 xs=4.44277635046367 ys=0.917103359476654 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=259 k=R x=1144 y=93.45 xs=4.52258731058354 ys=1.6337028300049 air=true at=false/land dj=2 rot=0 hp=8 cf=3
+REF t=260 k=R x=1148.5 y=95.75 xs=4.59035885514087 ys=2.31549672232996 air=true at=false/land dj=2 rot=0 hp=8 cf=4
+REF t=261 k=R x=1153.1 y=98.65 xs=4.64790711974999 ys=2.96417555999235 air=true at=false/land dj=2 rot=0 hp=8 cf=4
+REF t=262 k=R x=1157.45 y=108.15 xs=4.16060170837023 ys=3.58134775699762 air=true at=false/land dj=2 rot=0 hp=8 cf=2
+REF t=263 k=R x=1161.55 y=106.15 xs=4.11337252608487 ys=0 air=false at=false/land dj=2 rot=-2.82748311850505 hp=8 cf=4
+REF t=264 k=R x=1166.05 y=106.15 xs=4.51597610963902 ys=0 air=false at=false/land dj=2 rot=-4.24458208952612 hp=8 cf=2
+REFW t=264 n=82 w=5521374 seed=1848340658
+REF t=265 k=R x=1170.8 y=105.15 xs=4.7687448586489 ys=0 air=false at=false/land dj=2 rot=-4.95734950319554 hp=8 cf=2
+REF t=266 k=R x=1175.65 y=103.15 xs=4.88446483673601 ys=0 air=false at=false/land dj=2 rot=-5.31649921422419 hp=8 cf=2
+REF t=267 k=R x=1180.7 y=102.15 xs=5.08276133913155 ys=0 air=false at=false/land dj=2 rot=-5.49763209625199 hp=8 cf=2
+REF t=268 k=R x=1182.9 y=102.15 xs=2.22454015773561 ys=0 air=false at=true/hurt1 dj=0 rot=-5.58902619911797 hp=7 cf=61
+REF t=269 k=R x=1184.75 y=101.15 xs=1.89120870193572 ys=0 air=false at=true/hurt1 dj=0 rot=-5.63515154218425 hp=7 cf=61
+REF t=270 k=R x=1186.35 y=101.15 xs=-5.38027097494352 ys=-5 air=false at=true/hurt1 dj=0 rot=-7.01152378083839 hp=7 cf=61
+REF t=271 k=R x=1181.45 y=96.1 xs=-4.86536834878467 ys=-5 air=true at=true/hurt1 dj=0 rot=-3.08578752372184 hp=7 cf=61
+REF t=272 k=R x=1176.55 y=92.05 xs=-4.86050784094373 ys=-3.996003996004 air=true at=true/hurt1 dj=0 rot=-0.0659904028629531 hp=7 cf=61
+REFW t=272 n=82 w=5520293 seed=1710485151
+REF t=273 k=R x=1171.65 y=89.05 xs=-4.85565218875497 ys=-2.99301098501898 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=274 k=R x=1166.75 y=87.05 xs=-4.8508013873676 ys=-1.99101996505392 air=true at=true/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=275 k=R x=1161.85 y=86.05 xs=-4.84595543193567 ys=-0.990029935118806 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=61
+REF t=276 k=R x=1158.5 y=86.05 xs=-3.36494716997534 ys=0 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=277 k=R x=1156.4 y=86.8 xs=-2.10734774673231 ys=0.761143618286475 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=278 k=R x=1155.4 y=88.25 xs=-1.03945612859387 ys=1.48531812785926 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=279 k=R x=1155.3 y=90.4 xs=-0.132655054250539 ys=2.17431913596809 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=280 k=R x=1155.95 y=93.2 xs=0.637355848039003 ys=2.82985503636182 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REFW t=280 n=82 w=5521923 seed=1144194574
+REF t=281 k=R x=1157.25 y=96.65 xs=1.29121125957358 ys=3.45355124528978 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=282 k=R x=1159.05 y=106.65 xs=1.63564872662922 ys=4.0469542317585 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REF t=283 k=R x=1161.2 y=106.65 xs=2.13891250512971 ys=0 air=false at=false/hurt1 dj=0 rot=-2.82748311850505 hp=7 cf=4
+REF t=284 k=R x=1163.9 y=106.65 xs=2.7990543522867 ys=0 air=false at=false/hurt1 dj=0 rot=-4.24458208952612 hp=7 cf=2
+REF t=285 k=R x=1167.15 y=105.65 xs=3.3056289262965 ys=0 air=false at=false/hurt1 dj=0 rot=-6.30794255818399 hp=7 cf=2
+REF t=286 k=R x=1170.9 y=105.65 xs=3.81359037069261 ys=0 air=false at=false/hurt1 dj=0 rot=-5.99822915245214 hp=7 cf=2
+REF t=287 k=R x=1175 y=104.65 xs=4.170190055025 ys=0 air=false at=false/hurt1 dj=0 rot=-5.84175861607952 hp=7 cf=2
+REF t=288 k=R x=1179.45 y=103.65 xs=4.47407500341261 ys=0 air=false at=false/hurt1 dj=0 rot=-5.76273944797229 hp=7 cf=2
+REFW t=288 n=82 w=5526084 seed=1909629980
+REF t=289 k=R x=1184.15 y=102.65 xs=4.73303782899509 ys=0 air=false at=false/hurt1 dj=0 rot=-5.72284199099746 hp=7 cf=2
+REF t=290 k=R x=1189 y=100.65 xs=4.85464480953642 ys=0 air=false at=false/hurt1 dj=0 rot=-5.70269946138772 hp=7 cf=2
+REF t=291 k=R x=1194.05 y=99.65 xs=5.05734948986582 ys=0 air=false at=false/hurt1 dj=0 rot=-5.69253087423679 hp=7 cf=2
+REF t=292 k=R x=1199.3 y=98.65 xs=5.23008913049435 ys=0 air=false at=false/hurt1 dj=0 rot=-5.68739758165906 hp=7 cf=2
+REF t=293 k=R x=1204.6 y=97.65 xs=5.37729334598649 ys=0 air=false at=false/hurt1 dj=0 rot=-5.6848062334981 hp=7 cf=2
+REF t=294 k=R x=1210.1 y=96.65 xs=5.50273693831893 ys=0 air=false at=false/hurt1 dj=0 rot=-5.6834980982114 hp=7 cf=2
+REF t=295 k=R x=1215.6 y=94.65 xs=5.49744396135782 ys=0 air=false at=false/hurt1 dj=0 rot=-5.68283774223269 hp=7 cf=2
+REF t=296 k=R x=1221.25 y=93.65 xs=5.60512615837449 ys=0 air=false at=false/hurt1 dj=0 rot=-4.27607136111254 hp=7 cf=2
+REFW t=296 n=82 w=5519418 seed=1984395064
+REF t=297 k=R x=1227 y=93.65 xs=5.81315318119521 ys=0 air=false at=false/hurt1 dj=0 rot=-4.97320720446631 hp=7 cf=2
+REF t=298 k=R x=1232.85 y=92.65 xs=5.87416531962723 ys=0 air=false at=false/hurt1 dj=0 rot=-5.32449452997158 hp=7 cf=2
+REF t=299 k=R x=1238.75 y=91.65 xs=5.92615827237798 ys=0 air=false at=false/hurt1 dj=0 rot=-5.50166569453264 hp=7 cf=2
+REF t=300 k=R x=1244.55 y=89.65 xs=5.8510560041668 ys=0 air=false at=false/hurt1 dj=0 rot=-6.94388185052902 hp=7 cf=2
+REF t=301 k=R x=1250.5 y=88.65 xs=5.90646511659431 ys=0 air=false at=false/hurt1 dj=0 rot=-6.31977246022876 hp=7 cf=2
+REF t=302 k=R x=1256.3 y=87.65 xs=5.95368331674994 ys=0 air=false at=false/hurt1 dj=0 rot=-6.0042073870125 hp=7 cf=2
+REF t=303 k=R x=1262.1 y=84.65 xs=5.75656214631175 ys=0 air=false at=false/hurt1 dj=0 rot=-5.84477810167612 hp=7 cf=2
+REF t=304 k=R x=1267.95 y=83.65 xs=5.8259399159874 ys=0 air=false at=false/hurt1 dj=0 rot=-7.11779300880561 hp=7 cf=2
+REFW t=304 n=82 w=5504933 seed=1306802738
+REF t=305 k=R x=1273.75 y=82.6 xs=5.88506184145013 ys=0 air=false at=false/hurt1 dj=0 rot=-6.40776643049889 hp=7 cf=2
+REF t=306 k=R x=1279.65 y=81.55 xs=5.93544400401838 ys=0 air=false at=false/hurt1 dj=0 rot=-6.04867888633165 hp=7 cf=2
+REF t=307 k=R x=1285.65 y=80.5 xs=5.97837836864175 ys=0 air=false at=false/hurt1 dj=0 rot=-5.86724072456544 hp=7 cf=2
+REF t=308 k=R x=1291.45 y=78.45 xs=5.89466659586394 ys=0 air=false at=false/hurt1 dj=0 rot=-4.3687367901887 hp=7 cf=2
+REF t=309 k=R x=1297.35 y=77.4 xs=5.94362892517101 ys=0 air=false at=false/hurt1 dj=0 rot=-3.61614923309099 hp=7 cf=2
+REF t=310 k=L x=1303.35 y=76.35 xs=5.98535334492834 ys=0 air=false at=false/hurt1 dj=0 rot=-3.23855215201265 hp=7 cf=2
+REF t=311 k=L x=1307 y=76.35 xs=3.74378551732899 ys=0 air=false at=false/hurt1 dj=0 rot=-3.04919286369212 hp=7 cf=2
+REF t=312 k=L x=1308.75 y=76.35 xs=1.79459610202521 ys=0 air=false at=false/hurt1 dj=0 rot=-2.95425539405165 hp=7 cf=2
+REFW t=312 n=82 w=5497066 seed=1306802738
+REF t=313 k=L x=1308.8 y=79.35 xs=0.0937886386585337 ys=0 air=false at=false/hurt1 dj=0 rot=-2.90666326731069 hp=7 cf=2
+REF t=314 k=L x=1307.7 y=79.35 xs=-1.0630108570368 ys=0 air=false at=false/hurt1 dj=0 rot=-2.88280682258957 hp=7 cf=2
+REF t=315 k=L x=1306 y=80.35 xs=-1.68444528821196 ys=0 air=false at=false/hurt1 dj=0 rot=-2.87084870349032 hp=7 cf=2
+REF t=316 k=L x=1303.7 y=77.35 xs=-2.26249894756765 ys=0 air=false at=false/hurt1 dj=0 rot=-2.86485475119652 hp=7 cf=2
+REF t=317 k=L x=1300.75 y=77.35 xs=-2.90652082397187 ys=0 air=false at=false/hurt1 dj=0 rot=-1.43242737559826 hp=7 cf=2
+REF t=318 k=L x=1297.25 y=77.35 xs=-3.46653984693206 ys=0 air=false at=false/hurt1 dj=0 rot=-2.14430529797155 hp=7 cf=2
+REF t=319 k=L x=1293.25 y=77.35 xs=-3.9535129103757 ys=0 air=false at=false/hurt1 dj=0 rot=-2.50079471222464 hp=7 cf=2
+REF t=320 k=L x=1288.85 y=77.35 xs=-4.37696774815278 ys=0 air=false at=false/hurt1 dj=0 rot=-4.08050631944304 hp=7 cf=2
+REFW t=320 n=82 w=5491796 seed=1217448792
+REF t=321 k=L x=1284.2 y=78.35 xs=-4.65028555929542 ys=0 air=false at=false/hurt1 dj=0 rot=-4.87473612292552 hp=7 cf=2
+REF t=322 k=L x=1279.35 y=79.35 xs=-4.88319986792131 ys=0 air=false at=false/hurt1 dj=0 rot=-5.27484973669623 hp=7 cf=2
+REF t=323 k=L x=1274.35 y=80.35 xs=-5.08168336570686 ys=0 air=false at=false/hurt1 dj=0 rot=-5.47662102084392 hp=7 cf=2
+REF t=324 k=L x=1269.15 y=82.35 xs=-5.14580930819554 ys=0 air=false at=false/hurt1 dj=0 rot=-5.57842321218662 hp=7 cf=2
+REF t=325 k=L x=1263.8 y=83.35 xs=-5.3054722800275 ys=0 air=false at=false/hurt1 dj=0 rot=-6.98277488859744 hp=7 cf=2
+REF t=326 k=L x=1258.4 y=84.35 xs=-5.4415328995017 ys=0 air=false at=false/hurt1 dj=0 rot=-6.33944891929527 hp=7 cf=2
+REF t=327 k=L x=1252.9 y=85.35 xs=-5.55748021001014 ys=0 air=false at=false/hurt1 dj=0 rot=-6.01415114262691 hp=7 cf=2
+REF t=328 k=L x=1247.3 y=86.35 xs=-5.65628748331299 ys=0 air=false at=false/hurt1 dj=0 rot=-5.84980056009055 hp=7 cf=2
+REFW t=328 n=82 w=5480724 seed=1217448792
+REF t=329 k=L x=1241.7 y=88.35 xs=-5.62567869475982 ys=0 air=false at=false/hurt1 dj=0 rot=-5.76680019564462 hp=7 cf=2
+REF t=330 k=LU x=1235.95 y=89.35 xs=-5.71440445292576 ys=0 air=false at=false/hurt1 dj=0 rot=-7.0782561599802 hp=7 cf=2
+REF t=331 k=LU x=1230.15 y=79.3 xs=-5.90817778515284 ys=-10 air=true at=false/hurt1 dj=1 rot=-3.13712012306169 hp=7 cf=3
+REF t=332 k=L x=1224.25 y=70.15 xs=-5.9022755096432 ys=-9.09100899100899 air=true at=false/hurt1 dj=1 rot=-0.105477017739765 hp=7 cf=3
+REF t=333 k=L x=1218.4 y=62.05 xs=-5.89637913051268 ys=-8.08292606494405 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=334 k=L x=1212.5 y=54.85 xs=-5.89048864187081 ys=-7.07585021472932 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=335 k=L x=1206.65 y=48.7 xs=-5.88460403783298 ys=-6.06978043429502 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=336 k=L x=1200.75 y=43.6 xs=-5.87872531252046 ys=-5.06471571857645 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REFW t=336 n=82 w=5482978 seed=387469931
+REF t=337 k=L x=1194.95 y=39.5 xs=-5.8728524600604 ys=-4.06065506351294 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=338 k=L x=1189.15 y=36.4 xs=-5.86698547458582 ys=-3.05759746604689 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=339 k=L x=1183.35 y=34.3 xs=-5.86112435023558 ys=-2.05554192412277 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=340 k=L x=1177.55 y=33.2 xs=-5.85526908115443 ys=-1.05448743668608 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=341 k=L x=1171.75 y=33.1 xs=-5.84941966149294 ys=-0.0544330036823986 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=342 k=L x=1165.95 y=33.8 xs=-5.84357608540753 ys=0.709354451565198 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=343 k=L x=1160.1 y=35.2 xs=-5.83773834706047 ys=1.43604438567642 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=3
+REF t=344 k=L x=1154.3 y=37.3 xs=-5.83190644061985 ys=2.12743864295363 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REFW t=344 n=82 w=5486209 seed=1036712613
+REF t=345 k=L x=1148.5 y=40 xs=-5.82608036025959 ys=2.78525155126172 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=346 k=L x=1142.7 y=43.4 xs=-5.82026010015943 ys=3.41111417274318 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=347 k=L x=1136.9 y=47.4 xs=-5.81444565450493 ys=4.00657834807401 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=348 k=L x=1131.2 y=51.9 xs=-5.80863701748744 ys=4.5731205442881 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=349 k=L x=1125.5 y=57 xs=-5.80283418330414 ys=5.11214551571105 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=350 k=L x=1119.85 y=62.55 xs=-5.79703714615798 ys=5.62498978708059 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=351 k=L x=1114.15 y=68.55 xs=-5.79124590025772 ys=6.11292496749021 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=352 k=L x=1108.45 y=75 xs=-5.78546043981791 ys=6.57716090337302 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REFW t=352 n=82 w=5482756 seed=1544371082
+REF t=353 k=L x=1102.8 y=81.9 xs=-5.77968075905885 ys=7.01884867834358 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=354 k=L x=1097.1 y=89.25 xs=-5.77390685220664 ys=7.43908346733607 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=355 k=L x=1091.4 y=97.05 xs=-5.76813871349315 ys=7.83890725211557 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=356 k=L x=1085.9 y=110.15 xs=-5.20873181014351 ys=8.21931140489565 air=true at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=357 k=L x=1080.95 y=108.15 xs=-4.99746856189993 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=4
+REF t=358 k=L x=1075.7 y=108.15 xs=-5.28475527121733 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=359 k=L x=1070.2 y=108.15 xs=-5.53456980105855 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=360 k=L x=1064.5 y=108.15 xs=-5.75179982700743 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REFW t=360 n=82 w=5469121 seed=1757417532
+REF t=361 k=L x=1058.6 y=108.1 xs=-5.9406955017456 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=362 k=L x=1052.5 y=108.05 xs=-6.10495261021356 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=363 k=L x=1046.3 y=108.05 xs=-6.24778487844658 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=364 k=L x=1040 y=108.05 xs=-6.37198685082311 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=365 k=L x=1033.6 y=108.05 xs=-6.47998856593314 ys=0 air=false at=false/hurt1 dj=1 rot=0 hp=7 cf=2
+REF t=366 k=L x=1027.1 y=108.05 xs=-6.57390310081143 ys=0 air=false at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REF t=367 k=L x=1020.5 y=108.05 xs=-6.65556791374907 ys=0 air=false at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REF t=368 k=L x=1013.8 y=108.05 xs=-6.72658079456441 ys=0 air=false at=false/hurt1 dj=0 rot=0 hp=7 cf=2
+REFW t=368 n=82 w=5817562 seed=1924967102
+REF t=369 k=L x=1007.1 y=108.05 xs=-6.78833112570818 ys=0 air=false at=false/hurt1 dj=0 rot=-1.42764828437491 hp=7 cf=2
+REF t=370 k=L x=1000.3 y=108.05 xs=-6.8420270658332 ys=0 air=false at=false/hurt1 dj=0 rot=12.3961769106717 hp=7 cf=2
+REF t=371 k=L x=993.7 y=110.05 xs=-6.61592590784888 ys=0 air=true at=false/hurt1 dj=0 rot=7.22782839282436 hp=7 cf=2
+REF t=372 k=L x=988.6 y=98.05 xs=-5.18644126161774 ys=0 air=false at=false/hurt1 dj=0 rot=3.61391419641218 hp=7 cf=3
+REF t=373 k=L x=983.8 y=100.55 xs=-4.80192985108121 ys=0 air=false at=false/hurt1 dj=0 rot=1.80695709820609 hp=7 cf=2
+REF t=374 k=L x=979.35 y=103.55 xs=-4.49796826172428 ys=0 air=false at=false/hurt1 dj=0 rot=0.903478549103045 hp=7 cf=2
+REF t=375 k=L x=975.1 y=106.55 xs=-4.2576824203354 ys=0 air=false at=false/hurt1 dj=0 rot=0.451739274551523 hp=7 cf=2
+REF t=376 k=L x=971.05 y=109.55 xs=-4.06773313860506 ys=0 air=false at=false/hurt1 dj=0 rot=0.225869637275761 hp=7 cf=2
+REFW t=376 n=82 w=5824103 seed=1815570040
+REF t=377 k=L x=967.15 y=112.55 xs=-3.91757560364036 ys=0 air=false at=false/hurt1 dj=0 rot=0.112934818637881 hp=7 cf=2
+REF t=378 k=L x=963.4 y=115.55 xs=-3.79887399497262 ys=0 air=false at=false/hurt1 dj=0 rot=0.0564674093189403 hp=7 cf=2
+REF t=379 k=L x=959.7 y=118.55 xs=-3.70503873120365 ys=0 air=false at=false/hurt1 dj=0 rot=0.0282337046594702 hp=7 cf=2
+REF t=380 k=L x=956.1 y=121.55 xs=-3.63086065707799 ys=0 air=false at=false/hurt1 dj=0 rot=0.0141168523297351 hp=7 cf=2
+REF t=381 k=L x=952.55 y=124.5 xs=-3.57222186330276 ys=0 air=false at=false/hurt1 dj=0 rot=0.00705842616486754 hp=7 cf=2
+REF t=382 k=L x=949.1 y=127.5 xs=-3.52586708561483 ys=0 air=false at=false/hurt1 dj=0 rot=0.00352921308243377 hp=7 cf=2
+REF t=383 k=L x=945.65 y=130.5 xs=-3.48922299258089 ys=0 air=false at=false/hurt1 dj=0 rot=-4.17304645943609 hp=7 cf=2
+REF t=384 k=L x=942.2 y=133.5 xs=-3.46025533010347 ys=0 air=false at=false/hurt1 dj=0 rot=-6.27181170253119 hp=7 cf=2
+REFW t=384 n=82 w=5824349 seed=1815570040
+REF t=385 k=L x=938.3 y=133.5 xs=-3.94804811313345 ys=0 air=true at=false/hurt1 dj=0 rot=-2.5167782327163 hp=7 cf=2
+REF t=386 k=L x=934.2 y=134.25 xs=-4.10248840775568 ys=0.761143618286475 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=387 k=L x=930 y=135.65 xs=-4.23363151507725 ys=1.48531812785926 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=3
+REF t=388 k=L x=925.7 y=137.7 xs=-4.34499179601965 ys=2.17431913596809 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=389 k=L x=921.3 y=140.5 xs=-4.43955347314356 ys=2.82985503636182 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=390 k=L x=916.8 y=143.85 xs=-4.51985060157045 ys=3.45355124528978 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=391 k=L x=912.3 y=147.85 xs=-4.58803497635853 ys=4.0469542317585 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=392 k=R x=907.7 y=152.4 xs=-4.64593379610864 ys=4.61153535203701 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REFW t=392 n=82 w=5821988 seed=777951934
+REF t=393 k=R x=904.6 y=157.5 xs=-3.19509862806428 ys=5.14869449791829 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=394 k=R x=902.7 y=163.1 xs=-1.9631207131415 ys=5.65976356778297 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=395 k=R x=901.8 y=169.2 xs=-0.916985620549722 ys=6.14600976907185 air=true at=false/hurt1 dj=0 rot=0 hp=7 cf=4
+REF t=396 k=R x=901.8 y=171.7 xs=-0.0286591183489151 ys=0 air=true at=true/EJump dj=0 rot=0 hp=7 cf=3
+REF t=397 k=R x=901.8 y=173.75 xs=-0.0286304878610541 ys=0 air=true at=true/EJump dj=0 rot=0 hp=7 cf=65
+REF t=398 k=R x=901.8 y=175.4 xs=-0.028601885975079 ys=0 air=true at=true/EJump dj=0 rot=0 hp=7 cf=65
+REF t=399 k=R x=901.8 y=176.7 xs=-0.0285733126624166 ys=0 air=true at=true/EJump dj=0 rot=0 hp=7 cf=65
+REF t=400 k=R x=901.8 y=172.75 xs=-0.028544767894522 ys=0 air=true at=true/EJump dj=0 rot=0 hp=7 cf=65
+REFW t=400 n=82 w=5808819 seed=777951934
+REF t=401 k=R x=901.8 y=174.6 xs=-0.0285162516428792 ys=-8 air=true at=false/EJump dj=0 rot=0 hp=7 cf=65
+REF t=402 k=R x=902.6 y=167.6 xs=0.72578540070285 ys=-6.99300699300699 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=403 k=R x=904 y=161.6 xs=1.36630128930811 ys=-5.98701997303396 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=404 k=R x=906 y=156.6 xs=1.91019590001189 ys=-4.98203793509886 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=405 k=R x=908.4 y=152.6 xs=2.37204447053956 ys=-3.97805987522364 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=406 k=R x=911.2 y=149.6 xs=2.76422357638225 ys=-2.97508479043321 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=407 k=R x=914.25 y=147.6 xs=3.09724279712778 ys=-1.97311167875445 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=408 k=R x=917.6 y=146.6 xs=3.38002635120741 ys=-0.972139539215236 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REFW t=408 n=83 w=5863216 seed=1538960226
+REF t=409 k=R x=921.2 y=146.6 xs=3.62015224628002 ys=0 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=410 k=R x=925 y=147.35 xs=3.82405535398403 ys=0.761143618286475 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=411 k=R x=928.9 y=148.75 xs=3.99719985103539 ys=1.48531812785926 air=true at=false/EJump dj=0 rot=0 hp=7 cf=3
+REF t=412 k=R x=933 y=150.85 xs=4.14422564773235 ys=2.17431913596809 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=413 k=R x=937.2 y=153.65 xs=4.26907272784465 ys=2.82985503636182 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=414 k=R x=941.5 y=157.05 xs=4.37508673193602 ys=3.45355124528978 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=415 k=R x=945.85 y=161.05 xs=4.46510861353209 ys=4.0469542317585 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=416 k=R x=950.3 y=165.65 xs=4.54155077073154 ys=4.61153535203701 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REFW t=416 n=83 w=5858313 seed=1538960226
+REF t=417 k=R x=954.85 y=170.75 xs=4.60646169342838 ys=5.14869449791829 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=418 k=R x=959.5 y=176.3 xs=4.66158085855557 ys=5.65976356778297 air=true at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=419 k=R x=964 y=187.25 xs=4.25600743217663 ys=6.14600976907185 air=true at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=420 k=R x=968.2 y=186.25 xs=4.2767124785246 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=4
+REF t=421 k=R x=972.85 y=186.25 xs=4.65801085089096 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=422 k=R x=977.8 y=186.25 xs=4.98957465294866 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=423 k=R x=983 y=186.25 xs=5.27789100256406 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=424 k=R x=988.5 y=186.25 xs=5.52860087179483 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REFW t=424 n=83 w=5852724 seed=1459948138
+REF t=425 k=R x=994.2 y=186.25 xs=5.74660945373464 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=426 k=R x=1000.1 y=186.25 xs=5.93618213368229 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=427 k=R x=1006.2 y=186.25 xs=6.10102794233243 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=428 k=R x=1012.4 y=186.25 xs=6.24437212376733 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=429 k=R x=1018.7 y=186.25 xs=6.36901923805855 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=430 k=R x=1025.1 y=186.25 xs=6.47740803309439 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF t=431 k=R x=1031.6 y=186.25 xs=6.57165915921252 ys=0 air=false at=false/EJump dj=0 rot=0 hp=7 cf=2
+REF done

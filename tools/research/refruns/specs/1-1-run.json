@@ -1,0 +1,9 @@
+{
+  "name": "1-1-run",
+  "course": "1-1",
+  "player": "Mario",
+  "seed": 12345,
+  "warmup": 60,
+  "keys": "40:R 2:RU 30:R 2:RU 6:R 2:RU 40:R 10: 4:D 20: 60:R 2:RU 14:R 2:RU 6:R 2:RU 6:R 2:RU 60:R 20:L 2:LU 60:L 40:R",
+  "world": 8
+}
