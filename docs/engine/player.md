@@ -229,10 +229,30 @@ Simulated with the exact air-frame order of §6.2 (ignoring collisions):
 | Air-control speed | approaches 5 px/f at 15 % of the gap per frame; never brakes above 5 | `:236` |
 | Single jump apex (v0 = 10) | 60 px Up held (27 f to land), 55 px released | |
 | Double jump (12.5) | 92 / 84 px | |
-| Triple jump (15) | 131 / 119 px | |
-| Backflip (12) | 85 / 77 px | |
-| Dive roll-out (6.67) | 28 / 26 px | |
+| Triple jump (15) | 119 px (Up held or not) | The held-Up bonus (step K) needs `attack == false`; flips set `attack = true`. The earlier "131 held" was wrong |
+| Backflip (12) | 77 px (Up held or not) | same reason |
+| Dive roll-out (6.67) | 26 px (Up held or not) | same reason |
 | Luigi single (11) | 72 / 66 px | |
+
+**Measured in the game** (ingame-probe `physics-lab`: a flat floor drawn far above 1-1, scripted
+keys, positions taken relative to the Platforms layer). Adobe Flash Player 32.0.0.387; Ruffle 0.8.0
+gives the same values within 0.3 px (`tools/research/ingame-probe/physics-lab/results.txt`).
+Heights are above the take-off point; "held / tapped" is Up held through the air or pressed for
+1-2 ticks.
+
+| Move | Mario | Luigi |
+|---|---|---|
+| Walk top speed | 7.2 px/f moved, 99 % after 30 f | same |
+| Run top speed (double-tap) | 9.95 px/f moved (`xspeed` reads 11.8 between handlers) | same |
+| Single jump | v0 -10; 60.6 / 54.9 px; 26 / 23 f in the air | v0 -11; 72.6 / 65.8 px; 29 / 26 f |
+| Double jump | v0 -12.5; 93.7 / 85.8 px | v0 -13.5; 108.3 / 99.3 px |
+| Triple jump (`frontflip`) | v0 -15; 120.6 / 119.8 px; 36 f | v0 -16 plus the sprite lift; 159.2 / 159.3 px; 44 f |
+| Backflip (from the Dive slide) | v0 -12; 78.2 px; 28 f | v0 -13; 91.2 px; 31 f |
+| Dive roll-out (`diveflip`) | v0 -6.67; 25.9 px | v0 -7.33; 31.2 px |
+
+So walking and running are identical for the two characters; Luigi differs only in jumps
+(`jumpspeed` 11) and his triple jump's lift. Positions are stored in twips (1/20 px), which
+is why moved distances come in multiples of 0.05.
 | Hover from rest, Power 100 | 67 f, rises ~81 px, uses 469 water | §7.2 |
 
 ## 5. Collision
@@ -333,7 +353,8 @@ Between the `tall/4` and `tall/2` marks there is no gravity at all: this is the 
 7. `runcount = 0`, `runtap = ""`.
 
 Later in the frame (step K, `:699-745`, requires `attack == false`, `Controll`, not `playpause`):
-Up held in air: `yspeed -= 0.1` (longer jumps while held). Down held: `yspeed += 0.1`
+Up held in air: `yspeed -= 0.1` (longer jumps while held; because step K needs `attack == false`, this
+never applies during a triple jump, backflip or roll-out, which was confirmed in play). Down held: `yspeed += 0.1`
 (+0.2 more in water).
 
 ### 6.3 Ground frame (`air == false`, `:290-616`)

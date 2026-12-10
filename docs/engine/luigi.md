@@ -51,10 +51,15 @@ Mario's 60/55, 131/119 and 85/77). Values are "Up held / released":
 |---|---|---|---|
 | Single | 11 | 72 / 66 px | 60 / 55 |
 | Double | 13.5 | 107 / 97 | 92 / 84 |
-| Triple (`frontflip`), engine only | 16 | 149 / 135 | 131 / 119 |
-| Triple incl. Luigi's sprite lift (§4.1) | 16 | ~176 / ~158 (hypothesis: one lift per frame from the first air frame) | - |
-| Backflip | 13 | 100 / 90 | 85 / 77 |
-| Dive roll-out | 7.33 | 33 / 31 | 28 / 26 |
+| Triple (`frontflip`), engine only | 16 | 135 (the held-Up bonus never applies in a flip) | 119 |
+| Triple incl. Luigi's sprite lift (§4.1) | 16 | **159 measured** | - |
+| Backflip | 13 | 90 (Up makes no difference) | 77 |
+| Dive roll-out | 7.33 | 31 | 26 |
+
+**Measured** (ingame-probe `physics-lab`, Flash Player 32.0.0.387 and Ruffle 0.8.0 agree within
+0.3 px): single 72.6 / 65.8, double 108.3 / 99.3, triple 159.2 (44 frames in the air, vs Mario's
+120.6 and 36), backflip 91.2, roll-out 31.2. Walking (7.2 px/f) and running (9.95 px/f) are the
+same as Mario's. Full table: [player.md §4.1](player.md#41-derived-numbers-computed-from-the-code-g--1).
 
 The water-surface jump is `-jumpspeed/1.5` = -7.33 (`src/as/frame_4/DoAction.as:275-286`), and so is Luigi's lava hop (§4.5).
 
@@ -188,8 +193,10 @@ Frontflip, `src/as/DefineSprite_1797/`:
   frame 3, `count = 1` and each call does `yspeed -= gravity/5/count; count += 0.1`
   (`frame_3/DoAction.as:1,6-7`). Mario's sprite adds no lift (`src/as/DefineSprite_1118/frame_1/DoAction.as`,
   `frame_3`). Summed over the 2 + 39 calls before frame 42: about 3.66 px/f of extra upward speed (g = 1),
-  front-loaded (0.2 px/f at first, 0.04 at the end). Combined with v0 = 16, the apex is about 176 px instead of
-  Mario's 131 px (§1.1, hypothesis on call count).
+  front-loaded (0.2 px/f at first, 0.04 at the end). **Measured:** the lift is applied once per frame
+  (per-frame `yspeed` change differs from Mario's by -0.199, -0.199, -0.180, -0.165, -0.152…), and the
+  apex is 159 px against Mario's 121 px. The earlier ~176 px estimate added Up-held gravity, which
+  flips don't get.
 - **Longer state**: 42 frames vs 30; `attack = false` on frame 42 (`frame_42/DoAction.as:1`).
   WingCap switches to `Flying` on frame 21 instead of frame 10 (`frame_21/DoAction.as:1-4`).
 - **Down never gives `Flying`**: Mario's Down branch checks WingCap first and enters `Flying`
@@ -365,8 +372,8 @@ animation in place, calls `Blackout()` on frame 96 and `LifeLost()` on frame 108
 
 ## 5. Open questions
 
-1. **Handler-call count for 1797's lift**: §4.1 and §1.1 assume one call per frame from the first
-   frontflip frame. Measure Luigi's triple-jump apex in Ruffle (the `tools/research/avm1-order/` harness) to check the ~176 px estimate.
+1. *(Resolved: measured)* **Handler-call count for 1797's lift**: one call per frame; apex 159 px
+   (ingame-probe `physics-lab`, Flash Player and Ruffle).
 2. **`slowdowncount` in 1957** (§4.5): which object does the unqualified write inside `tellTarget` go to,
    given that the reads use `this`? This decides whether Luigi's lava run slows down.
 3. **`RDive` charge memory** (§4.2): confirm that `gotoAndStop(undefined)` leaves 1365 on frame 1. Also check

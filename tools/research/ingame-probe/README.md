@@ -43,6 +43,7 @@ rewrites `trace()`, then `run_flash.sh`). All were re-run there:
 | goto-string | `" 3"` goes to frame 3 | **no**: Ruffle doesn't move (see goto-string) |
 | bowser-8-16-bot (cheats) | HP 3→2→1→0 at t=1963, then root frame 23 (Ending) and Peach's line | yes |
 | bowser-8-16-realkeys, cheats on (xdotool keys) | HP 0 at t=2186, then Ending | yes |
+| physics-lab (Mario and Luigi) | see `physics-lab/results.txt` | yes, within 0.3 px |
 | bowser-8-16-realkeys, `cheatHit`/`cheatIdle` off | Mario HP 8→6, Bowser shockwaves; HP 0 at t=1076, Ending at t=1088 | yes |
 
 Random elements (enemy spawns, Mario's spawn jitter, Bowser's moves) differ from run to run, so
@@ -277,3 +278,31 @@ the camera) and logs it every 8 frames for 300 frames. Ruffle 0.8.0: `_x = -1996
 `_y = -1189.6`, `xspeed = 0` throughout, clip on frame 3 (`Flying`); the body hit-box only moves on
 screen while the camera settles, then stays at the same point. Flying Koopas hover in place.
 
+
+## physics-lab (Mario and Luigi movement numbers)
+
+Starts 1-1, draws a 12 000 px flat floor into `Course.Platforms` at Platforms-local y = -3000
+(far above the level, away from enemies), and runs scripted tests through replaced key wrappers.
+Each test teleports the player onto the floor, faces right (`_xscale = -100`: SM63 faces right
+when `_xscale` is negative) and waits 30 ticks. Set the character on the script's third line.
+
+The camera scrolls by moving every course layer and `Char` together (`MoveAllPlats`,
+`frame_2/DoAction_2.as:63-101`), so positions are logged relative to `Course.Platforms`.
+Absolute `Char._x/_y` drift with the camera and are useless for measuring.
+
+Tests: `walk`, `run` (double tap), `jumpheld`, `jumptap`, `combo` (three chained jumps, Up held
+in the air), `combotap` (Up tapped), `backflip` (Down, then Up + the direction opposite to facing),
+`divejump`, `rollout` (Dive at speed, then Up without the facing direction).
+
+`analyze.py <log>` prints top speeds and every airborne segment (take-off speed, apex above the
+take-off point, ticks in the air). `results.txt` holds the output for both characters in Flash
+Player 32.0.0.387 and Ruffle 0.8.0; the numbers are summarised in `docs/engine/player.md` §4.1.
+
+Findings:
+- Walking and running are identical for Mario and Luigi (7.2 and 9.95 px/f moved).
+- Holding Up adds height only to normal jumps; triple jump, backflip and roll-out reach the same
+  height either way (the held-Up step needs `attack == false`).
+- Luigi's triple jump: 159 px, 44 frames in the air (Mario 121 px, 36 frames). Sprite 1797's lift
+  runs once per frame.
+- Positions are in twips: moved distances are multiples of 0.05 px. Flash Player and Ruffle round
+  some positions differently by 0.05 px, which is the whole of their disagreement here.
