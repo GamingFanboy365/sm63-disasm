@@ -186,8 +186,41 @@ affine backgrounds can (8bpp only, two at most, in modes 1 and 2). The simplest 
 fixed scale per build (1× or 8/15) with zoom removed. Keeping zoom would cost the 4bpp tile
 savings and most of the layer budget.
 
+## Test build
+
+The first GBA program, [`gba/`](../../gba/README.md), shows one course's scenery at scale 1/2
+with real palettes, scrolled with the D-pad. [`tools/gba/mkcourse.py`](../../tools/gba/mkcourse.py)
+converts a course:
+
+- colours reduced to 128, then packed into the 16 background palettes of 15 colours, each
+  tile in the bank that already holds most of its colours;
+- tiles de-duplicated with flips into two pools: BackGFX and FrontGFX share 1024 tiles, the
+  parallax and far layers share 512;
+- if the second pool overflows, FarBackground is dropped and its main colour becomes the
+  backdrop.
+
+Results so far, all tiles loaded at once (no tile streaming yet):
+
+| Course | Pool A (≤1024) | Pool B (≤512) | Fits |
+|---|---|---|---|
+| 1-1 | 903 | 251 (FarBackground dropped) | yes |
+| M1-1 | 901 | 346 (all four layers) | yes |
+| 2-1 | 1567 | — | no |
+| 5-1 | — | 1392 after dropping FarBackground | no |
+| 9-04 | 2243 | — | no |
+| C-1 | 2077 | — | no |
+
+Colour reduction merges near-identical tiles, so these counts are below the art probe's (9-04:
+2,243 against 6,659 unique tiles at 1/2). 1-1 moves 175,757 pixels to a nearby colour, and
+some smooth gradients show visible seams where neighbouring tiles landed in different palette
+banks; a better bank packer should reduce that.
+
+In mGBA the program's screen matches the converter's own preview pixel for pixel after long
+scrolls in every direction ([gba/README.md](../../gba/README.md#tests-run)).
+
 ## Next
 
+- Tile streaming, for the courses whose tiles don't all fit at once.
+- Better palette-bank packing, to remove gradient seams.
 - Run the same measurement on the enemies' animation frames, and on Mario's at 1/2.
-- Build real palettes (16 banks of 15 colours) and a tile-streaming test on one course.
 - Compare FFDec's renders with Flash Player screenshots for colour and edge accuracy.

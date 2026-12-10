@@ -363,3 +363,19 @@ so the per-subsystem byte totals in the README overlap slightly.
   Flash Player 32.0.0.387 (`tools/research/flashplayer/`).
 - *(Mostly done)* Unnamed scripted sprites are mapped to their owners in `data/sprite_names.csv`
   and `data/sprite_graph.csv`; about 288 stubs and child clips still have no proposed name.
+
+## Session: first GBA test build
+
+- `tools/gba/mkcourse.py` converts one course's scenery at 1/2 into GBA palettes, tiles and
+  maps; `gba/` is a small program that loads it and scrolls with the D-pad, streaming the maps
+  through 64 × 32 ring buffers; `tools/gba/mkrom.py` joins the two and writes the header.
+- First bug: the layer record packed to 28 bytes, not 32, so writing it shrank the file and
+  every later offset pointed 4 bytes too far per layer. Caught by `preview.py`, which decodes
+  the file independently.
+- The SDL mGBA frontend draws nothing under Xvfb here, so `tools/gba/retrorun.py` drives the
+  libretro mGBA core through ctypes instead: scripted buttons, screenshots, no display.
+- The parallax rates in the converter (1/10, 1/5, 1/2) are the game's own (`MoveAllPlats`,
+  `frame_2/DoAction_2.as:64`).
+- Result: every emulator screenshot equals the converter's preview at the camera of the
+  previous frame, including a 3,000-frame scroll. Courses whose tiles don't all fit need tile
+  streaming, which is next.

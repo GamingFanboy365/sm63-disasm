@@ -6,3 +6,5 @@ assets/
 build/
 __pycache__/
 *.pyc
+*.gba
+*.sav
