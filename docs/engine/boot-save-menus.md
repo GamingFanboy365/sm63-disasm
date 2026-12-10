@@ -523,15 +523,20 @@ No `_root.gotoAndStop("GameOver")` exists; the engine's game-over path instead s
 and the `gotoAndStop("GameOver")` calls in sprites 1707/2072 target their own
 timelines. Frame 17 calls `StartCourseNochar(...)`/`CourseCodeNoChar()`, which are
 defined nowhere in the SWF, zooms out and returns to "Title" when `speedX < -72`
-(`frame_17/DoAction.as:1-22`); no navigation to frame 17 was found. Both look like
-unused/legacy frames (hypothesis).
+(`frame_17/DoAction.as:1-22`); no navigation to frame 17 was found. Both frames are
+unreachable (confirmed from code; see `input-flow-audio.md` §8 Q1 for the full
+list of root gotos and `nextFrame()` callers). Even if frame 17 were reached, its
+two calls would do nothing, because neither function exists.
 
 ## 9. Open questions
 
-1. What reaches root frame 16 "GameOver" (a `StartChar("GameOver")` course exists)?
-   Is it dead code?
-2. Frame 17: legacy attract mode? `StartCourseNochar`/`CourseCodeNoChar` are
-   undefined in this SWF — confirm no dynamic name construction calls them.
+1. *(Resolved: dead)* Nothing reaches root frame 16 "GameOver". No root goto names
+   it or frame 16, and no `nextFrame()` caller can run while the root is on frame 15
+   (details in `input-flow-audio.md` §8 Q1).
+2. *(Resolved: dead)* Frame 17 is unreachable for the same reason. The strings
+   `"StartCourseNochar"` and `"CourseCodeNoChar"` occur only in its own P-code
+   (`src/asm/frame_17/DoAction.asm`), so no definition or built-up name exists. Whether
+   it was an attract mode in an older build can't be told from this SWF.
 3. Is the NewgroundsAPI class really absent (no DoInitAction), or loaded at runtime
    from elsewhere? If absent, NG ads/medals never worked in this build.
 4. Why is `RecordCoin8` allocated but never shown (`DefineSprite_762` skips it)?

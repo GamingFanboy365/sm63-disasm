@@ -279,12 +279,23 @@ so the per-subsystem byte totals in the README overlap slightly.
   handler goes silent when the game leaves a course; log from a separate clip.
 - `tools/research/avm1-order/run_ruffle.js` now takes `RUFFLE_ALL=1` to print Ruffle's own
   warnings and page errors as well as `trace()` output.
+- Dead root frames: nothing reaches root frame 16 (`GameOver`) or 17 (the `Level1`
+  fly-over), as well as 25 (`SecretEnding`). Method: list every literal root goto, then every
+  `_root.nextFrame()`/`play()` caller and the root frame its clip lives on (`$S/dumpswf.txt`,
+  counting unindented `ShowFrame` tags). The real game over is `LifeLost` →
+  `LastItemGot = "GameOver"` → `ReturnToCastle()`.
+- Layer roles settled from code: `Edge` = pit trigger (sets `attackFrame = "Fall"`),
+  `BPlatforms` = container for moving-platform collision clips, `Enemyhurt` = container for
+  explosion and shell `EnemyHurtBox` clips that enemies hit-test.
+- `Fluddpow` is only ever `""`, `H`, `R` or `T`, so the `"S"` nozzle branch is dead. A
+  duplicated `5-5FarBackground` line leaves 5-6 without a far background.
 
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
-- Byte-matching rebuild: can FFDec's P-code import reassemble every block to identical
-  bytes? This is needed before the disassembly can be called "matching".
+- *(Done)* Byte-matching rebuild: FFDec's P-code can't, so `tools/avm1.py` does;
+  `tools/verify.sh` rebuilds the identical SWF.
 - Re-check the Ruffle-measured handler order in Adobe Flash Player, if one becomes
   available (e.g. a Flash Player projector).
-- Map the 770 unnamed sprites that carry scripts (`src/as/DefineSprite_<id>/` with no linkage name) to the areas or objects they belong to.
+- *(Mostly done)* Unnamed scripted sprites are mapped to their owners in `data/sprite_names.csv`
+  and `data/sprite_graph.csv`; about 288 stubs and child clips still have no proposed name.
