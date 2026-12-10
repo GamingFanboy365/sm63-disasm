@@ -1,58 +1,56 @@
 #!/usr/bin/env python3
-"""Summarise artprobe.py results for many courses.
+"""Summarise artprobe.py results for many courses and scales.
 
-usage: python3 -I tools/gba/artsummary.py <dir with <course>.md files from artprobe.py>
+usage: python3 -I tools/gba/artsummary.py <dir> [<dir> ...]
 
-Prints one Markdown row per course (BackGFX + FrontGFX together) at zoom 1 and 8/15:
-unique tiles with flips, peak unique tiles on one screen, 15-bit colours (largest layer),
-then a short distribution summary against the GBA limits.
+Each <dir> holds <course>.md files written by artprobe.py (any zooms). Prints one Markdown
+row per course with, for every scale found, the unique tiles of BackGFX + FrontGFX together
+(with flips) and the peak unique tiles on one screen, then one summary line per scale
+against the GBA limits (2048 tiles = all 64 KB of background tile memory at 4bpp; 1024 tiles
+= what one background can index).
 """
 import glob
 import os
 import re
 import statistics
 import sys
+from fractions import Fraction
 
-
-def parse(path):
-    rows = {}
-    for line in open(path):
-        m = re.match(r"\| (BackGFX|FrontGFX) \| (\S+) \| ([^|]+) \| ([^|]+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|", line)
-        if m:
-            layer, z = m.group(1), m.group(2)
-            rows.setdefault(z, {})[layer] = dict(tiles=int(m.group(5)), uniq=int(m.group(7)),
-                                                peak=int(m.group(8)), cols=int(m.group(9)))
-    return rows
+ROW = re.compile(r"\| (BackGFX|FrontGFX) \| (\S+) \| [^|]+ \| [^|]+ \| (\d+) \| (\d+) \| (\d+) \| (\d+) \|")
 
 
 def main():
     res = {}
-    for f in sorted(glob.glob(os.path.join(sys.argv[1], "*.md"))):
-        r = parse(f)
-        if r:
-            res[os.path.basename(f)[:-3]] = r
-    print("| Course | Unique tiles, 1× | Peak per screen, 1× | Unique tiles, 8/15 | Peak per screen, 8/15 | Most colours in a layer |")
-    print("|---|---|---|---|---|---|")
-    summ = {"1": [], "8/15": []}
-    for c, r in res.items():
+    for d in sys.argv[1:]:
+        for f in sorted(glob.glob(os.path.join(d, "*.md"))):
+            c = os.path.basename(f)[:-3]
+            for line in open(f):
+                m = ROW.match(line)
+                if m:
+                    res.setdefault(c, {}).setdefault(m.group(2), {})[m.group(1)] = (int(m.group(5)), int(m.group(6)))
+    zooms = sorted({z for r in res.values() for z in r}, key=lambda z: -Fraction(z))
+    print("| Course | " + " | ".join(f"Unique {z} | Peak {z}" for z in zooms) + " |")
+    print("|---|" + "---|---|" * len(zooms))
+    summ = {z: [] for z in zooms}
+    for c in sorted(res):
         cells = []
-        for z in ("1", "8/15"):
-            L = r.get(z, {})
-            u = sum(v["uniq"] for v in L.values())
-            p = sum(v["peak"] for v in L.values())
+        for z in zooms:
+            L = res[c].get(z)
+            if not L:
+                cells += ["", ""]
+                continue
+            u, p = sum(v[0] for v in L.values()), sum(v[1] for v in L.values())
             summ[z].append((u, p, c))
             cells += [str(u), str(p)]
-        cols = max(v["cols"] for z in r.values() for v in z.values())
-        print(f"| {c} | " + " | ".join(cells) + f" | {cols} |")
+        print(f"| {c} | " + " | ".join(cells) + " |")
     print()
-    for z, v in summ.items():
-        us = sorted(x[0] for x in v)
-        ps = sorted(x[1] for x in v)
-        worst = max(v, key=lambda x: x[1])
-        print(f"- Zoom {z}: {len(v)} courses. Unique tiles (both layers) median {statistics.median(us):.0f}, "
-              f"max {us[-1]}; {sum(1 for x in us if x <= 2048)} courses fit 2048 tiles (all 64 KB at 4bpp). "
-              f"Peak unique tiles on one screen median {statistics.median(ps):.0f}, max {ps[-1]} ({worst[2]}); "
-              f"{sum(1 for x in ps if x <= 1024)} courses stay within 1024.")
+    for z in zooms:
+        v = summ[z]
+        us, ps = sorted(x[0] for x in v), sorted(x[1] for x in v)
+        wu, wp = max(v), max(v, key=lambda x: x[1])
+        print(f"- Scale {z}: {len(v)} courses. Unique tiles median {statistics.median(us):.0f}, max {us[-1]} "
+              f"({wu[2]}); {sum(1 for x in us if x <= 2048)} fit in 2048. Peak on one screen median "
+              f"{statistics.median(ps):.0f}, max {ps[-1]} ({wp[2]}); {sum(1 for x in ps if x <= 1024)} within 1024.")
 
 
 if __name__ == "__main__":
