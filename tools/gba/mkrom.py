@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Put the GBA test program and one course's data together and fix the cartridge header.
+"""Put the GBA program and its data files together and fix the cartridge header.
 
-usage: python3 -I tools/gba/mkrom.py <program.bin> <assets.bin> <out.gba> [--logo-from <your.gba>]
+usage: python3 -I tools/gba/mkrom.py <program.bin> <out.gba> <data file>... [--logo-from <your.gba>]
        python3 -I tools/gba/mkrom.py --check <file.gba>
 
-The course data is appended at the next 256-byte boundary after the program, where
-gba/main.c looks for it. The header's fixed value (0x96) and complement check are written
+The data files (mkcourse.py, mkcollide.py, mksprites.py output) go into a pack at the next
+256-byte boundary after the program, where gba/main.c looks for it:
+  char[4] "SM6P", u32 count, then count x (u32 offset from the pack start, u32 size);
+  each file starts at a 256-byte boundary and begins with its own 4-character tag. The header's fixed value (0x96) and complement check are written
 into the final file (checklist item 1), and the result is checked again after writing.
 
 The boot logo is Nintendo's and isn't stored in this repository. mGBA and other emulators
@@ -53,14 +55,27 @@ def main():
         i = a.index("--logo-from")
         logo_src = a[i + 1]
         del a[i:i + 2]
-    prog, assets, out = a
+    prog, out, files = a[0], a[1], a[2:]
+    if not files:
+        sys.exit(__doc__)
     rom = bytearray(open(prog, "rb").read())
     while len(rom) % 256:
         rom.append(0)
-    data = open(assets, "rb").read()
-    if data[:4] != b"SM6B":
-        sys.exit(f"{assets}: not a mkcourse.py file")
-    rom += data
+    pack_start = len(rom)
+    blobs = [open(f, "rb").read() for f in files]
+    for f, b in zip(files, blobs):
+        if b[:3] != b"SM6":
+            sys.exit(f"{f}: not a tools/gba data file")
+    pack = bytearray(8 + 8 * len(blobs))
+    pack[0:4] = b"SM6P"
+    pack[4:8] = len(blobs).to_bytes(4, "little")
+    for i, b in enumerate(blobs):
+        while len(pack) % 256:
+            pack.append(0)
+        pack[8 + 8 * i:16 + 8 * i] = len(pack).to_bytes(4, "little") + len(b).to_bytes(4, "little")
+        pack += b
+    rom += pack
+    data = rom[pack_start:]
     while len(rom) % 4:
         rom.append(0)
     if logo_src:
@@ -76,7 +91,7 @@ def main():
         print("warning:" if "logo" in p else "error:", p)
     if any("logo" not in p for p in probs):
         sys.exit(1)
-    print(f"{out}: {len(final)} bytes, program {len(final) - len(data)} + course data {len(data)}")
+    print(f"{out}: {len(final)} bytes, program {pack_start} + data {len(data)} ({', '.join(b[:4].decode() for b in blobs)})")
 
 
 if __name__ == "__main__":

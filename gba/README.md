@@ -44,7 +44,10 @@ optional last argument (e.g. `1/2`), which `build.sh` doesn't pass.
 | `main.c` | Hardware reset, interrupt handler, main loop |
 | `scenery.c` | Course layers: map ring buffers and the tile cache |
 | `../tools/gba/mkcourse.py` | Course scenery → GBA tiles, palettes and maps ([format](../tools/gba/mkcourse.py)) |
-| `../tools/gba/mkrom.py` | Joins program and course data; writes and checks the header |
+| `../tools/gba/mkrom.py` | Joins the program and a pack of data files (tagged `SM6B` course, `SM6C` collision, `SM6S` sprites; `main.c` finds each by tag); writes and checks the header |
+| `../tools/gba/mkcollide.py` | Converts a course's collision layers into 1-bit masks (`SM6C`) |
+| `../tools/gba/mksprites.py` | Converts character sprites (Mario's state sprites) into 32×32 OBJ pieces with one 15-colour bank each (`SM6S`); power-up parts (FLUDD, nozzles, Wing Cap wing) are stripped, since their no-power-up frames are empty |
+| `sprites.c`, `collide.c` | OBJ upload and OAM in VBlank; collision lookups against the masks (for the playable demo, not yet wired into `main.c`) |
 | `../tools/gba/preview.py` | Decodes the course data back into pictures, as the GBA would draw them |
 | `../tools/gba/retrorun.py` | Runs a ROM headless in a libretro core with scripted buttons and saves screenshots |
 | `../tools/gba/scrolltest.py` | Runs a key script in the emulator and compares every screenshot with `preview.py` |

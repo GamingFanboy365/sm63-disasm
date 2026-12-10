@@ -18,4 +18,4 @@ $CC $FLAGS -T "$ROOT/gba/gba.ld" -Wl,--gc-sections -Wl,-Map,"$OUT/program.map" \
 arm-none-eabi-objcopy -O binary "$OUT/program.elf" "$OUT/program.bin"
 arm-none-eabi-size "$OUT/program.elf"
 python3 -I "$ROOT/tools/gba/mkcourse.py" "$SWF" "$JAR" "$COURSE" "$OUT/work-$COURSE" "$OUT/$COURSE.bin"
-python3 -I "$ROOT/tools/gba/mkrom.py" "$OUT/program.bin" "$OUT/$COURSE.bin" "$OUT/$COURSE.gba" "$@"
+python3 -I "$ROOT/tools/gba/mkrom.py" "$OUT/program.bin" "$OUT/$COURSE.gba" "$OUT/$COURSE.bin" "$@"

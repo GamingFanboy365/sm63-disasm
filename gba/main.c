@@ -80,9 +80,22 @@ static void hardware_reset(void)
 
 extern const u8 __rom_end[];
 
-static const u8 *assets_base(void)
+/* The data pack mkrom.py appends at the next 256-byte boundary after the program. Returns the
+ * file whose 4-character tag is `tag`, or 0. */
+static const u8 *find_data(const char *tag)
 {
-    return (const u8 *)(((u32)__rom_end + 255) & ~255u);
+    const u8 *pack = (const u8 *)(((u32)__rom_end + 255) & ~255u);
+    const u32 *dir = (const u32 *)pack;
+    u32 i, n;
+    if (pack[0] != 'S' || pack[1] != 'M' || pack[2] != '6' || pack[3] != 'P')
+        return 0;
+    n = dir[1];
+    for (i = 0; i < n; i++) {
+        const u8 *f = pack + dir[2 + 2 * i];
+        if (f[0] == tag[0] && f[1] == tag[1] && f[2] == tag[2] && f[3] == tag[3])
+            return f;
+    }
+    return 0;
 }
 
 /* Stops with a plain backdrop colour, for errors found before anything can be shown. */
@@ -100,7 +113,9 @@ int main(void)
     s32 cam_x = 0, cam_y = 0;
 
     hardware_reset();
-    dispcnt = scenery_init(assets_base());
+    if (!find_data("SM6B"))
+        fail(0x001F);              /* red: no course data appended */
+    dispcnt = scenery_init(find_data("SM6B"));
     scenery_update(cam_x, cam_y);
     scenery_present();
 
