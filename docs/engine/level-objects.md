@@ -975,12 +975,18 @@ coin→HP/lives). Fixed:
 2. (Resolved: placed BlueCoins do write `coindata`, see Review corrections.)
 3. Why do 13 ShineSpriteClip level handlers write `coindata[coinnum]` when the shine never
    sets `coinnum`?
-4. `ToadNPC`'s default `M1Sta` returns `BP` rather than `BP()` — confirm in Flash/Ruffle that
-   `function == true` is false.
+4. ~~`ToadNPC`'s default `M1Sta` returns `BP` rather than `BP()`~~ **Measured (session 3):**
+   `f == true` and `f == false` are both `false` for a function `f` (`Number(f)` is `NaN`), in Ruffle
+   0.8.0 and the 2023-07-16 nightly. So that default start test never passes; only placements that
+   override `M1Sta` can start a conversation.
 5. LockableDoor (#2480) placements pass `keytype` 1–12 equal to their `dooropenarray`; the
    sprite has no icon child that reads it. Leftover from a MainDoorClip copy?
-6. SwingingShip (#2427) uses `this.diffY` (undefined) for the vertical carry; how much does
-   this show in play?
+6. SwingingShip (#2427) uses `this.diffY` (undefined) for the vertical carry. *Settled from the
+   code plus a measured rule:* the ship sets `diffy` (`frame_1/DoAction.as:73`), so
+   `Char._y += this.diffY` (`:110`) assigns `NaN`, which is ignored (ingame-probe
+   remove-and-undefined-x), and that line never moves Mario. The horizontal carry (`diffx`, `:109`)
+   works; the snap to the anchor point (`:113-116`) and ground collision still hold him on the deck.
+   How visible the missing vertical carry is in play has not been watched.
 7. Who drives `Rotating Triangle Ice` / `Rotating Block Plat Code` beyond their initial
    position (proxy symbols 83/7558 have no scripts; 81 only has `stop();`)? Only the parent's
    `tellTarget` writes were found.
