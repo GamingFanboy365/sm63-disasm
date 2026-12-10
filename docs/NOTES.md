@@ -413,3 +413,33 @@ so the per-subsystem byte totals in the README overlap slightly.
   comes from the nearby Goombas and Bob-ombs.
 - **Idle at start.** Sprite 1093's `count` starts as `NaN`, so the Idle animation shows at once
   on a fresh stand, not after 92 frames (`player.md` corrected).
+
+## Session: playable 1-1 demo on the GBA
+
+- **What runs.** `gba/demo.c` ties together the engine (`player.c`), the collision masks
+  (`collide.c`), Mario's state sprites (`sprites.c`) and the streamed scenery. Mario walks,
+  runs, jumps, double-jumps, dives and hits walls on 1-1 in mGBA. No enemies, coins, FLUDD,
+  water, damage, HUD or sound yet.
+- **Sprite origins.** `mksprites.py --in 1732` moves each state sprite's origin to `Char`,
+  using the translation `charClip` (sprite 1732, linkage `Mario`) places it at (up to 7 px
+  across and 35 px down; e.g. 1093 at (0.35, -12.65)). Facing right flips about that point,
+  as `Char._xscale = -100` does.
+- **Camera.** The original keeps Mario about 50 px below the centre of its 300 px tall stage.
+  The GBA view is centred on the original's stage centre moved towards Mario by 105/225 (x)
+  and 70/150 (y) of his offset from it, so he sits at the same place relative to the screen.
+  (The engine's `cam_ychange` can't be used for this: CharCode reuses the variable for its
+  easing step.)
+- **Speed, step by step** (mGBA, ticks per 150 frames of walking; the target is 75):
+  first build 4.6 frames a tick (engine in ROM, libgcc in ROM); libgcc's routines moved to
+  IWRAM 2.7; fast cartridge timing (after the checklist's IWRAM self-test) barely changed it;
+  a profiler then showed the CPU idle 55% of the time, because the loop waited for VBlank
+  twice after each tick; pacing by a VBlank counter instead, plus a hit-test fast path for
+  zoom 100 and cached divisions, gives 75 of 75, no late ticks. The host harness's output is
+  byte-identical before and after the fast path (the 1-1 spec, plain and pixel-grid, and three
+  move specs).
+- **Profiler caveat.** libgcc's ARM float routines use `lr` as a scratch register, so a sample
+  taken inside one can't always name its caller; those samples land on random symbols (they
+  showed up as `af_names`, a table).
+- **Cartridge timing test.** Checksums the program at 0x0003, then four times at 0x4317;
+  Select at power-on forces 0x0003; `-DCART_TIMING_TEST_FAIL` simulates a failing cart. All
+  three checked in mGBA.

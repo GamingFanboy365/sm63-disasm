@@ -14,6 +14,8 @@
  */
 #include "gba.h"
 #include "scenery.h"
+#include "demo.h"
+#include "sprites.h"
 
 /* The compiler may emit calls to these for struct copies and clears; there is no C library. */
 void *memset(void *d, int c, unsigned n)
@@ -35,16 +37,19 @@ void *memcpy(void *d, const void *s, unsigned n)
 
 /* Checklist item 6: acknowledge in IF and in the BIOS flag word, or VBlankIntrWait never
  * returns on hardware. Runs in ARM state from IWRAM; the BIOS saves r0-r3, r12 and lr. */
+volatile u32 vblank_count;
+
 IWRAM_ARM void irq_handler(void)
 {
     u16 f = REG_IF & REG_IE;
     REG_IF = f;
     BIOS_IF |= f;
-}
-
-static inline void vblank_intr_wait(void)
-{
-    __asm__ volatile("swi 0x05" ::: "r0", "r1", "r2", "r3", "memory");
+    if (f & 1)
+        vblank_count++;
+#ifdef PROFILE
+    if (f & (1 << 3))
+        profile_sample();
+#endif
 }
 
 /* Checklist item 2: don't trust what a flash cart's menu left behind. */
@@ -75,10 +80,51 @@ static void hardware_reset(void)
     REG16(0x04000084) = 0;          /* SOUNDCNT_X: sound off, which also clears the PSG registers */
     REG16(0x04000080) = 0;          /* SOUNDCNT_L */
     REG16(0x04000082) = 0;          /* SOUNDCNT_H */
-    REG_WAITCNT = 0x0003;           /* checklist item 3: ROM 4/2, SRAM 8, no prefetch */
+    REG_WAITCNT = 0x0003;           /* checklist item 3: ROM 4/2, SRAM 8, no prefetch; main()
+                                       switches to the fast timing only if cart_timing() passes */
 }
 
 extern const u8 __rom_end[];
+
+/* Checklist item 3: the fast cartridge timing (ROM 3/1 wait states with prefetch, as retail
+ * games use) only after testing it. Everything here runs from IWRAM, so a cart that can't keep
+ * up only returns wrong data to the checksum and can't crash the test. The program is summed at
+ * the safe timing, then four more times at the fast timing; any difference, or Select held at
+ * power-on, keeps the safe timing. Build with -DCART_TIMING_TEST_FAIL to act as a failing cart.
+ * Returns the WAITCNT value in use. */
+#define WAITCNT_SAFE 0x0003         /* ROM 4/2, SRAM 8, no prefetch */
+#define WAITCNT_FAST 0x4317         /* ROM 3/1, SRAM 8, prefetch on */
+
+IWRAM_ARM static u32 rom_sum(const volatile u32 *p, u32 words)
+{
+    u32 s = 0, i;
+    for (i = 0; i < words; i++)
+        s = (s << 1 | s >> 31) ^ p[i];
+    return s;
+}
+
+IWRAM_ARM u16 cart_timing(void)
+{
+    const volatile u32 *rom = (const volatile u32 *)0x08000000;
+    u32 words = ((u32)__rom_end - 0x08000000u) / 4, ref;
+    int i;
+    REG_WAITCNT = WAITCNT_SAFE;
+    if (!(REG_KEYINPUT & KEY_SELECT))
+        return WAITCNT_SAFE;       /* the player asked for the safe timing */
+    ref = rom_sum(rom, words);
+    REG_WAITCNT = WAITCNT_FAST;
+    for (i = 0; i < 4; i++) {
+        u32 s = rom_sum(rom, words);
+#ifdef CART_TIMING_TEST_FAIL
+        s ^= 1;
+#endif
+        if (s != ref) {
+            REG_WAITCNT = WAITCNT_SAFE;
+            return WAITCNT_SAFE;
+        }
+    }
+    return WAITCNT_FAST;
+}
 
 /* The data pack mkrom.py appends at the next 256-byte boundary after the program. Returns the
  * file whose 4-character tag is `tag`, or 0. */
@@ -111,13 +157,24 @@ int main(void)
 {
     u16 dispcnt;
     s32 cam_x = 0, cam_y = 0;
+    int play;
 
     hardware_reset();
+    demo_waitcnt = cart_timing();
     if (!find_data("SM6B"))
         fail(0x001F);              /* red: no course data appended */
     dispcnt = scenery_init(find_data("SM6B"));
-    scenery_update(cam_x, cam_y);
+    /* With Mario's sprites and the collision masks in the pack, play the course; without
+     * them, the scenery viewer (D-pad scrolls; tools/gba/scrolltest.py checks it). */
+    play = find_data("SM6S") && find_data("SM6C");
+    if (play) {
+        demo_init(find_data("SM6S"), find_data("SM6C"));
+        dispcnt |= (1 << 12) | (1 << 6);   /* OBJ on, 1D tile mapping */
+    } else
+        scenery_update(cam_x, cam_y);
     scenery_present();
+    if (play)
+        sprites_present();
 
     /* Checklist item 6: handler first, then VBlank IRQ in DISPSTAT, IE, and IME last. */
     BIOS_IRQ_HANDLER = (u32)irq_handler;
@@ -127,6 +184,8 @@ int main(void)
 
     vblank_intr_wait();
     REG_DISPCNT = dispcnt;          /* mode 0, forced blank off */
+    if (play)
+        demo_run();
 
     for (;;) {
         u16 keys = (u16)~REG_KEYINPUT;

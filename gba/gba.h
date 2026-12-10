@@ -59,4 +59,17 @@ static inline void dma3_copy32(u32 dst, const void *src, u32 words)
 
 void fail(u16 colour);
 
+#ifdef PROFILE
+void profile_start(void);         /* profile.c */
+void profile_sample(void);
+#endif
+
+extern volatile u32 vblank_count;  /* VBlank interrupts so far (main.c) */
+
+/* BIOS VBlankIntrWait (needs the VBlank IRQ enabled and acknowledged in BIOS_IF). Thumb SWI. */
+static inline void vblank_intr_wait(void)
+{
+    __asm__ volatile("swi 0x05" ::: "r0", "r1", "r2", "r3", "memory");
+}
+
 #endif

@@ -1,7 +1,12 @@
 #!/usr/bin/env python3
 """Convert character animation sprites from your own SM63 SWF into GBA sprite frames.
 
-usage: python3 -I tools/gba/mksprites.py <sm63.swf> <ffdec-cli.jar> <work_dir> <out.bin> <sprite id>...
+usage: python3 -I tools/gba/mksprites.py <sm63.swf> <ffdec-cli.jar> <work_dir> <out.bin> [--in <parent id>] <sprite id>...
+
+With --in, each sprite's origin is moved to its parent's (0, 0), using the translation the
+parent's timeline places it at (its first placement). For Mario's state sprites the parent is
+1732 (linkage `Mario`, attached as Char.charClip at (0, 0)), so the origin becomes the Char
+point the engine moves, and flipping about it matches Char._xscale = -100.
 
 Each sprite (e.g. Mario's state sprites 1093 stand/walk, 1478 Run; docs/engine/player.md §8) is
 rendered with FFDec at the original size, every frame. All frames of a sprite share one box
@@ -95,11 +100,41 @@ def render(jar, swf, ids, work):
     return out
 
 
+def placement_offsets(swf, parent):
+    """Translation of each child's first placement on the parent sprite's timeline."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+    import levelobjects as L
+
+    def find(tags):
+        for tg in tags:
+            if tg.code == 39:
+                sub = L.read_tags(tg.body, 4, len(tg.body))
+                if struct.unpack_from("<H", tg.body, 0)[0] == parent:
+                    return sub
+                r = find(sub)
+                if r:
+                    return r
+        return None
+
+    out = {}
+    for tg in find(L.load(swf)) or []:
+        if tg.code in (26, 70):
+            pl = L.parse_place(tg)
+            if pl["cid"] and pl["cid"] not in out:
+                m = pl["matrix"] or (1, 0, 0, 1, 0, 0)
+                out[pl["cid"]] = (m[4], m[5])
+    return out
+
+
 def main():
     if len(sys.argv) < 6:
         sys.exit(__doc__)
     swf, jar, work, out_path = sys.argv[1:5]
-    ids = [int(x) for x in sys.argv[5:]]
+    args = sys.argv[5:]
+    parent = None
+    if args[:1] == ["--in"]:
+        parent, args = int(args[1]), args[2:]
+    ids = [int(x) for x in args]
     if len(ids) > 16:
         sys.exit("at most 16 sprites per file (one palette bank each)")
     os.makedirs(work, exist_ok=True)
@@ -108,6 +143,14 @@ def main():
     n = strip_parts(swf, stripped, set(POWERUP_PARTS))
     print(f"removed {n} placements of {', '.join(POWERUP_PARTS.values())}")
     rendered = render(jar, stripped, ids, work)
+    if parent is not None:
+        offs = placement_offsets(swf, parent)
+        for sid in ids:
+            if sid not in offs:
+                sys.exit(f"sprite {sid} is not placed by {parent}")
+            frames, (ox, oy) = rendered[sid]
+            tx, ty = offs[sid]
+            rendered[sid] = (frames, (ox - round(tx), oy - round(ty)))
     palette = np.zeros(256, np.uint16)
     recs, blobs = [], []
     for bank, sid in enumerate(ids):

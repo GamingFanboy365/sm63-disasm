@@ -16,6 +16,7 @@ typedef struct {
 
 static const u8 *col_base;
 static const MaskRec *by_kind[8];
+static double ox_px[8], oy_px[8];  /* origin / 20, computed once */
 
 void collide_init(const u8 *base)
 {
@@ -28,8 +29,11 @@ void collide_init(const u8 *base)
     n = *(const u16 *)(base + 6);
     for (i = 0; i < n; i++) {
         const MaskRec *r = (const MaskRec *)(base + 8 + 24 * i);
-        if (r->kind < 8)
+        if (r->kind < 8) {
             by_kind[r->kind] = r;
+            ox_px[r->kind] = r->ox / 20.0;
+            oy_px[r->kind] = r->oy / 20.0;
+        }
     }
 }
 
@@ -46,8 +50,8 @@ int collide_hit(int kind, double x, double y)
     s32 px, py;
     if (kind < 0 || kind > 7 || !(r = by_kind[kind]))
         return 0;
-    px = floor_d((x * 20 + r->ox) / 20);
-    py = floor_d((y * 20 + r->oy) / 20);
+    px = floor_d(x + ox_px[kind]);     /* same expression as tools/gba/host/refrun.c */
+    py = floor_d(y + oy_px[kind]);
     if (px < 0 || py < 0 || px >= r->w || py >= r->h)
         return 0;
     row = (const u32 *)(col_base + r->bits_off + (u32)py * r->stride);

@@ -194,6 +194,9 @@ Goomba pipes.
    second. Options: run logic every other refresh (29.9 Hz, 7 % slower than the original), or
    drive logic from a hardware timer at 32 Hz and draw at the refresh rate (exact speed; frames
    don't line up evenly with refreshes). The second keeps the reference logs valid unchanged.
+   *The 1-1 demo uses the first for now* (`gba/demo.c`). Measured cost while walking: about
+   310,000 CPU cycles per engine tick plus 35,000 for drawing, so 32 Hz (524,000 cycles a tick)
+   fits with some room; objects and enemies will need it.
 2. **Screen: decided, full size.** The owner chose the original scale: Mario and the level at
    1 game pixel = 1 GBA pixel, so Mario lines up with platforms exactly as in Flash, and the
    screen shows a 240 × 160 window of the level (just over half the width and height the
@@ -264,7 +267,7 @@ listed in the table below as they are written.
 |---|---|
 | §1 header | The bring-your-own build tool writes the header into the final `.gba` it produces from your SWF (title, game code, 0x96, complement), as the last step. |
 | §2 start-up state | Own `crt0` and a hardware reset routine; nothing assumed zero. |
-| §3 cartridge speed | The CPU budget must hold 32 logic frames per second at the **safe** timing (4/2, no prefetch). Soft-float doubles (§4 of this spec) are slow, so physics, collision and the number helpers go in IWRAM as ARM code. Profile with the forced-failure build. |
+| §3 cartridge speed | The CPU budget must hold 32 logic frames per second at the **safe** timing (4/2, no prefetch). Soft-float doubles (§4 of this spec) are slow, so physics, collision and the number helpers go in IWRAM as ARM code. Profile with the forced-failure build. *Demo status:* libgcc's float routines are in IWRAM (the engine itself is Thumb in ROM, 42 KB, too big for IWRAM); the fast timing gained little because the time is in soft-float, and the forced-failure build walks with 2 of 74 ticks late. The sampling profiler (`gba/profile.c`) is the tool for the next round. |
 | §4 saves | The game data is small: per slot, 64 star and 64 star-coin flags, 33 FLUDD nozzle flags, 3 keys and 14 doors (under 30 bytes), plus 11 coin records ([boot-save-menus.md §4.2](../engine/boot-save-menus.md#42-keys-in-supermariosunshine128savedfiledata)). Plan: 32 KB SRAM with one `SRAM_V` marker, byte-wide access, a checksum and valid flag per slot. Level Designer slots hold level-code strings with no practical upper size: grids go up to 998 × 998 tiles ([level-designer.md](../engine/level-designer.md), `DefineSprite_8596`). If the port keeps the editor, it needs its own cap on grid size or saved-code length that fits the save chip. |
 | §5 memory | IWRAM holds the soft-float and hot code; a linker `ASSERT` keeps it below the stack margin. Tile-streaming buffers go in EWRAM. |
 | §6 interrupts | VBlank handler acknowledges IF and the BIOS flag word. |

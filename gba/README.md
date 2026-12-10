@@ -1,15 +1,16 @@
-# GBA scenery test build
+# GBA demo: Mario on 1-1
 
-The first GBA code in this project. It is **not the game yet**: no Mario, no collision, no
-objects, no sound. It puts one course's scenery on a GBA at the original size and lets you
-scroll it with the D-pad, to check two things before the real port is written:
+The GBA code of this project, at the stage of a **playable one-course demo**. Mario runs on
+course 1-1 with the original movement code ported to C (`player.c`), the course's collision
+masks, his full-size state sprites, and the course scenery at the original size with the
+original camera.
 
-1. whether the art converter's output looks right on GBA hardware (palettes, tiles, layer
-   positions, parallax);
-2. whether streaming the maps and tiles keeps up while scrolling.
+Not there yet: enemies, coins and other objects, FLUDD, water, damage, power-ups, the HUD and
+sound (`player.c` marks its stubs `STUB`). Mario's body tilt on slopes isn't drawn (the
+engine computes it; the sprite isn't rotated).
 
-The next step is a playable one-course demo: Mario, with the original movement code ported to
-C, on 1-1.
+The build has two modes: the demo (default), and a scenery viewer (`--view`), which packs only
+the scenery and scrolls it with the D-pad; `scrolltest.py` checks the viewer pixel by pixel.
 
 Bring your own SWF: the ROM is built from your copy of the game, and neither the ROM nor the
 course data may be committed or shared. `.gitignore` excludes `*.gba`.
@@ -23,16 +24,37 @@ Java for FFDec, and Python 3 with numpy and Pillow.
 tools/gba/build.sh path/to/sm63.swf path/to/ffdec-cli.jar 1-1 build/gba
 ```
 
-That compiles the program, converts course 1-1 with `tools/gba/mkcourse.py`, and joins them
-with `tools/gba/mkrom.py` into `build/gba/1-1.gba`. The boot logo isn't stored in this
+That compiles the program; converts course 1-1's scenery (`tools/gba/mkcourse.py`, about 3
+minutes) and collision (`mkcollide.py`) and Mario's sprites (`mksprites.py`); and joins them
+with `tools/gba/mkrom.py` into `build/gba/1-1.gba`. Converted files are reused if they are
+already in the output folder. The boot logo isn't stored in this
 repository; for a real GBA, or an emulator running a real BIOS, add
 `--logo-from <a cartridge dump you own>`. mGBA without a BIOS file starts the ROM without it.
 
-Controls: D-pad scrolls 4 pixels a frame, 12 with B held.
+Controls (the original's keys in brackets):
+
+| GBA | Does | Original |
+|---|---|---|
+| D-pad Left / Right | walk, run | arrow keys |
+| A or D-pad Up | jump (double and triple jump, backflip, …) | Up / A / S / D |
+| D-pad Down | crouch, ground pound, dive branch | Down |
+| B | the original's Z key (dive) | Z |
+| R | spin | X |
+| Select held at power-on | use the safe cartridge timing (for flash carts that misbehave; see below) | — |
+
+Viewer build (`--view`): the D-pad scrolls 4 pixels a frame, 12 with B held.
 
 Scale: the original size (1 game pixel = 1 GBA pixel), so the screen shows a 240 × 160 window
 of the level, about half the width the original showed. `mkcourse.py` takes a scale as an
 optional last argument (e.g. `1/2`), which `build.sh` doesn't pass.
+
+Camera: the original's camera, with Mario's offset from the centre scaled to the smaller
+screen (the original keeps him about 50 px below the centre of its 300 px tall view, which on
+a 160 px screen would be near the bottom edge). See `camera_and_draw()` in `demo.c`.
+
+Speed: the engine runs one tick every second VBlank, 29.9 ticks a second against the
+original's 32 (6.5% slow). This is a stopgap until the timing decision in
+[the port spec, section 9.1](../docs/port/README.md).
 
 ## Files
 
@@ -41,17 +63,22 @@ optional last argument (e.g. `1/2`), which `build.sh` doesn't pass.
 | `crt0.S` | Cartridge header placeholders and start-up: interrupts off, own stacks, IWRAM copy, bss clear |
 | `gba.ld` | Memory layout; fails the build if IWRAM use passes 0x03007500 |
 | `gba.h` | Registers and small helpers |
-| `main.c` | Hardware reset, interrupt handler, main loop |
+| `main.c` | Hardware reset, cartridge timing test, interrupt handler, data pack lookup, viewer loop |
+| `demo.c` | The demo: keys, engine tick, 1-1's camera triggers, camera, drawing, debug block |
+| `player.c`, `player.h` | Mario's engine (`UnpausedCharEngine`, `CharCode`, `CharRotationCode` and the state sprites' scripts) in C, with the original's double arithmetic; checked against the Flash reference runs with `../tools/gba/host/` |
 | `scenery.c` | Course layers: map ring buffers and the tile cache |
+| `sprites.c` | Mario's sprite: the frame's tiles and OAM, written in VBlank |
+| `collide.c` | Collision lookups against the 1-bit masks |
+| `profile.c` | Sampling profiler for `GBA_CFLAGS=-DPROFILE` builds |
 | `../tools/gba/mkcourse.py` | Course scenery → GBA tiles, palettes and maps ([format](../tools/gba/mkcourse.py)) |
 | `../tools/gba/mkrom.py` | Joins the program and a pack of data files (tagged `SM6B` course, `SM6C` collision, `SM6S` sprites; `main.c` finds each by tag); writes and checks the header |
 | `../tools/gba/mkcollide.py` | Converts a course's collision layers into 1-bit masks (`SM6C`) |
-| `../tools/gba/mksprites.py` | Converts character sprites (Mario's state sprites) into 32×32 OBJ pieces with one 15-colour bank each (`SM6S`); power-up parts (FLUDD, nozzles, Wing Cap wing) are stripped, since their no-power-up frames are empty |
-| `sprites.c`, `collide.c` | OBJ upload and OAM in VBlank; collision lookups against the masks (for the playable demo, not yet wired into `main.c`) |
+| `../tools/gba/mksprites.py` | Converts character sprites (Mario's state sprites) into 32×32 OBJ pieces with one 15-colour bank each (`SM6S`); power-up parts (FLUDD, nozzles, Wing Cap wing) are stripped, since their no-power-up frames are empty. With `--in 1732` the origins move to the `Char` point, using where `charClip` places each state sprite |
 | `../tools/gba/preview.py` | Decodes the course data back into pictures, as the GBA would draw them |
-| `../tools/gba/retrorun.py` | Runs a ROM headless in a libretro core with scripted buttons and saves screenshots |
+| `../tools/gba/retrorun.py` | Runs a ROM headless in a libretro core with scripted buttons; saves screenshots, prints or dumps memory |
+| `../tools/gba/profile.py` | Summarises a profiler dump by function |
+| `../tools/gba/host/` | Host build of `player.c` that replays a reference spec and writes a log `compare.py` can diff against the Flash and Ruffle logs |
 | `../tools/gba/scrolltest.py` | Runs a key script in the emulator and compares every screenshot with `preview.py` |
-| `../tools/gba/mkcollide.py` | Course collision layers → 1-bit masks (for the demo; not used by this build yet) |
 
 ## How it works
 
@@ -82,6 +109,18 @@ optional last argument (e.g. `1/2`), which `build.sh` doesn't pass.
   changed maps, and the scroll registers are set, all together, so a slot is never refilled
   while the picture still shows its old tile.
 
+- **Engine tick.** Keys are read, the engine runs (`player_pre`, the camera triggers,
+  `player_engine`), and the camera and Mario's sprite are worked out; the result is shown at
+  the VBlank two frames after the last one, maps, tiles, scroll and OAM together.
+- **Speed.** The engine does all its arithmetic in doubles, like the original, and the GBA
+  has no floating-point hardware. libgcc's float and division routines are linked into IWRAM
+  (`gba.ld`), and the hit test has a fast path for the normal zoom (100%) that skips a
+  multiply and a divide each way; the host harness's output is byte-identical with and without
+  it. Measured in mGBA with the timer cycle counter (debug block in `demo.c`): walking costs
+  about 310,000 cycles for the engine and 35,000 for the drawing, 61% of the two frames
+  (561,792 cycles) a tick has. The sampling profiler (`GBA_CFLAGS=-DPROFILE`,
+  `tools/gba/profile.py`) put about two thirds of the engine's time in soft-float.
+
 ## Tests run
 
 Headless in mGBA 0.10.2's libretro core, from a fresh start each time. `scrolltest.py` runs a
@@ -92,6 +131,14 @@ key script and compares every screenshot pixel by pixel with `preview.py` at the
 | 1-1 | 1 | 14 legs, 2,320 frames: right, down, far left past the level's edge, back right, up, diagonals, at both speeds, so tiles are evicted and loaded again many times | identical at every step |
 | 1-1 | 1/2 | (earlier version without the tile cache) right, down, up-left into negative coordinates, 3,000 frames right | identical |
 | M1-1 | 1/2 | (same) fixed far background and 1/5 parallax | identical |
+| 1-1 viewer | 1 | 5 legs after the demo was added (data pack, shared code) | identical |
+
+The demo was run in the same core with scripted keys (walk, jump, land, run into the cliff
+wall, turn, dive), with screenshots checked by eye and the engine state read from the debug
+block: 75 ticks in 150 frames of walking, none late. The engine itself is checked on the host
+against the Flash reference run (`../tools/gba/host/`): jump, air, attack and combo state match
+the Flash log on every tick until Mario meets 1-1's enemies (t = 111), which the port doesn't
+have yet.
 
 The picture always shows the camera of the frame before: the program reads the buttons,
 prepares the maps, and shows them at the next VBlank. Start-up takes about 14 frames (zeroing
@@ -105,11 +152,11 @@ Item by item against [GBA-HARDWARE-CHECKLIST.md](../docs/port/GBA-HARDWARE-CHECK
 |---|---|---|
 | 1. Header | ARM branch at 0x00; uppercase title `SM63 TEST`, game code `ZSMT`, maker `00`; 0x96, unit code 0 and complement written into the final file, which is then re-read and checked (`mkrom.py --check` does the same for any file). Logo only with `--logo-from` | `crt0.S`, `tools/gba/mkrom.py` |
 | 2. Start-up state | IME off first; stacks set for IRQ (0x03007FA0), supervisor (0x03007FE0) and system (0x03007F00) modes; IWRAM copy; IWRAM and EWRAM bss cleared; then DMA0–3 and timers stopped, forced blank, BG/affine/window/mosaic/blend registers cleared, sound off, IE cleared and IF acknowledged | `crt0.S`, `hardware_reset()` in `main.c` |
-| 3. Cartridge speed | WAITCNT set to the safe 0x0003 (ROM 4/2, SRAM 8, no prefetch). The fast timing is never set, so the test with fallback isn't needed yet; it must come before the fast timing does | `hardware_reset()` |
+| 3. Cartridge speed | Starts at the safe 0x0003. `cart_timing()` runs from IWRAM: it checksums the program at the safe timing, switches to 0x4317 (ROM 3/1, prefetch, SRAM 8) and checksums four more times, falling back to 0x0003 on any difference. Select held at power-on keeps the safe timing (checked in mGBA: 3 with Select, 0x4317 without). `-DCART_TIMING_TEST_FAIL` acts as a failing cart; that build still plays (2 of 74 walking ticks late) | `cart_timing()` in `main.c` |
 | 4. Saves | No saves, so no save marker | — |
-| 5. Memory limits | Linker ASSERT at 0x03007500; this build uses 0x03000000–0x030000D8 of IWRAM and 133 KB of EWRAM | `gba.ld` |
-| 6. Interrupts | Handler in IWRAM, ARM; acknowledges IF and ORs the bits into 0x03007FF8; installed before IE and IME are set; VBlankIntrWait (SWI 5) | `irq_handler()` in `main.c` |
-| 7. Video and DMA | Palette written 16 bits at a time; tiles and maps by DMA3 with 32-bit units; tiles, maps and scroll changed together in VBlank; DMA0 never used | `scenery.c` |
-| 8. Code generation | Program code is Thumb in ROM; the handler is ARM in IWRAM and only reached through the BIOS pointer, so no long calls are needed; every asset offset is 4-aligned and checked through aligned structs | `main.c`, `mkcourse.py` |
+| 5. Memory limits | Linker ASSERT at 0x03007500; the demo uses 0x03000000–0x03000F00 of IWRAM (libgcc's routines included) and 134 KB of EWRAM | `gba.ld` |
+| 6. Interrupts | Handler in IWRAM, ARM; acknowledges IF and ORs the bits into 0x03007FF8, counts VBlanks; installed before IE and IME are set; VBlankIntrWait (SWI 5). The profiler's timer interrupt exists only in `-DPROFILE` builds | `irq_handler()` in `main.c` |
+| 7. Video and DMA | Palettes written 16 bits at a time; tiles and maps by DMA3 with 32-bit units; tiles, maps, scroll, sprite tiles and OAM changed together in VBlank; DMA0 never used | `scenery.c`, `sprites.c` |
+| 8. Code generation | Program code is Thumb in ROM; the handler, the timing test and libgcc's routines are ARM in IWRAM. Calls from ROM to libgcc go through the long-branch veneers the linker adds (`____aeabi_*_from_thumb`). Every asset offset is 4-aligned and read through aligned structs | `main.c`, `gba.ld`, `mkcourse.py`, `mkcollide.py`, `mksprites.py` |
 | 9. Emulators | Tested in mGBA from a fresh start, no savestate. Not yet: VBA-M, a real BIOS, hardware | — |
 | 10. Before a release | Not a release | — |

@@ -1,7 +1,7 @@
 /* Linker script for the SM63 GBA test build.
  *
- * ROM code is Thumb; IWRAM holds the interrupt handler and initialised data, copied there by
- * crt0.S. The course data (tools/gba/mkcourse.py output, built from your own SWF) is appended
+ * ROM code is Thumb; IWRAM holds the interrupt handler, libgcc's arithmetic routines and
+ * initialised data, copied there by crt0.S. The course data (tools/gba/mkcourse.py output, built from your own SWF) is appended
  * by tools/gba/mkrom.py after the program, at the next 256-byte boundary past __rom_end.
  *
  * Checklist item 5: the build fails if IWRAM code, data and bss pass 0x03007500, which leaves
@@ -24,7 +24,7 @@ SECTIONS
     {
         KEEP(*(.header))
         *(.text.start)
-        *(.text .text.*)
+        *(EXCLUDE_FILE(*libgcc.a:*) .text EXCLUDE_FILE(*libgcc.a:*) .text.*)
         *(.rodata .rodata.*)
         . = ALIGN(4);
     } > rom
@@ -33,6 +33,10 @@ SECTIONS
     {
         __iwram_start = .;
         *(.iwram .iwram.*)
+        /* libgcc's soft-float and division routines: the engine (player.c) does all its
+         * arithmetic in doubles, as the original does, and these run several times faster
+         * from IWRAM (32-bit, no wait states) than from the cartridge. */
+        *libgcc.a:*(.text .text.*)
         *(.data .data.*)
         . = ALIGN(4);
         __iwram_end = .;

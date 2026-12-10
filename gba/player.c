@@ -536,15 +536,38 @@ double player_y(const Player *p) { return cy(p) - player_layer_y(p); }
 /* Layer.hitTest(X*coursescale/100 + Course._x, Y*coursescale/100 + Course._y, true), with
  * (X, Y) in Course coordinates as the scripts compute them. Flash answers from the image last
  * drawn, so the layer position is the one of the last drawn frame (rlay). */
+/* rlay / 20 as doubles, recomputed only when the drawn layer position changes (the GBA has
+ * no floating-point hardware, and a division costs hundreds of cycles). Same values. */
+static int32_t rl_tx = INT32_MIN, rl_ty = INT32_MIN;
+static double rl_x, rl_y;
+static void rlay_px(const Player *p)
+{
+    if (p->rlay_tx != rl_tx) {
+        rl_tx = p->rlay_tx;
+        rl_x = (double)rl_tx / 20.0;
+    }
+    if (p->rlay_ty != rl_ty) {
+        rl_ty = p->rlay_ty;
+        rl_y = (double)rl_ty / 20.0;
+    }
+}
+
 static int hit(Player *p, const World *w, int kind, double X, double Y)
 {
     double cs = p->course_scale_now;
     if (!p->drawn || !(cs != 0))
         return 0;
+    rlay_px(p);
+    if (cs == 100) {
+        /* Fast path for the normal zoom: X * 100 / 100 skipped. (The round trip through the
+         * stage, + 225 and - 225, is kept: it rounds like Flash's stage coordinates.) */
+        p->hit_sx = X + 225;
+        p->hit_sy = Y + 150;
+        return world_hit(w, kind, (p->hit_sx - 225) - rl_x, (p->hit_sy - 150) - rl_y);
+    }
     p->hit_sx = X * cs / 100 + 225;
     p->hit_sy = Y * cs / 100 + 150;
-    return world_hit(w, kind, (p->hit_sx - 225) * 100 / cs - (double)p->rlay_tx / 20.0,
-                     (p->hit_sy - 150) * 100 / cs - (double)p->rlay_ty / 20.0);
+    return world_hit(w, kind, (p->hit_sx - 225) * 100 / cs - rl_x, (p->hit_sy - 150) * 100 / cs - rl_y);
 }
 /* hitTest at a stage point (camera code) */
 static int hit_stage(Player *p, const World *w, int kind, double sx, double sy)
@@ -554,8 +577,10 @@ static int hit_stage(Player *p, const World *w, int kind, double sx, double sy)
         return 0;
     p->hit_sx = sx;
     p->hit_sy = sy;
-    return world_hit(w, kind, (sx - 225) * 100 / cs - (double)p->rlay_tx / 20.0,
-                     (sy - 150) * 100 / cs - (double)p->rlay_ty / 20.0);
+    rlay_px(p);
+    if (cs == 100)
+        return world_hit(w, kind, (sx - 225) - rl_x, (sy - 150) - rl_y);
+    return world_hit(w, kind, (sx - 225) * 100 / cs - rl_x, (sy - 150) * 100 / cs - rl_y);
 }
 /* Platforms with the Vanish Cap rule: `Platforms.hitTest(...) && (!invisground.hitTest(...) ||
  * Invisible !== true)`. STUB (power-up caps): Invisible is never true, so invisground is not
