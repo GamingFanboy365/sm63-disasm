@@ -81,7 +81,36 @@ What the 1-1 numbers mean:
 
 ## All courses
 
-The all-course sweep is running; results will be added here.
+All 130 courses at three scales: 1×, 8/15 (the 450 × 300 view fitted exactly to 240 × 160) and
+1/2 (480 × 320 game pixels on screen, 7% more than the original shows). Per-course numbers are in
+[art-courses.md](art-courses.md).
+
+| Scale | Unique tiles (median / max) | Courses that fit 2048 tiles whole | Peak on one screen (median / max) | Courses within 1024 per screen |
+|---|---|---|---|---|
+| 1× | 1714 / 15 438 (9-04) | 73 | 324 / 1030 (M2-1) | 129 |
+| 8/15 | 2260 / 10 735 (3-8) | 62 | 651 / 1302 (4-10) | 117 |
+| 1/2 | 701 / 6659 (9-04) | 116 | 224 / 795 (9-04) | 130 |
+
+What the sweep shows:
+
+- **1/2 needs the fewest tiles in 125 of 130 courses.** The other five are split between 1×
+  (two courses) and 8/15 (three). 1/2 is worse than 1× in only one: `Level1`, the unused
+  fly-over course.
+- **8/15 is worse than 1×** even though it shrinks the art. Repeating textures (bitmap fills
+  tiled at 16, 32 or 64 px) stop landing on the 8-pixel grid, so tiles that repeated at 1× become
+  all different.
+- **At 1/2,** a 32 px texture becomes 16 px and still lines up with the grid.
+
+That makes 1/2 the best scale on paper. It is not yet a decision:
+
+- The counts measure memory, not how the game looks or plays.
+- At 1/2, Mario is about 16 px tall on a 160-px screen (his standing and walking frames are
+  30–38 px tall at 1×).
+- The view is slightly larger than the original's, so the camera shows a little more of each
+  level.
+- The renders are FFDec's, not Flash Player's.
+
+A test build is needed to judge readability ([README §9](README.md#9-open-design-decisions), decision 2).
 
 ## Mario and Luigi
 
@@ -159,7 +188,6 @@ savings and most of the layer budget.
 
 ## Next
 
-- Run the same measurement on Mario's and the enemies' animation frames (sprite memory and
-  sizes up to 64 × 64).
+- Run the same measurement on the enemies' animation frames, and on Mario's at 1/2.
 - Build real palettes (16 banks of 15 colours) and a tile-streaming test on one course.
 - Compare FFDec's renders with Flash Player screenshots for colour and edge accuracy.

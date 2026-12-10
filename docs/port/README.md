@@ -198,6 +198,11 @@ Goomba pipes.
    at that scale (art shrinks to about half), show a 240 × 160 window at full scale (just over
    half the width and height visible; enemy AI wakes by distance from the camera in game pixels,
    so it is unaffected), or something in between. This decides how all art is converted.
+   Measured ([art.md](art.md#all-courses)):
+   - **Exactly 1/2** (480 × 320 game pixels on screen, 7% more than the original shows) needs
+     the fewest tiles in 125 of 130 courses, and every course stays within 1024 tiles per screen.
+   - **8/15** is worse than full size, because repeating textures fall off the 8-pixel grid.
+   - Readability at 1/2 still needs a test build.
 3. **Art.** Bitmaps need cutting into 8 × 8 tiles with 16- or 256-colour palettes. Rotated and
    scaled sprites (Mario tilts on slopes, ±30°) need affine sprites or pre-rotated frames.
    Prototype measurements are in [art.md](art.md):
