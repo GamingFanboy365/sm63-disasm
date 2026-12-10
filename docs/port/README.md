@@ -216,3 +216,53 @@ Goomba pipes.
 7. **Level Designer.** The original includes a full level editor with shareable level codes
    ([level-designer.md](../engine/level-designer.md)). Whether the port includes it, and how codes are entered on
    a GBA, is a separate decision.
+
+## 10. Real hardware
+
+Every piece of GBA code added to this project is checked against
+[GBA-HARDWARE-CHECKLIST.md](GBA-HARDWARE-CHECKLIST.md) before it is merged and again before each
+release. The checklist is copied unchanged from another GBA port (CC0). The file paths it names as
+examples (`gba/crt0.S`, `gba/gba.ld`, `gba/cartbus.iwram.c`, `tools/make_cartridge.py`, the
+`SMAS_CART_TIMING_TEST_FAIL` option) belong to that project; this port needs its own equivalents,
+listed in the table below as they are written.
+
+**Checked against GBATEK** ([problemkaputt.de/gbatek.htm](https://problemkaputt.de/gbatek.htm)):
+
+- **Confirmed word for word:**
+  - The header bytes: 0xB2 must be 0x96, 0xB3 should be 0x00, and the 0xBD complement is
+    `chk = 0; for i = 0xA0..0xBC: chk -= [i]; chk = (chk - 0x19) & 0xFF`.
+  - WAITCNT 0x4317 means ROM 3/1 wait states, SRAM 8 cycles and prefetch on. 0x0003 means ROM
+    4/2, SRAM 8 and prefetch off.
+  - The user IRQ handler pointer is at 0x03007FFC. 0x03007FF8 is the "Interrupt Check Flag (for
+    IntrWait/VBlankIntrWait functions)".
+  - Interrupts must be acknowledged by writing 1 to their IF bit.
+  - 8-bit writes to OBJ VRAM and OAM are ignored. 8-bit writes to BG VRAM and palette RAM write
+    the byte to both halves of the halfword.
+- **Stricter than the checklist (DMA).** GBATEK says "Only DMA 3 may be used to transfer data
+  to/from Game Pak ROM or Flash ROM". The checklist allows DMA1/2, and GBATEK's own register
+  headings list their source as "any memory". This port copies from ROM with DMA3 only.
+- **More precise than the checklist (top of IWRAM).** 0x03007F00–0x03007FFF is reserved:
+  - 0x03007F00–F9F: the IRQ stack;
+  - 0x03007FA0–FDF: the BIOS supervisor (call) stack;
+  - 0x03007FE0–FFF: BIOS system data, including 0x03007FF8 and 0x03007FFC.
+
+  The checklist calls the whole 0x03007FA0–FFF range "the IRQ stack…". Its 0x03007500 limit
+  for the end of IWRAM data stays well clear of all of it.
+- The rule that a handler must also set the IntrWait flag word comes from library and
+  documentation sources ([gbadev – BIOS](https://gbadev-org.github.io/gbadoc/bios.html),
+  [stdgba – interrupts](https://felixjones.github.io/stdgba/concepts/interrupts.html)). The
+  GBATEK sections fetched so far name the word but did not include that sentence.
+
+**What the checklist means for this port's design:**
+
+| Checklist item | Consequence here |
+|---|---|
+| §1 header | The bring-your-own build tool writes the header into the final `.gba` it produces from your SWF (title, game code, 0x96, complement), as the last step. |
+| §2 start-up state | Own `crt0` and a hardware reset routine; nothing assumed zero. |
+| §3 cartridge speed | The CPU budget must hold 32 logic frames per second at the **safe** timing (4/2, no prefetch). Soft-float doubles (§4 of this spec) are slow, so physics, collision and the number helpers go in IWRAM as ARM code. Profile with the forced-failure build. |
+| §4 saves | The game data is small: per slot, 64 star and 64 star-coin flags, 33 FLUDD nozzle flags, 3 keys and 14 doors (under 30 bytes), plus 11 coin records ([boot-save-menus.md §4.2](../engine/boot-save-menus.md#42-keys-in-supermariosunshine128savedfiledata)). Plan: 32 KB SRAM with one `SRAM_V` marker, byte-wide access, a checksum and valid flag per slot. Level Designer slots hold level-code strings; their maximum length still needs measuring before the layout is fixed. |
+| §5 memory | IWRAM holds the soft-float and hot code; a linker `ASSERT` keeps it below the stack margin. Tile-streaming buffers go in EWRAM. |
+| §6 interrupts | VBlank handler acknowledges IF and the BIOS flag word. |
+| §7 video and DMA | Scenery tiles stream from ROM with DMA3 during VBlank ([art.md](art.md)); all VRAM, palette and OAM writes are 16- or 32-bit. |
+| §8 code generation | Asset data is aligned at build time; no byte-pointer casts. |
+| §9–10 testing | The checklist's release table, plus the reference-run diff (§7 of this spec). |

@@ -346,6 +346,10 @@ so the per-subsystem byte totals in the README overlap slightly.
   screen. So scenery has to stream. Colours reduce to 64 with mean error < 0.5/255.
 - Six art layers per course (sky, three parallax, BackGFX, FrontGFX) against four GBA
   backgrounds; 88 of 113 configured courses use at most two parallax layers.
+- Adopted the user's GBA hardware checklist (`docs/port/GBA-HARDWARE-CHECKLIST.md`, CC0, unchanged)
+  as the review list for any GBA code; port spec §10 maps it to this port and records what
+  GBATEK confirms. GBATEK is stricter on DMA ("Only DMA 3 … to/from Game Pak ROM") and splits
+  0x03007F00–FFF into IRQ stack / supervisor stack / BIOS data.
 - `tools/gba/spriteprobe.py`: Mario has 3143 animation frames in 85 child sprites; median 20
   tiles at 1×; the frames wider than 64 px are special animations (Bowser swing, item get,
   talking, painting exit).
