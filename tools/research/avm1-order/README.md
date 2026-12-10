@@ -62,3 +62,12 @@ Checked in Adobe Flash Player 32.0.0.387 (see `../flashplayer/`): both this test
 test give the same lines in the same order as Ruffle (`results-flash-32.0.0.387.txt`,
 `results-loadorder-flash-32.0.0.387.txt`). Build the load-order test for Flash Player with
 `FP_LOG=1 python3 -I mkloadorder.py out.swf`, since the release player ignores `trace()`.
+
+## Position precision (`twips/`)
+
+`twips/frame_1/DoAction.as` writes values to a clip's `_x`/`_y` and reads them back. Build it like
+`scripts/` (mkshell + FFDec; for Flash Player run it through `../flashplayer/fplog.py` first).
+Adobe Flash Player 32.0.0.387 and Ruffle 0.8.0 print identical lines (`twips/results.txt`):
+every write is **truncated toward zero to a multiple of 1/20 px** (a twip). `7.19999 -> 7.15`,
+`0.074 -> 0.05`, `-0.075 -> -0.05`, and `1999.475 -> 1999.45` (the double is just below .475).
+`+=` behaves the same, so repeated `_x += 7.19999` loses 0.05 px every time.

@@ -305,6 +305,17 @@ so the per-subsystem byte totals in the README overlap slightly.
   `gotoAndStop(" 3")` (leading space) goes to frame 3 in Flash Player and nowhere in Ruffle. SM63
   never passes such a string.
 
+- Mario and Luigi movement measured on a flat floor drawn above 1-1 (`physics-lab` probe), in Flash
+  Player and Ruffle (agree within 0.3 px). Correction to the derived numbers: holding Up adds height
+  only with `attack == false`, so the triple jump, backflip and roll-out reach the "released"
+  height either way (Mario triple 120 px, not 131). Luigi's triple jump is 159 px; his sprite's
+  extra lift runs once per frame (luigi.md Q1 resolved). Walking and running are identical for both.
+- Pitfall: the camera moves every course layer and `Char` (`MoveAllPlats`), so absolute positions
+  drift; measure relative to `Course.Platforms`. SM63 faces right when `_xscale < 0`.
+- Writes to `_x`/`_y` truncate toward zero to 1/20 px, identically in Flash Player and Ruffle
+  (`tools/research/avm1-order/twips/`).
+- Started the GBA port spec: `docs/port/README.md`.
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
