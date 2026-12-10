@@ -205,7 +205,16 @@ Goomba pipes.
    fewest tiles; 8/15 (the whole original view) needs the most, because repeating textures fall
    off the 8-pixel grid. Full size needs tile streaming, which the
    [test build](../../gba/README.md) does: 1-1 keeps at most 367 + 763 of its 2,394 + 1,175
-   tiles in VRAM at once.
+   tiles in VRAM at once. Checked against the native Superstar Saga battle sheet the owner
+   supplied: its standing Mario is 18 × 34 px, ours 15 × 30 at full size, so full size is
+   close to what a GBA Mario game shipped with (half size would be 8 × 15).
+   **Camera: decided, Mario-style vertical view.** At 160 px tall the original's camera, which
+   follows Mario up a basic jump (about 60 px), loses sight of the ground. The owner chose a
+   camera like Super Mario World's: the view holds still vertically while Mario is in the air
+   and moves when he stands on higher or lower ground, rises near the top or falls near the
+   bottom, never leaving the area the original's camera shows. Horizontally the original's
+   camera is kept, its offset scaled to the narrower screen. Display only: the engine's own
+   camera (layer positions, which the hit tests use) runs unchanged (`gba/demo.c`).
 3. **Art.** Bitmaps need cutting into 8 × 8 tiles with 16- or 256-colour palettes. Rotated and
    scaled sprites (Mario tilts on slopes, ±30°) need affine sprites or pre-rotated frames.
    Prototype measurements are in [art.md](art.md):

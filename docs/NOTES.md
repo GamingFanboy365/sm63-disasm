@@ -443,3 +443,12 @@ so the per-subsystem byte totals in the README overlap slightly.
 - **Cartridge timing test.** Checksums the program at 0x0003, then four times at 0x4317;
   Select at power-on forces 0x0003; `-DCART_TIMING_TEST_FAIL` simulates a failing cart. All
   three checked in mGBA.
+- **Sprite size check (owner's Superstar Saga sheet).** The native battle sheet's standing
+  Mario is 18 × 34 px with 15 colours; ours is 15 × 30 at full size. Full size stays: a 9/8
+  nearest-neighbour enlargement would match the height but doubles every eighth pixel row and
+  column. (A copy of the sheet resized to 78% had suggested the two were the same size.)
+- **Camera change (owner's choice).** With the original camera scaled to the screen, a basic
+  jump (about 60 px) took the ground out of the 160 px view. The GBA view now holds still
+  vertically in the air and re-centres on landing (feet at row 116), with early moves past
+  rows 50 and 136, inside the original's own view area. Checked in mGBA: single and double
+  jumps on 1-1 keep the ground on screen.

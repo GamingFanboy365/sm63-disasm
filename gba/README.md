@@ -48,9 +48,12 @@ Scale: the original size (1 game pixel = 1 GBA pixel), so the screen shows a 240
 of the level, about half the width the original showed. `mkcourse.py` takes a scale as an
 optional last argument (e.g. `1/2`), which `build.sh` doesn't pass.
 
-Camera: the original's camera, with Mario's offset from the centre scaled to the smaller
-screen (the original keeps him about 50 px below the centre of its 300 px tall view, which on
-a 160 px screen would be near the bottom edge). See `camera_and_draw()` in `demo.c`.
+Camera: horizontally the original's camera, with Mario's offset from the centre scaled to the
+narrower screen. Vertically a Super Mario World-style view (owner's choice): it holds still
+while Mario is in the air, so basic jumps keep the ground in sight, and eases to put his feet
+at row 116 when he stands on higher or lower ground; it moves early only if he rises past row
+50 or falls past row 136, and never leaves the area the original's camera shows. See
+`vertical_view()` in `demo.c`.
 
 Speed: the engine runs one tick every second VBlank, 29.9 ticks a second against the
 original's 32 (6.5% slow). This is a stopgap until the timing decision in

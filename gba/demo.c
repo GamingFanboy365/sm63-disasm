@@ -111,18 +111,67 @@ static unsigned read_keys(void)
 }
 
 /* The view. The original's camera puts the stage centre (225, 150) at level point
- * (-layer x, -layer y) and eases it so Mario sits about 50 px below the centre of the
- * 300 px tall stage (more in the air, plus a lead in the direction he runs). The same offsets
- * in pixels would put him near the bottom of the 160 px GBA screen, so the GBA view is centred
- * on the stage centre moved towards Mario by part of his offset from it, which scales the
- * offset to the smaller screen (x 120/225, y 80/150): he sits at the same place relative to
- * the screen as in the original, and the original's easing and lead are kept. */
+ * (-layer x, -layer y) and eases it towards Mario, with a lead in the direction he runs.
+ * Horizontally the GBA view is centred on that stage centre moved towards Mario by part of his
+ * offset from it, which scales the offset to the narrower screen (120/225): he sits at the
+ * same place relative to the screen as in the original, with the original's easing and lead. */
+/*
+ * Vertically the GBA view doesn't follow the original: with a 160 px screen, a camera that
+ * follows Mario up a basic jump (about 60 px) loses sight of the ground. So, as in Super Mario
+ * World and the Super Mario Advance games, the view holds still while Mario is in the air and
+ * only moves when he:
+ *  - stands on ground: it eases (a quarter of the way each tick, at most 6 px) until his feet
+ *    are at FOOT_Y, so landing on higher or lower ground moves it;
+ *  - rises so far that his head would pass TOP_Y (double and triple jumps, springs);
+ *  - falls below BOTTOM_Y (off a ledge, into a pit).
+ * The view never leaves the area the original's own camera shows (its 300 px tall stage),
+ * so level edges the original keeps hidden stay hidden. Owner's decision; the engine's camera,
+ * which hit tests depend on, still runs unchanged underneath. (docs/port/README.md, 9.2)
+ */
+#define FOOT_Y   116                  /* screen row of Mario's feet when standing */
+#define TOP_Y    50                   /* feet row above which the view moves up (head near 16) */
+#define BOTTOM_Y 136                  /* feet row below which the view moves down */
+
+static s32 view_y;                    /* level y at the screen centre */
+static int view_set;
+
+static s32 vertical_view(void)
+{
+    s32 feet = floor_d(player_y(&pl));
+    s32 cy0 = floor_d(-player_layer_y(&pl)), want;
+    if (!view_set) {
+        view_y = feet - (FOOT_Y - 80);
+        view_set = 1;
+    }
+    if (!pl.air) {
+        s32 d = (feet - (FOOT_Y - 80)) - view_y, step = d / 4;
+        if (step == 0)
+            step = d > 0 ? 1 : d < 0 ? -1 : 0;
+        if (step > 6)
+            step = 6;
+        if (step < -6)
+            step = -6;
+        view_y += step;
+    }
+    want = feet - (TOP_Y - 80);          /* rising past the top margin */
+    if (view_y > want)
+        view_y = want;
+    want = feet - (BOTTOM_Y - 80);       /* falling past the bottom margin */
+    if (view_y < want)
+        view_y = want;
+    if (view_y < cy0 - 70)               /* stay inside the original's view (150 - 80) */
+        view_y = cy0 - 70;
+    if (view_y > cy0 + 70)
+        view_y = cy0 + 70;
+    return view_y;
+}
+
 static void camera_and_draw(void)
 {
-    double cx0 = -player_layer_x(&pl), cy0 = -player_layer_y(&pl);
-    double offx = player_x(&pl) - cx0, offy = player_y(&pl) - cy0;
+    double cx0 = -player_layer_x(&pl);
+    double offx = player_x(&pl) - cx0;
     s32 cam_x = floor_d(cx0 + offx * (1.0 - 120.0 / 225.0));
-    s32 cam_y = floor_d(cy0 + offy * (1.0 - 80.0 / 150.0));
+    s32 cam_y = vertical_view();
     s32 sx = 120 + floor_d(player_x(&pl)) - cam_x, sy = 80 + floor_d(player_y(&pl)) - cam_y;
     scenery_update(cam_x, cam_y);
     if (!sprites_show(player_anim_sprite(&pl), player_anim_frame(&pl), sx, sy, player_facing(&pl) < 0))
