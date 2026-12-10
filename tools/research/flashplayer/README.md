@@ -25,6 +25,9 @@ original runtime. None of the software below is committed; each user supplies th
     carry Adobe's end-of-life block and showed the "blocked" icon here; the `mms.cfg` allow
     list (`/etc/adobe/mms.cfg`, `EnableAllowList=1`) was not accepted.
   - `FP_SHOT=<png>` saves a screenshot before quitting; `FP_DEBUG=1` prints Firefox's log.
+  - `FP_KEYS=1` clicks into the movie for focus, then holds the keys named by each logged
+    `KEYS <letters>` line through `xdotool` (apt package `xdotool`), using the same letters as
+    `run_ruffle.js` (L R U D, S = Space, Z, X).
 - `serve.py` is the HTTP server. It also takes `POST /log` with a form field `d` and appends
   its lines to the log.
 - `fplog.py <probe-folder> <out-folder>` copies a probe and rewrites each `trace(x);` to append
@@ -58,3 +61,4 @@ tick count divided by 32, plus a few seconds for loading.
 | Handler order and `""` comparisons (`../avm1-order/scripts`) | see `../avm1-order/results-flash-32.0.0.387.txt` | yes, line for line (Flash ran longer, so 4 more lines) |
 | `removeMovieClip()` inside handlers owned by `_root` | code after the call keeps running in all three cases | yes |
 | `toad-8-6` | after line 9 the Toad is removed, the "freeze Mario" lines never run, Mario walks off (x 860 → 1445) | yes: **no soft-lock in Flash Player either** |
+| The other in-game probes | see the table in `../ingame-probe/README.md` | yes, except `gotoAndStop(" 3")`: Flash Player goes to frame 3, Ruffle doesn't move |

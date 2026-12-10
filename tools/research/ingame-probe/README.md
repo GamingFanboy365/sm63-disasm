@@ -26,6 +26,28 @@ The usual trick is to append a jump to the Title frame script (`frame_7/DoAction
 "StarIn", true)` and an `onEnterFrame` that calls `CharCode()` and logs. In SWF 8,
 `undefined++` is `NaN`, so initialise counters before using them.
 
+## Re-run in Adobe Flash Player 32.0.0.387
+
+Every probe below can also run in Adobe's own player (`../flashplayer/README.md`: `fplog.py`
+rewrites `trace()`, then `run_flash.sh`). All were re-run there:
+
+| Probe | Flash Player 32.0.0.387 | Same conclusion as Ruffle? |
+|---|---|---|
+| toad-8-6 | no writes after `M9F`; Mario walks off | yes: no soft-lock |
+| pipes-9-08 | pipes gone at `deadcount` 33 (6 Goombas spawned) | yes |
+| cannon-9-03-2 | opens at t=292, frame 3 at t=294 (`results-cannon-9-03-2-flash-32.0.0.387.txt`) | yes, same ticks |
+| player-1-1 | `count` NaN; held Up never re-jumps; a tap after touchdown gives `doublejump 2`, `ys -12.5` | yes |
+| swim-frames | `frame=2`, `parent.yspeed` undefined | yes |
+| remove-and-undefined-x | timeline remove ignored, works after swap; `_X` undefined/NaN ignored | yes |
+| flying-koopa | static on clip frame 3, `xspeed` 0 | yes |
+| goto-string | `" 3"` goes to frame 3 | **no**: Ruffle doesn't move (see goto-string) |
+| bowser-8-16-bot (cheats) | HP 3→2→1→0 at t=1963, then root frame 23 (Ending) and Peach's line | yes |
+| bowser-8-16-realkeys, cheats on (xdotool keys) | HP 0 at t=2186, then Ending | yes |
+| bowser-8-16-realkeys, `cheatHit`/`cheatIdle` off | Mario HP 8→6, Bowser shockwaves; HP 0 at t=1076, Ending at t=1088 | yes |
+
+Random elements (enemy spawns, Mario's spawn jitter, Bowser's moves) differ from run to run, so
+exact positions and tick numbers differ; the outcomes don't.
+
 ## cannon-9-03-2
 
 Question: the 9-03-2 cannon's `load` sets `cannonsetup = false`, so `CannonClip` frame 1
@@ -223,6 +245,15 @@ On Mario's `charClip` (94 frames, no label "1" or "3"), from frame 5. Ruffle 0.8
 ```
 goto("1") -> 1   goto("3") -> 3   goto("nosuchlabel") -> 5 (no move)   goto(" 3") -> 5 (no move)
 ```
+
+Adobe Flash Player 32.0.0.387 (`../flashplayer/`) differs on the last one:
+
+```
+goto("1") -> 1   goto("3") -> 3   goto("nosuchlabel") -> 5 (no move)   goto(" 3") -> 3
+```
+
+This is the first measured difference between Ruffle and Flash Player in these tests. No goto in
+SM63 passes a string with a leading space, so the game is not affected.
 
 ## swim-frames (swim1/swim2 child sprites)
 

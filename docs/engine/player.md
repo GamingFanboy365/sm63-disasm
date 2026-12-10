@@ -762,7 +762,10 @@ decrements lives (refunded while `TotalStars == 0`), game over below 0.
    **never** cancelled by it. The line is dead code.
 4. ~~**`charClip.gotoAndStop("1")`**~~ **Measured in Ruffle 0.8.0 and the 2023-07-16 nightly
    (ingame-probe goto-string):** a numeric string with no matching label is a frame number
-   (`"1"` -> frame 1, `"3"` -> frame 3); an unknown label or `" 3"` leaves the clip where it is.
+   (`"1"` -> frame 1, `"3"` -> frame 3); an unknown label leaves the clip where it is. Adobe Flash
+   Player 32.0.0.387 agrees, with one difference: it reads `" 3"` (leading space) as frame 3,
+   where Ruffle doesn't move the clip. No goto in the game passes a string with a leading space,
+   so SM63 is not affected.
 5. ~~Sprites 1144/1149 (swim)~~ **Confirmed (code + Ruffle, ingame-probe swim-frames):** they sit
    in `charClip.frame`, whose `_parent` is `charClip`; nothing sets `charClip.yspeed` (no write in
    #1732 or elsewhere), so it is `undefined`, both tests (`> 0`, `< 0.5`) are false and both always

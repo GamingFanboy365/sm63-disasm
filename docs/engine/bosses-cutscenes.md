@@ -251,6 +251,9 @@ Each hit does `HP -= 1`, sets `hurt`, and moves the bomb gfx to frame 2, so each
   - The Ruffle soft-lock reported by TASVideos is not reproduced by a scripted bot in Ruffle 0.8.0 or in the
     2023-07-16 and 2024-06-13 nightlies; see `tools/research/ingame-probe/README.md` (bowser-8-16-bot) for the
     cheats the bot uses and what that leaves open.
+  - In Adobe Flash Player 32.0.0.387 the fight plays out the same way. With real key presses and
+    no damage or idle cheats (Mario took hits, Bowser used his shockwave), Bowser reached HP 0 at
+    t=1076 and the game moved to `Ending` 12 frames later (`tools/research/flashplayer/`).
 
 ### 3.2 8-12 "robot" boss — `DefineSprite_5689` (clip `5688`) in `DefineSprite_5691_8-12FrontGFX`
 

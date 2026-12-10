@@ -300,6 +300,10 @@ so the per-subsystem byte totals in the README overlap slightly.
 - First Flash Player results: load order, handler order, `""` comparisons, `removeMovieClip()`
   inside `_root`-owned handlers and the 8-6 Toad probe all match Ruffle exactly. The 8-6 Toad
   does not soft-lock in Flash Player either.
+- All in-game probes re-run in Flash Player 32 reach the same conclusions as in Ruffle, True
+  Bowser included (beaten with real keys and no damage cheats). The one difference found so far:
+  `gotoAndStop(" 3")` (leading space) goes to frame 3 in Flash Player and nowhere in Ruffle. SM63
+  never passes such a string.
 
 ## Open questions (global)
 
