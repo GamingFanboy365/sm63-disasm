@@ -200,6 +200,12 @@ Goomba pipes.
    so it is unaffected), or something in between. This decides how all art is converted.
 3. **Art.** Bitmaps need cutting into 8 × 8 tiles with 16- or 256-colour palettes. Rotated and
    scaled sprites (Mario tilts on slopes, ±30°) need affine sprites or pre-rotated frames.
+   Prototype measurements are in [art.md](art.md):
+   - A whole course doesn't fit tile memory at once, but one screen easily does, so scenery
+     tiles stream in as the camera moves.
+   - Colours reduce well.
+   - Courses use up to six art layers against the GBA's four.
+   - The original's free camera zoom (50–200%) would need affine backgrounds.
 4. **Sound.** 182 sounds, about 38 minutes ([`data/sounds.csv`](../../data)). The music won't fit at
    source quality; decide on sample rate and format, or re-sequence.
 5. **Collision format** (§6).

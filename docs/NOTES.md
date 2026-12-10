@@ -336,6 +336,20 @@ so the per-subsystem byte totals in the README overlap slightly.
 - Port consequence: collision as 1 px masks at native scale, tested against the previous drawn
   frame's layer positions (port spec §6).
 
+### Session 3: GBA art probes
+
+- `tools/gba/artprobe.py` strips scripted objects from a course's BackGFX/FrontGFX in a scratch
+  copy, renders with FFDec, and counts 8 × 8 tiles in 15-bit colour. Pitfall: coins, signs and
+  boxes carry their scripts inside their own sprite, not as clip actions, so "scripted" has to
+  mean "any script anywhere inside"; the first pass left them in the scenery.
+- 1-1: 2440 unique tiles at 1× (over the 2048 that fit in 64 KB at 4bpp); at most 511 on one
+  screen. So scenery has to stream. Colours reduce to 64 with mean error < 0.5/255.
+- Six art layers per course (sky, three parallax, BackGFX, FrontGFX) against four GBA
+  backgrounds; 88 of 113 configured courses use at most two parallax layers.
+- `tools/gba/spriteprobe.py`: Mario has 3143 animation frames in 85 child sprites; median 20
+  tiles at 1×; the frames wider than 64 px are special animations (Bowser swing, item get,
+  talking, painting exit).
+
 ## Open questions (global)
 
 - Confirm the build against a Classic (2009) SWF. Do a diff of the script sets.
