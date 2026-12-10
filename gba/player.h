@@ -189,4 +189,22 @@ double player_layer_y(const Player *p);
  * e.g. CameraOffsetTrigger). Returns 0 if the current charClip frame has no body clip. */
 int player_body_box(const Player *p, double *xmin, double *ymin, double *xmax, double *ymax);
 
+/* What a renderer draws, all read-only views of the state above:
+ *   facing        sign of Char._xscale: -1 faces right, +1 faces left (art faces left)
+ *   rotation      Char._rotation in degrees (body tilt on slopes, in flips)
+ *   cf            charClip._currentframe (sprite 1732)
+ *   anim_sprite   the state child sprite shown on that frame (charClip.frame), e.g. 1093
+ *                 stand/walk, 1103 Dive, 1118 frontflip, 1478 Run; 0 if the frame has none
+ *   anim_frame    that child's _currentframe (1-based)
+ *   anim_rotation the child's own _rotation (sprite 1103 tilts itself; 0 for most)
+ *   anim_sub_*    grandchild inside 1093's Idle/Idle2 frames (1075 / 1092), 0 if none */
+static inline int player_facing(const Player *p) { return p->xscale < 0 ? -1 : 1; }
+static inline double player_rotation(const Player *p) { return p->rotation_prop; }
+static inline int player_cf(const Player *p) { return p->cf; }
+static inline int player_anim_sprite(const Player *p) { return p->child.sprite; }
+static inline int player_anim_frame(const Player *p) { return p->child.frame; }
+static inline double player_anim_rotation(const Player *p) { return p->child.rot_prop; }
+static inline int player_anim_sub_sprite(const Player *p) { return p->child.sub_sprite; }
+static inline int player_anim_sub_frame(const Player *p) { return p->child.sub_frame; }
+
 #endif

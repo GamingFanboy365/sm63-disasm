@@ -391,3 +391,25 @@ so the per-subsystem byte totals in the README overlap slightly.
   moved: 640 for the foreground (1-1 needs 367 in view) and 768 for the background (763).
   Tight; a course that needs more falls back to dropping its far background.
 - Start-up now takes about 14 frames: crt0 zeroes 133 KB of EWRAM tables with ROM code.
+
+## Session: player engine port and the object manifest fix
+
+- **Engine port.** `gba/player.c` ports `UnpausedCharEngine`, `CharCode`, `CharRotationCode` and
+  the state sprites Mario uses in 1-1 to C (written by a helper agent, reviewed here). The host
+  harness `tools/gba/host/refrun.c` replays the 1-1 reference spec against the collision mask.
+  Checked: `ys`, `air`, `at` and `dj` match the Flash log on every tick up to t = 110 (0
+  mismatches), positions within 1.95 px (1.2 px with the pixel-grid option `-g`). The ARM
+  object is 41,986 bytes of code with no data. Stubbed for now: FLUDD, water, lava/ice/puddle,
+  damage and HP, caps, sounds (marked `STUB` in `player.c`).
+- **Course manifest bug (fixed).** `tools/levelobjects.py` only listed placements that carry
+  their own clip events. Placements of scripted sprites without per-placement events (most
+  enemies and coins: `BombombCode`, `GoombaCode`, `GoldCoin`…) were skipped, so the manifest
+  held 5,271 of 11,856 placements. 1-1 alone was missing 5 Goombas, 3 Bob-ombs and 37 coins.
+  The fix is additive (no existing row changed). Course pages in `docs/levels/` are
+  regenerated; the hand-written course notes in `docs/levels/notes/` were written from the
+  old manifest and may under-count enemies and coins.
+- **Wrong explanation corrected.** The refruns note and the port spec said Flash's Mario
+  stops at "a small ledge" near x ≈ 655 in 1-1. The Platforms layer is flat there; the split
+  comes from the nearby Goombas and Bob-ombs.
+- **Idle at start.** Sprite 1093's `count` starts as `NaN`, so the Idle animation shows at once
+  on a fresh stand, not after 92 frames (`player.md` corrected).

@@ -8,6 +8,7 @@
  *               moves with the camera's sub-pixel layer offset); default: mask pixel of the point
  *   -n          no CameraOffsetTrigger emulation (camera then follows CharCode alone)
  *   -s          also print a state line per tick (debugging)
+ *   -a          also log the warm-up ticks (negative t)
  *
  * Timing (mkref.py): tick k of the probe is the k-th frame after StartChar; t = k - warmup.
  * In each tick the probe's `refwatch` handler sets the keys for that tick and logs Mario,

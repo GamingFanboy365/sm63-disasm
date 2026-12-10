@@ -125,9 +125,10 @@ Tuning constants (`src/as/frame_3/DoAction_2.as:403-426`): `gravity` 1, `walkspe
   - So the original's collision depended on the player's window size. Mario even rests at a
     different height (192.65 at 450 × 300, 193.75 at 900 × 600). Ruffle tests the exact vector
     shape (193.75 at any size), so it matches no real Flash window exactly.
-  - In a scripted 1-1 run at native size, Flash and Ruffle split after about 115 frames: in Flash
-    Mario is stopped by a small ledge that Ruffle lets him step over
-    ([`refruns`](../../tools/research/refruns/README.md)).
+  - In a scripted 1-1 run at native size, Flash and Ruffle split after about 111–114 frames,
+    where Mario runs into 1-1's Goombas and Bob-ombs and his contact with them differs
+    ([`refruns`](../../tools/research/refruns/README.md); an earlier version of this note
+    blamed a small ledge, but the floor is flat there).
 - **For the port** this is good news: the original's collision really is a 1-pixel mask, which is
   what a GBA can test quickly (1-bit masks per layer, or tiles with per-tile masks). Rasterise the
   shapes at native 450 × 300 scale, the way Flash draws them at `MEDIUM` quality (the quality the

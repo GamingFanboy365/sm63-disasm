@@ -218,6 +218,8 @@ def main():
         resolve_cache[cid] = f"#{cid}" if cid in sprites else symbols.get(cid, "?")
         return resolve_cache[cid]
 
+    scripted = {cid for cid, sub in sprites.items() if any(t.code in (12, 59) for t in sub)}
+
     rows, progress, courses = [], {}, collections.defaultdict(list)
     for cid, sub in sprites.items():
         course, layer = split_layer(exports.get(cid, ""))
@@ -237,7 +239,10 @@ def main():
             p = parse_place(t)
             if p["cid"] is not None:
                 dlist[p["depth"]] = p["cid"]
-            if not p["actions"]:
+            # A placement is a level object if it has its own clip events, or if it puts a
+            # scripted sprite on the layer (an enemy like BombombCode carries all its code in
+            # the sprite itself, with no per-placement script).
+            if not p["actions"] and p["cid"] not in scripted:
                 continue
             ch = p["cid"] if p["cid"] is not None else dlist.get(p["depth"])
             pdir = None

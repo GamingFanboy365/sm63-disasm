@@ -385,7 +385,10 @@ and normal rules are exclusive.
 `_xscale = -100`; Left mirrored (`:434-469`). Friction is applied before accel in the same frame, so
 the top speed is 7.2 px/f at the moment of moving (6.0 after the next friction). Walk-cycle playback
 is driven by speed: `frame += xspeed` (sub-clip frames 1..80, two footsteps at 10-20 and 50-60), and
-after 92 frames with `|xspeed| < 1` the `Idle` (or `Idle2` if `CharHP <= 3`) loop plays
+after 92 frames with `|xspeed| < 1` the `Idle` (or `Idle2` if `CharHP <= 3`) loop plays. That
+holds only once Mario has moved: a fresh 1093 never sets `count`, so `count++` makes it `NaN`,
+`count < 92` is false, and Idle shows at once until `|xspeed| >= 1` resets `count` to 0 (found
+while porting the engine to C)
 (`src/as/DefineSprite_1093/frame_1/DoAction.as`). Inside 1093, label `Idle` (frame 81) places the
 978-frame clip 1075, and `Idle2` (frame 82) places 1092. **`Idle2`** repeats 12 times and then enters
 `Sleep` (`src/as/DefineSprite_1092/frame_37/DoAction.as:1-11`). *(Corrected in review. The

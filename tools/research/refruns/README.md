@@ -95,8 +95,12 @@ Before `Math.random` was unprotected, two Ruffle runs differed. Mario was the sa
 - The two players differ from the first frame. Mario rests at y = 192.65 in Flash and 193.75 in
   Ruffle.
 - The world hash and the random seed match until t = 48, when Mario starts affecting enemies.
-- At about t = 115 the runs split. In Flash, Mario walks into a small ledge at x ≈ 655 and stops.
-  In Ruffle, he steps up over it.
+- At about t = 111 (Flash) and t = 114 (Ruffle) Mario's speed drops sharply near x ≈ 660 in both
+  players, and the runs split from there. This is not a ledge, as this note first said: the
+  Platforms layer is flat there. 1-1 places Goombas and Bob-ombs nearby (a Goomba at
+  (612.2, 159.65), a Bob-omb at (834.3, 187.9)) and Mario's contact with them differs between the
+  players. Flash's `hurt1` at t = 159 fits being hit. (The enemies were missing from the course
+  manifest until the extractor fix of the GBA-demo session; see `docs/NOTES.md`.)
 - By t = 206 Mario is 197 px apart in the two players.
 
 The cause is how each player tests shapes, measured with the
